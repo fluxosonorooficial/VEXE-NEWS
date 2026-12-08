@@ -1,5 +1,41 @@
 [
   {
+    "id": 1229,
+    "title": "Logo após um crossover com Star Trek, Magic: The Gathering anuncia o lançamento de vários conjuntos de Star Wars",
+    "excerpt": "\"Eu toco em Tatooine e jogo High Ground em Biddy Blas.\"",
+    "source": "PC Gamer",
+    "category": "Notícias",
+    "published_at": "2026-12-08T23:02:17.000Z",
+    "link": "https://www.pcgamer.com/games/card-games/fresh-from-a-star-trek-crossover-magic-the-gathering-announces-multiple-star-wars-sets-are-coming",
+    "image": "https://cdn.mos.cms.futurecdn.net/7XdohwM9iJprqeWWWyxDL8-1920-80.jpg",
+    "has_body": false,
+    "has_summary": true
+  },
+  {
+    "id": 1230,
+    "title": "O Teardown deixa de ser um simulador de assalto com a sua nova atualização do modo Rally, que adiciona corridas com elementos destrutíveis de forma adequada.",
+    "excerpt": "O Teardown é um jogo de tudo agora? Acho que é um jogo de tudo. Obviamente, não chega ao nível do Fortnite de fazer o que bem entende, mas, dada a flexibilidade do seu mundo sandbox de voxels totalmente destrutível, é...",
+    "source": "Rock Paper Shotgun",
+    "category": "Notícias",
+    "published_at": "2026-12-08T22:55:00.000Z",
+    "link": "https://www.rockpapershotgun.com/teardown-takes-a-hard-right-away-from-being-a-heist-sim-with-its-new-rally-mode-update-that-adds-in-appropriately-destructible-racing",
+    "image": "https://assetsio.gnwcdn.com/teardown-rally.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": false,
+    "has_summary": true
+  },
+  {
+    "id": 1231,
+    "title": "\"Se o Metal Gear vender bem, eles vão me deixar fazer um jogo estranho\", esperava Hideo Kojima",
+    "excerpt": "\"Vou aproveitar a oportunidade para colocar 'Um jogo de Hideo Kojima' em algo totalmente bizarro!\"",
+    "source": "GamesRadar+",
+    "category": "Notícias",
+    "published_at": "2026-12-08T22:49:26.000Z",
+    "link": "https://www.gamesradar.com/games/metal-gear/if-metal-gear-sells-well-theyll-let-me-make-a-weird-game-hideo-kojima-hoped-before-konami-sentenced-him-to-17-years-of-metal-gear-solid-sequels",
+    "image": "https://cdn.mos.cms.futurecdn.net/UZ5WWHD35Q77mnsZMgSkCA-1920-80.jpg",
+    "has_body": false,
+    "has_summary": true
+  },
+  {
     "id": 1228,
     "title": "Cinco meses depois de ter sido dispensada pelo Xbox, a Compulsion Games recebe uma boa notícia: \"South of Midnight vai virar série de TV!\"",
     "excerpt": "O estúdio está fazendo parceria com a Higher Ground Productions e a Undisputed Cinema de Gina Prince-Bythewood no projeto.",
@@ -922,41 +958,5 @@
     "has_body": true,
     "has_summary": true,
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/12/frankmiller-1024x675.jpg&w=1200"
-  },
-  {
-    "id": 479,
-    "title": "Grasshopper Manufacture registra nova marca de Remote Control Dandy, série mecha dos anos 90, que pode ser só uma renovação ou um novo jogo de mecha de Suda51",
-    "excerpt": "Em um movimento genuinamente inesperado, a recém-independente Grasshopper Manufacture registrou uma marca para Remote Control Dandy (obrigado pela tradução, Gematsu) — originalmente um jogo único de PS1 de 1999 que leva a parte de controle remoto de seu…",
-    "source": "Rock Paper Shotgun",
-    "category": "Notícias",
-    "published_at": "2026-12-08T17:03:50.000Z",
-    "link": "https://www.rockpapershotgun.com/grasshopper-manufacture-has-filed-a-new-trademark-for-90s-mecha-series-remote-control-dandy-which-could-be-a-simple-renewal-or-a-new-mecha-game-from-suda51",
-    "has_body": true,
-    "has_summary": true,
-    "image": "https://assetsio.gnwcdn.com/Dandy.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
-  },
-  {
-    "id": 472,
-    "title": "The Fires of December, de Brandon Sanderson, traz romantasia ao Cosmere",
-    "excerpt": "A construção de lore atrapalha uma história de amor leve",
-    "source": "Polygon",
-    "category": "Notícias",
-    "published_at": "2026-12-08T17:01:20.000Z",
-    "link": "https://www.polygon.com/fires-of-december-brandon-sanderson-review-romantasy-cosmere/",
-    "has_body": true,
-    "has_summary": true,
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fires-of-december.jpg?w=1600&h=900&fit=crop"
-  },
-  {
-    "id": 471,
-    "title": "Stage Tour não é o substituto de Rock Band que eu esperava, mas tem potencial",
-    "excerpt": "Uma trilha sonora decepcionante, alguns problemas de desempenho e problemas de charting impedem o jogo de derrubar o rei dos jogos de instrumentos de plástico",
-    "source": "Kotaku",
-    "category": "Notícias",
-    "published_at": "2026-12-08T17:00:13.000Z",
-    "link": "https://kotaku.com/stage-tour-isnt-the-rock-band-replacement-i-was-hoping-for-but-it-has-potential-2001005648",
-    "has_body": false,
-    "has_summary": true,
-    "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/12/ss_ce3d5cd451e342448c9e343483595989f42737a8.1920x1080.jpg&w=1200"
   }
 ]
