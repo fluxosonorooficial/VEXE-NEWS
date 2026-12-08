@@ -39,6 +39,11 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;padding-bottom:24px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;cursor:pointer}
 .card:hover{border-color:var(--red)}
+.cover{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:10px 10px 0 0;margin:-16px -16px 12px;background:linear-gradient(135deg,#3a0a12,#2a0a4a)}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.cover .fallback-label{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:2px;color:#ff8fa3;opacity:.9}
+.hero .cover{margin:0 0 14px;border-radius:10px}
+.reader-cover{margin:4px 0 6px;border-radius:10px}
 .card h3{font-size:16px;line-height:1.35;margin:8px 0}
 .card p{color:var(--muted);font-size:14px}
 .meta{font-size:12px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
@@ -95,7 +100,7 @@ footer b{color:var(--text)}
 
 <footer><div class="wrap">
   <p><b>VEXGAME NEWS</b> — apresentado por Vex. Fontes: IGN, Eurogamer, VG247, Rock Paper Shotgun, GameSpot, PC Gamer, GamesRadar+, Kotaku e Polygon. Vídeos: canais oficiais de PlayStation, Xbox e Nintendo no YouTube.</p>
-  <p style="margin-top:8px">Snapshot gerado em <b>08/12/2026, 08:51 (Brasília)</b> a partir do site VEXGAME NEWS. Matérias com texto completo em português trazem o selo verde; as demais abrem com o resumo em português e o link da fonte original para conferir. Nenhuma matéria é exibida em inglês.</p>
+  <p style="margin-top:8px">Snapshot gerado em <b>08/12/2026, 18:51 (Brasília)</b> a partir do site VEXGAME NEWS. 70 das 80 matérias trazem a capa original da fonte; as 10 do GameSpot abrem com gradiente porque a fonte bloqueia o acesso à capa. Matérias com texto completo em português trazem o selo verde; as demais abrem com o resumo em português e o link da fonte original para conferir. Nenhuma matéria é exibida em inglês.</p>
   <p style="margin-top:8px">Atualização: esta versão estática é um retrato do site naquele horário. Para notícias novas, gere um novo snapshot (veja README-DEPLOY-GITHUB.md) ou use a versão com servidor, que atualiza sozinha a cada 15 minutos.</p>
 </div></footer>
 
@@ -124,6 +129,7 @@ function showTab(t){
   document.getElementById('tab-videos').classList.toggle('active',t==='videos');
   if(t==='videos')renderVideos();
 }
+function coverHtml(img){return img?`<div class="cover"><img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:`<div class="cover"><span class="fallback-label">VEXGAME NEWS</span></div>`;}
 function render(){
   const q=(document.getElementById('q').value||'').toLowerCase();
   const cats=['Todas',...new Set(ARTICLES.map(a=>a.category))];
@@ -131,9 +137,10 @@ function render(){
   let list=ARTICLES.filter(a=>(activeCat==='Todas'||a.category===activeCat)&&(!q||(a.title+' '+a.excerpt+' '+a.source).toLowerCase().includes(q)));
   document.getElementById('count').textContent=list.length;
   const hero=list[0];
-  document.getElementById('hero').innerHTML=hero?`<div class="hero" onclick="openArticle(${hero.id})"><div class="kicker">🔥 Manchete • ${esc(hero.source)} • ${relTime(hero.published_at)}</div><h2>${esc(hero.title)}</h2><p>${esc(hero.excerpt)}</p><p style="margin-top:10px;color:#ffb3c1;font-weight:700">Ler agora →</p></div>`:'';
+  document.getElementById('hero').innerHTML=hero?`<div class="hero" onclick="openArticle(${hero.id})">${coverHtml(hero.image)}<div class="kicker">🔥 Manchete • ${esc(hero.source)} • ${relTime(hero.published_at)}</div><h2>${esc(hero.title)}</h2><p>${esc(hero.excerpt)}</p><p style="margin-top:10px;color:#ffb3c1;font-weight:700">Ler agora →</p></div>`:'';
   document.getElementById('grid').innerHTML=list.slice(1).map(a=>`
     <article class="card" onclick="openArticle(${a.id})">
+      ${coverHtml(a.image)}
       <div class="meta"><span class="src">${esc(a.source.toUpperCase())}</span><span>${esc(a.category)}</span><span>${relTime(a.published_at)}</span></div>
       <h3>${esc(a.title)}</h3><p>${esc(a.excerpt)}</p>
       <p style="margin-top:10px">${FULL[a.id]&&FULL[a.id].body?'<span class="tag-full">✓ Matéria completa em português</span>':'<span class="tag-resumo">Resumo em português</span>'}</p>
@@ -148,6 +155,7 @@ function openArticle(id){
   document.getElementById('reader-content').innerHTML=`
     <div class="meta"><span class="src">${esc(a.source.toUpperCase())}</span><span>${esc(a.category)}</span><span>${relTime(a.published_at)}</span></div>
     <h2>${esc(a.title)}</h2>
+    ${a.image?`<div class="cover reader-cover"><img src="${esc(a.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:''}
     ${summary}${kps}${body}
     ${!body?'<p style="color:var(--muted)">O texto completo desta matéria ainda não estava no snapshot. O resumo acima está em português, e a matéria original pode ser conferida no link abaixo.</p>':''}
     <a class="btn" href="${esc(a.link)}" target="_blank" rel="noopener">Abrir matéria original (${esc(a.source)}) ↗</a>
