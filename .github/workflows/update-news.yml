@@ -1,1 +1,68 @@
+# .github/workflows/update-news.yml
+# Atualização automática do VEXGAME NEWS — a cada 15 minutos.
+#
+# O que acontece em cada rodada:
+#   1. Baixa os RSS das 9 fontes gringas.
+#   2. Traduz SÓ as matérias novas para PT-BR (Google Translate público,
+#      com MyMemory de reserva — nenhum dos dois precisa de chave paga).
+#   3. Se houver mudança, commita articles.js / articles.json /
+#      full-articles.js na branch main. O GitHub Pages reconstrói o site
+#      sozinho em 1 a 3 minutos.
+#
+# Observações honestas:
+#   - O cron do GitHub Actions não é um relógio exato: em horários de pico
+#     a rodada pode atrasar alguns minutos. É normal.
+#   - Se o repositório ficar 60 dias sem nenhum commit manual, o GitHub
+#     pode pausar os agendamentos; basta abrir a aba Actions e reativar.
+#   - Tradução gratuita tem cota: por isso o script traduz no máximo 12
+#     matérias novas por rodada e pula (sem publicar em inglês) as que
+#     não conseguirem tradução — elas são tentadas de novo na próxima.
+#   - Para subir a cota do MyMemory de 5 mil para 50 mil caracteres/dia,
+#     crie o segredo MYMEMORY_EMAIL em Settings > Secrets and variables >
+#     Actions, com o seu próprio e-mail. É opcional.
+
+name: Atualizar notícias do VEXGAME NEWS
+
+on:
+  schedule:
+    # A cada 15 minutos, igual à atualização do site fullstack.
+    - cron: "*/15 * * * *"
+  workflow_dispatch: # permite rodar manualmente em Actions > Run workflow
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vexgame-news-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Instalar o Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Buscar notícias e traduzir as novas
+        env:
+          MYMEMORY_EMAIL: ${{ secrets.MYMEMORY_EMAIL }}
+        run: node scripts/update-news.mjs
+
+      - name: Publicar mudanças (se houver)
+        run: |
+          git config user.name "vexgame-news-bot"
+          git config user.email "vexgame-news-bot@users.noreply.github.com"
+          git add articles.js articles.json full-articles.js
+          if git diff --cached --quiet; then
+            echo "Nenhuma matéria nova. Nada para publicar."
+          else
+            git commit -m "Atualização automática das notícias — $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+            echo "Site atualizado. O GitHub Pages reconstrói em 1 a 3 minutos."
+          fi
 
