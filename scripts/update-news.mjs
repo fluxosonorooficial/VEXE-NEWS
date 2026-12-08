@@ -6,6 +6,11 @@
 //      Shotgun, GameSpot, PC Gamer, GamesRadar+, Kotaku, Polygon).
 //   2. Compara com as notícias que já estão no site (articles.json) e
 //      traduz SÓ as novas — título e resumo — para PT-BR.
+//   2b. Capa de cada matéria: usa a imagem do RSS e, quando ela falta,
+//       busca a og:image da matéria. Kotaku e GameSpot são servidos via
+//       proxy images.weserv.nl, porque o navegador bloqueia o hotlink
+//       direto deles (Cloudflare/anti-robô) e a capa ficava em branco.
+//       Matérias antigas sem capa também são corrigidas (até 10/rodada).
 //   3. Regrava articles.js / articles.json / full-articles.js na raiz do
 //      repositório. O GitHub Pages reconstrói o site sozinho.
 //   4. NUNCA publica matéria em inglês: se a tradução falhar, a matéria
@@ -34,8 +39,11 @@ import { fileURLToPath } from "node:url";
 const ROOT = process.cwd(); // no Actions, o job roda na raiz do repositório
 const MAX_ARTICLES = 80;
 const MAX_NEW_PER_RUN = 12; // protege as cotas gratuitas de tradução
+const MAX_IMAGE_BACKFILL_PER_RUN = 10; // matérias antigas sem capa corrigidas por rodada
 const DELAY_MS = 400; // pausa entre chamadas de tradução
 const FETCH_TIMEOUT_MS = 30000;
+const OG_FETCH_TIMEOUT_MS = 8000; // capa: 1 tentativa curta por matéria
+const IMAGE_FETCH_BUDGET_MS = 90000; // teto total de busca de capas por rodada
 
 const args = new Set(process.argv.slice(2));
 const DRY_RUN = args.has("--dry-run");
@@ -105,6 +113,83 @@ function normalizeLink(link) {
   }
 }
 
+// ------------------------------------------------------------- capa (imagem)
+// Kotaku e GameSpot bloqueiam o hotlink direto no navegador (Cloudflare /
+// anti-robô): a URL existe e o curl retorna 200, mas no navegador a capa
+// fica em branco e o card cai para o gradiente. O proxy images.weserv.nl
+// busca a imagem no servidor e a entrega com cabeçalhos cross-origin —
+// é o mesmo padrão do snapshot com capas (80/80), onde só Kotaku (11) e
+// GameSpot (10) foram proxados e as outras 59 ficaram diretas.
+const PROXY_HOSTS = ["kotaku.com", "gamespot.com"];
+
+function isProxyHost(host) {
+  const h = (host || "").toLowerCase().replace(/^www\./, "");
+  return PROXY_HOSTS.includes(h);
+}
+
+function proxyImageUrl(url) {
+  try {
+    const u = new URL(url);
+    // O weserv recebe só host+caminho, sem query (a query de tamanho
+    // das fontes — ?w=300, ?w=636 — não faz sentido proxada).
+    return `https://images.weserv.nl/?url=${u.host}${u.pathname}&w=1200`;
+  } catch {
+    return null;
+  }
+}
+
+// Normaliza a URL da capa: resolve relativa contra o link da matéria,
+// troca http por https, descarta o que não é imagem e proxa Kotaku /
+// GameSpot. Devolve null quando não há capa usável — nunca inventa URL.
+function normalizeImageUrl(raw, link) {
+  if (!raw) return null;
+  let url = decodeEntities(String(raw).trim());
+  if (!url || url.startsWith("data:")) return null;
+  try {
+    url = new URL(url, link).toString();
+  } catch {
+    return null;
+  }
+  if (!/^https?:\/\//i.test(url)) return null;
+  url = url.replace(/^http:\/\//i, "https://");
+  if (/\.svg(\?|$)/i.test(url)) return null;
+  if (/\/logo[-_.]/i.test(url) || /placeholder/i.test(url)) return null;
+  if (url.includes("images.weserv.nl")) return url; // já proxada: idempotente
+  try {
+    const host = new URL(url).hostname;
+    if (isProxyHost(host)) return proxyImageUrl(url);
+  } catch {
+    return null;
+  }
+  return url;
+}
+
+// Busca a og:image (ou twitter:image) da página da matéria. Só 1 tentativa
+// curta: Kotaku e GameSpot devolvem 403 para robôs, então para eles o
+// caminho confiável é a imagem do RSS, não esta função.
+async function fetchOgImage(link) {
+  try {
+    const res = await fetch(link, {
+      headers: {
+        "User-Agent":
+          "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+        Accept: "text/html,application/xhtml+xml",
+      },
+      signal: AbortSignal.timeout(OG_FETCH_TIMEOUT_MS),
+    });
+    if (!res.ok) return null;
+    const html = await res.text();
+    const m =
+      html.match(/<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i) ||
+      html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["']/i) ||
+      html.match(/<meta[^>]+name=["']twitter:image["'][^>]+content=["']([^"']+)["']/i) ||
+      html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+name=["']twitter:image["']/i);
+    return m ? normalizeImageUrl(m[1], link) : null;
+  } catch {
+    return null;
+  }
+}
+
 function categorize(title) {
   const t = title.toLowerCase();
   if (/\breview\b|\banálise\b|reviewed/.test(t)) return "Reviews";
@@ -131,12 +216,17 @@ function parseFeed(xml, source) {
     const parsed = pubRaw ? new Date(pubRaw) : new Date();
     if (Number.isNaN(parsed.getTime())) continue;
     const published_at = parsed.toISOString();
-    const image =
+    // Imagem do RSS: media:content costuma ser a capa em tamanho real.
+    // Exceção GameSpot: o media:content é só uma miniatura (w=300); a
+    // imagem da descrição (w=636) é maior e é a mesma usada no snapshot
+    // com capas. Por isso, no GameSpot a descrição ganha.
+    const mediaImg =
       attr(b, "media:content", "url") ||
       attr(b, "media:thumbnail", "url") ||
       attr(b, "enclosure", "url") ||
-      (rawDesc.match(/<img[^>]+src="([^"]+)"/i) || [])[1] ||
       null;
+    const descImg = (rawDesc.match(/<img[^>]+src="([^"]+)"/i) || [])[1] || null;
+    const image = source === "GameSpot" ? descImg || mediaImg : mediaImg || descImg;
     items.push({
       title,
       excerpt,
@@ -226,6 +316,10 @@ async function main() {
   }
   const seenLinks = new Set(existing.map((a) => normalizeLink(a.link)));
   let maxId = existing.reduce((m, a) => Math.max(m, a.id || 0), 0);
+  // Foto do conteúdo ANTES do reparo/backfill: sem ela, a comparação de
+  // "sem mudanças" no final compararia a lista já alterada com ela mesma
+  // e as capas corrigidas nunca seriam gravadas.
+  const existingBefore = JSON.stringify(existing);
   console.log(`Existentes no site: ${existing.length} matérias (maior id: ${maxId})`);
 
   // 2. Baixar os feeds.
@@ -262,6 +356,39 @@ async function main() {
     .sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
   console.log(`Itens únicos nos feeds: ${byLink.size} | novos (ainda não no site): ${news.length}`);
 
+  // 3b. Mapa link -> capa do RSS (já normalizada, com proxy quando preciso).
+  // Serve para as matérias novas e para o backfill das antigas sem capa.
+  const rssImageByLink = new Map();
+  for (const item of byLink.values()) {
+    const img = normalizeImageUrl(item.image, item.link);
+    if (img) rssImageByLink.set(item.link, img);
+  }
+  const imageBudget = { startedAt: Date.now(), spent: 0 };
+  function imageBudgetLeft() {
+    return Date.now() - imageBudget.startedAt < IMAGE_FETCH_BUDGET_MS;
+  }
+  const imgStats = { newDirect: 0, newWeserv: 0, newOg: 0, newMissing: 0, backfilled: 0, backfillWeserv: 0, backfillFailed: 0, repaired: 0 };
+  async function resolveImage(item) {
+    // O link salvo no articles.json pode ter "/" no final e o do RSS não
+    // (ou vice-versa) — normalizar antes de procurar no mapa, senão
+    // a capa do RSS nunca casa com a matéria antiga.
+    const key = normalizeLink(item.link);
+    // 1º: imagem do RSS (a mais confiável — Kotaku/GameSpot não deixam
+    // buscar a página da matéria, que dá 403 para robôs).
+    const rssImg = rssImageByLink.get(key) || normalizeImageUrl(item.image, item.link);
+    if (rssImg) return { img: rssImg, viaOg: false };
+    // 2º: og:image da página (só se ainda houver orçamento de tempo).
+    if (!imageBudgetLeft()) return { img: null, viaOg: false };
+    const og = await fetchOgImage(item.link);
+    return { img: og, viaOg: Boolean(og) };
+  }
+  function tallyNewImage(img, viaOg) {
+    if (!img) { imgStats.newMissing++; return; }
+    if (viaOg) imgStats.newOg++;
+    if (img.includes("images.weserv.nl")) imgStats.newWeserv++;
+    else imgStats.newDirect++;
+  }
+
   // 4. Traduzir só as novas (no máximo MAX_NEW_PER_RUN por rodada).
   const toTranslate = news.slice(0, MAX_NEW_PER_RUN);
   const translated = [];
@@ -280,6 +407,8 @@ async function main() {
     let excerptPt = null;
     if (item.excerpt) excerptPt = await translatePt(item.excerpt);
     translatedCount++;
+    const { img: coverImg, viaOg } = await resolveImage(item);
+    tallyNewImage(coverImg, viaOg);
     translated.push({
       id: ++maxId,
       title: titlePt,
@@ -288,15 +417,48 @@ async function main() {
       category: categorize(item.title),
       published_at: item.published_at,
       link: item.link,
-      image: item.image,
+      image: coverImg || null,
       has_body: false,
       has_summary: true,
     });
-    console.log(`    -> OK: "${titlePt.slice(0, 70)}..."`);
+    console.log(`    -> OK: "${titlePt.slice(0, 70)}..."${coverImg ? ` | capa: ${coverImg.includes("weserv") ? "weserv" : "direta"}` : " | sem capa (gradiente)"}`);
   }
   if (news.length > MAX_NEW_PER_RUN) {
     console.log(`  (${news.length - MAX_NEW_PER_RUN} matérias novas ficaram para a próxima rodada — limite de ${MAX_NEW_PER_RUN}/rodada para proteger a cota gratuita)`);
   }
+
+  // 4b. Reparar e preencher capas das matérias que já estavam no site.
+  // Reparar (sem buscar nada, só reescrever a URL): capa direta de Kotaku
+  // ou GameSpot vira weserv — é o caso do herói "Stranger Than Heaven"
+  // (id 1222), que tinha a URL direta e aparecia em branco no navegador.
+  for (const a of existing) {
+    if (!a.image) continue;
+    const fixed = normalizeImageUrl(a.image, a.link);
+    if (fixed && fixed !== a.image) { a.image = fixed; imgStats.repaired++; }
+  }
+  // Backfill (até MAX_IMAGE_BACKFILL_PER_RUN por rodada): matérias antigas
+  // sem capa tentam primeiro a imagem do RSS desta rodada e, se não houver,
+  // a og:image da página. Sem capa encontrada, fica o gradiente.
+  const imageless = existing.filter((a) => !a.image);
+  const toBackfill = imageless.slice(0, MAX_IMAGE_BACKFILL_PER_RUN);
+  for (const a of toBackfill) {
+    const { img, viaOg } = await resolveImage(a);
+    if (img) {
+      a.image = img;
+      imgStats.backfilled++;
+      if (viaOg) imgStats.newOg++;
+      if (img.includes("images.weserv.nl")) imgStats.backfillWeserv++;
+      console.log(`  Backfill capa: "${a.title.slice(0, 60)}..." -> ${img.includes("weserv") ? "weserv" : "direta"}`);
+    } else {
+      imgStats.backfillFailed++;
+      console.log(`  Backfill capa: "${a.title.slice(0, 60)}..." -> sem capa encontrada`);
+    }
+    await sleep(200);
+  }
+  if (imageless.length > toBackfill.length) {
+    console.log(`  (${imageless.length - toBackfill.length} matérias antigas sem capa ficaram para a próxima rodada — limite de ${MAX_IMAGE_BACKFILL_PER_RUN}/rodada)`);
+  }
+  console.log(`  Capas: novas diretas ${imgStats.newDirect} | novas via weserv ${imgStats.newWeserv} | via og:image ${imgStats.newOg} | novas sem capa ${imgStats.newMissing} | backfill ok ${imgStats.backfilled} (weserv ${imgStats.backfillWeserv}) | backfill sem capa ${imgStats.backfillFailed} | reparadas (direta -> weserv) ${imgStats.repaired}`);
 
   // 5. Montar a lista final: novas traduzidas + antigas, máx. 80.
   const merged = [...translated, ...existing]
@@ -325,13 +487,14 @@ async function main() {
   console.log("== RESUMO ==");
   console.log(`  feeds ok: ${Object.values(stats).filter((s) => s.ok).length}/${FEEDS.length}`);
   console.log(`  novas encontradas: ${news.length} | traduzidas: ${translatedCount} | sem tradução (puladas): ${failedCount}`);
+  console.log(`  capas: novas com capa ${imgStats.newDirect + imgStats.newWeserv} (diretas ${imgStats.newDirect}, weserv ${imgStats.newWeserv}, via og:image ${imgStats.newOg}) | novas sem capa ${imgStats.newMissing} | backfill ${imgStats.backfilled} | reparadas ${imgStats.repaired}`);
   console.log(`  total no site após esta rodada: ${merged.length}`);
   console.log(`  exemplo: ${translated[0] ? `"${translated[0].title}"` : "(nenhuma matéria nova traduzida)"}`);
 
   if (DRY_RUN) { console.log("  --dry-run: nada foi gravado."); return; }
   // Sem matéria nova traduzida, o conteúdo é idêntico ao anterior:
   // não gravar nada evita 1 commit vazio a cada 15 minutos.
-  const sameArticles = JSON.stringify(merged) === JSON.stringify(existing);
+  const sameArticles = JSON.stringify(merged) === existingBefore;
   const sameFull = JSON.stringify(full) === JSON.stringify(existingFull);
   if (sameArticles && sameFull) {
     console.log("  Sem mudanças no conteúdo — nada gravado, nenhum commit.");
