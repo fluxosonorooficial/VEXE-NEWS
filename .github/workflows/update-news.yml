@@ -1,5 +1,5 @@
 # .github/workflows/update-news.yml
-# Atualização automática do VEXGAME NEWS — a cada 15 minutos.
+# Atualização automática do VEXGAME NEWS — a cada 5 minutos.
 #
 # O que acontece em cada rodada:
 #   1. Baixa os RSS das 9 fontes gringas.
@@ -18,6 +18,7 @@
 #   - Tradução gratuita tem cota: por isso o script traduz no máximo 12
 #     matérias novas por rodada e pula (sem publicar em inglês) as que
 #     não conseguirem tradução — elas são tentadas de novo na próxima.
+#   - Texto completo: até 18 matérias por rodada (12 novas + 6 antigas), BR primeiro.
 #   - Para subir a cota do MyMemory de 5 mil para 50 mil caracteres/dia,
 #     crie o segredo MYMEMORY_EMAIL em Settings > Secrets and variables >
 #     Actions, com o seu próprio e-mail. É opcional.
@@ -26,8 +27,8 @@ name: Atualizar notícias do VEXGAME NEWS
 
 on:
   schedule:
-    # A cada 15 minutos, igual à atualização do site fullstack.
-    - cron: "*/15 * * * *"
+    # A cada 5 minutos, igual à atualização do site fullstack.
+    - cron: "*/5 * * * *"
   workflow_dispatch: # permite rodar manualmente em Actions > Run workflow
 
 permissions:
