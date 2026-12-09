@@ -767,12 +767,12 @@ function votePoll(i){
 /* ⭐ REVIEWS — notas da crítica (Metacritic). Para adicionar um jogo,
    basta incluir um item no array REVIEWS abaixo, no mesmo formato. */
 const REVIEWS=[
- {title:'Hollow Knight: Silksong', score:90, platform:'PC', date:'04/09/2025', link:'https://www.metacritic.com/game/hollow-knight-silksong/', summary:'A crítica o trata como uma obra-prima que correspondeu a seis anos de espera, com um mundo vasto e interligado e a movimentação precisa de Hornet transformando a exploração numa dança.'},
- {title:'Ghost of Yotei', score:86, platform:'PS5', date:'02/10/2025', link:'https://www.metacritic.com/game/ghost-of-yotei/', summary:'Sequência elogiada pelo visual deslumbrante, combate refinado e pela jornada de vingança de Atsu, embora a história seja previsível, porém bem executada.'},
- {title:'Clair Obscur: Expedition 33', score:92, platform:'PC', date:'24/04/2025', link:'https://www.metacritic.com/game/clair-obscur-expedition-33/', summary:'RPG de turnos aclamado quase por unanimidade, com combate dinâmico que reinventa o gênero e uma história emocionante que o coloca entre os favoritos ao GOTY de 2025.'},
- {title:'Donkey Kong Bananza', score:91, platform:'Switch 2', date:'17/07/2025', link:'https://www.metacritic.com/game/donkey-kong-bananza/', summary:'Considerado a primeira obra-prima do Switch 2 e um sucessor brilhante de Super Mario Odyssey, com destruição de cenários e desafios de plataforma inventivos.'},
- {title:'The Outer Worlds 2', score:82, platform:'PC', date:'29/10/2025', link:'https://www.metacritic.com/game/the-outer-worlds-2/', summary:'Sequência maior e melhor que o original em quase tudo, com escrita mais afiada e liberdade de escolhas, mas criticada por uma missão principal pouco inspirada e pouca inovação.'},
- {title:'Metaphor: ReFantazio', score:94, platform:'PS5', date:'11/10/2024', link:'https://www.metacritic.com/game/metaphor-refantazio/', summary:'A Atlus refina sua fórmula de RPG com combate por turnos e mecânicas sociais, entregando um drama político poderoso que foi eleito Jogo do Ano de 2024 por IGN e GameSpot.'}
+ {title:'Hollow Knight: Silksong', score:90, platform:'PC', date:'04/09/2025', link:'https://www.metacritic.com/game/hollow-knight-silksong/', cover:'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/header.jpg', yt:'6XGeJwsUP9c', summary:'A crítica o trata como uma obra-prima que correspondeu a seis anos de espera, com um mundo vasto e interligado e a movimentação precisa de Hornet transformando a exploração numa dança.'},
+ {title:'Ghost of Yotei', score:86, platform:'PS5', date:'02/10/2025', link:'https://www.metacritic.com/game/ghost-of-yotei/', cover:'https://i.ytimg.com/vi/sLcksHR30UA/maxresdefault.jpg', yt:'sLcksHR30UA', summary:'Sequência elogiada pelo visual deslumbrante, combate refinado e pela jornada de vingança de Atsu, embora a história seja previsível, porém bem executada.'},
+ {title:'Clair Obscur: Expedition 33', score:92, platform:'PC', date:'24/04/2025', link:'https://www.metacritic.com/game/clair-obscur-expedition-33/', cover:'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/header.jpg', yt:'ejgW-upPMgk', summary:'RPG de turnos aclamado quase por unanimidade, com combate dinâmico que reinventa o gênero e uma história emocionante que o coloca entre os favoritos ao GOTY de 2025.'},
+ {title:'Donkey Kong Bananza', score:91, platform:'Switch 2', date:'17/07/2025', link:'https://www.metacritic.com/game/donkey-kong-bananza/', cover:'https://i.ytimg.com/vi/mIddsPkdX9U/maxresdefault.jpg', yt:'mIddsPkdX9U', summary:'Considerado a primeira obra-prima do Switch 2 e um sucessor brilhante de Super Mario Odyssey, com destruição de cenários e desafios de plataforma inventivos.'},
+ {title:'The Outer Worlds 2', score:82, platform:'PC', date:'29/10/2025', link:'https://www.metacritic.com/game/the-outer-worlds-2/', cover:'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449110/header.jpg', yt:'Mta8Qj5DDjk', summary:'Sequência maior e melhor que o original em quase tudo, com escrita mais afiada e liberdade de escolhas, mas criticada por uma missão principal pouco inspirada e pouca inovação.'},
+ {title:'Metaphor: ReFantazio', score:94, platform:'PS5', date:'11/10/2024', link:'https://www.metacritic.com/game/metaphor-refantazio/', cover:'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/header.jpg', yt:'GQh5iMOkceU', summary:'A Atlus refina sua fórmula de RPG com combate por turnos e mecânicas sociais, entregando um drama político poderoso que foi eleito Jogo do Ano de 2024 por IGN e GameSpot.'}
 ];
 function reviewSeal(s){ return s>=90?'Obra-prima':'Ótimo'; }
 function renderReviews(){
@@ -780,14 +780,42 @@ function renderReviews(){
   const list=REVIEWS.filter(r=>!q||(r.title+' '+r.summary).toLowerCase().includes(q));
   document.getElementById('rvcount').textContent=list.length;
   document.getElementById('rvgrid').innerHTML=list.map(r=>`
-    <article class="review-card">
+    <article class="review-card" onclick="openReview(${REVIEWS.indexOf(r)})" style="cursor:pointer">
+      ${r.cover?`<div class="rel-cover${r.yt?' click':''}" ${r.yt?`onclick="event.stopPropagation();openReviewVideo(${REVIEWS.indexOf(r)})"`:""}><img src="${esc(r.cover)}" alt="Capa de ${esc(r.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.rel-cover').style.display='none'">${r.yt?`<span class="rel-play">▶</span>`:''}</div>`:''}
       <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px">
         <div><h3>${esc(r.title)}</h3><div class="review-meta">${esc(r.platform)} • Lançado em ${esc(r.date)}</div></div>
         <div style="text-align:right;flex:none"><div class="review-score">${r.score}<small>/100</small></div><span class="review-seal${r.score>=90?'':' otimo'}">${reviewSeal(r.score)}</span></div>
       </div>
       <p>${esc(r.summary)}</p>
-      <p style="margin-top:auto">Fonte: <a href="${esc(r.link)}" target="_blank" rel="noopener">Metacritic ↗</a></p>
+      <p style="margin-top:auto">Fonte: <a href="${esc(r.link)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Metacritic ↗</a></p>
+      ${r.yt?`<button class="rel-trailer" type="button" onclick="event.stopPropagation();openReviewVideo(${REVIEWS.indexOf(r)})">▶ Assistir trailer</button>`:''}
     </article>`).join('') || '<p class="empty">Nenhum review encontrado para essa busca.</p>';
+}
+
+function openReview(i){
+  const r=REVIEWS[i]; if(!r)return;
+  document.getElementById('reader-content').innerHTML=`
+    <div class="meta"><span class="src">REVIEW • ${esc(r.platform.toUpperCase())}</span><span>Lançado em ${esc(r.date)}</span><span>Nota ${r.score}/100 • ${reviewSeal(r.score)}</span></div>
+    <h2>${esc(r.title)}</h2>
+    ${r.cover?`<div class="rel-cover"><img src="${esc(r.cover)}" alt="Capa de ${esc(r.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.rel-cover').style.display='none'"></div>`:''}
+    <div style="display:flex;align-items:center;gap:12px;margin:6px 0"><div class="review-score">${r.score}<small>/100</small></div><span class="review-seal${r.score>=90?'':' otimo'}">${reviewSeal(r.score)}</span></div>
+    <p>${esc(r.summary)}</p>
+    ${r.yt?`<button class="rel-trailer" type="button" onclick="openReviewVideo(${i})">▶ Assistir trailer oficial</button>`:''}
+    <p style="margin-top:12px">Fonte da nota: <a href="${esc(r.link)}" target="_blank" rel="noopener">Metacritic ↗</a></p>
+    <button class="btn ghost" onclick="closeModal('reader')">← Voltar</button>`;
+  document.getElementById('reader').classList.add('open');
+}
+function openReviewVideo(i){
+  const r=REVIEWS[i]; if(!r||!r.yt)return;
+  document.getElementById('player-content').innerHTML=`
+    <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/${r.yt}?autoplay=1&rel=0" title="Trailer oficial de ${esc(r.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <h2 style="margin-top:14px">${esc(r.title)} — Trailer oficial</h2>
+    <div class="meta"><span class="src">TRAILER OFICIAL</span><span>Nota ${r.score}/100 • ${reviewSeal(r.score)}</span><span>📅 ${esc(r.date)}</span></div>
+    <p>${esc(r.summary)}</p>
+    <p style="color:var(--muted)">${esc(r.platform)} • Fonte da nota: <a href="${esc(r.link)}" target="_blank" rel="noopener">Metacritic ↗</a></p>
+    <a class="btn" href="https://www.youtube.com/watch?v=${r.yt}" target="_blank" rel="noopener">Abrir no YouTube ↗</a>
+    <button class="btn ghost" onclick="closeModal('player')">← Voltar</button>`;
+  document.getElementById('player').classList.add('open');
 }
 
 /* ABA LANÇAMENTOS — calendário de lançamentos de jogos com datas
