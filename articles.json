@@ -1,5 +1,57 @@
 [
   {
+    "id": 1606,
+    "title": "Spider-Man '94 encerra o sumiço de Mary Jane",
+    "excerpt": "A HQ Spider-Man '94 Annual #1 finalmente resolve o sumiço de Mary Jane em Homem-Aranha: A Série Animada, retomando uma história que ficou sem conclusão após o fim do desenho. A trama acompanha Peter Parker em uma viagem ",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Notícias",
+    "published_at": "2026-12-09T22:11:49.000Z",
+    "link": "https://criticalhits.com.br/quadrinhos/spider-man-94-encerra-o-sumico-de-mary-jane",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/spider-man-94-encerra-o-sumico-de-mary-jane-featured.jpg",
+    "has_body": true,
+    "has_summary": true
+  },
+  {
+    "id": 1607,
+    "title": "GamesCare prepara lançamento global do console Neptune para 2027",
+    "excerpt": "Desenvolvido no Brasil, o console Neptune pode chegar ao mercado internacional em 2027. A GamesCare negocia com parceiros para viabilizar o lançamento, mas ainda não definiu o preço do aparelho, que recria o hardware do ",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Lançamentos",
+    "published_at": "2026-12-09T22:10:10.000Z",
+    "link": "https://criticalhits.com.br/games/gamescare-prepara-lancamento-global-do-console-neptune-para-2027",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gamescare-prepara-lancamento-global-do-console-neptune-para-2027-featured.jpg",
+    "has_body": true,
+    "has_summary": true
+  },
+  {
+    "id": 1608,
+    "title": "Game of Thrones: Conquest inicia eventos de Aegon em dezembro",
+    "excerpt": "Game of Thrones: Conquest iniciou os eventos de Aegon em sua programação de dezembro, com atividades temporárias, novos equipamentos para dragões e opções extras de progressão. O evento PvE Last Storm acontece de 9 a 11 ",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Notícias",
+    "published_at": "2026-12-09T22:09:06.000Z",
+    "link": "https://criticalhits.com.br/games/game-of-thrones-conquest-inicia-eventos-de-aegon-em-dezembro",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/game-of-thrones-conquest-inicia-eventos-de-aegon-em-dezembro-featured-scaled.jpg",
+    "has_body": true,
+    "has_summary": true
+  },
+  {
+    "id": 1609,
+    "title": "Hal Barwood, veterano da Lucasfilm Games, morre aos 86 anos",
+    "excerpt": "Hal Barwood, roteirista, diretor e produtor que ajudou a criar jogos marcantes da Lucasfilm Games, morreu aos 86 anos. A notícia foi comunicada por sua nora, Erin, em uma publicação no Facebook. Antes de trabalhar com ga",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Notícias",
+    "published_at": "2026-12-09T22:07:57.000Z",
+    "link": "https://criticalhits.com.br/games/hal-barwood-veterano-da-lucasfilm-games-morre-aos-86-anos",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/hal-barwood-veterano-da-lucasfilm-games-morre-aos-86-anos-featured.jpg",
+    "has_body": true,
+    "has_summary": true
+  },
+  {
     "id": 1594,
     "title": "Todos os trajes e como desbloqueá-los no Pokémon Pokopia",
     "excerpt": "Se você quiser deixar seu Ditto mais elegante em Pokopia, aqui é onde você pode encontrar as roupas e os penteados pela ilha.",
@@ -146,7 +198,7 @@
     "published_at": "2026-12-09T21:44:26.000Z",
     "link": "https://www.adrenaline.com.br/games/twin-peaks-vai-ganhar-jogo-oficial-que-preenche-lacunas-da-serie",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Twin-Peaks-Jogo-Oficial-640x400.jpeg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true
   },
   {
@@ -159,7 +211,7 @@
     "published_at": "2026-12-09T21:43:21.000Z",
     "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-corrida-para-playstation-em-oferta-com-ate-90-de-desconto-3",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/05/forza-horizon-5-640x400.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true
   },
   {
@@ -172,7 +224,7 @@
     "published_at": "2026-12-09T21:39:46.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/coracao-selvagem-estreia-no-paramount-em-24-de-dezembro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/coracao-selvagem-estreia-no-paramount-em-24-de-dezembro-featured.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true
   },
   {
@@ -185,7 +237,7 @@
     "published_at": "2026-12-09T21:39:05.000Z",
     "link": "https://criticalhits.com.br/anime/japao-planeja-fechar-cool-japan-fund-apos-prejuizo-de-54-bilhoes-de-ienes",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/japao-planeja-fechar-cool-japan-fund-apos-prejuizo-de-54-bilhoes-de-ienes-featured.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true
   },
   {
@@ -198,7 +250,7 @@
     "published_at": "2026-12-09T21:38:28.000Z",
     "link": "https://criticalhits.com.br/anime/dragon-ball-super-deixa-potencial-de-uub-em-segundo-plano",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dragon-ball-super-deixa-potencial-de-uub-em-segundo-plano-featured.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true
   },
   {
@@ -236,6 +288,19 @@
     "published_at": "2026-12-09T21:26:39.000Z",
     "link": "https://criticalhits.com.br/games/path-of-exile-2-preserva-personagens-do-acesso-antecipado-apos-versao-1-0",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/path-of-exile-2-preserva-personagens-do-acesso-antecipado-apos-versao-1-0-featured-scaled.jpg",
+    "has_body": false,
+    "has_summary": true
+  },
+  {
+    "id": 1610,
+    "title": "Nintendo Switch 2 responde por 45% das vendas de consoles na Black Friday dos EUA",
+    "excerpt": "O Nintendo Switch 2 concentrou 45% das vendas de consoles nos Estados Unidos durante a semana da Black Friday de 2026. A Nintendo também registrou o maior volume de unidades vendidas no período, embora PlayStation 5 e Xb",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Notícias",
+    "published_at": "2026-12-09T21:25:11.000Z",
+    "link": "https://criticalhits.com.br/games/nintendo-switch-2-responde-por-45-das-vendas-de-consoles-na-black-friday-dos-eua",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/nintendo-switch-2-responde-por-45-das-vendas-de-consoles-na-black-friday-dos-eua-featured.png",
     "has_body": true,
     "has_summary": true
   },
@@ -273,7 +338,7 @@
     "published_at": "2026-12-09T21:16:04.000Z",
     "link": "https://www.polygon.com/call-of-juarez-gunslinger-free-steam-december-2026",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/call-of-juarez-gunslinger-1.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -338,7 +403,7 @@
     "published_at": "2026-12-09T21:08:45.000Z",
     "link": "https://br.ign.com/playstation-5-2/158334/playstation-da-a-publicadoras-ate-1o-de-dezembro-de-2027-para-enviar-pedidos-de-copias-fisicas-de-jo",
     "image": "https://sm.ign.com/ign_br/news/p/playstatio/playstation-gives-publishers-until-december-1-2027-to-submit_3ccr.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -363,7 +428,7 @@
     "published_at": "2026-12-09T21:05:37.000Z",
     "link": "https://www.gamesradar.com/games/fps/marathon-gains-45-000-steam-players-overnight-as-its-new-pve-mode-draws-elden-ring-nightreign-comparisons",
     "image": "https://cdn.mos.cms.futurecdn.net/xP4EAMUkipAimaX6BVNYGZ-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -387,7 +452,7 @@
     "published_at": "2026-12-09T21:00:37.000Z",
     "link": "https://kotaku.com/switch-2-takes-the-black-friday-crown-from-ps5-2001006745",
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/03/marios-1280x721.jpg&w=1200",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -412,7 +477,7 @@
     "published_at": "2026-12-09T21:00:18.000Z",
     "link": "https://www.polygon.com/final-fantasy-17-game-awards-tga-2026",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/screenshot-2026-04-09-at-11-26-46-am-1.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -424,7 +489,7 @@
     "published_at": "2026-12-09T21:00:00.000Z",
     "link": "https://www.rockpapershotgun.com/substrata-is-a-multiplayer-shooter-set-in-an-asphyxiating-blend-of-concrete-and-metal-one-nonillion-years-in-the-future",
     "image": "https://assetsio.gnwcdn.com/substrata.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -436,7 +501,20 @@
     "published_at": "2026-12-09T20:59:59.000Z",
     "link": "https://www.polygon.com/pokemon-pokopia-cooking-recipes-skill-upgrades-ingredients",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/obs64_2026-08-06_11-22-55.jpg",
-    "has_body": false,
+    "has_body": true,
+    "has_summary": true
+  },
+  {
+    "id": 1611,
+    "title": "Ananta, o GTA de Anime, será exclusivo temporário do PS5",
+    "excerpt": "Quem joga nos consoles só poderá curtir o mundo de Ananta através do PS5",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Notícias",
+    "published_at": "2026-12-09T20:59:55.000Z",
+    "link": "https://flowgames.gg/ananta-o-gta-de-anime-exclusivo-temporario-do-ps5",
+    "image": "https://flowgames.gg/wp-content/uploads/2026/08/page_bg_raw.jpg",
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -487,7 +565,7 @@
     "published_at": "2026-12-09T20:47:43.000Z",
     "link": "https://www.gamespot.com/articles/black-friday-2026-console-sales-which-platform-did-the-best",
     "image": "https://images.weserv.nl/?url=www.gamespot.com/wp-content/uploads/2026/12/Switch2.png&w=1200",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -504,6 +582,32 @@
     "has_summary": true
   },
   {
+    "id": 1612,
+    "title": "The Walking Dead: Aftermath traz Morgan Jones de volta em atualização",
+    "excerpt": "Morgan Jones volta à franquia em The Walking Dead: Aftermath, jogo que recebeu o personagem como parte da atualização 4.1.0. A novidade foi anunciada pela Ares Interactive em post no X publicado em 8 de dezembro. Com rar",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Notícias",
+    "published_at": "2026-12-09T20:45:30.000Z",
+    "link": "https://criticalhits.com.br/games/the-walking-dead-aftermath-traz-morgan-jones-de-volta-em-atualizacao",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-walking-dead-aftermath-traz-morgan-jones-de-volta-em-atualizacao-featured.jpg",
+    "has_body": true,
+    "has_summary": true
+  },
+  {
+    "id": 1613,
+    "title": "CD Projekt RED prepara ferramentas de IA para acelerar o desenvolvimento",
+    "excerpt": "A CD Projekt RED está desenvolvendo ferramentas de IA para aumentar a eficiência da produção, mas afirma que os elementos vistos e ouvidos pelos jogadores continuarão sendo criados por pessoas. A informação foi dada pelo",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Notícias",
+    "published_at": "2026-12-09T20:44:20.000Z",
+    "link": "https://criticalhits.com.br/games/cd-projekt-red-prepara-ferramentas-de-ia-para-acelerar-o-desenvolvimento",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/cd-projekt-red-prepara-ferramentas-de-ia-para-acelerar-o-desenvolvimento-featured-scaled.jpg",
+    "has_body": true,
+    "has_summary": true
+  },
+  {
     "id": 1579,
     "title": "A série Mass Effect da Amazon confirma oficialmente o plano de várias temporadas",
     "excerpt": "A adaptação de Mass Effect para a TV na Amazon terá pelo menos duas temporadas e acaba de ser confirmado que um roteirista lendário está a bordo",
@@ -512,7 +616,59 @@
     "published_at": "2026-12-09T20:44:05.000Z",
     "link": "https://www.polygon.com/mass-effect-amazon-tv-show-two-seasons-greg-rucka",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/14198531/1245-mass-effect-3-shepard-in-front-of-earth-hd.0.1487861403.jpg",
-    "has_body": false,
+    "has_body": true,
+    "has_summary": true
+  },
+  {
+    "id": 1614,
+    "title": "Tencent vai investir mais R$ 2,7 bilhões na Ubisoft para ajudar em sua liquidez",
+    "excerpt": "A Tencent vai ampliar sua participação acionária nos Vantage Studios criados pela Ubisoft",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Notícias",
+    "published_at": "2026-12-09T20:43:55.000Z",
+    "link": "https://www.adrenaline.com.br/games/tencent-vai-investir-mais-r-27-bilhoes-na-ubisoft-para-ajudar-em-sua-liquidez",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2025/10/Ubisoft-Vantage-Studios-Desenvolvimento-Franquias-Assassins-Creed-640x400.jpg",
+    "has_body": true,
+    "has_summary": true
+  },
+  {
+    "id": 1615,
+    "title": "S.O.S. Novo Louco no Espaço estreia no Brasil em 22 de abril de 2027",
+    "excerpt": "A Sony Pictures confirmou que S.O.S. Novo Louco no Espaço chegará aos cinemas brasileiros em 22 de abril de 2027. A sequência de Spaceballs também ganhou um pôster nacional, que faz referências a Duna e brinca com a tend",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Notícias",
+    "published_at": "2026-12-09T20:43:36.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/s-o-s-novo-louco-no-espaco-estreia-no-brasil-em-22-de-abril-de-2027",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/s-o-s-novo-louco-no-espaco-estreia-no-brasil-em-22-de-abril-de-2027-featured.webp",
+    "has_body": true,
+    "has_summary": true
+  },
+  {
+    "id": 1616,
+    "title": "Golden Kamuy ganha teaser de filme que encerra o anime",
+    "excerpt": "O Arco do Trem Desgovernado, filme que encerra o anime Golden Kamuy, recebeu um novo teaser com cenas de ação. A prévia antecipa o capítulo final da adaptação, que chega aos cinemas japoneses em 26 de março de 2027, segu",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Notícias",
+    "published_at": "2026-12-09T20:42:51.000Z",
+    "link": "https://criticalhits.com.br/anime/golden-kamuy-ganha-teaser-de-filme-que-encerra-o-anime",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/golden-kamuy-ganha-teaser-de-filme-que-encerra-o-anime-featured.webp",
+    "has_body": true,
+    "has_summary": true
+  },
+  {
+    "id": 1617,
+    "title": "GTA 6 Online pode estrear só no verão norte-americano de 2027",
+    "excerpt": "GTA 6 Online pode chegar apenas no verão norte-americano de 2027, cerca de seis meses depois do lançamento do jogo, segundo um relato baseado em fontes anônimas com conhecimento do desenvolvimento. A Rockstar Games ainda",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Notícias",
+    "published_at": "2026-12-09T20:40:01.000Z",
+    "link": "https://criticalhits.com.br/games/gta-6-online-pode-estrear-so-no-verao-norte-americano-de-2027",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gta-6-online-pode-estrear-so-no-verao-norte-americano-de-2027-featured.jpg",
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -524,7 +680,7 @@
     "published_at": "2026-12-09T20:37:34.000Z",
     "link": "https://www.polygon.com/pokemon-pokopia-dazzling-decorations-dlc-habitat-dex-list-requirements",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokopia_guide_dazzlingdecorationshabitats_lead.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -536,7 +692,7 @@
     "published_at": "2026-12-09T20:30:56.000Z",
     "link": "https://kotaku.com/beloved-indie-dev-makes-deal-with-the-video-game-devil-to-keep-the-lights-on-2001006693",
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/12/pinkyfortnite.jpg&w=1200",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -548,7 +704,7 @@
     "published_at": "2026-12-09T20:25:38.000Z",
     "link": "https://www.pcgamer.com/games/puzzle/heck-yeah-another-word-nerd-game-about-deduction-and-translation-has-me-hooked",
     "image": "https://cdn.mos.cms.futurecdn.net/L2EckrVHghdntyaV6QtXsh-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -586,7 +742,7 @@
     "published_at": "2026-12-09T20:21:23.000Z",
     "link": "https://www.polygon.com/silksong-sea-of-sorrow-dlc-release-time-est-pst",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/silksong-1.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -611,7 +767,7 @@
     "published_at": "2026-12-09T20:19:10.000Z",
     "link": "https://www.eurogamer.net/gta-6-online-summer-2027",
     "image": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -649,7 +805,7 @@
     "published_at": "2026-12-09T20:16:33.000Z",
     "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-reportedly-at-least-6-months-away",
     "image": "https://cdn.mos.cms.futurecdn.net/NnRLcujy7xjWDUq5xRqoCG-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -674,7 +830,7 @@
     "published_at": "2026-12-09T20:15:35.000Z",
     "link": "https://kotaku.com/the-december-2026-ps-plus-catalog-update-is-unbelievably-good-2001006735",
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/12/astro-bot.jpg&w=1200",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -751,7 +907,7 @@
     "published_at": "2026-12-09T20:00:04.000Z",
     "link": "https://kotaku.com/avengers-doomsday-spoilers-leaks-marvel-statement-2001006706",
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/08/doomsday-1280x720.jpg&w=1200",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -763,7 +919,7 @@
     "published_at": "2026-12-09T20:00:00.000Z",
     "link": "https://www.gamesradar.com/entertainment/marvel-movies/doctor-doom-isnt-a-tony-stark-variant-so-why-is-he-played-by-robert-downey-jr",
     "image": "https://cdn.mos.cms.futurecdn.net/MfUu3vz2T9Q6wuRAW7mKNS-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -775,7 +931,7 @@
     "published_at": "2026-12-09T19:55:21.000Z",
     "link": "https://www.gamespot.com/articles/cyberpunk-2077-wont-get-another-expansion-dev-says-but-the-studio-also-said-that-about-witcher-3",
     "image": "https://images.weserv.nl/?url=www.gamespot.com/wp-content/uploads/2026/12/songsofthepast-Large.jpeg&w=1200",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -800,7 +956,7 @@
     "published_at": "2026-12-09T19:39:00.000Z",
     "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location",
     "image": "https://cdn.mos.cms.futurecdn.net/wW5BHACDRceAm38wZ94cEH-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -812,7 +968,7 @@
     "published_at": "2026-12-09T19:30:55.000Z",
     "link": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/01/gta6-1280x720.jpg&w=1200",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -824,7 +980,7 @@
     "published_at": "2026-12-09T19:29:34.000Z",
     "link": "https://www.ign.com/articles/twin-peaks-game-announcement",
     "image": "https://assets-prd.ignimgs.com/2026/12/09/twinpeaks4-1796842555473.png",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -836,7 +992,7 @@
     "published_at": "2026-12-09T19:28:25.000Z",
     "link": "https://www.polygon.com/gta-6-standout-vehicles-vice-beach-locations-list-grand-theft-auto",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-vice-beach-header.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -947,7 +1103,7 @@
     "published_at": "2026-12-09T18:45:00.000Z",
     "link": "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026",
     "image": "https://assetsio.gnwcdn.com/day-of-the-devs-dec-2026-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -985,7 +1141,7 @@
     "published_at": "2026-12-09T18:42:19.000Z",
     "link": "https://www.pcgamer.com/software/windows/charles-orear-photographer-who-captured-windows-xps-iconic-bliss-wallpaper-has-died",
     "image": "https://cdn.mos.cms.futurecdn.net/VVxYMB4ju8evTtzf4aF9pP-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1101,7 +1257,7 @@
     "published_at": "2026-12-09T18:30:15.000Z",
     "link": "https://kotaku.com/lucias-parental-strife-in-gta-6-captures-the-second-generation-experience-2001006642",
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/12/Lucia-mom-1280x720.jpg&w=1200",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1126,7 +1282,7 @@
     "published_at": "2026-12-09T18:13:43.000Z",
     "link": "https://www.polygon.com/spaceballs-2-the-new-one-sequel-first-trailer",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23113038/moranis_dark_helmet.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1138,7 +1294,7 @@
     "published_at": "2026-12-09T18:01:05.000Z",
     "link": "https://www.polygon.com/salt-and-sacrilege-announced-day-of-the-devs-co-op-crossplay",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/salt-and-sacrilege-5.png",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1150,7 +1306,7 @@
     "published_at": "2026-12-09T18:00:47.000Z",
     "link": "https://www.polygon.com/pokemon-competitor-doke-v-pearl-abyss-gameplay-teaser-reveal",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dokv-hed-cropped.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1162,7 +1318,7 @@
     "published_at": "2026-12-09T18:00:21.000Z",
     "link": "https://kotaku.com/sonic-hedgehog-4-new-first-trailer-maddie-shirt-silver-rouge-2001006685",
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/12/shadowlancelot.jpg&w=1200",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1174,7 +1330,7 @@
     "published_at": "2026-12-09T18:00:00.000Z",
     "link": "https://www.ign.com/articles/story-of-seasons-celebrates-30-years-with-new-art-special-giveaway",
     "image": "https://assets-prd.ignimgs.com/2026/12/09/story-1796775403149.png",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1186,7 +1342,7 @@
     "published_at": "2026-12-09T18:00:00.000Z",
     "link": "https://www.gamesradar.com/games/racing/quote-of-the-day-by-star-wars-galactic-racers-biddy-blas-actor-im-in-tears",
     "image": "https://cdn.mos.cms.futurecdn.net/eFS6yx9cvvZ7SSf6KtHphi-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1198,7 +1354,7 @@
     "published_at": "2026-12-09T18:00:00.000Z",
     "link": "https://www.gamesradar.com/games/adventure/ive-played-pokemon-pokopia-every-week-since-it-came-out-and-its-ingenious-life-sim-transformation-makes-it-my-2026-goty",
     "image": "https://cdn.mos.cms.futurecdn.net/pu4eVrmc7FvVBou4s7wgJL-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1247,7 +1403,7 @@
     "published_at": "2026-12-09T17:56:40.000Z",
     "link": "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck",
     "image": "https://cdn.mos.cms.futurecdn.net/ELJMYS5ocYm3CREvBUvrgg-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1271,7 +1427,7 @@
     "published_at": "2026-12-09T17:45:40.000Z",
     "link": "https://www.eurogamer.net/playstation-plus-december-2026-games",
     "image": "https://assetsio.gnwcdn.com/astro-bot-looks-with-narrowed-eyes.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1283,7 +1439,7 @@
     "published_at": "2026-12-09T17:42:49.000Z",
     "link": "https://www.ign.com/articles/astro-bot-ps-plus-catalog-mass-effect-legendary-edition-dynasty-warriors-origins",
     "image": "https://assets-prd.ignimgs.com/2024/09/24/astro-bot-1727215356342.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1295,7 +1451,7 @@
     "published_at": "2026-12-09T17:41:47.000Z",
     "link": "https://www.gamesradar.com/entertainment/dc-movies/jesse-eisenberg-says-he-received-death-threats-for-playing-lex-luthor-in-batman-v-superman-dawn-of-justice",
     "image": "https://cdn.mos.cms.futurecdn.net/Jh5cpnRxQkMzvhRR3LEV6P-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1333,7 +1489,7 @@
     "published_at": "2026-12-09T17:38:33.000Z",
     "link": "https://www.gamesradar.com/games/world-of-warcraft/blizzard-takes-the-nerf-hammer-to-wow-forevers-crafting-costs-once-again-annoying-mmo-fans-whove-suffered-the-grind",
     "image": "https://cdn.mos.cms.futurecdn.net/ieQSaiDGnawf2Ucp4pc7Hm-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1345,7 +1501,7 @@
     "published_at": "2026-12-09T17:38:06.000Z",
     "link": "https://www.gamesradar.com/hardware/headsets-headphones/corsair-hs80-v2-max-review",
     "image": "https://cdn.mos.cms.futurecdn.net/RxQrX7CBKG4fwFPS5AMzkc-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1357,7 +1513,7 @@
     "published_at": "2026-12-09T17:34:28.000Z",
     "link": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-boss-says-you-can-play-gta-6-exactly-the-way-you-played-older-grand-theft-auto-games-the-new-stuff-is-meant-to-ask-do-you-care",
     "image": "https://cdn.mos.cms.futurecdn.net/adN8dqaKAijkARo8npWmKJ-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1382,7 +1538,7 @@
     "published_at": "2026-12-09T17:30:45.000Z",
     "link": "https://kotaku.com/pokemon-mewtwo-card-mountain-lion-los-angeles-news-kid-2001006673",
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/12/mountain-lion.jpg&w=1200",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1394,7 +1550,7 @@
     "published_at": "2026-12-09T17:30:00.000Z",
     "link": "https://www.rockpapershotgun.com/bethesda-sanctioned-fallout-game-about-finding-cats-launches-on-steam-unforgivably-isnt-called-fallout-mew-vegas-1",
     "image": "https://assetsio.gnwcdn.com/fallout-a-wasteland-full-of-cats-out-01.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1406,7 +1562,7 @@
     "published_at": "2026-12-09T17:21:58.000Z",
     "link": "https://www.polygon.com/bad-magpie-day-devs-2026-free-demo",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/02_starhub.png",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1418,7 +1574,7 @@
     "published_at": "2026-12-09T17:19:02.000Z",
     "link": "https://www.polygon.com/twin-peaks-game-announced",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/2322026/twin-peaks.0.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1430,7 +1586,7 @@
     "published_at": "2026-12-09T17:18:26.000Z",
     "link": "https://www.gamesradar.com/games/cyberpunk/cd-projekt-red-honors-cyberpunk-2077s-most-dedicated-and-deserving-modders-by-putting-their-names-in-the-rpgs-credits",
     "image": "https://cdn.mos.cms.futurecdn.net/yBpgqurYcbnBdZ7swgTscW-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1442,7 +1598,7 @@
     "published_at": "2026-12-09T17:16:07.000Z",
     "link": "https://www.gamespot.com/articles/a-longtime-mass-effect-fan-is-now-writing-amazons-tv-adaptation",
     "image": "https://images.weserv.nl/?url=www.gamespot.com/wp-content/uploads/2026/12/MEShow-1.png&w=1200",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1454,7 +1610,7 @@
     "published_at": "2026-12-09T17:15:45.000Z",
     "link": "https://www.gamesradar.com/games/platformer/spyro-a-realm-beyond-release-date-reportedly-leaks-right-before-the-game-awards-appearance",
     "image": "https://cdn.mos.cms.futurecdn.net/bpNChkLrGLyqcNFdgWQRCU-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1466,7 +1622,7 @@
     "published_at": "2026-12-09T17:15:32.000Z",
     "link": "https://www.polygon.com/chums-day-of-the-devs-reveal",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/chums-clown-fish.jpeg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1478,7 +1634,7 @@
     "published_at": "2026-12-09T17:14:17.000Z",
     "link": "https://www.pcgamer.com/hardware/gaming-mice/you-use-this-3d-printed-mouse-with-your-foot-and-i-know-its-for-people-with-mobility-issues-but-i-really-wanna-try-this-in-counter-strike",
     "image": "https://cdn.mos.cms.futurecdn.net/49paFRqKL7w5EY7PtXa87C-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1503,7 +1659,7 @@
     "published_at": "2026-12-09T17:10:33.000Z",
     "link": "https://www.polygon.com/day-of-the-devs-hoot-reveal-monument-valley-developer",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hoot-key-art.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1515,7 +1671,7 @@
     "published_at": "2026-12-09T17:08:51.000Z",
     "link": "https://www.pcgamer.com/games/fps/battle-net-has-collected-the-last-30-years-of-your-stats-which-is-how-i-found-out-ive-pushed-the-payload-in-overwatch-181-923-meters-the-equivalent-of-20-6-mount-everests",
     "image": "https://cdn.mos.cms.futurecdn.net/DUvvd3HT4Dv8z3wmtrQiHg-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1527,7 +1683,7 @@
     "published_at": "2026-12-09T17:08:04.000Z",
     "link": "https://www.gamesradar.com/games/open-world/after-5-years-pokemon-like-dokev-reemerges-as-pearl-abyss-promises-a-proper-gameplay-reveal-for-its-next-open-world-game-after-crimson-desert",
     "image": "https://cdn.mos.cms.futurecdn.net/TUEAJ9oAs8W9gjHottudzM-1920-80.png",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1539,7 +1695,7 @@
     "published_at": "2026-12-09T17:02:00.000Z",
     "link": "https://www.rockpapershotgun.com/a-new-free-wartales-update-brings-horse-breeding-to-the-mercenary-tactics-game-alongside-a-fresh-bit-of-dlc-filled-with-knights-and-rebellion",
     "image": "https://assetsio.gnwcdn.com/wartales_4qS26XO.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1551,7 +1707,7 @@
     "published_at": "2026-12-09T17:00:18.000Z",
     "link": "https://www.polygon.com/game-awards-one-more-thing-final-reveals",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/11/game_awards_2024_logo.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1563,7 +1719,7 @@
     "published_at": "2026-12-09T17:00:11.000Z",
     "link": "https://kotaku.com/id-rather-movies-look-fake-than-like-slop-2001006653",
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/12/pedro-1280x854.jpg&w=1200",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1600,7 +1756,7 @@
     "published_at": "2026-12-09T16:56:48.000Z",
     "link": "https://www.gamesradar.com/hardware/vr/metas-laid-off-game-devs-from-batman-arkham-shadow-and-iron-man-vr-have-reformed-an-independent-studio-thats-making-a-vr-game-for-you-guessed-it-the-meta-quest-3",
     "image": "https://cdn.mos.cms.futurecdn.net/mbaWKJnPg2reJMAaggiymP-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1612,7 +1768,7 @@
     "published_at": "2026-12-09T16:49:50.000Z",
     "link": "https://www.polygon.com/ps-plus-game-catalog-december-2026-update",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23592187/playstation_plus_stock.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1625,7 +1781,7 @@
     "published_at": "2026-12-09T16:45:20.000Z",
     "link": "https://www.eurogamer.pt/ps-plus-recebe-astro-bot-e-mais",
     "image": "https://assetsio.gnwcdn.com/plus33.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1637,7 +1793,7 @@
     "published_at": "2026-12-09T16:42:20.000Z",
     "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ascot-paragon",
     "image": "https://cdn.mos.cms.futurecdn.net/QKsL3TkHzmbbzBcxJjpUpP-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1675,7 +1831,7 @@
     "published_at": "2026-12-09T16:39:16.000Z",
     "link": "https://www.ign.com/articles/crimson-desert-dev-teases-dokev-gameplay-2026",
     "image": "https://assets-prd.ignimgs.com/2026/12/09/dokev-1796834307103.png",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1687,7 +1843,7 @@
     "published_at": "2026-12-09T16:37:25.000Z",
     "link": "https://www.gamespot.com/articles/playstation-plus-game-catalog-games-for-december-2026",
     "image": "https://images.weserv.nl/?url=www.gamespot.com/wp-content/uploads/original/1601/16018044/4363135-astro-bot.jpg&w=1200",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1699,7 +1855,7 @@
     "published_at": "2026-12-09T16:37:11.000Z",
     "link": "https://www.pcgamer.com/games/strategy/europa-universalis-5s-game-director-says-hes-trying-to-save-jobs-with-ai-as-more-paradox-devs-defend-using-claude-dont-f-cking-call-this-corporate-greed",
     "image": "https://cdn.mos.cms.futurecdn.net/PwDdZEChNsy2G6nMJcDGDi-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1711,7 +1867,7 @@
     "published_at": "2026-12-09T16:37:02.000Z",
     "link": "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial",
     "image": "https://cdn.mos.cms.futurecdn.net/KoswZZmqCzxjxs2RmESmDa-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1723,7 +1879,7 @@
     "published_at": "2026-12-09T16:30:34.000Z",
     "link": "https://kotaku.com/christmas-event-promised-santa-claus-instead-featured-ai-santa-trapped-in-his-cube-2001006649",
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/12/santacube2-1280x720.jpg&w=1200",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1735,7 +1891,7 @@
     "published_at": "2026-12-09T16:26:11.000Z",
     "link": "https://www.gamespot.com/articles/google-reveals-top-trending-games-of-2026-and-you-can-guess-what-was-no-1",
     "image": "https://images.weserv.nl/?url=www.gamespot.com/wp-content/uploads/2026/12/Jason_Duval_12_e674c4.jpg&w=1200",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1747,7 +1903,7 @@
     "published_at": "2026-12-09T16:25:35.000Z",
     "link": "https://www.polygon.com/pokemon-pokopia-acessory-how-to-get-dazzling-decorations",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokopia_guide_accessory_lead.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1785,7 +1941,7 @@
     "published_at": "2026-12-09T16:13:46.000Z",
     "link": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-knew-people-would-say-thats-not-my-gta-in-response-to-grand-theft-auto-6s-relationship-but-you-cant-listen-to-too-much-of-it",
     "image": "https://cdn.mos.cms.futurecdn.net/WXcVqu7yt4KSLhe4AgGHGA-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1797,7 +1953,7 @@
     "published_at": "2026-12-09T16:11:16.000Z",
     "link": "https://www.ign.com/articles/rsg-triumph-at-the-2026-delta-force-invitational",
     "image": "https://assets-prd.ignimgs.com/2026/12/07/s-e-2760-1796636589945.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1809,7 +1965,7 @@
     "published_at": "2026-12-09T16:05:28.000Z",
     "link": "https://www.polygon.com/persona-6-steam-update-the-game-awards-2026-reveal-rumor",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/7091807/Screen_Shot_2016-09-13_at_9.47.53_AM.0.png",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1821,7 +1977,7 @@
     "published_at": "2026-12-09T16:04:51.000Z",
     "link": "https://www.gamesradar.com/games/grand-theft-auto/a-stolen-gta-6-animation-has-become-a-flashpoint-for-hard-to-spot-gen-ai-slop",
     "image": "https://cdn.mos.cms.futurecdn.net/DJ5yrctKvkVPiUUuSo36xg-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1833,7 +1989,7 @@
     "published_at": "2026-12-09T16:00:51.000Z",
     "link": "https://kotaku.com/bioware-closure-ea-dragon-age-mass-effect-solas-merchandise-2001006651",
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2024/11/6cc971b6c453556a631443bb881f44eb-1280x720.jpg&w=1200",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1845,7 +2001,7 @@
     "published_at": "2026-12-09T16:00:08.000Z",
     "link": "https://www.ign.com/articles/a-wasteland-full-of-cats-is-an-official-fallout-hidden-object-game-promoting-the-adoption-and-rescue-of-cats-and-its-out-now-on-steam",
     "image": "https://assets-prd.ignimgs.com/2026/12/09/11-screen-shop-1796818807964.png",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1857,7 +2013,7 @@
     "published_at": "2026-12-09T16:00:00.000Z",
     "link": "https://www.gamespot.com/articles/a-wasteland-full-of-cats-puts-a-feline-spin-on-fallout",
     "image": "https://images.weserv.nl/?url=www.gamespot.com/wp-content/uploads/2026/12/20261209070506_1.jpg&w=1200",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1869,7 +2025,7 @@
     "published_at": "2026-12-09T16:00:00.000Z",
     "link": "https://www.pcgamer.com/games/fallout/surprise-fallouts-cat-themed-hidden-object-spin-off-is-out-today-as-part-of-a-larger-celebration-of-pets-in-fallout",
     "image": "https://cdn.mos.cms.futurecdn.net/ihCVmjEU6bvoWnNujnhjbc-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1881,7 +2037,7 @@
     "published_at": "2026-12-09T15:59:10.000Z",
     "link": "https://www.rockpapershotgun.com/the-house-before-review-a-cyborg-mansion-of-rotten-videogame-designs-desperate-to-transcend-itself",
     "image": "https://assetsio.gnwcdn.com/20261208110952_1.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1893,7 +2049,7 @@
     "published_at": "2026-12-09T15:58:35.000Z",
     "link": "https://www.gamesradar.com/games/action/ea-adds-ai-disclosure-back-to-marvels-iron-man-on-steam-doesnt-explain-takedown-or-how-the-tech-is-being-used",
     "image": "https://cdn.mos.cms.futurecdn.net/6RnJWK6NEvb4famEJJQji8-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1905,7 +2061,7 @@
     "published_at": "2026-12-09T15:58:16.000Z",
     "link": "https://www.polygon.com/coyote-vs-acme-streaming-release-date-paramount-plus",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/coyote-vs-acme-trailer-screenshot-16-9.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1930,7 +2086,7 @@
     "published_at": "2026-12-09T15:54:31.000Z",
     "link": "https://www.gamespot.com/articles/pornhubs-top-10-most-searched-video-game-characters-of-2026-includes-gta-6s-lucia-but-not-jason",
     "image": "https://images.weserv.nl/?url=www.gamespot.com/wp-content/uploads/2026/12/Lucia_Caminos_14_038288.jpg&w=1200",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1942,7 +2098,7 @@
     "published_at": "2026-12-09T15:51:03.000Z",
     "link": "https://www.polygon.com/gta-6-chatfield-storage-logistics-safe-code-location-grand-theft-auto",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-chatfield-storage-logistics-safe-code-header.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1967,7 +2123,7 @@
     "published_at": "2026-12-09T15:50:59.000Z",
     "link": "https://www.gamesradar.com/hardware/the-best-xbox-gifts-available-now",
     "image": "https://cdn.mos.cms.futurecdn.net/87hWt22GVtibVFWpjKQ3Yf-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -2031,7 +2187,7 @@
     "published_at": "2026-12-09T15:32:04.000Z",
     "link": "https://kotaku.com/spirited-aways-no-face-is-having-the-time-of-his-life-shredding-down-some-freshly-powdered-slopes-2001006641",
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/12/no-face.jpg&w=1200",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -2069,7 +2225,7 @@
     "published_at": "2026-12-09T15:21:53.000Z",
     "link": "https://www.polygon.com/gta-6-kill-or-spare-kyle-mckittrick-hulk",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-should-you-save-kyle-1.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -2081,7 +2237,7 @@
     "published_at": "2026-12-09T15:15:14.000Z",
     "link": "https://www.gamesradar.com/hardware/the-best-nintendo-switch-2-gifts-available-now",
     "image": "https://cdn.mos.cms.futurecdn.net/atUQ5wmuHyU8F4TW7oVKjn-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -2093,7 +2249,7 @@
     "published_at": "2026-12-09T15:12:52.000Z",
     "link": "https://www.gamespot.com/articles/gta-6s-stephen-root-reflects-on-being-in-the-biggest-game-ever-and-working-on-it-for-three-years",
     "image": "https://images.weserv.nl/?url=www.gamespot.com/wp-content/uploads/2026/12/Brian_Heder_01_c2cbfc.jpg&w=1200",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -2131,7 +2287,7 @@
     "published_at": "2026-12-09T15:08:41.000Z",
     "link": "https://www.pcgamer.com/games/fps/its-almost-more-art-than-science-at-this-point-after-10-years-overwatch-is-still-bringing-us-new-hero-abilities-thanks-to-team-4s-huge-backlog-of-ideas",
     "image": "https://cdn.mos.cms.futurecdn.net/GDUxvNcJi8fCp6vYDDV4ea-1920-80.png",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -2143,7 +2299,7 @@
     "published_at": "2026-12-09T15:03:52.000Z",
     "link": "https://www.gamespot.com/articles/gta-6-has-plenty-of-crap-going-on-but-you-cant-actually-take-one",
     "image": "https://images.weserv.nl/?url=www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Explosions.jpg&w=1200",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -2155,7 +2311,7 @@
     "published_at": "2026-12-09T15:01:47.000Z",
     "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cellerica-andy",
     "image": "https://cdn.mos.cms.futurecdn.net/DjfWmJEu4SLfBWfLcG7nrd-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -2167,7 +2323,7 @@
     "published_at": "2026-12-09T15:00:55.000Z",
     "link": "https://kotaku.com/world-of-warcraft-forever-one-month-later-2001006272",
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/12/WoWScrnShot_120726_171404-1280x720.jpg&w=1200",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -2179,7 +2335,7 @@
     "published_at": "2026-12-09T15:00:18.000Z",
     "link": "https://www.polygon.com/magic-mtg-pauper-paupergeddon-eternal-edition-weekend-decks-results",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/tolarian-terror-art-series-dominaria-united-art-series-18-cdbcee29-3800-475f-870a-bbe6dd690375-16x9.png",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -2191,7 +2347,7 @@
     "published_at": "2026-12-09T15:00:00.000Z",
     "link": "https://www.gamesradar.com/entertainment/marvel-movies/joe-russo-says-avengers-doomsday-reopens-the-end-of-endgame-because-we-feel-like-we-have-a-certain-amount-of-ownership-over-it",
     "image": "https://cdn.mos.cms.futurecdn.net/8aZAJQ6GRkCArLdinmGAh8-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -2203,7 +2359,7 @@
     "published_at": "2026-12-09T14:59:56.000Z",
     "link": "https://www.polygon.com/injustice-3-leaks-netherrealm-studios-dc-the-game-awards-2026",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22214961/k9ws4qvdqtxp6ssmoeow.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -2215,7 +2371,7 @@
     "published_at": "2026-12-09T14:59:41.000Z",
     "link": "https://www.gamesradar.com/games/events-conferences/game-awards-2026-predictions",
     "image": "https://cdn.mos.cms.futurecdn.net/LYy5s8t5ZGbsasdySVPchD-1920-80.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -2241,7 +2397,7 @@
     "published_at": "2026-12-09T14:38:57.000Z",
     "link": "https://br.ign.com/descontos/158325/r-400-off-iphone-15-de-128-gb-despenca-de-preco-no-esquenta-1212-da-amazon",
     "image": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_zew3.png",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -2266,7 +2422,7 @@
     "published_at": "2026-12-09T14:22:58.000Z",
     "link": "https://www.polygon.com/gta-6-nft-eddie-acosta-say-yes-to-yield-should-you-buy-grand-theft-auto",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-eddie-nft-header.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -2291,7 +2447,7 @@
     "published_at": "2026-12-09T14:17:41.000Z",
     "link": "https://www.polygon.com/sonic-the-hedgehog-4-trailer-metal-sonic-sonic-cd",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/sonic-face.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -2317,7 +2473,7 @@
     "published_at": "2026-12-09T14:16:15.000Z",
     "link": "https://br.ign.com/descontos/158324/um-dos-melhores-jogos-do-ano-007-first-light-para-ps5-fica-abaixo-dos-r-200-no-esquenta-1212-da-amaz",
     "image": "https://sm.ign.com/ign_br/news/s/spring-loo/spring-looks-really-good-007-first-light-dev-sounds-pretty-h_bqh2.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -2330,155 +2486,6 @@
     "published_at": "2026-12-09T14:15:39.000Z",
     "link": "https://www.adrenaline.com.br/games/nintendo-usa-upscaler-proprio-como-alternativa-ao-dlss-revela-site",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/03-nintendo-switch-2-640x400.jpg",
-    "has_body": true,
-    "has_summary": true
-  },
-  {
-    "id": 1368,
-    "title": "Sonic e Amy viajam no tempo para evitar o apocalipse no primeiro trailer de Sonic 4",
-    "excerpt": "A equipe Sonic vai para o Velho Oeste no trailer de Sonic 4",
-    "source": "GamesRadar+",
-    "category": "Trailers",
-    "published_at": "2026-12-09T14:04:20.000Z",
-    "link": "https://www.gamesradar.com/entertainment/live-action-movies/sonic-4-trailer",
-    "image": "https://cdn.mos.cms.futurecdn.net/7QCbRGKUYjDYxQ2SCXa6QT-1920-80.jpg",
-    "has_body": false,
-    "has_summary": true
-  },
-  {
-    "id": 1359,
-    "title": "Rumores de GTA 6 no PC esquentam após atualização da Rockstar na Steam",
-    "excerpt": "Movimentação da Rockstar na Steam chamou a atenção dos jogadores",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Notícias",
-    "published_at": "2026-12-09T14:03:46.000Z",
-    "link": "https://flowgames.gg/gta-6-no-pc-rockstar-faz-alteracoes-na-steam",
-    "image": "https://flowgames.gg/wp-content/uploads/2026/11/GTA-6-36.jpg",
-    "has_body": true,
-    "has_summary": true
-  },
-  {
-    "id": 1369,
-    "title": "O primeiro trailer de Sonic The Hedgehog 4 está repleto de maluquices com viagens no tempo e uma referência surpreendente a um jogo relativamente desconhecido do Wii",
-    "excerpt": "Amy entra na luta e o Shadow ainda é a melhor parte de tudo isso.",
-    "source": "Kotaku",
-    "category": "Trailers",
-    "published_at": "2026-12-09T14:02:26.000Z",
-    "link": "https://kotaku.com/sonic-the-hedgehog-4-movie-trailer-amy-shadow-eggman-2001006625",
-    "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/12/sonic4.jpg&w=1200",
-    "has_body": false,
-    "has_summary": true
-  },
-  {
-    "id": 1360,
-    "title": "CD Projekt está interessada em adquirir propriedades intelectuais e franquias já existentes, e por isso fãs estão compartilhando suas listas de desejos",
-    "excerpt": "Foram mencionados WatchDogs, da Ubisoft, Mirror’s Edge, da EA, e Prototype",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Notícias",
-    "published_at": "2026-12-09T14:00:25.000Z",
-    "link": "https://br.ign.com/the-witcher-4-1/158322/cd-projekt-esta-interessada-em-adquirir-propriedades-intelectuais-e-franquias-ja-existentes-e-por-is",
-    "image": "https://sm.ign.com/ign_br/news/c/cd-projekt/cd-projekt-interested-in-acquiring-existing-intellectual-pro_49bp.jpg",
-    "has_body": false,
-    "has_summary": true
-  },
-  {
-    "id": 1370,
-    "title": "O status de cada revelação do Game Awards de 2025, um ano depois",
-    "excerpt": "Antes do The Game Awards 2026, conferimos todas as \"estreias mundiais\" da cerimônia de premiação de 2025, incluindo alguns jogos que já foram lançados.",
-    "source": "Polygon",
-    "category": "Notícias",
-    "published_at": "2026-12-09T14:00:17.000Z",
-    "link": "https://www.polygon.com/game-awards-2025-every-announcement-one-year-later",
-    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/lara-croft-in-tomb-raider-catalyst-teaser.jpg",
-    "has_body": false,
-    "has_summary": true
-  },
-  {
-    "id": 1371,
-    "title": "Esqueça o balde de pipoca, agora você pode ter o rosto do Dr. Destino em um controle",
-    "excerpt": "A Nacon lançou uma versão do seu controle para Xbox com preço acessível inspirada no jogo Avengers Doomsday, e seu design não é exatamente discreto.",
-    "source": "GamesRadar+",
-    "category": "Notícias",
-    "published_at": "2026-12-09T13:54:06.000Z",
-    "link": "https://www.gamesradar.com/hardware/gaming-controllers/forget-a-popcorn-bucket-you-can-get-dr-dooms-face-on-a-controller-now-thanks-to-nacon-in-the-lead-up-to-avengers-doomsday",
-    "image": "https://cdn.mos.cms.futurecdn.net/eC2iNWw8WDth87xBKGkY53-1920-80.jpg",
-    "has_body": false,
-    "has_summary": true
-  },
-  {
-    "id": 1361,
-    "title": "Lucia, de GTA 6, e Leon entram no top 10 de personagens mais buscados no Pornhub",
-    "excerpt": "Lucia, de GTA 6, e Leon entram no top 10 de personagens mais buscados no Pornhub A plataforma de conte&uacute;do adulto Pornhub divulgou os 10 personagens de games mais buscados durante 2026. Entre as grandes novidades, ",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Notícias",
-    "published_at": "2026-12-09T13:54:00.000Z",
-    "link": "https://canaltech.com.br/games/lucia-de-gta-6-e-leon-entram-no-top-10-de-personagens-mais-buscados-no-pornhub",
-    "image": "https://tl.ctcdn.com.br/dk5XJKol59mMSrjfkEC9lvW8Cro=/1200x675/smart/filters:format(webp):quality(85)/d9a31906-c282-448c-82c0-7aad000016fd.jpeg",
-    "has_body": true,
-    "has_summary": true
-  },
-  {
-    "id": 1362,
-    "title": "Square Enix Collective está de volta para produzir jogos de fora do Japão",
-    "excerpt": "Square Enix volta a promover sua iniciativa para produção de jogos independentes em estúdios ao redor do mundo",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Notícias",
-    "published_at": "2026-12-09T13:41:35.000Z",
-    "link": "https://www.adrenaline.com.br/games/square-enix-collective-esta-de-volta-para-produzir-jogos-de-fora-do-japao",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/square-enix-collective-retorna-jogos-indie-640x400.jpg",
-    "has_body": true,
-    "has_summary": true
-  },
-  {
-    "id": 1372,
-    "title": "A equipe sênior da Epic Games está tentando controlar os danos causados pela controvérsia sobre a IA do Fortnite, entrando em conflito com pessoas aleatórias no X",
-    "excerpt": "Tanto o vice-presidente quanto o diretor de operações da Epic Games estão entrando no debate sobre a IA do Fortnite, e os resultados são, como era de se esperar, desastrosos.",
-    "source": "Kotaku",
-    "category": "Notícias",
-    "published_at": "2026-12-09T13:31:23.000Z",
-    "link": "https://kotaku.com/epic-games-senior-staff-damage-control-fortnite-ai-vogel-sweeney-rein-2001006621",
-    "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/10/nikkifortnite.jpg&w=1200",
-    "has_body": true,
-    "has_summary": true
-  },
-  {
-    "id": 1373,
-    "title": "Injustice 3 aparentemente vazou com imagens de Batman, Batwoman e Super-Homem em uma briga",
-    "excerpt": "Você acha que Geoff Keighley se autoflagela sempre que algo vaza antes do The Game Awards? Dependendo do quanto ele se importa com jogos de luta, ele vai ter que fazer isso hoje à noite, já que algumas capturas de tela do tão esperado",
-    "source": "Rock Paper Shotgun",
-    "category": "Notícias",
-    "published_at": "2026-12-09T13:30:00.000Z",
-    "link": "https://www.rockpapershotgun.com/injustice-3-seemingly-leaked-by-screens-of-batman-batwoman-and-superman-having-a-dust-up",
-    "image": "https://assetsio.gnwcdn.com/injustice-free.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
-    "has_summary": true
-  },
-  {
-    "id": 1374,
-    "title": "Tudo o que sabemos sobre o MTG Star Wars, desde a data de lançamento até as possíveis mecânicas",
-    "excerpt": "Aqui está um resumo completo do MTG Star Wars, desde a data de lançamento e o possível portfólio de produtos até as mecânicas que podemos esperar ver",
-    "source": "GamesRadar+",
-    "category": "Lançamentos",
-    "published_at": "2026-12-09T13:26:48.000Z",
-    "link": "https://www.gamesradar.com/tabletop-gaming/mtg-star-wars-explained",
-    "image": "https://cdn.mos.cms.futurecdn.net/aYFfAQ2ggaxWtStWkGgjbh-1920-80.jpg",
-    "has_body": false,
-    "has_summary": true
-  },
-  {
-    "id": 1426,
-    "title": "GTA 6: a cobertura completa do Flow Games!",
-    "excerpt": "Confira a lista com todas as dezenas de matérias do Flow Games sobre GTA 6",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Notícias",
-    "published_at": "2026-12-09T13:25:44.000Z",
-    "link": "https://flowgames.gg/gta-6-tudo-sobre-o-jogo-ps5-xbox-series",
-    "image": "https://i.ytimg.com/vi/Y8x_j-h_i3g/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true
   }
