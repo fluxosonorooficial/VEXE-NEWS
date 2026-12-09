@@ -23,6 +23,7 @@
 <script src="full-articles.js"></script>
 <script src="videos.js"></script>
 <script src="deals.js"></script>
+<script src="anime.js"></script>
 <style>
 :root{--bg:#0b0b14;--card:#171724;--card2:#1f1f30;--text:#f2f2f8;--muted:#a9a9c0;--red:#e63946;--purple:#7b2ff7;--line:#2a2a40}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -206,6 +207,17 @@ footer b{color:var(--text)}
 /* SOBRE O SITE — link no menu, bloco no rodapé e janela com a história do
    VEXGAME NEWS e do Vex. Reaproveita .modal/.box/.btn do leitor. */
 .tab-about{border-color:#f5b301 !important;color:#ffd76a !important}
+/* ABA ANIME — faixa de lançamentos (rolagem horizontal) e cabeçalho da aba. */
+.anime-head{margin:4px 0 4px}
+.anime-head h2{font-family:Anton,Impact,sans-serif;font-size:30px;letter-spacing:1px;margin:2px 0;text-shadow:0 2px 10px rgba(0,0,0,.8)}
+.anime-head p{color:var(--muted);margin:2px 0 0}
+.rel-strip{display:flex;gap:10px;overflow-x:auto;padding:12px 2px 14px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.rel-card{flex:0 0 220px;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;cursor:pointer;text-align:left;color:var(--text)}
+.rel-card:hover{border-color:var(--red)}
+.rel-card .rel-date{font-size:12px;font-weight:800;color:#ffd76a;letter-spacing:.5px;text-transform:uppercase}
+.rel-card h4{margin:6px 0 2px;font-size:15px;line-height:1.3}
+.rel-card span{font-size:12px;color:var(--muted)}
+
 .about-hero{display:flex;gap:16px;align-items:center;margin:6px 0 4px}
 .about-hero img{width:88px;height:88px;border-radius:50%;object-fit:cover;border:3px solid var(--red);flex:none}
 .about-hero h2{margin:0}
@@ -229,6 +241,7 @@ footer b{color:var(--text)}
   </div>
   <nav class="tabs">
     <button id="tab-news" class="active" onclick="showTab('news')">📰 Notícias</button>
+    <button id="tab-anime" onclick="showTab('anime')">🌸 Anime</button>
     <button id="tab-videos" onclick="showTab('videos')">🎬 Gameplay &amp; Trailers</button>
     <button id="tab-deals" onclick="showTab('deals')">🏷️ Promoções</button>
     <button id="tab-about" class="tab-about" onclick="openAbout()">ℹ️ Sobre o site</button>
@@ -265,6 +278,19 @@ footer b{color:var(--text)}
     <p class="deal-sec-sub">Preços direto da Steam Brasil, conferidos na data acima.</p>
     <div class="deal-grid" id="deal-grid-br"></div>
     <p class="deal-note">Fontes: Steam Brasil e Epic Games Store — tudo em reais (R$). Ofertas por tempo limitado: o desconto pode acabar a qualquer momento. O VEXGAME NEWS não vende os jogos — o botão leva direto para a loja oficial.</p>
+  <div id="anime-view" style="display:none">
+    <div class="anime-head">
+      <div class="kicker" style="color:#f9a8d4;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.9)">🌸 Notícias de anime, mangás e lançamentos</div>
+      <h2>ANIME</h2>
+      <p>As novidades do mundo dos animes em português — estreias, trailers, mangás e filmes. Fonte: Anime News Network.</p>
+    </div>
+    <h3 class="deal-sec">📅 PRÓXIMOS LANÇAMENTOS</h3>
+    <p class="deal-sec-sub">Estreias e lançamentos confirmados — toque para ver a notícia.</p>
+    <div class="rel-strip" id="rel-strip"></div>
+    <div class="search" style="margin-top:6px"><input id="aq" type="search" placeholder="Buscar anime... (ex.: Pokémon, Ghost of Tsushima)" oninput="renderAnime()"></div>
+    <div class="filters" id="anime-filters"></div>
+    <div class="grid" id="agrid" style="padding-top:8px"></div>
+    <p style="color:var(--muted);font-size:13px;padding-bottom:20px">Mostrando <span id="acount"></span> notícias de anime. Os resumos estão em português; a matéria completa está no site original, em inglês.</p>
   </div>
 </main>
 
@@ -274,7 +300,7 @@ footer b{color:var(--text)}
     <p>O <b>VEXGAME NEWS</b> é um site de notícias de games em português, apresentado por <b>Vex</b>, apresentador virtual de notícias gamer — no TikTok como <b>@vexnewsbr</b>. As notícias chegam traduzidas das maiores fontes do mundo e do Brasil, são lidas completas dentro do próprio site e o site se atualiza sozinho a cada 15 minutos.</p>
     <button class="btn" type="button" onclick="openAbout()">Ler mais sobre o site →</button>
   </div>
-  <p><b>VEXGAME NEWS</b> — apresentado por Vex. Fontes de notícias: IGN, Eurogamer, VG247, Rock Paper Shotgun, GameSpot, PC Gamer, GamesRadar+, Kotaku, Polygon, IGN Brasil, Adrenaline, Eurogamer PT, Canaltech, Flow Games e EiNerd. Promoções: Steam e Epic Games, tudo em reais (R$). Vídeos: canais oficiais de PlayStation, Xbox e Nintendo no YouTube.</p>
+  <p><b>VEXGAME NEWS</b> — apresentado por Vex. Fontes de notícias: IGN, Eurogamer, VG247, Rock Paper Shotgun, GameSpot, PC Gamer, GamesRadar+, Kotaku, Polygon, IGN Brasil, Adrenaline, Eurogamer PT, Canaltech, Flow Games e EiNerd. Promoções: Steam e Epic Games, tudo em reais (R$). Vídeos: canais oficiais de PlayStation, Xbox e Nintendo no YouTube. Anime: Anime News Network, com resumos traduzidos para o português.</p>
   <p style="margin-top:8px">Snapshot gerado em <b>08/12/2026, 18:51 (Brasília)</b> a partir do site VEXGAME NEWS. As 80 matérias trazem texto completo em português dentro do site, com o link da fonte original para conferir. Nenhuma matéria é exibida em inglês.</p>
   <p style="margin-top:8px">Atualização: esta versão estática é um retrato do site naquele horário. Para notícias novas, gere um novo snapshot (veja README-DEPLOY-GITHUB.md) ou use a versão com servidor, que atualiza sozinha a cada 15 minutos. As promoções são atualizadas 1 vez por dia pelo script update-deals.mjs.</p>
   <div class="social-footer">
@@ -313,6 +339,7 @@ footer b{color:var(--text)}
     <li><b>Notícias:</b> atualização automática a cada 15 minutos.</li>
     <li><b>Promoções:</b> ofertas da Steam em reais (R$) e jogos grátis, atualizadas 1 vez por dia, às 9h.</li>
     <li><b>Vídeos e trailers:</b> gameplay e trailers oficiais, que tocam dentro do próprio site.</li>
+    <li><b>Anime:</b> notícias de anime, mangás e lançamentos da Anime News Network, com resumos em português, na aba Anime.</li>
   </ul>
   <h3 class="about-sec">📱 SIGA O VEX</h3>
   <p>TikTok: <b>@vexnewsbr</b></p>
@@ -337,12 +364,15 @@ function showTab(t){
   document.getElementById('news-view').style.display=t==='news'?'block':'none';
   document.getElementById('videos-view').style.display=t==='videos'?'block':'none';
   document.getElementById('deals-view').style.display=t==='deals'?'block':'none';
-  document.getElementById('search-bar').style.display=t==='deals'?'none':'block';
+  document.getElementById('anime-view').style.display=t==='anime'?'block':'none';
+  document.getElementById('search-bar').style.display=(t==='deals'||t==='anime')?'none':'block';
   document.getElementById('tab-news').classList.toggle('active',t==='news');
   document.getElementById('tab-videos').classList.toggle('active',t==='videos');
   document.getElementById('tab-deals').classList.toggle('active',t==='deals');
+  document.getElementById('tab-anime').classList.toggle('active',t==='anime');
   if(t==='videos')renderVideos();
   if(t==='deals')renderDeals();
+  if(t==='anime')renderAnime();
 }
 function dealCard(d){
   const free = d.saleLabel==='GRÁTIS' || d.discount>=100;
@@ -559,6 +589,61 @@ function openArticle(id){
     <button class="btn ghost" onclick="closeModal('reader')">← Voltar</button>`;
   document.getElementById('reader').classList.add('open');
   try{ history.replaceState(null, '', articleUrl(id)); }catch(e){}
+}
+
+/* ABA ANIME — notícias da Anime News Network, traduzidas para o português
+   (arquivo anime.js). O resumo abre no leitor do site, como as matérias de
+   games; a matéria completa está no site original, em inglês. O compartilhar
+   usa o link original da notícia, então o preview traz a imagem da matéria. */
+const ANIME = (window.VEX_ANIME && window.VEX_ANIME.items) || [];
+const ANIME_REL = (window.VEX_ANIME && window.VEX_ANIME.releases) || [];
+let activeAnimeCat = 'Todas';
+function renderAnime(){
+  const q=(document.getElementById('aq').value||'').toLowerCase();
+  const cats=['Todas',...new Set(ANIME.map(a=>a.category))];
+  document.getElementById('anime-filters').innerHTML=cats.map(c=>`<button class="${c===activeAnimeCat?'active':''}" onclick="activeAnimeCat='${c}';renderAnime()">${esc(c)}</button>`).join('');
+  document.getElementById('rel-strip').innerHTML=ANIME_REL.map(r=>`<button class="rel-card" type="button" onclick="openAnime('${r.item}')"><span class="rel-date">📅 ${esc(r.date)}</span><h4>${esc(r.title)}</h4><span>${esc(r.kind)} • toque para ver a notícia</span></button>`).join('') || '<p class="empty">Sem lançamentos confirmados no momento.</p>';
+  const list=ANIME.filter(a=>(activeAnimeCat==='Todas'||a.category===activeAnimeCat)&&(!q||(a.title+' '+a.summary).toLowerCase().includes(q)));
+  document.getElementById('acount').textContent=list.length;
+  document.getElementById('agrid').innerHTML=list.map(a=>`
+    <article class="card" onclick="openAnime('${a.id}')">
+      ${coverHtml(a.image)}
+      <div class="meta"><span class="src">${esc(a.source.toUpperCase())}</span><span>${esc(a.category)}</span><span>${relTime(a.published_at)}</span></div>
+      <h3>${esc(a.title)}</h3><p>${esc(a.summary)}</p>
+      <p style="margin-top:10px"><span class="tag-resumo">Resumo em português</span></p>
+    </article>`).join('') || '<p class="empty">Nenhuma notícia de anime encontrada para essa busca.</p>';
+}
+function shareRowAnime(id){
+  const a = ANIME.find(x=>x.id===id);
+  if(!a) return '';
+  const url = a.link;
+  const text = a.title + ' — VEXGAME NEWS (Anime)';
+  const eu = encodeURIComponent(url), et = encodeURIComponent(text);
+  return `<a class="share-btn wa" href="https://wa.me/?text=${et}%20${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()">💬 WhatsApp</a>`
+    + `<a class="share-btn fb" href="https://www.facebook.com/sharer/sharer.php?u=${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()">👍 Facebook</a>`
+    + `<a class="share-btn x" href="https://twitter.com/intent/tweet?text=${et}&amp;url=${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()">𝕏 X</a>`
+    + `<a class="share-btn tg" href="https://t.me/share/url?url=${eu}&amp;text=${et}" target="_blank" rel="noopener" onclick="event.stopPropagation()">✈️ Telegram</a>`
+    + `<button class="share-btn cp" type="button" onclick="event.stopPropagation();copyAnimeLink('${id}',this)">🔗 Copiar link</button>`;
+}
+function copyAnimeLink(id, btn){
+  const a = ANIME.find(x=>x.id===id); if(!a) return;
+  const url = a.link;
+  const done = function(){ if(!btn) return; const old = btn.dataset.label || btn.textContent; btn.dataset.label = old; btn.textContent = '✓ Link copiado!'; setTimeout(function(){ btn.textContent = old; }, 2500); };
+  const fallback = function(){ const ta = document.createElement('textarea'); ta.value = url; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); done(); }catch(e){ window.prompt('Copie o link da notícia:', url); } document.body.removeChild(ta); };
+  if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(done).catch(fallback); } else { fallback(); }
+}
+function openAnime(id){
+  const a=ANIME.find(x=>x.id===id); if(!a)return;
+  document.getElementById('reader-content').innerHTML=`
+    <div class="meta"><span class="src">${esc(a.source.toUpperCase())}</span><span>${esc(a.category)}</span><span>${relTime(a.published_at)}</span></div>
+    <h2>${esc(a.title)}</h2>
+    ${a.image?`<div class="cover reader-cover"><img src="${esc(a.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:''}
+    <p><b>Resumo em português:</b> ${esc(a.summary)}</p>
+    <p style="color:var(--muted)">A matéria completa está no site original, em inglês — o resumo acima está em português.</p>
+    <div class="share-block"><b>Compartilhar esta notícia:</b><div class="share-row">${shareRowAnime(a.id)}</div></div>
+    <a class="btn" href="${esc(a.link)}" target="_blank" rel="noopener">Abrir matéria original (${esc(a.source)}) ↗</a>
+    <button class="btn ghost" onclick="closeModal('reader')">← Voltar</button>`;
+  document.getElementById('reader').classList.add('open');
 }
 function renderVideos(){
   document.getElementById('vgrid').innerHTML=VIDEOS.map(v=>`
