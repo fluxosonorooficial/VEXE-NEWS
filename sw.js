@@ -1,16 +1,18 @@
-/* VEXGAME NEWS — Service Worker
+/* VEXGAME NEWS — Service Worker v3
  * Estratégia:
  *  - App shell (estático): cache-first — carrega rápido e funciona offline.
  *  - Dados de notícias (articles.js, articles.json, full-articles.js,
- *    deals.js, videos.js): NETWORK-FIRST — a rede sempre vence; o cache
- *    só entra se a rede falhar. As notícias nunca ficam velhas por
- *    causa do cache.
+ *    deals.js, videos.js): NETWORK-FIRST com cache:'no-store' — a rede
+ *    sempre vence e o cache HTTP do navegador é ignorado, então o
+ *    visitante nunca vê notícia velha por causa de cache. O cache só
+ *    entra se a rede falhar. Toda vez que o site abre, o SW novo apaga
+ *    os caches velhos (activate) e busca os dados frescos.
  *  - Qualquer outro recurso: rede com fallback para o cache.
- * Para atualizar o cache do shell, mude CACHE_NAME (ex.: vexgame-v2)
+ * Para atualizar o cache do shell, mude CACHE_NAME (ex.: vexgame-v3)
  * e publique o sw.js novo junto com os arquivos alterados.
  */
 
-const CACHE_NAME = 'vexgame-v2';
+const CACHE_NAME = 'vexgame-v3';
 
 // Shell do app: arquivos estáticos que mudam raramente.
 const SHELL_FILES = [
@@ -78,10 +80,12 @@ self.addEventListener('fetch', function (event) {
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
 
-  // 1) Dados de notícias: NETWORK-FIRST.
+  // 1) Dados de notícias: NETWORK-FIRST, ignorando o cache HTTP do
+  // navegador (o GitHub Pages manda cache de 10 min; sem o no-store
+  // o navegador podia devolver o arquivo velho mesmo buscando a rede).
   if (isNetworkFirst(url)) {
     event.respondWith(
-      fetch(event.request)
+      fetch(event.request, { cache: 'no-store' })
         .then(function (response) {
           // Guarda uma cópia fresca no cache para uso offline.
           if (response && response.ok) {
