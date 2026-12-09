@@ -71,19 +71,6 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
 .cover img{width:100%;height:100%;object-fit:cover;display:block}
 .cover .fallback-label{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:2px;color:#ff8fa3;opacity:.9}
 .hero .cover{margin:0 0 14px;border-radius:10px}
-/* DESTAQUE DO DIA — a melhor notícia, escolhida automaticamente (ver pickDestaque).
-   Visual distinto dos cards comuns: borda dourada, selo DESTAQUE e scrim mais
-   escuro + sombra forte, para o título branco ficar nítido (o usuário já
-   reclamou que o título da manchete ficava apagado). */
-.destaque{position:relative;background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.82)),linear-gradient(135deg,#3a0a12,#2a0a4a);border:2px solid #f5b301;border-radius:16px;padding:24px;margin:16px 0;cursor:pointer;box-shadow:0 10px 32px rgba(0,0,0,.5)}
-.destaque .cover{margin:0 0 14px;border-radius:10px}
-.destaque-badge{display:inline-block;background:#f5b301;color:#1a1200;font-size:13px;font-weight:800;letter-spacing:2px;padding:5px 12px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.7)}
-.destaque .kicker{color:#ffe9a8;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.95);margin-top:10px}
-.destaque h2{font-family:Anton,Impact,sans-serif;font-size:34px;line-height:1.12;margin:8px 0;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.7),0 5px 18px rgba(0,0,0,.95)}
-.destaque p{color:#f4f4fa;text-shadow:0 1px 6px rgba(0,0,0,.9)}
-.destaque .why{color:#ffd76a;font-size:13px;font-weight:700;margin-top:10px;text-shadow:0 1px 4px rgba(0,0,0,.9)}
-.destaque .btn{display:inline-block;margin-top:14px}
-.destaque .auto-note{color:var(--muted);font-size:11px;margin-top:12px;text-shadow:none}
 .reader-cover{margin:4px 0 6px;border-radius:10px}
 .card h3{font-size:16px;line-height:1.35;margin:8px 0}
 .card p{color:var(--muted);font-size:14px}
@@ -110,7 +97,7 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
 footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:13px}
 footer b{color:var(--text)}
 .empty{padding:30px;text-align:center;color:var(--muted)}
-@media(max-width:600px){.hero h2{font-size:24px}.destaque h2{font-size:26px}.destaque{padding:18px}.top h1{font-size:22px}}
+@media(max-width:600px){.hero h2{font-size:24px}.top h1{font-size:22px}}
 </style>
 </head>
 <body>
@@ -131,7 +118,7 @@ footer b{color:var(--text)}
   <div class="search" id="search-bar"><input id="q" type="search" placeholder="Buscar notícia ou jogo... (ex.: GTA 6, Portal 2, Marvel)" oninput="render()"></div>
   <div id="news-view">
     <div class="filters" id="filters"></div>
-    <div id="destaque"></div>
+    <div id="hero"></div>
     <div class="grid" id="grid"></div>
     <p style="color:var(--muted);font-size:13px;padding-bottom:20px">Mostrando <span id="count"></span> matérias desta atualização.</p>
   </div>
@@ -142,7 +129,7 @@ footer b{color:var(--text)}
     <div class="deals-head">
       <div class="kicker" style="color:#bbf7d0;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.9)">🏷️ Ofertas verificadas • Atualizado <span id="deals-date"></span></div>
       <h2>PROMOÇÕES DE GAMES</h2>
-      <p>Os melhores descontos do momento — Steam em reais (R$) e outras lojas em dólares (US$). O preço é o da loja na hora da conferência e pode mudar.</p>
+      <p>Os melhores descontos do momento — tudo em reais (R$). O preço é o da loja na hora da conferência e pode mudar.</p>
     </div>
     <div class="filters" id="deal-filters"></div>
     <h3 class="deal-sec">🎮 JOGOS GRÁTIS AGORA</h3>
@@ -156,17 +143,14 @@ footer b{color:var(--text)}
     <h3 class="deal-sec">💰 OFERTAS STEAM EM REAIS</h3>
     <p class="deal-sec-sub">Preços direto da Steam Brasil, conferidos na data acima.</p>
     <div class="deal-grid" id="deal-grid-br"></div>
-    <h3 class="deal-sec">🌍 MAIS OFERTAS — GOG, EPIC E OUTRAS</h3>
-    <p class="deal-sec-sub">Preços em dólares (US$) via CheapShark. <button class="btn ghost" style="margin:0;padding:6px 12px;font-size:13px" onclick="fetchLiveDeals()">🔄 Buscar ofertas ao vivo</button> <span id="live-status" style="color:var(--muted)"></span></p>
-    <div class="deal-grid" id="deal-grid-usd"></div>
-    <p class="deal-note">Fontes: Steam (preços em R$) e CheapShark (GOG, Epic Games, Fanatical e Steam — preços em US$). Ofertas por tempo limitado: o desconto pode acabar a qualquer momento. O VEXGAME NEWS não vende os jogos — o botão leva direto para a loja oficial.</p>
+    <p class="deal-note">Fontes: Steam Brasil e Epic Games Store — tudo em reais (R$). Ofertas por tempo limitado: o desconto pode acabar a qualquer momento. O VEXGAME NEWS não vende os jogos — o botão leva direto para a loja oficial.</p>
   </div>
 </main>
 
 <footer><div class="wrap">
-  <p><b>VEXGAME NEWS</b> — apresentado por Vex. Fontes de notícias: IGN, Eurogamer, VG247, Rock Paper Shotgun, GameSpot, PC Gamer, GamesRadar+, Kotaku, Polygon, IGN Brasil, Adrenaline, Eurogamer PT, Canaltech, Flow Games e EiNerd. Promoções: Steam (preços em R$) e CheapShark (preços em US$). Vídeos: canais oficiais de PlayStation, Xbox e Nintendo no YouTube.</p>
+  <p><b>VEXGAME NEWS</b> — apresentado por Vex. Fontes de notícias: IGN, Eurogamer, VG247, Rock Paper Shotgun, GameSpot, PC Gamer, GamesRadar+, Kotaku, Polygon, IGN Brasil, Adrenaline, Eurogamer PT, Canaltech, Flow Games e EiNerd. Promoções: Steam e Epic Games, tudo em reais (R$). Vídeos: canais oficiais de PlayStation, Xbox e Nintendo no YouTube.</p>
   <p style="margin-top:8px">Snapshot gerado em <b>08/12/2026, 18:51 (Brasília)</b> a partir do site VEXGAME NEWS. As 80 matérias trazem texto completo em português dentro do site, com o link da fonte original para conferir. Nenhuma matéria é exibida em inglês.</p>
-  <p style="margin-top:8px">Atualização: esta versão estática é um retrato do site naquele horário. Para notícias novas, gere um novo snapshot (veja README-DEPLOY-GITHUB.md) ou use a versão com servidor, que atualiza sozinha a cada 15 minutos. As promoções são atualizadas pelo script update-deals.mjs (veja COMO-SUBIR-PROMOCOES.md) ou ao vivo pelo botão na aba Promoções.</p>
+  <p style="margin-top:8px">Atualização: esta versão estática é um retrato do site naquele horário. Para notícias novas, gere um novo snapshot (veja README-DEPLOY-GITHUB.md) ou use a versão com servidor, que atualiza sozinha a cada 15 minutos. As promoções são atualizadas 1 vez por dia pelo script update-deals.mjs (veja COMO-SUBIR-PROMOCOES.md).</p>
 </div></footer>
 
 <div class="modal" id="reader"><div class="box">
@@ -187,7 +171,7 @@ let activeCat = 'Todas';
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
 function relTime(iso){const d=new Date(iso);const h=Math.floor((Date.now()-d)/1000/3600);if(h<1)return 'agora mesmo';if(h<24)return 'há '+h+'h';return d.toLocaleDateString('pt-BR')}
 function fmtDur(s){if(!s)return '';const m=Math.floor(s/60),r=s%60;return m+':'+String(r).padStart(2,'0')}
-const DEALS = window.VEX_DEALS || { steam_br: [], cheapshark_usd: [] };
+const DEALS = window.VEX_DEALS || { steam_br: [] };
 let activeDealStore = 'Todas';
 function showTab(t){
   document.getElementById('news-view').style.display=t==='news'?'block':'none';
@@ -206,7 +190,7 @@ function dealCard(d){
     <div class="deal-cover">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge${free?' free':''}">${free?'GRÁTIS':'-'+d.discount+'%'}</span></div>
     <div class="deal-body">
       <h3>${esc(d.title)}</h3>
-      <div><span class="deal-store">${esc(d.store)} • ${d.currency==='BRL'?'R$':'US$'}</span></div>
+      <div><span class="deal-store">${esc(d.store)} • R$</span></div>
       <div class="deal-prices"><span class="deal-old">${esc(d.normalLabel)}</span><span class="deal-new${free?' free':''}">${esc(d.saleLabel)}</span></div>
       <a class="deal-link" href="${esc(d.link)}" target="_blank" rel="noopener">Ver oferta na ${esc(d.store)} ↗</a>
     </div>
@@ -228,18 +212,15 @@ function freeCard(d, soon){
 }
 function renderDeals(){
   const br = DEALS.steam_br || [];
-  const usd = DEALS.cheapshark_usd || [];
   const fg = DEALS.free_games || { epic_current: [], epic_upcoming: [], steam_f2p: [] };
   document.getElementById('deals-date').textContent = DEALS.generated_at || '';
-  const stores = ['Todas', ...new Set([...br, ...usd].map(d=>d.store))];
+  const stores = ['Todas', ...new Set(br.map(d=>d.store))];
   document.getElementById('deal-filters').innerHTML = stores.map(s=>`<button class="${s===activeDealStore?'active':''}" onclick="activeDealStore='${esc(s)}';renderDeals()">${esc(s)}</button>`).join('');
-  const all = [...br, ...usd].filter(d=>activeDealStore==='Todas'||d.store===activeDealStore);
+  const all = [...br].filter(d=>activeDealStore==='Todas'||d.store===activeDealStore);
   const best = [...all].sort((a,b)=>b.discount-a.discount)[0];
   document.getElementById('deal-hero').innerHTML = best ? `<div class="hero" style="margin-top:0" onclick="window.open('${esc(best.link)}','_blank','noopener')"><div class="kicker">🏆 Melhor desconto • ${esc(best.store)} • -${best.discount}%</div><h2>${esc(best.title)}</h2><p>De <s>${esc(best.normalLabel)}</s> por <b style="color:#4ade80">${esc(best.saleLabel)}</b> — clique para abrir a oferta na loja oficial.</p></div>` : '';
   const brF = br.filter(d=>activeDealStore==='Todas'||d.store===activeDealStore);
-  const usdF = usd.filter(d=>activeDealStore==='Todas'||d.store===activeDealStore);
   document.getElementById('deal-grid-br').innerHTML = brF.map(dealCard).join('') || '<p class="empty">Nenhuma oferta Steam neste filtro.</p>';
-  document.getElementById('deal-grid-usd').innerHTML = usdF.map(dealCard).join('') || '<p class="empty">Nenhuma oferta de outras lojas neste filtro.</p>';
   const freeNow = [...(fg.epic_current||[]), ...(fg.epic_upcoming||[]).map(d=>({...d, _soon:true}))];
   document.getElementById('free-grid').innerHTML = freeNow.length
     ? freeNow.map(d=>freeCard(d, d._soon)).join('')
@@ -255,85 +236,6 @@ function renderDeals(){
       </div>
     </article>`).join('') || '<p class="empty">Sem destaques grátis no momento.</p>';
 }
-async function fetchLiveDeals(){
-  const st = document.getElementById('live-status');
-  st.textContent = 'buscando ofertas ao vivo...';
-  const CS = { 1: 'Steam', 7: 'GOG', 25: 'Epic Games', 15: 'Fanatical' };
-  try{
-    const out = [];
-    for (const [id, store] of Object.entries(CS)){
-      const r = await fetch('https://www.cheapshark.com/api/1.0/deals?storeID='+id+'&sortBy=DealRating&desc=0&pageSize=6', { signal: AbortSignal.timeout(12000) });
-      if(!r.ok) continue;
-      const list = await r.json();
-      for (const x of list){
-        const sale = parseFloat(x.salePrice), normal = parseFloat(x.normalPrice);
-        if(!isFinite(sale) || !isFinite(normal) || normal <= 0) continue;
-        const disc = Math.round(parseFloat(x.savings));
-        if(disc < 30) continue;
-        out.push({ title: x.title.trim(), image: x.thumb || null, store, currency: 'USD',
-          normalLabel: 'US$ ' + normal.toFixed(2), saleLabel: sale === 0 ? 'GRÁTIS' : 'US$ ' + sale.toFixed(2),
-          discount: disc, rating: parseFloat(x.dealRating) || 0,
-          link: 'https://www.cheapshark.com/redirect?dealID=' + x.dealID });
-      }
-    }
-    const seen = new Set();
-    DEALS.cheapshark_usd = out.filter(d=>{ const k=d.title.toLowerCase(); if(seen.has(k)) return false; seen.add(k); return true; })
-      .sort((a,b)=>b.rating-a.rating).slice(0,16);
-    st.textContent = 'atualizado agora — ' + DEALS.cheapshark_usd.length + ' ofertas ao vivo.';
-    renderDeals();
-  }catch(e){ st.textContent = 'não foi possível buscar ao vivo agora — mostrando as ofertas conferidas em ' + (DEALS.generated_at || '') + '.'; }
-}
-/* DESTAQUE DO DIA — regra de escolha automática (nada é fixo por id, para não
-   ficar desatualizado quando entrarem notícias novas):
-   - só entram matérias COM capa e COM texto completo em português (>700 caracteres);
-   - pontos: fonte principal (IGN, GameSpot, Polygon, IGN Brasil) = 30; fontes
-     grandes (Eurogamer, GamesRadar+, PC Gamer, Kotaku, Rock Paper Shotgun,
-     Adrenaline) = 20; demais = 10; +25 por ter texto completo; +10 por ter capa;
-     +8 por cada tema grande no título/resumo (GTA, lançamento, trailer, anúncio,
-     revela, exclusivo, The Game Awards, vazamento, remake, grátis, expansão,
-     DLC, Star Wars — no máximo +24); −0,3 ponto por hora de idade (teto 14,4).
-   - desempate: mais recente primeiro, depois texto maior, depois menor id.
-   Se nenhuma matéria tiver capa + texto completo, usa a mais recente com capa. */
-const DESTAQUE_MAJOR = { 'IGN': 30, 'GameSpot': 30, 'Polygon': 30, 'IGN Brasil': 30,
-  'Eurogamer': 20, 'GamesRadar+': 20, 'PC Gamer': 20, 'Kotaku': 20,
-  'Rock Paper Shotgun': 20, 'Adrenaline': 20 };
-const DESTAQUE_TOPICS = ['gta','lançamento','lançamentos','trailer','anúncio','anuncia','revela','exclusivo','the game awards','game awards','vaza','vazamento','remake','grátis','gratuito','expansão','dlc','star wars'];
-function destaqueScore(a){
-  const body = FULL[a.id] && FULL[a.id].body ? FULL[a.id].body.length : 0;
-  const text = (a.title + ' ' + a.excerpt).toLowerCase();
-  const hits = DESTAQUE_TOPICS.filter(k => text.includes(k)).length;
-  const ageH = Math.max(0, (Date.now() - new Date(a.published_at).getTime()) / 3600000);
-  return {
-    article: a,
-    body,
-    score: (DESTAQUE_MAJOR[a.source] || 10) + (body > 700 ? 25 : 0) + (a.image ? 10 : 0)
-      + Math.min(hits * 8, 24) - Math.min(ageH * 0.3, 14.4),
-    ageH
-  };
-}
-function pickDestaque(){
-  const withAll = ARTICLES.filter(a => a.image && FULL[a.id] && FULL[a.id].body && FULL[a.id].body.length > 700);
-  const pool = withAll.length ? withAll : ARTICLES.filter(a => a.image);
-  if (!pool.length) return null;
-  const scored = pool.map(destaqueScore).sort((x, y) =>
-    (y.score - x.score)
-    || (new Date(y.article.published_at) - new Date(x.article.published_at))
-    || (y.body - x.body)
-    || (x.article.id - y.article.id));
-  return scored[0];
-}
-function destaqueWhy(d){
-  const a = d.article;
-  const reasons = [];
-  if ((DESTAQUE_MAJOR[a.source] || 10) >= 30) reasons.push('fonte principal (' + a.source + ')');
-  else reasons.push('fonte ' + a.source);
-  const text = (a.title + ' ' + a.excerpt).toLowerCase();
-  const hit = DESTAQUE_TOPICS.find(k => text.includes(k));
-  if (hit) reasons.push('grande tema: ' + hit);
-  if (d.body > 700) reasons.push('matéria completa em português');
-  if (d.ageH < 24) reasons.push('publicada hoje');
-  return 'Por que é destaque: ' + reasons.join(' • ') + '.';
-}
 function coverHtml(img){return img?`<div class="cover"><img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:`<div class="cover"><span class="fallback-label">VEXGAME NEWS</span></div>`;}
 function render(){
   const q=(document.getElementById('q').value||'').toLowerCase();
@@ -341,16 +243,9 @@ function render(){
   document.getElementById('filters').innerHTML=cats.map(c=>`<button class="${c===activeCat?'active':''}" onclick="activeCat='${c}';render()">${esc(c)}</button>`).join('');
   let list=ARTICLES.filter(a=>(activeCat==='Todas'||a.category===activeCat)&&(!q||(a.title+' '+a.excerpt+' '+a.source).toLowerCase().includes(q)));
   document.getElementById('count').textContent=list.length;
-  // O destaque é a melhor notícia do dia (regra em pickDestaque), calculado
-  // sobre TODAS as matérias — não sobre a lista filtrada — e só aparece na
-  // visão geral (sem busca e sem filtro de categoria), para não confundir.
-  // A matéria em destaque não se repete na grade abaixo.
-  const showDestaque = activeCat==='Todas' && !q;
-  const d = showDestaque ? pickDestaque() : null;
-  const hero = d ? d.article : null;
-  document.getElementById('destaque').innerHTML = hero ? `<div class="destaque" onclick="openArticle(${hero.id})"><span class="destaque-badge">⭐ DESTAQUE DO DIA</span>${coverHtml(hero.image)}<div class="kicker">${esc(hero.source)} • ${relTime(hero.published_at)}</div><h2>${esc(hero.title)}</h2><p>${esc(hero.excerpt)}</p><p class="why">${esc(destaqueWhy(d))}</p><span class="btn">Ler agora →</span><p class="auto-note">Escolhido automaticamente entre as notícias do dia — muda sozinho quando chega uma notícia maior.</p></div>` : '';
-  const gridList = hero ? list.filter(a=>a.id!==hero.id) : list;
-  document.getElementById('grid').innerHTML=gridList.map(a=>`
+  const hero=list[0];
+  document.getElementById('hero').innerHTML=hero?`<div class="hero" onclick="openArticle(${hero.id})">${coverHtml(hero.image)}<div class="kicker">🔥 Manchete • ${esc(hero.source)} • ${relTime(hero.published_at)}</div><h2>${esc(hero.title)}</h2><p>${esc(hero.excerpt)}</p><p style="margin-top:10px;color:#ffb3c1;font-weight:700">Ler agora →</p></div>`:'';
+  document.getElementById('grid').innerHTML=list.slice(1).map(a=>`
     <article class="card" onclick="openArticle(${a.id})">
       ${coverHtml(a.image)}
       <div class="meta"><span class="src">${esc(a.source.toUpperCase())}</span><span>${esc(a.category)}</span><span>${relTime(a.published_at)}</span></div>

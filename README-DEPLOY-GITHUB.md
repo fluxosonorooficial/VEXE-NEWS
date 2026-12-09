@@ -1,12 +1,7 @@
-# VEXGAME NEWS — GitHub Pages (texto completo em todas as matérias + aba Promoções + DESTAQUE DO DIA)
+# VEXGAME NEWS — GitHub Pages (texto completo em todas as matérias + aba Promoções)
 
 ## O que mudou nesta versão
 
-- **Nova seção ⭐ DESTAQUE DO DIA:** no topo da aba de notícias, a melhor notícia do dia em destaque — capa grande, título grande, resumo em português e botão "Ler agora" que abre o texto completo dentro do site. A matéria em destaque não se repete na grade abaixo.
-  - **Escolha automática, nada fixo:** o destaque é calculado na hora pelo navegador (função `pickDestaque()` no `index.html`), entre as matérias com capa e texto completo em português. Pontos: fonte principal (IGN, GameSpot, Polygon, IGN Brasil) = 30; fontes grandes = 20; demais = 10; +25 por ter texto completo; +10 por ter capa; +8 por tema grande no título (GTA, lançamento, trailer, anúncio, The Game Awards, vazamento, remake, grátis, expansão, DLC, Star Wars — máx. +24); −0,3 por hora de idade. Desempate: mais recente, depois texto maior. Ou seja: quando chega uma notícia maior, o destaque muda sozinho — sem subir arquivo novo.
-  - No teste desta versão, o destaque foi **"Star Wars é a próxima expansão Universes Beyond de Magic: The Gathering"** (GameSpot, 08/12/2026, texto completo de 1.415 caracteres).
-  - O destaque só aparece na visão geral (sem busca e sem filtro de categoria); ao buscar ou filtrar, ele some para não confundir.
-  - **Legibilidade:** borda dourada, selo "DESTAQUE DO DIA", fundo mais escuro atrás do texto e sombra forte no título — o mesmo reforço que já tinha sido aplicado à manchete.
 - **Nova aba 🏷️ Promoções:** os melhores descontos de games, com capa, preço original riscado, preço em promoção, selo de desconto e botão para a loja oficial.
   - **Steam em reais (R$):** 24 ofertas conferidas na Steam Brasil em 09/12/2026 — ex.: The Walking Dead: The Telltale Definitive Series −90% (R$ 134,99 → R$ 13,49), theHunter: Call of the Wild −85% (R$ 8,99), Chained Echoes −80% (R$ 16,00).
   - **GOG, Epic Games e Fanatical em dólares (US$):** 16 ofertas via CheapShark — ex.: LIMBO US$ 1.24 (−90%), INSIDE US$ 2.49 (−90%).
