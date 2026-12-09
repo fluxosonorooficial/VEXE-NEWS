@@ -1,5 +1,17 @@
 [
   {
+    "id": 1414,
+    "title": "A Rockstar sabia que as pessoas diriam \"esse não é o meu GTA\" em resposta à relação com o Grand Theft Auto 6",
+    "excerpt": "As reações extremas ao relacionamento estão entre \"as opiniões mais surpreendentes que vimos surgir disso\", diz Rob Nelson.",
+    "source": "GamesRadar+",
+    "category": "Notícias",
+    "published_at": "2026-12-09T16:13:46.000Z",
+    "link": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-knew-people-would-say-thats-not-my-gta-in-response-to-grand-theft-auto-6s-relationship-but-you-cant-listen-to-too-much-of-it",
+    "image": "https://cdn.mos.cms.futurecdn.net/WXcVqu7yt4KSLhe4AgGHGA-1920-80.jpg",
+    "has_body": false,
+    "has_summary": true
+  },
+  {
     "id": 1390,
     "title": "Persona 6 dá sinais de vida dias antes da suposta revelação no Game Awards",
     "excerpt": "A página do Persona 6 na Steam recebe sua primeira atualização em meses pouco antes do The Game Awards 2026, e os fãs estão ficando animados com a possibilidade de grandes novidades.",
@@ -8,6 +20,18 @@
     "published_at": "2026-12-09T16:05:28.000Z",
     "link": "https://www.polygon.com/persona-6-steam-update-the-game-awards-2026-reveal-rumor",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/7091807/Screen_Shot_2016-09-13_at_9.47.53_AM.0.png",
+    "has_body": false,
+    "has_summary": true
+  },
+  {
+    "id": 1415,
+    "title": "Uma animação roubada do GTA 6 se tornou um ponto de inflexão para o conteúdo de baixa qualidade gerado por IA, que é difícil de identificar",
+    "excerpt": "Os protagonistas do Grand Theft Auto 6, Jason e Lucia, estrelam uma briga muito diferente",
+    "source": "GamesRadar+",
+    "category": "Notícias",
+    "published_at": "2026-12-09T16:04:51.000Z",
+    "link": "https://www.gamesradar.com/games/grand-theft-auto/a-stolen-gta-6-animation-has-become-a-flashpoint-for-hard-to-spot-gen-ai-slop",
+    "image": "https://cdn.mos.cms.futurecdn.net/DJ5yrctKvkVPiUUuSo36xg-1920-80.jpg",
     "has_body": false,
     "has_summary": true
   },
@@ -84,6 +108,19 @@
     "has_summary": true
   },
   {
+    "id": 1402,
+    "title": "O aconchegante simulador de vida Totopia anuncia beta em PT-BR",
+    "excerpt": "Aproveite para jogar Totopia de graça a partir do dia 18 de dezembro",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Notícias",
+    "published_at": "2026-12-09T15:57:53.000Z",
+    "link": "https://flowgames.gg/totopia-tera-beta-gratis-em-18-de-dezembro",
+    "image": "https://www.youtube.com/embed/HrTZ4M0y6R0",
+    "has_body": true,
+    "has_summary": true
+  },
+  {
     "id": 1397,
     "title": "O top 10 dos personagens de videogame mais buscados do Pornhub em 2026 inclui Lucia de GTA 6, mas não Jason",
     "excerpt": "É o fim do ano, e o site adulto Pornhub divulgou sua lista com os 10 personagens de videogame mais buscados. Apesar de o GTA 6 ter sido lançado no final do ano, uma das principais personagens do jogo, Lucia, ficou em",
@@ -142,6 +179,32 @@
     "published_at": "2026-12-09T15:42:14.000Z",
     "link": "https://flowgames.gg/od-knock-pode-aparecer-na-tga-atores-marcam-presenca",
     "image": "https://flowgames.gg/wp-content/uploads/2025/09/image-14.jpg",
+    "has_body": true,
+    "has_summary": true
+  },
+  {
+    "id": 1403,
+    "title": "Suposto monopólio do Steam vai ser julgado pelos tribunais em 2027",
+    "excerpt": "Iniciada em 2021 pela Wolfire Games, uma ação legal contra o Steam vai a julgamento nos Estados Unidos",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Notícias",
+    "published_at": "2026-12-09T15:41:01.000Z",
+    "link": "https://www.adrenaline.com.br/games/suposto-monopolio-do-steam-vai-ser-julgado-pelos-tribunais-em-2027",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/valve-proton-11-0-3-linux-15-jogos-crysis-amd-far-cry-5-hdr-steam-deck-oled-640x400.jpg",
+    "has_body": true,
+    "has_summary": true
+  },
+  {
+    "id": 1404,
+    "title": "IA aprende a jogar Counter-Strike 2 como um humano e derrota os bots mais difíceis",
+    "excerpt": "Modelo Syte-80M treinou com gravações de jogos profissionais, vence 68% das rodadas contra Elite sem ver através de paredes. Veja o placar contra pessoas.",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Notícias",
+    "published_at": "2026-12-09T15:39:34.000Z",
+    "link": "https://www.adrenaline.com.br/ia/ia-syte-80m-aprende-jogar-counter-strike-2-como-humano-derrota-bots-elite",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/ia-syte-80m-aprende-jogar-counter-strike-2-como-humano-derrota-bots-elite-640x400.jpg",
     "has_body": true,
     "has_summary": true
   },
@@ -209,6 +272,30 @@
     "has_summary": true
   },
   {
+    "id": 1416,
+    "title": "Os 27 melhores presentes para o Nintendo Switch 2 disponíveis nesta temporada de festas",
+    "excerpt": "Com mais um ano de gadgets na bagagem, estamos reunindo os melhores presentes para o Nintendo Switch 2 disponíveis em 2026.",
+    "source": "GamesRadar+",
+    "category": "Notícias",
+    "published_at": "2026-12-09T15:15:14.000Z",
+    "link": "https://www.gamesradar.com/hardware/the-best-nintendo-switch-2-gifts-available-now",
+    "image": "https://cdn.mos.cms.futurecdn.net/atUQ5wmuHyU8F4TW7oVKjn-1920-80.jpg",
+    "has_body": false,
+    "has_summary": true
+  },
+  {
+    "id": 1417,
+    "title": "Stephen Root, do GTA 6, reflete sobre estar no maior jogo de todos os tempos e trabalhar nele por três anos",
+    "excerpt": "O ator veterano Stephen Root interpreta o traficante de drogas Brian Heder no GTA 6. Ele é um importante personagem coadjuvante, e a atuação de Root recebeu elogios da crítica e dos fãs. Root, que ganhou seu primeiro Emmy por seu papel em Widow's Ba",
+    "source": "GameSpot",
+    "category": "Notícias",
+    "published_at": "2026-12-09T15:12:52.000Z",
+    "link": "https://www.gamespot.com/articles/gta-6s-stephen-root-reflects-on-being-in-the-biggest-game-ever-and-working-on-it-for-three-years",
+    "image": "https://images.weserv.nl/?url=www.gamespot.com/wp-content/uploads/2026/12/Brian_Heder_01_c2cbfc.jpg&w=1200",
+    "has_body": false,
+    "has_summary": true
+  },
+  {
     "id": 1383,
     "title": "Spyro A Realm Beyond deve chegar em abril, diz vazamento",
     "excerpt": "Ao que tudo indica, Spyro A Realm Beyond deve estar na TGA e ganha data para 2027",
@@ -232,6 +319,102 @@
     "link": "https://canaltech.com.br/games/playstation-define-dezembro-de-2027-como-prazo-final-para-pedir-discos-de-jogos",
     "image": "https://tl.ctcdn.com.br/Y8mkOARiGWzeALFP06JJa28mZGM=/1200x675/smart/filters:format(webp):quality(85)/bbf62a61-001e-4ad9-bf8c-6cf13fef2248.png",
     "has_body": true,
+    "has_summary": true
+  },
+  {
+    "id": 1418,
+    "title": "\"Neste momento, é quase mais arte do que ciência\": depois de 10 anos, Overwatch ainda nos traz novas habilidades de heróis graças ao enorme acervo de ideias da Team 4",
+    "excerpt": "\"Kenny, vamos fazer um lança-chamas.\"",
+    "source": "PC Gamer",
+    "category": "Notícias",
+    "published_at": "2026-12-09T15:08:41.000Z",
+    "link": "https://www.pcgamer.com/games/fps/its-almost-more-art-than-science-at-this-point-after-10-years-overwatch-is-still-bringing-us-new-hero-abilities-thanks-to-team-4s-huge-backlog-of-ideas",
+    "image": "https://cdn.mos.cms.futurecdn.net/GDUxvNcJi8fCp6vYDDV4ea-1920-80.png",
+    "has_body": false,
+    "has_summary": true
+  },
+  {
+    "id": 1419,
+    "title": "O GTA 6 tem muita coisa acontecendo, mas você não pode realmente pegar uma",
+    "excerpt": "O Grand Theft Auto 6 continua os esforços da Rockstar para criar mundos abertos imersivos com um toque de realismo, mas apenas até certo ponto, já que os protagonistas do jogo têm bexigas – e intestinos – de aço. Embora o GTA 6 permita que você se exercite, tome banho",
+    "source": "GameSpot",
+    "category": "Notícias",
+    "published_at": "2026-12-09T15:03:52.000Z",
+    "link": "https://www.gamespot.com/articles/gta-6-has-plenty-of-crap-going-on-but-you-cant-actually-take-one",
+    "image": "https://images.weserv.nl/?url=www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Explosions.jpg&w=1200",
+    "has_body": false,
+    "has_summary": true
+  },
+  {
+    "id": 1420,
+    "title": "Guia completo da missão de Cellerica no GTA 6 e explicação de todas as escolhas",
+    "excerpt": "Veja como concluir todas as missões relacionadas a Andy e Cellerica no GTA 6",
+    "source": "GamesRadar+",
+    "category": "Notícias",
+    "published_at": "2026-12-09T15:01:47.000Z",
+    "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cellerica-andy",
+    "image": "https://cdn.mos.cms.futurecdn.net/DjfWmJEu4SLfBWfLcG7nrd-1920-80.jpg",
+    "has_body": false,
+    "has_summary": true
+  },
+  {
+    "id": 1421,
+    "title": "World of Warcraft: Forever – Um mês depois",
+    "excerpt": "Antes do lançamento da primeira grande raide, damos uma olhada no primeiro mês do emocionante WoW Remix da Blizzard",
+    "source": "Kotaku",
+    "category": "Notícias",
+    "published_at": "2026-12-09T15:00:55.000Z",
+    "link": "https://kotaku.com/world-of-warcraft-forever-one-month-later-2001006272",
+    "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/12/WoWScrnShot_120726_171404-1280x720.jpg&w=1200",
+    "has_body": false,
+    "has_summary": true
+  },
+  {
+    "id": 1422,
+    "title": "O maior evento Pauper de Magic continua batendo recordes",
+    "excerpt": "O último torneio Paupergeddon atraiu mais de 1.200 jogadores, superando um campeonato Vintage simultâneo e mostrando o crescimento do Pauper no Magic.",
+    "source": "Polygon",
+    "category": "Notícias",
+    "published_at": "2026-12-09T15:00:18.000Z",
+    "link": "https://www.polygon.com/magic-mtg-pauper-paupergeddon-eternal-edition-weekend-decks-results",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/tolarian-terror-art-series-dominaria-united-art-series-18-cdbcee29-3800-475f-870a-bbe6dd690375-16x9.png",
+    "has_body": false,
+    "has_summary": true
+  },
+  {
+    "id": 1423,
+    "title": "Joe Russo diz que Doomsday reabre o final de Endgame porque \"sentimos que temos um certo controle sobre ele\"",
+    "excerpt": "Exclusivo: Voltar ao final de Ultimato foi \"divertido\" e \"arriscado\" em Vingadores: Doomsday, segundo Joe Russo",
+    "source": "GamesRadar+",
+    "category": "Notícias",
+    "published_at": "2026-12-09T15:00:00.000Z",
+    "link": "https://www.gamesradar.com/entertainment/marvel-movies/joe-russo-says-avengers-doomsday-reopens-the-end-of-endgame-because-we-feel-like-we-have-a-certain-amount-of-ownership-over-it",
+    "image": "https://cdn.mos.cms.futurecdn.net/8aZAJQ6GRkCArLdinmGAh8-1920-80.jpg",
+    "has_body": false,
+    "has_summary": true
+  },
+  {
+    "id": 1424,
+    "title": "Vazamento de Injustice 3 indica grande revelação de jogo de luta no The Game Awards",
+    "excerpt": "O próximo jogo de luta da NetherRealm, o jogo de luta de super-heróis da DC, Injustice 3, vazou antes da revelação no The Game Awards 2026.",
+    "source": "Polygon",
+    "category": "Notícias",
+    "published_at": "2026-12-09T14:59:56.000Z",
+    "link": "https://www.polygon.com/injustice-3-leaks-netherrealm-studios-dc-the-game-awards-2026",
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22214961/k9ws4qvdqtxp6ssmoeow.jpg",
+    "has_body": false,
+    "has_summary": true
+  },
+  {
+    "id": 1425,
+    "title": "Previsões para o Game Awards 2026: GTA 6 para PC, Divinity e um novo trailer de Warlock compõem minha lista dos 10 melhores",
+    "excerpt": "De Resident Evil Veronica a GTA 6, estou fazendo 10 previsões para o The Game Awards 2026 para ajudar você a saber o que esperar.",
+    "source": "GamesRadar+",
+    "category": "Trailers",
+    "published_at": "2026-12-09T14:59:41.000Z",
+    "link": "https://www.gamesradar.com/games/events-conferences/game-awards-2026-predictions",
+    "image": "https://cdn.mos.cms.futurecdn.net/LYy5s8t5ZGbsasdySVPchD-1920-80.jpg",
+    "has_body": false,
     "has_summary": true
   },
   {
@@ -1383,7 +1566,7 @@
     "published_at": "2026-12-09T09:36:50.000Z",
     "link": "https://www.eurogamer.pt/produtora-de-iron-man-vr-ressuscitou",
     "image": "https://assetsio.gnwcdn.com/Camouflaj-Returns_12-08-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1408,7 +1591,7 @@
     "published_at": "2026-12-09T09:31:50.000Z",
     "link": "https://www.eurogamer.pt/brasileiro-unrivaled-under-the-sun-anunciado",
     "image": "https://assetsio.gnwcdn.com/Unrivaled-Under-The-Sun_2026_12-08-26_024-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1445,7 +1628,7 @@
     "published_at": "2026-12-09T09:26:40.000Z",
     "link": "https://www.eurogamer.pt/ananta-sera-exclusivo-ps5-nas-consolas",
     "image": "https://assetsio.gnwcdn.com/ANANTA_2025_09-22-25_011-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true
   },
   {
@@ -1884,6 +2067,123 @@
     "published_at": "2026-12-08T19:20:51.000Z",
     "link": "https://www.adrenaline.com.br/games/gta-6-tem-novo-update-que-conserta-sistema-de-saves-automaticos",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/GTA-6-Novo-Update-640x400.jpeg",
+    "has_body": false,
+    "has_summary": true
+  },
+  {
+    "id": 1405,
+    "title": "Riot Games não descarta realização do TFT Open no Brasil e revela planos para 2027",
+    "excerpt": "Em entrevista ao IGN Brasil, Victoria Degaspari Valentim, Líder Regional de Comunidade de TFT, destacou o crescimento da comunidade brasileira e a intenção da Riot de ampliar as experiências presenciais com os jogadores ",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Notícias",
+    "published_at": "2026-12-08T19:19:56.000Z",
+    "link": "https://br.ign.com/teamfight-tactics/158308/riot-games-nao-descarta-realizacao-do-tft-open-no-brasil-e-revela-planos-para-2027",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/1-20261208-161946-0000_tax1.png",
+    "has_body": false,
+    "has_summary": true
+  },
+  {
+    "id": 1406,
+    "title": "Jogos de PC em oferta na Nuuvem com até 95% de desconto e cupom limitado",
+    "excerpt": "Os interessados podem aproveitar as ofertas da Nuuvem e adquirir seus jogos preferidos da lista por tempo limitado",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-08T19:17:08.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-na-nuuvem-com-ate-95-de-desconto-e-cupom-limitado",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/phantom-blade-zero-640x400.webp",
+    "has_body": true,
+    "has_summary": true
+  },
+  {
+    "id": 1407,
+    "title": "Lucia e Jason na vida real: aplicativo inspirado em GTA 6 te deixa enviar \"missões secundárias\" para seu par romântico",
+    "excerpt": "Agora você pode fazer com que seu cônjuge faça tarefas que você não quer fazer Se o seu conjugê tem passado mais tempo em Vice City do que cuidando das responsabilidades domésticas ultimamente, uma desenvolvedora de soft",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Notícias",
+    "published_at": "2026-12-08T19:03:13.000Z",
+    "link": "https://br.ign.com/grand-theft-auto-vi/158306/lucia-e-jason-na-vida-real-aplicativo-inspirado-em-gta-6-te-deixa-enviar-missoes-secundarias-para-se",
+    "image": "https://sm.ign.com/ign_br/news/g/gta-6-insp/gta-6-inspired-app-lets-you-send-your-significant-other-on-r_9peb.jpg",
+    "has_body": false,
+    "has_summary": true
+  },
+  {
+    "id": 1408,
+    "title": "Xbox 360 no celular: emulador para Android já consegue rodar GTA V a 30 FPS",
+    "excerpt": "Emulação de Xbox 360 no Android: Xendroid+ roda 15 jogos com Snapdragon 8 Gen 2, tabela de FPS e geração de quadros 4X na versão 0.5.0!",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Notícias",
+    "published_at": "2026-12-08T18:45:51.000Z",
+    "link": "https://www.adrenaline.com.br/games/xbox-360-no-celular-emulador-para-android-ja-consegue-rodar-gta-v-a-30-fps",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/xbox-360-no-celular-emulador-para-android-ja-consegue-rodar-gta-v-a-30-fps-cover-640x400.jpg",
+    "has_body": true,
+    "has_summary": true
+  },
+  {
+    "id": 1409,
+    "title": "Helldivers 2 recebe cães ciborgue e caças autômatos como inimigos",
+    "excerpt": "Novidades também incluem mudanças, melhorias e novas armas para os jogadores.",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Notícias",
+    "published_at": "2026-12-08T18:44:08.000Z",
+    "link": "https://www.adrenaline.com.br/games/helldivers-2-recebe-caes-ciborgue-e-cacas-automatos-como-inimigos",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/21-wigns-of-annihilation-640x400.jpg",
+    "has_body": true,
+    "has_summary": true
+  },
+  {
+    "id": 1410,
+    "title": "GTA 6 lidera nomaeações aos BAFTA",
+    "excerpt": "Os BAFTA Game Awards 2027 n&atilde;o escapam ao colossal GTA 6 , que est&aacute; presente em grande for&ccedil;a, com 12 nomea&ccedil;&otilde;es. Ler mais",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Notícias",
+    "published_at": "2026-12-08T18:31:30.000Z",
+    "link": "https://www.eurogamer.pt/gta-6-lidera-nomaeacoes-aos-bafta",
+    "image": "https://assetsio.gnwcdn.com/Jason_Lucia_Lock_And_Load_landscape.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": false,
+    "has_summary": true
+  },
+  {
+    "id": 1411,
+    "title": "Primeiro trailer de Ghost of Tsushima: Legends",
+    "excerpt": "A Aniplex e a Crunchyroll apresentaram o primeiro trailer para Ghost of Tsushima: Legends, anime criado a partir do videojogo produzido pela Sucker Punch da PlayStation. Ler mais",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Trailers",
+    "published_at": "2026-12-08T18:25:10.000Z",
+    "link": "https://www.eurogamer.pt/primeiro-trailer-de-ghost-of-tsushima-legends",
+    "image": "https://assetsio.gnwcdn.com/Ghost-Tsushima-Anime_12-08-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": false,
+    "has_summary": true
+  },
+  {
+    "id": 1412,
+    "title": "Primeiro teaser de Godzilla x Kong: Supernova",
+    "excerpt": "A Warner Bros. Pictures e a Legendary Pictures apresentaram o primeiro teaser do filme \"Godzilla x Kong: Supernova&rdquo;, que chegar&aacute; aos cinemas na &uacute;ltima semana de mar&ccedil;o de 2027. Ler mais",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Notícias",
+    "published_at": "2026-12-08T18:19:50.000Z",
+    "link": "https://www.eurogamer.pt/primeiro-teaser-de-godzilla-x-kong-supernova",
+    "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-12-08%2C-a%CC%80s-18.15.20.png?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": false,
+    "has_summary": true
+  },
+  {
+    "id": 1413,
+    "title": "Ferramenta homebrew faz três jogos do Switch 2 rodarem no Switch original",
+    "excerpt": "Ounce2NX converte cópias de Pokopia, Mario Tennis Fever e Fast Fusion para console desbloqueado, com 30 fps e resolução reduzida. Entenda os limites.",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Notícias",
+    "published_at": "2026-12-08T18:17:29.000Z",
+    "link": "https://www.adrenaline.com.br/games/ounce2nx-jogos-switch-2-rodam-switch-original-pokopia-mario-tennis-fever-fast-fusion",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/ounce2nx-jogos-switch-2-rodam-switch-original-pokopia-mario-tennis-fever-fast-fusion-640x400.jpg",
     "has_body": false,
     "has_summary": true
   }
