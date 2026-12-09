@@ -215,6 +215,12 @@ footer b{color:var(--text)}
 .rel-day{font-family:Anton,Impact,sans-serif;font-size:32px;line-height:1;color:#ffd76a;text-shadow:0 2px 8px rgba(0,0,0,.7)}
 .rel-month{font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#ff8fa3}
 .rel-count{font-size:12px;font-weight:800;color:#bbf7d0}
+.rel-cover{position:relative;border-radius:10px;overflow:hidden;margin-bottom:10px;aspect-ratio:16/9;background:linear-gradient(135deg,#2a0a12,#2a0a4a)}
+.rel-cover img{width:100%;height:100%;object-fit:cover;display:block}
+.rel-cover.click{cursor:pointer}
+.rel-cover .rel-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:42px;color:#fff;text-shadow:0 2px 12px #000;pointer-events:none}
+.rel-trailer{display:inline-flex;align-items:center;gap:6px;margin-top:10px;background:#c81e1e;color:#fff;border:0;border-radius:8px;padding:9px 14px;font-weight:800;font-size:14px;cursor:pointer;font-family:inherit}
+.rel-trailer:hover{background:#e02424}
 .rel-strip{display:flex;gap:10px;overflow-x:auto;padding:12px 2px 14px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
 .rel-card{flex:0 0 220px;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;cursor:pointer;text-align:left;color:var(--text)}
 .rel-card:hover{border-color:var(--red)}
@@ -258,6 +264,7 @@ footer b{color:var(--text)}
     <div class="filters" id="filters"></div>
     <div id="destaque"></div>
     <div class="grid" id="grid"></div>
+    <div id="load-more-wrap" style="text-align:center;margin:18px 0 6px"><button class="btn" id="load-more-btn" type="button" onclick="loadMoreNews()">Carregar mais notícias ↓</button></div>
     <p style="color:var(--muted);font-size:13px;padding-bottom:20px">Mostrando <span id="count"></span> matérias desta atualização.</p>
   </div>
   <div id="videos-view" style="display:none">
@@ -287,7 +294,7 @@ footer b{color:var(--text)}
     <div class="lanc-head">
       <div class="kicker" style="color:#ffd76a;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.9)">📅 Calendário de lançamentos</div>
       <h2>LANÇAMENTOS</h2>
-      <p>Os próximos jogos com data confirmada, mês a mês — toque num jogo para ver a ficha completa.</p>
+      <p>Os próximos jogos com data confirmada, mês a mês — toque num jogo para ver a ficha completa e o trailer oficial.</p>
     </div>
     <h3 class="deal-sec">🔥 PRÓXIMOS LANÇAMENTOS</h3>
     <p class="deal-sec-sub">Os jogos mais próximos de chegar — toque para ver a ficha.</p>
@@ -360,6 +367,9 @@ const ARTICLES = window.VEX_ARTICLES || [];
 const FULL = window.VEX_FULL || {};
 const VIDEOS = window.VEX_VIDEOS || [];
 let activeCat = 'Todas';
+let newsShown = 40; // notícias visíveis na grade (botão "Carregar mais" soma 40)
+let lastNewsKey = '';
+function loadMoreNews(){ newsShown += 40; render(); }
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
 function relTime(iso){const d=new Date(iso);const h=Math.floor((Date.now()-d)/1000/3600);if(h<1)return 'agora mesmo';if(h<24)return 'há '+h+'h';return d.toLocaleDateString('pt-BR')}
 function fmtDur(s){if(!s)return '';const m=Math.floor(s/60),r=s%60;return m+':'+String(r).padStart(2,'0')}
@@ -567,8 +577,17 @@ function render(){
     cs.addEventListener('touchend', function(e){ if(tx === null) return; const dx = e.changedTouches[0].clientX - tx; tx = null; if(Math.abs(dx) > 40) carGo(carIdx + (dx < 0 ? 1 : -1), true); else carResumeSoon(); }, { passive: true });
   }
   carStartAuto();
+  // Arquivo: com até 200 notícias guardadas, a grade mostra 40 por vez e o
+  // botão "Carregar mais" soma 40. Trocar busca/categoria volta para 40.
+  const newsKey = activeCat + '|' + q;
+  if (newsKey !== lastNewsKey) { newsShown = 40; lastNewsKey = newsKey; }
   const gridList = list.filter(a=>!heroIds.has(a.id));
-  document.getElementById('grid').innerHTML=gridList.map(a=>`
+  const shownList = gridList.slice(0, newsShown);
+  const moreBtn = document.getElementById('load-more-btn');
+  const moreWrap = document.getElementById('load-more-wrap');
+  if (moreWrap) moreWrap.style.display = gridList.length > newsShown ? 'block' : 'none';
+  if (moreBtn) moreBtn.textContent = `Carregar mais notícias ↓ (${gridList.length - newsShown} restantes)`;
+  document.getElementById('grid').innerHTML=shownList.map(a=>`
     <article class="card" onclick="openArticle(${a.id})">
       ${coverHtml(a.image)}
       <div class="meta"><span class="src">${esc(a.source.toUpperCase())}</span><span>${esc(a.category)}</span><span>${relTime(a.published_at)}</span></div>
@@ -602,31 +621,31 @@ function openArticle(id){
    para depois dos com dia no mesmo período. O leitor abre no site, com
    ficha e compartilhar (mesmo padrão das matérias). */
 const REL = [
- {id:'r1', title:'Attack on Titan 3', date:'10 de dezembro de 2026', sort:'2026-12-10', month:'Dezembro 2026', day:'10', mon:'dez 2026', platforms:'PS5, Xbox Series X|S, Switch 2, PC', genre:'Ação', summary:'Ação musou da Omega Force que reconta toda a história da série, do início ao clímax, com o combate de equipamento de manobra tridimensional renovado.', source:'Koei Tecmo / Steam'},
- {id:'r2', title:'Professor Layton and the New World of Steam', date:'10 de dezembro de 2026', sort:'2026-12-10', month:'Dezembro 2026', day:'10', mon:'dez 2026', platforms:'Switch, Switch 2, PS5, PC', genre:'Puzzle / Aventura', summary:'O retorno do Professor Layton com Luke em Steam Bison, cidade movida a vapor cheia de quebra-cabeças inéditos. Primeira vez da série no PS5 e no PC.', source:'Level-5'},
- {id:'r3', title:'Stage Tour', date:'10 de dezembro de 2026', sort:'2026-12-10', month:'Dezembro 2026', day:'10', mon:'dez 2026', platforms:'PC, PS5, Xbox Series X|S, Switch 2', genre:'Ritmo', summary:'Sucessor espiritual de Guitar Hero e Rock Band, com mais de 90 músicas licenciadas, guitarras Gibson e modos para até 4 jogadores.', source:'RedOctane (site oficial)'},
- {id:'r4', title:'Path of Exile 2 — versão 1.0', date:'11 de dezembro de 2026', sort:'2026-12-11', month:'Dezembro 2026', day:'11', mon:'dez 2026', platforms:'PC, Mac, PS5, Xbox Series X|S', genre:'RPG de ação', summary:'A versão final sai do acesso antecipado e vira grátis para todos, com os atos 5 e 6, as classes Duelista e Sombra e a liga Conquerors of Wraeclast.', source:'Grinding Gear Games'},
- {id:'r5', title:'Hollow Knight: Silksong – Sea of Sorrow', date:'11 de dezembro de 2026', sort:'2026-12-11', month:'Dezembro 2026', day:'11', mon:'dez 2026', platforms:'PC, Mac, Linux, Switch, Switch 2, PS4, PS5, Xbox One, Xbox Series X|S', genre:'Metroidvania (expansão)', summary:'Primeira expansão gratuita de Silksong: Hornet navega pelo oceano esquecido de Pharloom, com novas áreas, chefes e ferramentas.', source:'Team Cherry'},
- {id:'r6', title:'Danganronpa 2x2', date:'14 de janeiro de 2027', sort:'2027-01-14', month:'Janeiro 2027', day:'14', mon:'jan 2027', platforms:'Switch 2, Switch, PS5, Xbox Series X|S, PC', genre:'Aventura / Visual novel', summary:'Nova versão do clássico de mistério e julgamento da Spike Chunsoft, com a história de Danganronpa 2 revisitada.', source:'Spike Chunsoft'},
- {id:'r7', title:'Stranger Than Heaven', date:'15 de janeiro de 2027', sort:'2027-01-15', month:'Janeiro 2027', day:'15', mon:'jan 2027', platforms:'PS5, Xbox Series X|S, PC', genre:'Ação / Aventura', summary:'O novo drama de ação do RGG Studio, estúdio de Yakuza, ambientado no Japão dos anos 1940.', source:'SEGA / RGG Studio'},
- {id:'r8', title:'Ananta', date:'15 de janeiro de 2027', sort:'2027-01-15', month:'Janeiro 2027', day:'15', mon:'jan 2027', platforms:'PS5, PC, Celulares', genre:'RPG de ação (grátis)', summary:'RPG de ação urbano e gratuito, com mundo aberto, combate estiloso e cooperação.', source:'NetEase Games'},
- {id:'r9', title:'Forza Horizon 6 (PS5)', date:'26 de janeiro de 2027', sort:'2027-01-26', month:'Janeiro 2027', day:'26', mon:'jan 2027', platforms:'PS5', genre:'Corrida', summary:'O festival de corrida da Playground Games chega ao PS5, com o Japão como cenário e estações do ano que mudam o mapa.', source:'Playground Games'},
- {id:'r10', title:'Until Dawn 2', date:'28 de janeiro de 2027', sort:'2027-01-28', month:'Janeiro 2027', day:'28', mon:'jan 2027', platforms:'PS5', genre:'Terror', summary:'Sequência do terror interativo: decisões que mudam o destino dos personagens e múltiplos finais.', source:'PlayStation Blog'},
- {id:'r11', title:'Witchbrook', date:'28 de janeiro de 2027', sort:'2027-01-28', month:'Janeiro 2027', day:'28', mon:'jan 2027', platforms:'PC, PS5, Xbox, Switch, Switch 2', genre:'Simulação / RPG', summary:'Simulador de vida de bruxa da Chucklefish: estude magia, faça amizades e viva na escola de Witchbrook.', source:'Chucklefish'},
- {id:'r12', title:'Metroid Ravenous', date:'28 de janeiro de 2027', sort:'2027-01-28', month:'Janeiro 2027', day:'28', mon:'jan 2027', platforms:'Switch 2', genre:'Ação / Aventura', summary:'Novo Metroid 2D da Nintendo para o Switch 2, com Samus enfrentando uma nova ameaça.', source:'Nintendo'},
- {id:'r13', title:'Elta: Defy All Gods', date:'2 de fevereiro de 2027', sort:'2027-02-02', month:'Fevereiro 2027', day:'02', mon:'fev 2027', platforms:'PS5, Xbox Series X|S, PC', genre:'Ação / Plataforma', summary:'Metroidvania de ação e fantasia científica: o monge-guerreiro Victus e a deusa-dragão Elta lutam juntos contra deuses tirânicos. Demo gratuita disponível.', source:'Focus Entertainment'},
- {id:'r14', title:'Metro 2039', date:'4 de fevereiro de 2027', sort:'2027-02-04', month:'Fevereiro 2027', day:'04', mon:'fev 2027', platforms:'PC, PS5, Xbox Series X|S', genre:'FPS', summary:'O novo capítulo da série Metro, da 4A Games, de volta ao metrô pós-apocalíptico.', source:'Deep Silver / 4A Games'},
- {id:'r15', title:'Persona 4 Revival', date:'18 de fevereiro de 2027', sort:'2027-02-18', month:'Fevereiro 2027', day:'18', mon:'fev 2027', platforms:'PS5, Xbox Series X|S, PC', genre:'RPG', summary:'Remake completo do clássico RPG da Atlus, com a história de Inaba refeita em gráficos atuais. A versão de Switch 2 chega em 20 de maio.', source:'Atlus'},
- {id:'r16', title:'Fable', date:'23 de fevereiro de 2027', sort:'2027-02-23', month:'Fevereiro 2027', day:'23', mon:'fev 2027', platforms:'Xbox Series X|S, PC, PS5', genre:'RPG de ação', summary:'O reboot da adorada série de fantasia da Playground Games, de volta a Albion com humor e escolhas que moldam o herói.', source:'Xbox Games Showcase'},
- {id:'r17', title:'Wo Long 2: Wings of Ember', date:'4 de março de 2027', sort:'2027-03-04', month:'Março 2027', day:'04', mon:'mar 2027', platforms:'PS5, Xbox Series X|S, PC, Switch 2', genre:'Ação', summary:'Sequência do soulslike de fantasia chinesa da Team NINJA, com combate frenético e chefes brutais.', source:'Koei Tecmo'},
- {id:'r18', title:'Exodus', date:'7 de abril de 2027', sort:'2027-04-07', month:'Abril 2027', day:'07', mon:'abr 2027', platforms:'PC, PS5, Xbox Series X|S', genre:'RPG', summary:'RPG de ficção científica da Archetype Entertainment, com viagem no tempo e escolhas que ecoam por gerações.', source:'Archetype Entertainment'},
- {id:'r19', title:'Final Fantasy VII Revelation', date:'8 de abril de 2027', sort:'2027-04-08', month:'Abril 2027', day:'08', mon:'abr 2027', platforms:'PS5, Xbox Series X|S, Switch 2, PC', genre:'RPG', summary:'O próximo capítulo do remake de Final Fantasy VII, continuando a jornada de Cloud e do grupo contra a Shinra.', source:'Square Enix'},
- {id:'r20', title:'Lords of the Fallen II', date:'Abril de 2027', sort:'2027-04-99', month:'Abril 2027', day:'', mon:'abr 2027', platforms:'PC, PS5, Xbox Series X|S, Switch 2', genre:'Ação / Soulslike', summary:'Sequência do soulslike sombrio da CI Games, com um mundo maior e combate renovado. Dia exato ainda não anunciado.', source:'CI Games'},
- {id:'r21', title:'God of War Laufey', date:'20 de maio de 2027', sort:'2027-05-20', month:'Maio 2027', day:'20', mon:'mai 2027', platforms:'PS5', genre:'Ação / Aventura', summary:'O novo capítulo de God of War da Santa Monica Studio, anunciado para PS5.', source:'Santa Monica Studio'},
- {id:'r22', title:'Virtua Fighter Crossroads', date:'2027', sort:'2027-99', month:'2027', day:'', mon:'2027', platforms:'Plataformas a confirmar', genre:'Luta / Aventura', summary:'O retorno de Virtua Fighter pelas mãos do RGG Studio, com modo história cinematográfico na cidade de Vilasapara e o retorno de Akira Yuki. Mês e dia ainda não anunciados.', source:'SEGA'},
- {id:'r23', title:'Resident Evil Veronica (remake)', date:'2027', sort:'2027-99', month:'2027', day:'', mon:'2027', platforms:'PS5, Xbox Series X|S, Switch 2, PC', genre:'Survival horror', summary:'O remake do clássico de survival horror da Capcom, com Claire e Chris Redfield na ilha Rockfort. Mês e dia ainda não anunciados.', source:'Capcom'},
- {id:'r24', title:'Kingdom Hearts IV', date:'Fim de 2027', sort:'2027-99', month:'2027', day:'', mon:'2027', platforms:'PS5, Xbox Series X|S, Switch 2, PC', genre:'RPG de ação', summary:'Sora retorna no novo capítulo da saga da Square Enix, agora em Quadratum.', source:'Square Enix'},
- {id:'r25', title:'Pokémon Winds e Pokémon Waves', date:'2027', sort:'2027-99', month:'2027', day:'', mon:'2027', platforms:'Switch 2', genre:'RPG', summary:'A décima geração de Pokémon, com ilhas abertas e o mar como grande cenário da aventura. Mês e dia ainda não anunciados.', source:'Nintendo / Pokémon Presents'}
+ {id:'r1',cover:'https://i.ytimg.com/vi/H6Lj23bimEw/maxresdefault.jpg',yt:'H6Lj23bimEw', title:'Attack on Titan 3', date:'10 de dezembro de 2026', sort:'2026-12-10', month:'Dezembro 2026', day:'10', mon:'dez 2026', platforms:'PS5, Xbox Series X|S, Switch 2, PC', genre:'Ação', summary:'Ação musou da Omega Force que reconta toda a história da série, do início ao clímax, com o combate de equipamento de manobra tridimensional renovado.', source:'Koei Tecmo / Steam'},
+ {id:'r2',cover:'https://i.ytimg.com/vi/rC88zya7Ozg/maxresdefault.jpg',yt:'rC88zya7Ozg', title:'Professor Layton and the New World of Steam', date:'10 de dezembro de 2026', sort:'2026-12-10', month:'Dezembro 2026', day:'10', mon:'dez 2026', platforms:'Switch, Switch 2, PS5, PC', genre:'Puzzle / Aventura', summary:'O retorno do Professor Layton com Luke em Steam Bison, cidade movida a vapor cheia de quebra-cabeças inéditos. Primeira vez da série no PS5 e no PC.', source:'Level-5'},
+ {id:'r3',cover:'https://i.ytimg.com/vi/xU-qK6FyUoM/maxresdefault.jpg',yt:'xU-qK6FyUoM', title:'Stage Tour', date:'10 de dezembro de 2026', sort:'2026-12-10', month:'Dezembro 2026', day:'10', mon:'dez 2026', platforms:'PC, PS5, Xbox Series X|S, Switch 2', genre:'Ritmo', summary:'Sucessor espiritual de Guitar Hero e Rock Band, com mais de 90 músicas licenciadas, guitarras Gibson e modos para até 4 jogadores.', source:'RedOctane (site oficial)'},
+ {id:'r4',cover:'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/header.jpg',yt:'BwYNNQJO-AE', title:'Path of Exile 2 — versão 1.0', date:'11 de dezembro de 2026', sort:'2026-12-11', month:'Dezembro 2026', day:'11', mon:'dez 2026', platforms:'PC, Mac, PS5, Xbox Series X|S', genre:'RPG de ação', summary:'A versão final sai do acesso antecipado e vira grátis para todos, com os atos 5 e 6, as classes Duelista e Sombra e a liga Conquerors of Wraeclast.', source:'Grinding Gear Games'},
+ {id:'r5',cover:'https://i.ytimg.com/vi/7hj4g173FhM/maxresdefault.jpg',yt:'7hj4g173FhM', title:'Hollow Knight: Silksong – Sea of Sorrow', date:'11 de dezembro de 2026', sort:'2026-12-11', month:'Dezembro 2026', day:'11', mon:'dez 2026', platforms:'PC, Mac, Linux, Switch, Switch 2, PS4, PS5, Xbox One, Xbox Series X|S', genre:'Metroidvania (expansão)', summary:'Primeira expansão gratuita de Silksong: Hornet navega pelo oceano esquecido de Pharloom, com novas áreas, chefes e ferramentas.', source:'Team Cherry'},
+ {id:'r6',cover:'https://i.ytimg.com/vi/kaYwJ6wq5cs/maxresdefault.jpg',yt:'kaYwJ6wq5cs', title:'Danganronpa 2x2', date:'14 de janeiro de 2027', sort:'2027-01-14', month:'Janeiro 2027', day:'14', mon:'jan 2027', platforms:'Switch 2, Switch, PS5, Xbox Series X|S, PC', genre:'Aventura / Visual novel', summary:'Nova versão do clássico de mistério e julgamento da Spike Chunsoft, com a história de Danganronpa 2 revisitada.', source:'Spike Chunsoft'},
+ {id:'r7',cover:'https://i.ytimg.com/vi/FWZwa6CC_YA/maxresdefault.jpg',yt:'FWZwa6CC_YA', title:'Stranger Than Heaven', date:'15 de janeiro de 2027', sort:'2027-01-15', month:'Janeiro 2027', day:'15', mon:'jan 2027', platforms:'PS5, Xbox Series X|S, PC', genre:'Ação / Aventura', summary:'O novo drama de ação do RGG Studio, estúdio de Yakuza, ambientado no Japão dos anos 1940.', source:'SEGA / RGG Studio'},
+ {id:'r8',cover:'https://i.ytimg.com/vi/mtfj5ESbuHE/maxresdefault.jpg',yt:'mtfj5ESbuHE', title:'Ananta', date:'15 de janeiro de 2027', sort:'2027-01-15', month:'Janeiro 2027', day:'15', mon:'jan 2027', platforms:'PS5, PC, Celulares', genre:'RPG de ação (grátis)', summary:'RPG de ação urbano e gratuito, com mundo aberto, combate estiloso e cooperação.', source:'NetEase Games'},
+ {id:'r9',cover:'https://i.ytimg.com/vi/oYhaW-Vr4wg/maxresdefault.jpg',yt:'oYhaW-Vr4wg', title:'Forza Horizon 6 (PS5)', date:'26 de janeiro de 2027', sort:'2027-01-26', month:'Janeiro 2027', day:'26', mon:'jan 2027', platforms:'PS5', genre:'Corrida', summary:'O festival de corrida da Playground Games chega ao PS5, com o Japão como cenário e estações do ano que mudam o mapa.', source:'Playground Games'},
+ {id:'r10',cover:'https://i.ytimg.com/vi/-wjhso38sAY/maxresdefault.jpg',yt:'-wjhso38sAY', title:'Until Dawn 2', date:'28 de janeiro de 2027', sort:'2027-01-28', month:'Janeiro 2027', day:'28', mon:'jan 2027', platforms:'PS5', genre:'Terror', summary:'Sequência do terror interativo: decisões que mudam o destino dos personagens e múltiplos finais.', source:'PlayStation Blog'},
+ {id:'r11',cover:'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846700/header.jpg',yt:'upnkhFNuD_w', title:'Witchbrook', date:'28 de janeiro de 2027', sort:'2027-01-28', month:'Janeiro 2027', day:'28', mon:'jan 2027', platforms:'PC, PS5, Xbox, Switch, Switch 2', genre:'Simulação / RPG', summary:'Simulador de vida de bruxa da Chucklefish: estude magia, faça amizades e viva na escola de Witchbrook.', source:'Chucklefish'},
+ {id:'r12',cover:'https://i.ytimg.com/vi/ku-vSTDNsT8/maxresdefault.jpg',yt:'ku-vSTDNsT8', title:'Metroid Ravenous', date:'28 de janeiro de 2027', sort:'2027-01-28', month:'Janeiro 2027', day:'28', mon:'jan 2027', platforms:'Switch 2', genre:'Ação / Aventura', summary:'Novo Metroid 2D da Nintendo para o Switch 2, com Samus enfrentando uma nova ameaça.', source:'Nintendo'},
+ {id:'r13',cover:'https://i.ytimg.com/vi/7RwLLzOXXuo/maxresdefault.jpg',yt:'7RwLLzOXXuo', title:'Elta: Defy All Gods', date:'2 de fevereiro de 2027', sort:'2027-02-02', month:'Fevereiro 2027', day:'02', mon:'fev 2027', platforms:'PS5, Xbox Series X|S, PC', genre:'Ação / Plataforma', summary:'Metroidvania de ação e fantasia científica: o monge-guerreiro Victus e a deusa-dragão Elta lutam juntos contra deuses tirânicos. Demo gratuita disponível.', source:'Focus Entertainment'},
+ {id:'r14',cover:'https://i.ytimg.com/vi/rxfWaSg_-hc/maxresdefault.jpg',yt:'rxfWaSg_-hc', title:'Metro 2039', date:'4 de fevereiro de 2027', sort:'2027-02-04', month:'Fevereiro 2027', day:'04', mon:'fev 2027', platforms:'PC, PS5, Xbox Series X|S', genre:'FPS', summary:'O novo capítulo da série Metro, da 4A Games, de volta ao metrô pós-apocalíptico.', source:'Deep Silver / 4A Games'},
+ {id:'r15',cover:'https://i.ytimg.com/vi/ggL7FAdUGJg/maxresdefault.jpg',yt:'ggL7FAdUGJg', title:'Persona 4 Revival', date:'18 de fevereiro de 2027', sort:'2027-02-18', month:'Fevereiro 2027', day:'18', mon:'fev 2027', platforms:'PS5, Xbox Series X|S, PC', genre:'RPG', summary:'Remake completo do clássico RPG da Atlus, com a história de Inaba refeita em gráficos atuais. A versão de Switch 2 chega em 20 de maio.', source:'Atlus'},
+ {id:'r16',cover:'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/header.jpg',yt:'Tnsp2xlU5ts', title:'Fable', date:'23 de fevereiro de 2027', sort:'2027-02-23', month:'Fevereiro 2027', day:'23', mon:'fev 2027', platforms:'Xbox Series X|S, PC, PS5', genre:'RPG de ação', summary:'O reboot da adorada série de fantasia da Playground Games, de volta a Albion com humor e escolhas que moldam o herói.', source:'Xbox Games Showcase'},
+ {id:'r17',cover:'https://i.ytimg.com/vi/y9RowhPNpzQ/maxresdefault.jpg',yt:'y9RowhPNpzQ', title:'Wo Long 2: Wings of Ember', date:'4 de março de 2027', sort:'2027-03-04', month:'Março 2027', day:'04', mon:'mar 2027', platforms:'PS5, Xbox Series X|S, PC, Switch 2', genre:'Ação', summary:'Sequência do soulslike de fantasia chinesa da Team NINJA, com combate frenético e chefes brutais.', source:'Koei Tecmo'},
+ {id:'r18',cover:'https://i.ytimg.com/vi/YC35xzlYrDc/maxresdefault.jpg',yt:'YC35xzlYrDc', title:'Exodus', date:'7 de abril de 2027', sort:'2027-04-07', month:'Abril 2027', day:'07', mon:'abr 2027', platforms:'PC, PS5, Xbox Series X|S', genre:'RPG', summary:'RPG de ficção científica da Archetype Entertainment, com viagem no tempo e escolhas que ecoam por gerações.', source:'Archetype Entertainment'},
+ {id:'r19',cover:'https://i.ytimg.com/vi/rpugeKC14bw/maxresdefault.jpg',yt:'rpugeKC14bw', title:'Final Fantasy VII Revelation', date:'8 de abril de 2027', sort:'2027-04-08', month:'Abril 2027', day:'08', mon:'abr 2027', platforms:'PS5, Xbox Series X|S, Switch 2, PC', genre:'RPG', summary:'O próximo capítulo do remake de Final Fantasy VII, continuando a jornada de Cloud e do grupo contra a Shinra.', source:'Square Enix'},
+ {id:'r20',cover:'https://i.ytimg.com/vi/bvMQ0EVbqgQ/maxresdefault.jpg',yt:'bvMQ0EVbqgQ', title:'Lords of the Fallen II', date:'Abril de 2027', sort:'2027-04-99', month:'Abril 2027', day:'', mon:'abr 2027', platforms:'PC, PS5, Xbox Series X|S, Switch 2', genre:'Ação / Soulslike', summary:'Sequência do soulslike sombrio da CI Games, com um mundo maior e combate renovado. Dia exato ainda não anunciado.', source:'CI Games'},
+ {id:'r21',cover:'https://i.ytimg.com/vi/HLMX2w3cwuE/maxresdefault.jpg',yt:'HLMX2w3cwuE', title:'God of War Laufey', date:'20 de maio de 2027', sort:'2027-05-20', month:'Maio 2027', day:'20', mon:'mai 2027', platforms:'PS5', genre:'Ação / Aventura', summary:'O novo capítulo de God of War da Santa Monica Studio, anunciado para PS5.', source:'Santa Monica Studio'},
+ {id:'r22',cover:'https://i.ytimg.com/vi/i-pDJQknmds/maxresdefault.jpg',yt:'i-pDJQknmds', title:'Virtua Fighter Crossroads', date:'2027', sort:'2027-99', month:'2027', day:'', mon:'2027', platforms:'Plataformas a confirmar', genre:'Luta / Aventura', summary:'O retorno de Virtua Fighter pelas mãos do RGG Studio, com modo história cinematográfico na cidade de Vilasapara e o retorno de Akira Yuki. Mês e dia ainda não anunciados.', source:'SEGA'},
+ {id:'r23',cover:'https://i.ytimg.com/vi/uxUMXniTfjM/maxresdefault.jpg',yt:'uxUMXniTfjM', title:'Resident Evil Veronica (remake)', date:'2027', sort:'2027-99', month:'2027', day:'', mon:'2027', platforms:'PS5, Xbox Series X|S, Switch 2, PC', genre:'Survival horror', summary:'O remake do clássico de survival horror da Capcom, com Claire e Chris Redfield na ilha Rockfort. Mês e dia ainda não anunciados.', source:'Capcom'},
+ {id:'r24',cover:'https://i.ytimg.com/vi/lybMpYeO9L8/maxresdefault.jpg',yt:'lybMpYeO9L8', title:'Kingdom Hearts IV', date:'Fim de 2027', sort:'2027-99', month:'2027', day:'', mon:'2027', platforms:'PS5, Xbox Series X|S, Switch 2, PC', genre:'RPG de ação', summary:'Sora retorna no novo capítulo da saga da Square Enix, agora em Quadratum.', source:'Square Enix'},
+ {id:'r25',cover:'https://i.ytimg.com/vi/38XHXMdDegg/maxresdefault.jpg',yt:'38XHXMdDegg', title:'Pokémon Winds e Pokémon Waves', date:'2027', sort:'2027-99', month:'2027', day:'', mon:'2027', platforms:'Switch 2', genre:'RPG', summary:'A décima geração de Pokémon, com ilhas abertas e o mar como grande cenário da aventura. Mês e dia ainda não anunciados.', source:'Nintendo / Pokémon Presents'}
 ];
 const REL_MONTHS = ['Todas','Dezembro 2026','Janeiro 2027','Fevereiro 2027','Março 2027','Abril 2027','Maio 2027','2027'];
 let activeRelMonth = 'Todas';
@@ -643,17 +662,19 @@ function relCard(g){
   const left = relDaysLeft(g);
   return `
     <article class="card" onclick="openRel('${g.id}')">
+      ${g.cover?`<div class="rel-cover${g.yt?' click':''}" ${g.yt?`onclick="event.stopPropagation();openRelVideo('${g.id}')"`:""}><img src="${esc(g.cover)}" alt="Capa de ${esc(g.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.rel-cover').style.display='none'">${g.yt?`<span class="rel-play">▶</span>`:''}</div>`:''}
       <div class="rel-when">${g.day?`<span class="rel-day">${esc(g.day)}</span>`:''}<span class="rel-month">📅 ${esc(g.mon)}</span>${left?`<span class="rel-count">${left}</span>`:''}</div>
       <div class="meta"><span class="src">${esc(g.genre.toUpperCase())}</span><span>${esc(g.date)}</span></div>
       <h3>${esc(g.title)}</h3><p>${esc(g.summary)}</p>
       <p style="margin-top:8px;color:var(--muted);font-size:13px">${esc(g.platforms)}</p>
+      ${g.yt?`<button class="rel-trailer" type="button" onclick="event.stopPropagation();openRelVideo('${g.id}')">▶ Assistir trailer</button>`:''}
     </article>`;
 }
 function renderRel(){
   const q=(document.getElementById('rq').value||'').toLowerCase();
   document.getElementById('rel-filters').innerHTML=REL_MONTHS.map(c=>`<button class="${c===activeRelMonth?'active':''}" onclick="activeRelMonth='${c}';renderRel()">${esc(c)}</button>`).join('');
   const sorted=[...REL].sort((a,b)=>a.sort.localeCompare(b.sort));
-  document.getElementById('rel-strip').innerHTML=sorted.slice(0,8).map(r=>`<button class="rel-card" type="button" onclick="openRel('${r.id}')"><span class="rel-date">📅 ${esc(r.date)}</span><h4>${esc(r.title)}</h4><span>${esc(r.genre)} • toque para ver a ficha</span></button>`).join('');
+  document.getElementById('rel-strip').innerHTML=sorted.slice(0,8).map(r=>`<button class="rel-card" type="button" onclick="openRel('${r.id}')">${r.cover?`<img src="${esc(r.cover)}" alt="" loading="lazy" style="width:100%;border-radius:8px;display:block;margin-bottom:8px;aspect-ratio:16/9;object-fit:cover" onerror="this.style.display='none'">`:''}<span class="rel-date">📅 ${esc(r.date)}</span><h4>${esc(r.title)}</h4><span>${esc(r.genre)} • toque para ver a ficha</span></button>`).join('');
   const list=sorted.filter(g=>(activeRelMonth==='Todas'||g.month===activeRelMonth)&&(!q||(g.title+' '+g.summary+' '+g.platforms+' '+g.genre).toLowerCase().includes(q)));
   document.getElementById('rcount').textContent=list.length;
   document.getElementById('rgrid').innerHTML=list.map(relCard).join('') || '<p class="empty">Nenhum lançamento encontrado para essa busca.</p>';
@@ -683,6 +704,8 @@ function openRel(id){
   document.getElementById('reader-content').innerHTML=`
     <div class="meta"><span class="src">${esc(g.genre.toUpperCase())}</span><span>📅 ${esc(g.date)}</span></div>
     <h2>${esc(g.title)}</h2>
+    ${g.cover?`<div class="rel-cover"><img src="${esc(g.cover)}" alt="Capa de ${esc(g.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.rel-cover').style.display='none'"></div>`:''}
+    ${g.yt?`<button class="rel-trailer" type="button" onclick="openRelVideo('${g.id}')">▶ Assistir trailer oficial</button>`:''}
     <p><b>Data de lançamento:</b> ${esc(g.date)}</p>
     <p><b>Plataformas:</b> ${esc(g.platforms)}</p>
     <p><b>Gênero:</b> ${esc(g.genre)}</p>
@@ -691,6 +714,18 @@ function openRel(id){
     <div class="share-block"><b>📣 Compartilhar este lançamento com seus amigos:</b><div class="share-row">${shareRowRel(g.id)}</div><p class="share-note">No Instagram não há botão de compartilhar na web — toque em "Instagram" para copiar o link e colar nos stories ou na bio.</p></div>
     <button class="btn ghost" onclick="closeModal('reader')">← Voltar</button>`;
   document.getElementById('reader').classList.add('open');
+}
+function openRelVideo(id){
+  const g=REL.find(x=>x.id===id); if(!g||!g.yt)return;
+  document.getElementById('player-content').innerHTML=`
+    <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/${g.yt}?autoplay=1&rel=0" title="Trailer oficial de ${esc(g.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <h2 style="margin-top:14px">${esc(g.title)} — Trailer oficial</h2>
+    <div class="meta"><span class="src">TRAILER OFICIAL</span><span>📅 ${esc(g.date)}</span></div>
+    <p>${esc(g.summary)}</p>
+    <p style="color:var(--muted)">${esc(g.genre)} • ${esc(g.platforms)}</p>
+    <a class="btn" href="https://www.youtube.com/watch?v=${g.yt}" target="_blank" rel="noopener">Abrir no YouTube ↗</a>
+    <button class="btn ghost" onclick="closeModal('player')">← Voltar</button>`;
+  document.getElementById('player').classList.add('open');
 }
 function renderVideos(){
   document.getElementById('vgrid').innerHTML=VIDEOS.map(v=>`
