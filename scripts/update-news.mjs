@@ -39,9 +39,10 @@
 //       o resumo e é tentada de novo depois (24h para bloqueio, 6h para
 //       tradução).
 //   3. Regrava articles.js / articles.json / full-articles.js na raiz do
-//      repositório, o sitemap.xml com a home + uma URL por matéria, e as
-//      páginas estáticas de compartilhamento noticia/<id>/index.html —
-//      uma por matéria da lista final, com og:image real.
+//      repositório, o sitemap.xml com a home + uma URL por matéria, o
+//      feed.xml (RSS 2.0) com as matérias atuais, e as páginas estáticas
+//      de compartilhamento noticia/<id>/index.html — uma por matéria da
+//      lista final, com og:image real e JSON-LD (schema.org NewsArticle).
 //      O GitHub Pages reconstrói o site sozinho.
 //   3b. Por que as páginas noticia/<id>/ existem: os robôs de prévia do
 //      WhatsApp, Discord, Facebook e X NÃO executam JavaScript — sem a
@@ -642,6 +643,58 @@ function buildSitemap(articles) {
   return lines.join("\n") + "\n";
 }
 
+// ------------------------------------------------------------------ feed RSS
+// Feed RSS 2.0 do site (feed.xml na raiz), para o Google Notícias e
+// leitores de RSS: um <item> por matéria da lista final, com título,
+// resumo e imagem reais em PT-BR, link para a página de compartilhamento
+// noticia/<id>/ e <pubDate> em RFC-822 a partir do published_at. A
+// imagem vai em <media:content> (xmlns:media declarado no <rss>).
+// Gerado a cada rodada, no mesmo ponto em que o script grava
+// articles/sitemap — ou seja, o feed só muda quando o conteúdo muda.
+// Sem dependências novas.
+function buildRss(articles) {
+  const esc = (s) =>
+    String(s ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&apos;");
+  const rfc822 = (d) => {
+    const dt = new Date(d);
+    return Number.isNaN(dt.getTime()) ? null : dt.toUTCString();
+  };
+  const valid = articles.filter((a) => a && a.id != null && rfc822(a.published_at));
+  const newest = valid.length
+    ? valid.reduce((m, a) => (a.published_at > m ? a.published_at : m), valid[0].published_at)
+    : new Date().toISOString();
+  const lines = [];
+  lines.push('<?xml version="1.0" encoding="UTF-8"?>');
+  lines.push('<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">');
+  lines.push("  <channel>");
+  lines.push("    <title>VEXGAME NEWS</title>");
+  lines.push(`    <link>${SITE_URL}/</link>`);
+  lines.push("    <description>Notícias de games em português, atualizadas a cada 15 minutos — lançamentos, trailers, ofertas e reviews.</description>");
+  lines.push("    <language>pt-BR</language>");
+  lines.push(`    <lastBuildDate>${rfc822(newest)}</lastBuildDate>`);
+  for (const a of valid) {
+    const link = `${SITE_URL}/noticia/${a.id}/`;
+    const desc = (a.excerpt || "").trim() || "Notícia de games em português no VEXGAME NEWS.";
+    const image = shareOgImage(a);
+    lines.push("    <item>");
+    lines.push(`      <title>${esc(a.title || "VEXGAME NEWS")}</title>`);
+    lines.push(`      <link>${link}</link>`);
+    lines.push(`      <description>${esc(desc)}</description>`);
+    lines.push(`      <pubDate>${rfc822(a.published_at)}</pubDate>`);
+    lines.push(`      <guid isPermaLink="true">${link}</guid>`);
+    if (image) lines.push(`      <media:content url="${esc(image)}" medium="image" />`);
+    lines.push("    </item>");
+  }
+  lines.push("  </channel>");
+  lines.push("</rss>");
+  return lines.join("\n") + "\n";
+}
+
 // ------------------------------------------------------------------ páginas de compartilhamento
 // Uma página estática por matéria: noticia/<id>/index.html, com Open Graph
 // + Twitter Card + redirecionamento para /?noticia=<id>.
@@ -672,6 +725,33 @@ function shareOgImage(a) {
     return `${SITE_URL}/vex-avatar.webp`;
   }
   return raw;
+}
+
+// JSON-LD (schema.org NewsArticle) da página de compartilhamento — é o
+// que o Google Notícias usa para entender a matéria. Montado com
+// JSON.stringify para escapar corretamente títulos com aspas, e com os
+// "<" escapados (\u003c) para que nenhum trecho do título possa fechar
+// o <script> antes da hora. Todos os valores vêm do artigo real
+// (título, imagem, data e categoria em PT-BR); nada é inventado.
+function buildJsonLd(a, image, pageUrl) {
+  const ld = {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    headline: a.title || "VEXGAME NEWS",
+    image: image,
+    datePublished: a.published_at,
+    dateModified: a.published_at,
+    author: { "@type": "Organization", name: "VEXGAME NEWS" },
+    publisher: {
+      "@type": "Organization",
+      name: "VEXGAME NEWS",
+      logo: { "@type": "ImageObject", url: `${SITE_URL}/vex-avatar.webp` },
+    },
+    articleSection: a.category || "Notícias",
+    inLanguage: "pt-BR",
+    mainEntityOfPage: pageUrl,
+  };
+  return JSON.stringify(ld).replace(/</g, "\\u003c");
 }
 
 function buildSharePage(a) {
@@ -706,6 +786,7 @@ function buildSharePage(a) {
 <meta name="twitter:title" content="${t}">
 <meta name="twitter:description" content="${d}">
 <meta name="twitter:image" content="${img}">
+<script type="application/ld+json">${buildJsonLd(a, image, pageUrl)}</script>
 <meta http-equiv="refresh" content="0; url=${target}">
 <script>window.location.replace(${JSON.stringify(target)});</script>
 <style>body{background:#0b0b14;color:#f2f2f8;font-family:system-ui,sans-serif;text-align:center;padding:40px 16px}a{color:#ff8fa3}</style>
@@ -1118,11 +1199,14 @@ async function main() {
   // Sitemap gerado da lista final de artigos, no mesmo ponto em que o
   // conteúdo muda: ele acompanha exatamente o que foi publicado.
   writeFileSync(join(ROOT, "sitemap.xml"), buildSitemap(merged));
+  // Feed RSS gerado da mesma lista final, no mesmo ponto: um item por
+  // matéria, com link, resumo, data e imagem em PT-BR.
+  writeFileSync(join(ROOT, "feed.xml"), buildRss(merged));
   // Páginas de compartilhamento: uma por matéria da lista final, com
   // og:image real — sem elas, Discord/WhatsApp abrem 404 e a prévia
   // sai sem imagem. Só reescreve o que mudou.
   const share = writeSharePages(merged);
-  console.log("  Arquivos gravados: articles.js, articles.json, full-articles.js, sitemap.xml");
+  console.log("  Arquivos gravados: articles.js, articles.json, full-articles.js, sitemap.xml, feed.xml");
   console.log(`  Páginas de compartilhamento: ${share.created} novas, ${share.updated} atualizadas, ${share.unchanged} sem mudança (lista: ${merged.length})`);
 }
 
