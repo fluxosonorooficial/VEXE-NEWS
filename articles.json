@@ -1,30 +1,5 @@
 [
   {
-    "id": 1253,
-    "title": "Frank Miller, criador de Batman: O Cavaleiro das Trevas Ressurge, faleceu",
-    "excerpt": "Sua influência se espalhou por toda a cultura popular.",
-    "source": "PC Gamer",
-    "category": "Notícias",
-    "published_at": "2026-12-09T02:23:59.000Z",
-    "link": "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died",
-    "image": "https://cdn.mos.cms.futurecdn.net/G7MsBeTFv5BfuivrZGPBv6-1920-80.jpg",
-    "has_body": false,
-    "has_summary": true
-  },
-  {
-    "id": 1241,
-    "title": "Jogos baratos na Steam: confira 19 opções por menos de R$ 5",
-    "excerpt": "A Steam renovou as ofertas baratinhas em sua plataforma com diversos jogos para PC com desconto por tempo limitado",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Notícias",
-    "published_at": "2026-12-09T01:59:39.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-baratos-na-steam-confira-19-opcoes-por-menos-de-r-5",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/in-sound-mind-640x400.webp",
-    "has_body": true,
-    "has_summary": true
-  },
-  {
     "id": 1232,
     "title": "O GTA 6 é agora um jogo de terror, já que seu mistério não solucionado mais assustador está sendo transmitido pelos rádios dos carros",
     "excerpt": "\"Há uma estrada que não deveria existir, uma cidade que você não deveria ver\"",
@@ -33,45 +8,6 @@
     "published_at": "2026-12-09T00:56:57.000Z",
     "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-horror-game-now-that-its-spookiest-unsolved-mystery-is-beaming-through-car-radios",
     "image": "https://cdn.mos.cms.futurecdn.net/Vzfuw5FNSSuZ4qitibKnSX-1920-80.jpg",
-    "has_body": true,
-    "has_summary": true
-  },
-  {
-    "id": 1242,
-    "title": "Flow Games Awards 2026: conheça todos os vencedores!",
-    "excerpt": "Veja a lista completa de vencedores do Flow Games Awards 2026",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Notícias",
-    "published_at": "2026-12-09T00:45:01.000Z",
-    "link": "https://flowgames.gg/flow-games-awards-2026-lista-todos-os-vencedores",
-    "image": "https://www.youtube.com/embed/XNv7M8Q_xMs",
-    "has_body": false,
-    "has_summary": true
-  },
-  {
-    "id": 1243,
-    "title": "Nova atualização de GTA 6 corrige travamentos de progresso e falhas no autosave",
-    "excerpt": "Nova atualização de GTA 6 corrige travamentos de progresso e falhas no autosave A Rockstar Games lan&ccedil;ou, nesta ter&ccedil;a-feira (8), uma atualiza&ccedil;&atilde;o que corrige diversos erros e bugs em GTA 6. O al",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Notícias",
-    "published_at": "2026-12-09T00:21:00.000Z",
-    "link": "https://canaltech.com.br/games/nova-atualizacao-de-gta-6-corrige-travamentos-de-progresso-e-falhas-no-autosave",
-    "image": "https://tl.ctcdn.com.br/1ZUWmu3t56l7ugHmz4nvShP4ss0=/1200x675/smart/filters:format(webp):quality(85)/678a0446-b9d1-4f4e-a8ff-62f4f51b6c80.png",
-    "has_body": false,
-    "has_summary": true
-  },
-  {
-    "id": 1244,
-    "title": "Série Fallout Shelter: O Experimento ganha trailer. Confira!",
-    "excerpt": "Veja agora mesmo o primeiro trailer de Fallout Shelter O Experimento",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-09T00:07:25.000Z",
-    "link": "https://flowgames.gg/fallout-shelter-o-experimento-ganha-trailer-confira",
-    "image": "https://www.youtube.com/embed/P2GtTxzbOek",
     "has_body": false,
     "has_summary": true
   },
@@ -96,7 +32,7 @@
     "published_at": "2026-12-08T23:58:26.000Z",
     "link": "https://www.ign.com/articles/amazon-has-a-six-pack-of-super-mario-hallmark-ornaments-on-sale-before-christmas-2026",
     "image": "https://assets-prd.ignimgs.com/2026/12/08/81uauy7pn8l-ac-sl1500-1796774256304.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true
   },
   {
@@ -108,7 +44,7 @@
     "published_at": "2026-12-08T23:51:19.000Z",
     "link": "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo",
     "image": "https://cdn.mos.cms.futurecdn.net/uGEZDfc6uNttbCcRJXCYQ4-1920-80.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true
   },
   {
@@ -120,7 +56,7 @@
     "published_at": "2026-12-08T23:13:59.000Z",
     "link": "https://kotaku.com/jim-cramer-had-a-wild-meltdown-over-jensen-huang-and-nvidia-they-are-not-trying-to-give-you-the-congressional-medal-of-gpus-2001006303",
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/12/jimcramermeltdown-1280x720.jpg&w=1200",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true
   },
   {
@@ -132,7 +68,7 @@
     "published_at": "2026-12-08T23:02:17.000Z",
     "link": "https://www.pcgamer.com/games/card-games/fresh-from-a-star-trek-crossover-magic-the-gathering-announces-multiple-star-wars-sets-are-coming",
     "image": "https://cdn.mos.cms.futurecdn.net/7XdohwM9iJprqeWWWyxDL8-1920-80.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true
   },
   {
@@ -144,7 +80,7 @@
     "published_at": "2026-12-08T22:55:00.000Z",
     "link": "https://www.rockpapershotgun.com/teardown-takes-a-hard-right-away-from-being-a-heist-sim-with-its-new-rally-mode-update-that-adds-in-appropriately-destructible-racing",
     "image": "https://assetsio.gnwcdn.com/teardown-rally.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true
   },
   {
@@ -156,19 +92,6 @@
     "published_at": "2026-12-08T22:49:26.000Z",
     "link": "https://www.gamesradar.com/games/metal-gear/if-metal-gear-sells-well-theyll-let-me-make-a-weird-game-hideo-kojima-hoped-before-konami-sentenced-him-to-17-years-of-metal-gear-solid-sequels",
     "image": "https://cdn.mos.cms.futurecdn.net/UZ5WWHD35Q77mnsZMgSkCA-1920-80.jpg",
-    "has_body": true,
-    "has_summary": true
-  },
-  {
-    "id": 1245,
-    "title": "Pirataria pode fazer Rockstar antecipar lançamento de GTA 6 para PC",
-    "excerpt": "Pirataria pode fazer Rockstar antecipar lançamento de GTA 6 para PC A Rockstar Games pode adiantar seus planos para lan&ccedil;ar GTA 6 nos computadores, por medo de o port pirata ganhar for&ccedil;a at&eacute; a sua che",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Lançamentos",
-    "published_at": "2026-12-08T22:42:00.000Z",
-    "link": "https://canaltech.com.br/games/pirataria-pode-fazer-rockstar-antecipar-lancamento-de-gta-6-para-pc",
-    "image": "https://tl.ctcdn.com.br/_pG_CGmIvuCRdnt80PpePCe8gWc=/1200x675/smart/filters:format(webp):quality(85)/f111d101-1cab-4ee4-ab4a-f9103ee4f5d9.png",
     "has_body": false,
     "has_summary": true
   },
@@ -181,7 +104,7 @@
     "published_at": "2026-12-08T22:33:13.000Z",
     "link": "https://www.pcgamer.com/movies-tv/5-months-after-it-was-cut-loose-by-xbox-compulsion-games-gets-some-good-news-south-of-midnight-is-coming-to-tv",
     "image": "https://cdn.mos.cms.futurecdn.net/VFNHr55mwDhSCKLKYEzEg8-1920-80.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true
   },
   {
@@ -193,7 +116,7 @@
     "published_at": "2026-12-08T22:30:52.000Z",
     "link": "https://kotaku.com/like-a-dragon-but-stranger-than-heavens-musical-management-sim-2001006249",
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/12/showbiz-1.jpg&w=1200",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true
   },
   {
@@ -205,7 +128,7 @@
     "published_at": "2026-12-08T22:22:02.000Z",
     "link": "https://www.polygon.com/petit-planet-codes-list-redeem-how-to",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/petit-planet-release-date-trailer-thumb.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true
   },
   {
@@ -217,7 +140,7 @@
     "published_at": "2026-12-08T22:19:30.000Z",
     "link": "https://www.pcgamer.com/games/fps/bungies-head-of-product-says-frustration-over-destinys-fate-is-justified",
     "image": "https://cdn.mos.cms.futurecdn.net/aKsinAhHaPAXyLZ3PqPb6o-1920-80.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true
   },
   {
@@ -229,7 +152,7 @@
     "published_at": "2026-12-08T22:16:32.000Z",
     "link": "https://www.polygon.com/gta-6-bulletproof-cars-how-to-get",
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-bulletproof-cars.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true
   },
   {
@@ -241,19 +164,6 @@
     "published_at": "2026-12-08T22:10:37.000Z",
     "link": "https://www.ign.com/articles/gta-6-resident-evil-requiem-and-mixtape-among-60-games-on-2027-bafta-games-awards-longlist",
     "image": "https://assets-prd.ignimgs.com/2024/03/21/blogroll-bafta-1711038379232.jpg",
-    "has_body": true,
-    "has_summary": true
-  },
-  {
-    "id": 1246,
-    "title": "Steam revela os jogos mais vendidos da semana no PC; veja o ranking",
-    "excerpt": "EA Sports FC 27, Silent Hill f e Grand Theft Auto V Enhanced são alguns jogos entre os mais vendidos da semana na Steam",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Notícias",
-    "published_at": "2026-12-08T22:07:07.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/steam-revela-os-jogos-mais-vendidos-da-semana-no-pc-veja-o-ranking",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/cyberpunk-2077-640x400.webp",
     "has_body": false,
     "has_summary": true
   },
@@ -266,19 +176,6 @@
     "published_at": "2026-12-08T22:06:01.000Z",
     "link": "https://www.gamesradar.com/games/valve-is-officially-going-to-court-monopoly-lawsuit-against-steam-maker-gets-trial-date",
     "image": "https://cdn.mos.cms.futurecdn.net/e9BjePmSgrZEco3CobRWCU-1920-80.jpg",
-    "has_body": true,
-    "has_summary": true
-  },
-  {
-    "id": 1247,
-    "title": "São Paulo ganha a primeira plataforma pública de games do Brasil",
-    "excerpt": "​Anunciada durante a CCXP 26, a Spcine Gamer permitirá jogar demos de estúdios paulistanos gratuitamente direto pelo navegador; edital para selecionar e remunerar até 50 projetos sai no início de 2027 ​A Prefeitura de Sã",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Notícias",
-    "published_at": "2026-12-08T22:03:21.000Z",
-    "link": "https://br.ign.com/games/158311/sao-paulo-ganha-a-primeira-plataforma-publica-de-games-do-brasil",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/op-20261208-190315-0000_kqgg.png",
     "has_body": false,
     "has_summary": true
   },
@@ -291,7 +188,7 @@
     "published_at": "2026-12-08T22:02:23.000Z",
     "link": "https://www.ign.com/articles/batman-arkham-shadow-iron-man-vr-developer-camouflaj-returns-after-splitting-from-meta",
     "image": "https://assets-prd.ignimgs.com/2024/06/03/keyart1-no-logo-1920x1080-jpg-1717453628820.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true
   },
   {
@@ -302,7 +199,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T22:00:36.000Z",
     "link": "https://kotaku.com/theres-now-a-way-to-play-gta-6-without-a-game-console-2001006292",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/11/gtajasoncal.jpg&w=1200"
   },
@@ -314,7 +211,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T21:55:21.000Z",
     "link": "https://www.polygon.com/sony-ps5-physical-discs-ending-deadline/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/playstation-5.jpg?w=1600&h=900&fit=crop"
   },
@@ -362,22 +259,9 @@
     "category": "Notícias",
     "published_at": "2026-12-08T21:35:20.000Z",
     "link": "https://kotaku.com/fallout-shelter-reality-tv-competition-amazon-fallout-bethesda-2001006266",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/12/falloutshelter.jpg&w=1200"
-  },
-  {
-    "id": 1248,
-    "title": "CD Projekt RED quer “conquistar o mundo” e não descarta adquirir propriedades",
-    "excerpt": "Segundo o CFO da CD Projekt RED, a empresa acredita que a independência é o melhor caminho para seu futuro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Notícias",
-    "published_at": "2026-12-08T21:34:17.000Z",
-    "link": "https://www.adrenaline.com.br/games/cd-projekt-red-quer-conquistar-o-mundo-e-nao-descarta-adquirir-propriedades",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/CD-Projekt-RED-Independente-640x400.jpeg",
-    "has_body": false,
-    "has_summary": true
   },
   {
     "id": 1144,
@@ -399,35 +283,9 @@
     "category": "Notícias",
     "published_at": "2026-12-08T21:26:40.000Z",
     "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-open-world-is-mind-blowing-says-kingdom-come-deliverance-2-lead-its-the-sum-of-all-the-little-things/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://cdn.mos.cms.futurecdn.net/ZXZG5Fz6pTkbGmN9zrfbvN-1920-80.jpg"
-  },
-  {
-    "id": 1249,
-    "title": "The Game Awards 2026 abre votação final do prêmio popular; veja os 5 finalistas e como votar",
-    "excerpt": "The Game Awards 2026 abre votação final do prêmio popular; veja os 5 finalistas e como votar Geoff Keighley anunciou nesta segunda-feira (7) os cinco finalistas da categoria Players' Voice do The Game Awards 2026 (TGA). ",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Notícias",
-    "published_at": "2026-12-08T21:18:00.000Z",
-    "link": "https://canaltech.com.br/games/the-game-awards-2026-abre-votacao-final-do-premio-popular-veja-os-5-finalistas-e-como-votar",
-    "image": "https://tl.ctcdn.com.br/daCn8Th4KY5tX2TmfWiZK-snFt4=/1200x675/smart/filters:format(webp):quality(85)/4f3862be-bd4a-4ab8-ae5e-7f031d5db7bb.png",
-    "has_body": false,
-    "has_summary": true
-  },
-  {
-    "id": 1250,
-    "title": "Como jogar GTA 6 sem console: XBOX libera streaming em Smart TVs Samsung",
-    "excerpt": "Como jogar GTA 6 sem console: XBOX libera streaming em Smart TVs Samsung A CEO do XBOX, Asha Sharma, anunciou nesta ter&ccedil;a-feira (8) que jogadores com Smart TVs Samsung compat&iacute;veis poder&atilde;o transmitir ",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Notícias",
-    "published_at": "2026-12-08T21:13:04.000Z",
-    "link": "https://canaltech.com.br/games/como-jogar-gta-6-sem-console-xbox-libera-streaming-em-smart-tvs-samsung",
-    "image": "https://tl.ctcdn.com.br/1WaX7jSMHdkY9SfZ4T1YnXeLsVU=/1200x675/smart/filters:format(webp):quality(85)/fc29f9aa-e977-4c87-abd3-d4eb0b78efa2.png",
-    "has_body": false,
-    "has_summary": true
   },
   {
     "id": 1102,
@@ -437,22 +295,9 @@
     "category": "Notícias",
     "published_at": "2026-12-08T21:08:14.000Z",
     "link": "https://www.polygon.com/trinity-netflix-streaming-success-december-2026/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/trinity.jpg?w=1200&h=675&fit=crop"
-  },
-  {
-    "id": 1251,
-    "title": "Jogos de PlayStation em oferta por menos de R$ 40; até 90% de desconto",
-    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Fim de Ano na PS Store, válida até 22 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-08T21:03:13.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/jogos-baratos-de-playstation-em-oferta-por-menos-de-r-40-ate-90-de-desconto",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2025/07/Criador-Dead-Space-Dirigir-Games-The-Callisto-Protocol-640x400.jpg",
-    "has_body": false,
-    "has_summary": true
   },
   {
     "id": 1100,
@@ -462,7 +307,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T21:01:55.000Z",
     "link": "https://www.gamespot.com/articles/south-of-midnight-tv-show-announced-obamas-producing-via-higher-ground/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://images.weserv.nl/?url=www.gamespot.com/wp-content/uploads/2026/12/South_b80f48.jpg&w=1200"
   },
@@ -474,7 +319,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T20:54:22.000Z",
     "link": "https://www.gamespot.com/articles/warframes-rebb-ford-talks-surviving-live-service-challenges-without-turning-into-a-piece-of-shit/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://images.weserv.nl/?url=www.gamespot.com/wp-content/uploads/2026/12/rebb-ford-1.png&w=1200"
   },
@@ -486,22 +331,9 @@
     "category": "Notícias",
     "published_at": "2026-12-08T20:50:17.000Z",
     "link": "https://www.polygon.com/gta-6-jason-facial-hair-magazine-locations-all/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_secretfacialhair_lead2.jpg?w=1600&h=900&fit=crop"
-  },
-  {
-    "id": 1252,
-    "title": "Until Dawn 2 terá detalhes de gameplay revelados nesta sexta (11)",
-    "excerpt": "Evento trará novidades do gameplay, além de perguntas e respostas com devs",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Notícias",
-    "published_at": "2026-12-08T20:48:02.000Z",
-    "link": "https://flowgames.gg/until-dawn-2-tera-detalhes-revelados-nesta-sexta-11",
-    "image": "https://flowgames.gg/wp-content/uploads/2026/06/HJ1xIHZXUAAPr5S.jpeg",
-    "has_body": false,
-    "has_summary": true
   },
   {
     "id": 1020,
@@ -511,7 +343,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T20:44:34.000Z",
     "link": "https://kotaku.com/the-drip-feed-of-avengers-doomsday-footage-continues-and-i-can-barely-see-anything-thats-happening-in-it-2001006265",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/12/xmen.jpg&w=1200"
   },
@@ -523,7 +355,7 @@
     "category": "Trailers",
     "published_at": "2026-12-08T20:26:43.000Z",
     "link": "https://www.gamespot.com/articles/first-trailer-for-fallout-reality-show-has-30-people-competing-to-win-1-million/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://images.weserv.nl/?url=www.gamespot.com/wp-content/uploads/2026/12/fallout.png&w=1200"
   },
@@ -535,7 +367,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T20:15:18.000Z",
     "link": "https://www.polygon.com/magic-the-gathering-star-trek-vs-star-wars/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23545250/nso_wolf_trap_1600_x_900_star_wars_empire_strikes_back.jpg?w=1200&h=675&fit=crop"
   },
@@ -547,7 +379,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T20:10:13.000Z",
     "link": "https://www.gamesradar.com/entertainment/marvel-movies/comic-book-icon-frank-miller-creator-behind-sin-city-300-and-batman-the-dark-knight-returns-dies-at-69/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://cdn.mos.cms.futurecdn.net/bcHBAsW3yhTSvX7SAhxcfL-1920-80.jpg"
   },
@@ -559,7 +391,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T19:55:18.000Z",
     "link": "https://www.polygon.com/ridley-scott-the-dog-stars-streaming-success-disney-plus-december-2026/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dog-stars.jpg?w=1600&h=900&fit=crop"
   },
@@ -571,7 +403,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T19:53:42.000Z",
     "link": "https://www.pcgamer.com/movies-tv/amazons-fallout-reality-show-is-going-full-traitors-but-in-a-vault/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://cdn.mos.cms.futurecdn.net/rmUkMwTbemh3zrUy4N354h-1794-80.jpg"
   },
@@ -584,7 +416,7 @@
     "published_at": "2026-12-08T19:42:48.000Z",
     "link": "https://www.ign.com/articles/gta-6-gliding-man-conspiracy-easter-egg-firewatch-towers",
     "image": "https://assets-prd.ignimgs.com/2026/12/08/gta-6-jason-flashlight-1796756649848.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true
   },
   {
@@ -596,7 +428,7 @@
     "published_at": "2026-12-08T19:34:31.000Z",
     "link": "https://www.ign.com/articles/leon-kennedy-lucia-caminos-enter-pornhubs-top-10-most-searched-video-game-characters-of-2026",
     "image": "https://assets-prd.ignimgs.com/2026/01/28/tgas-2025-resident-evil-leon-1769613068763.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true
   },
   {
@@ -608,7 +440,7 @@
     "published_at": "2026-12-08T19:33:02.000Z",
     "link": "https://www.gamespot.com/articles/star-wars-is-magic-the-gatherings-next-universes-beyond-expansion",
     "image": "https://images.weserv.nl/?url=www.gamespot.com/wp-content/uploads/2026/12/mtg-star-wars.jpg&w=1200",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true
   },
   {
@@ -619,7 +451,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T19:32:00.000Z",
     "link": "https://www.polygon.com/back-4-blood-2-steam-leak/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22179902/Back_4_Blood___Stinger.jpeg?w=1600&h=900&fit=crop"
   },
@@ -631,7 +463,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T19:30:02.000Z",
     "link": "https://kotaku.com/im-so-stoked-metro-2039-is-going-back-to-the-dirty-cramped-tunnels-of-the-past-2001006228",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/12/metro2039-prev-1200x675.jpg&w=1200"
   },
@@ -643,7 +475,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T19:11:30.000Z",
     "link": "https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://assetsio.gnwcdn.com/afterworld-cult.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
   },
@@ -655,7 +487,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T19:00:59.000Z",
     "link": "https://kotaku.com/rain-world-dev-addresses-complaints-about-ai-use-in-official-merch-2001006227",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/09/rain-world-1200x675.jpg&w=1200"
   },
@@ -667,7 +499,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T18:51:42.000Z",
     "link": "https://www.gamespot.com/articles/samsung-now-lets-you-play-gta-6-without-a-console/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://images.weserv.nl/?url=www.gamespot.com/wp-content/uploads/2026/12/gta-6-image-1.jpg&w=1200"
   },
@@ -679,7 +511,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T18:51:04.000Z",
     "link": "https://www.ign.com/articles/gta-6-now-playable-without-a-console-via-samsung-smart-tvs-and-xbox-cloud-gaming",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://assets-prd.ignimgs.com/2026/12/08/jason-duval-12-1796755704254.jpg?width=1280&format=jpg&auto=webp&quality=80"
   },
@@ -691,7 +523,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T18:50:19.000Z",
     "link": "https://www.ign.com/articles/gta-6-inspired-app-lets-you-send-your-significant-other-on-real-life-missions",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://assets-prd.ignimgs.com/2026/12/08/gta-6-soundtrack-1789662158949-background-removed-1796751732588.jpg?width=1280&format=jpg&auto=webp&quality=80"
   },
@@ -703,7 +535,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T18:45:18.000Z",
     "link": "https://www.polygon.com/gta-6-rhythm-of-the-night-circoloco-mystery/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/cal_hampton_landscape.jpg?w=1600&h=900&fit=crop"
   },
@@ -715,7 +547,7 @@
     "category": "Trailers",
     "published_at": "2026-12-08T18:42:29.000Z",
     "link": "https://www.gamespot.com/articles/ghost-of-tsushima-anime-gets-first-trailer-and-it-looks-gruesome/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://images.weserv.nl/?url=www.gamespot.com/wp-content/uploads/2026/12/gotla-image.jpg&w=1200"
   },
@@ -727,7 +559,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T18:40:38.000Z",
     "link": "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://cdn.mos.cms.futurecdn.net/FwMPPQxsYc9HfXWamPPJZP-668-80.jpg"
   },
@@ -739,7 +571,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T18:40:14.000Z",
     "link": "https://www.polygon.com/gta-6-black-eagle-warehouse-safe-code-location/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_blackeaglesafecode_lead.jpg?w=1600&h=900&fit=crop"
   },
@@ -751,7 +583,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T18:37:04.000Z",
     "link": "https://www.pcgamer.com/games/puzzle/valve-disables-portal-2s-find-a-friend-matchmaking-and-it-sure-looks-like-a-newly-discovered-source-engine-exploit-is-to-blame/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://cdn.mos.cms.futurecdn.net/4YPvYtD2rZqGcEPSvbZtLh-970-80.jpg"
   },
@@ -763,7 +595,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T18:34:48.000Z",
     "link": "https://www.polygon.com/avengers-doomsday-marvel-rivals-cyclops-steve-rogers-magneto/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/avengers-doomsday-final-trailer-screenshot.jpg?w=1600&h=900&fit=crop"
   },
@@ -775,7 +607,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T18:33:05.000Z",
     "link": "https://www.polygon.com/magic-the-gathering-star-wars-2027/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/msdstwa_ec052.jpg?w=1600&h=900&fit=crop"
   },
@@ -787,7 +619,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T18:31:17.000Z",
     "link": "https://www.gamespot.com/articles/cyberpunk-2-studio-aiming-to-conquer-the-world-and-avoid-getting-acquired/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://images.weserv.nl/?url=www.gamespot.com/wp-content/uploads/2026/12/Cyberpunk.jpeg&w=1200"
   },
@@ -799,7 +631,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T18:30:18.000Z",
     "link": "https://www.polygon.com/dungeons-dragons-long-rest-tavern-impressions/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/d-d-long-rest-tavern-featured-image-header.jpg?w=1600&h=900&fit=crop"
   },
@@ -811,7 +643,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T18:30:15.000Z",
     "link": "https://kotaku.com/everybody-shut-up-and-look-south-of-midnight-is-getting-a-tv-show-2001006210",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2025/04/6dd74cc1c514c8a28cb9fcd55a72ec85-1200x675.jpg&w=1200"
   },
@@ -823,7 +655,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T18:25:04.000Z",
     "link": "https://www.polygon.com/subnautica-2-pool-table-locations-fragments-blueprint/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/subnautica-2-pool-table-locations-1.jpg?w=1600&h=900&fit=crop"
   },
@@ -835,7 +667,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T18:21:43.000Z",
     "link": "https://www.gamesradar.com/games/playstation-devs-have-until-december-2027-to-make-their-final-physical-games-according-to-new-report/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://cdn.mos.cms.futurecdn.net/iNipzX2RDFsdYhFLAA7SiY-1920-80.jpg"
   },
@@ -847,7 +679,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T18:18:53.000Z",
     "link": "https://www.polygon.com/playstation-wrap-up-2026-december-10/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/marvels-wolverine-3.jpg?w=1600&h=900&fit=crop"
   },
@@ -859,7 +691,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T18:14:09.000Z",
     "link": "https://kotaku.com/sony-marches-forward-with-killing-playstation-discs-giving-companies-less-than-a-year-to-put-new-orders-in-2001006234",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/12/discs-1200x675.jpg&w=1200"
   },
@@ -871,7 +703,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T18:02:12.000Z",
     "link": "https://www.ign.com/articles/metro-2039s-bilyash-is-the-leader-of-a-childrens-underground-movement-ign-first",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://assets-prd.ignimgs.com/2026/12/08/maincharacters-bilyash-4k-1796752703626.jpg?width=1280&format=jpg&auto=webp&quality=80"
   },
@@ -883,7 +715,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T18:00:10.000Z",
     "link": "https://www.rockpapershotgun.com/i-dont-think-telltale-management-believed-how-the-wolf-among-us-survived-false-starts-sceptical-execs-and-workplace-madness",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://assetsio.gnwcdn.com/Telltale-History-Wolf-Shot-02.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
   },
@@ -895,7 +727,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T18:00:00.000Z",
     "link": "https://www.gamesradar.com/entertainment/fantasy-movies/the-odyssey-making-of-composer-cinematographer-interviews/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://cdn.mos.cms.futurecdn.net/XMbXugKmhUdKf6CHkaReZF-1920-80.jpg"
   },
@@ -907,7 +739,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T18:00:00.000Z",
     "link": "https://www.gamesradar.com/entertainment/movies/the-25-best-movies-of-2026/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://cdn.mos.cms.futurecdn.net/iLfDjfts4Ba7iVYrVeocR4-1920-80.jpg"
   },
@@ -919,7 +751,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T18:00:00.000Z",
     "link": "https://www.gamesradar.com/games/rpg/quote-of-the-day-by-skyrim-and-fallout-veteran-bruce-nesmith-no-a-holes/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://cdn.mos.cms.futurecdn.net/oEE4LpPuhwsbhWt5Fty8aa-1920-80.jpg"
   },
@@ -931,7 +763,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T18:00:00.000Z",
     "link": "https://www.gamesradar.com/games/action/i-often-think-about-it-like-quentin-tarantino-movies-how-mina-the-hollower-channeled-zeldas-spirit-into-a-secret-horror-game-and-one-of-2026s-breakout-adventures/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://cdn.mos.cms.futurecdn.net/BA9GeGbXWnHyHScdUjhTUk-1920-80.jpg"
   },
@@ -943,7 +775,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T17:58:31.000Z",
     "link": "https://www.polygon.com/obamas-south-of-midnight-tv-show-announced/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ss_103bb6df9ddfd8e93cbe28ad2066e4a2bfbce54e-1920x1080.jpg?w=1600&h=900&fit=crop"
   },
@@ -955,7 +787,7 @@
     "category": "Notícias",
     "published_at": "2026-12-08T17:51:56.000Z",
     "link": "https://www.polygon.com/petit-planet-all-neighbors-list-best-favorite-gifts/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/petitplanet_2026-12-06_12-22-41.jpg?w=1600&h=900&fit=crop"
   },
@@ -967,8 +799,164 @@
     "category": "Notícias",
     "published_at": "2026-12-08T17:44:57.000Z",
     "link": "https://www.polygon.com/trinity-netflix-jed-mercurio-doctor-who/",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/doctor-who-girl-in-the-fireplace-1.jpg?w=1600&h=900&fit=crop"
+  },
+  {
+    "id": 582,
+    "title": "Guitarra Kramer de Stage Tour tem a barra de strumming com clique que falta no Riffmaster, mas os botões de traste são outra história",
+    "excerpt": "O controle de guitarra Kramer para Stage Tour é um controle de guitarra realmente sólido, com ótima qualidade de construção e um design elegante.",
+    "source": "GamesRadar+",
+    "category": "Notícias",
+    "published_at": "2026-12-08T17:33:40.000Z",
+    "link": "https://www.gamesradar.com/hardware/gaming-controllers/stage-tour-kramer-guitar-controller-review/",
+    "has_body": false,
+    "has_summary": true,
+    "image": "https://cdn.mos.cms.futurecdn.net/HyRCWhVmWmAdWgRRFC3RNY-2048-80.jpg"
+  },
+  {
+    "id": 745,
+    "title": "Magic: The Gathering vai ganhar vários sets de Star Wars, a partir de 2027",
+    "excerpt": "Magic: The Gathering tem apostado forte nos crossovers nos últimos anos e agora a Wizards of the Coast finalmente anunciou o inevitável: Star Wars está chegando ao MTG.",
+    "source": "IGN",
+    "category": "Notícias",
+    "published_at": "2026-12-08T17:33:30.000Z",
+    "link": "https://www.ign.com/articles/magic-the-gathering-is-getting-a-star-wars-crossover-in-2027",
+    "has_body": false,
+    "has_summary": true,
+    "image": "https://assets-prd.ignimgs.com/2026/10/20/galacticracerthumn-1792512105210.png?width=1280&format=jpg&auto=webp&quality=80"
+  },
+  {
+    "id": 581,
+    "title": "Novo trailer de Pokémon: Wild Card provoca confronto incendiário, janela de lançamento e muito Mimikyu",
+    "excerpt": "Um novo trailer enigmático de Pokémon: Wild Card chegou",
+    "source": "GamesRadar+",
+    "category": "Lançamentos",
+    "published_at": "2026-12-08T17:32:11.000Z",
+    "link": "https://www.gamesradar.com/entertainment/animation-movies/new-pokemon-wild-card-trailer-teases-a-fiery-showdown-release-window-and-a-whole-lot-of-mimikyu/",
+    "has_body": false,
+    "has_summary": true,
+    "image": "https://cdn.mos.cms.futurecdn.net/tQcDMNUXUgHf9mmmDifb5H-1920-80.jpg"
+  },
+  {
+    "id": 542,
+    "title": "MTG Star Wars está a caminho em 2027, e tudo indica que este é o primeiro crossover de muitos",
+    "excerpt": "A jornada começa",
+    "source": "GamesRadar+",
+    "category": "Notícias",
+    "published_at": "2026-12-08T17:31:00.000Z",
+    "link": "https://www.gamesradar.com/tabletop-gaming/mtg-star-wars-is-on-the-way-in-2027-and-it-looks-as-though-this-is-the-first-crossover-of-many/",
+    "has_body": false,
+    "has_summary": true,
+    "image": "https://cdn.mos.cms.futurecdn.net/K7sHtjsnwibZs2SpnEsjV3-1920-80.jpg"
+  },
+  {
+    "id": 540,
+    "title": "Kai Cenat se torna o próximo experimento de streamer virando estrela de TV ao fechar acordo de conteúdo de US$ 125 milhões com a Amazon",
+    "excerpt": "O velho e ultrapassado: Mr. Beast. A novidade do momento: Kai Cenat.",
+    "source": "Kotaku",
+    "category": "Ofertas",
+    "published_at": "2026-12-08T17:30:21.000Z",
+    "link": "https://kotaku.com/kai-cenat-becomes-the-next-experiment-in-streamer-turned-tv-star-signing-125-million-content-deal-with-amazon-2001006190",
+    "has_body": false,
+    "has_summary": true,
+    "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2025/01/1020abd1f2cc96b3958758a397dc6d9e.jpg&w=1200"
+  },
+  {
+    "id": 549,
+    "title": "Primeira grande atualização de RuneScape: Dragonwilds permite viver seus sonhos de roleplay élfico com novos cosméticos e uma lira estilosa",
+    "excerpt": "Não se preocupe, não esconda: eu sei que você quer ser um elfo. Eu sei que você assistiu a Lord of the Rings quando criança e moldou toda a sua identidade em Legolas ou Arwen e nunca mais olhou para trás. E olha, eu não posso fazer isso acontecer por você…",
+    "source": "Rock Paper Shotgun",
+    "category": "Notícias",
+    "published_at": "2026-12-08T17:30:00.000Z",
+    "link": "https://www.rockpapershotgun.com/runescape-dragonwilds-first-big-update-lets-you-live-out-your-elven-roleplay-dreams-with-some-new-cosmetics-and-a-snazzy-lyre",
+    "has_body": false,
+    "has_summary": true,
+    "image": "https://assetsio.gnwcdn.com/runescape-dragonwilds-luminance.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+  },
+  {
+    "id": 543,
+    "title": "Cofundador da EA diz que \"o jogo que mais me empolga agora é provavelmente o ChatGPT\"",
+    "excerpt": "Bing Gordon diz que os LLMs precisam \"descobrir como ser mais envolventes para os clientes\"",
+    "source": "GamesRadar+",
+    "category": "Notícias",
+    "published_at": "2026-12-08T17:27:36.000Z",
+    "link": "https://www.gamesradar.com/games/ea-co-founder-says-the-game-that-excites-me-the-most-right-now-is-probably-chatgpt/",
+    "has_body": false,
+    "has_summary": true,
+    "image": "https://cdn.mos.cms.futurecdn.net/pUtPkbztQyoDFsfpNekR29-1920-80.jpg"
+  },
+  {
+    "id": 541,
+    "title": "Futuro totalmente digital da Sony para o PlayStation agora parece irreversível, diz relatório",
+    "excerpt": "Embora saibamos que a Sony pretende encerrar a produção de discos físicos de jogos de PlayStation em janeiro de 2028, há supostamente uma nova confirmação de que a data limite para jogos impressos em disco está próxima. Segundo uma publicação no X de 8 de dezembro…",
+    "source": "GameSpot",
+    "category": "Notícias",
+    "published_at": "2026-12-08T17:26:33.000Z",
+    "link": "https://www.gamespot.com/articles/sonys-all-digital-playstation-future-appears-irreversible-now-report/",
+    "has_body": false,
+    "has_summary": true,
+    "image": "https://images.weserv.nl/?url=www.gamespot.com/wp-content/uploads/2026/12/Corncob-TV.jpg&w=1200"
+  },
+  {
+    "id": 545,
+    "title": "Apesar do fechamento da BioWare e das demissões, cofundador da EA diz que a polêmica compra de US$ 55 bilhões vai dar certo",
+    "excerpt": "Certamente há muito dinheiro envolvido",
+    "source": "GamesRadar+",
+    "category": "Notícias",
+    "published_at": "2026-12-08T17:24:32.000Z",
+    "link": "https://www.gamesradar.com/games/despite-bioware-closure-and-layoffs-ea-co-founder-says-controversial-usd55b-buyout-will-work-because-the-publisher-is-getting-owned-by-someone-who-seems-to-love-games-and-has-deep-pockets/",
+    "has_body": false,
+    "has_summary": true,
+    "image": "https://cdn.mos.cms.futurecdn.net/fEdmdSWuCDdYumTt6ikdwi-1920-80.jpg"
+  },
+  {
+    "id": 743,
+    "title": "Um dos jogos mais estranhos dos últimos seis anos está chegando ao Apple Arcade",
+    "excerpt": "Bugsnax está chegando ao Apple Arcade como Bugsnax+ em 7 de janeiro de 2027, sem conteúdo novo. A Young Horses também provocou seu próximo jogo.",
+    "source": "IGN",
+    "category": "Lançamentos",
+    "published_at": "2026-12-08T17:21:42.000Z",
+    "link": "https://www.ign.com/articles/one-of-the-weirdest-games-of-the-last-six-years-is-coming-to-apple-arcade",
+    "has_body": false,
+    "has_summary": true,
+    "image": "https://assets-prd.ignimgs.com/2026/12/08/1-1796748742752.jpg?width=1280&format=jpg&auto=webp&quality=80"
+  },
+  {
+    "id": 569,
+    "title": "Jogo indie em que você fica bêbado com uma garota de anime chega ao Steam com avaliações \"Extremamente Positivas\"",
+    "excerpt": "Drunken Goddess Reflux é exatamente o que parece",
+    "source": "GamesRadar+",
+    "category": "Notícias",
+    "published_at": "2026-12-08T17:19:51.000Z",
+    "link": "https://www.gamesradar.com/games/roguelike/indie-game-where-you-drink-with-an-anime-girl-and-throw-up-a-lot-is-steams-latest-banger-boasts-overwhelmingly-positive-reviews-and-a-concurrent-peak-of-over-100k-players/",
+    "has_body": false,
+    "has_summary": true,
+    "image": "https://cdn.mos.cms.futurecdn.net/KrocDcjmjjSWTDfko2sq5h-1920-80.jpg"
+  },
+  {
+    "id": 506,
+    "title": "Magic: The Gathering finalmente vai para uma galáxia muito, muito distante",
+    "excerpt": "Fãs de Star Wars e de Magic finalmente vão ganhar o tão aguardado crossover",
+    "source": "Kotaku",
+    "category": "Notícias",
+    "published_at": "2026-12-08T17:19:39.000Z",
+    "link": "https://kotaku.com/magic-the-gathering-is-finally-going-to-a-galaxy-far-far-away-2001006213",
+    "has_body": false,
+    "has_summary": true,
+    "image": "https://images.weserv.nl/?url=kotaku.com/app/uploads/2026/12/image.jpg&w=1200"
+  },
+  {
+    "id": 750,
+    "title": "Saros volta ao menor preço na Amazon (US$ 30)",
+    "excerpt": "Saros para PS5 está novamente em promoção na Amazon por apenas US$ 29,97, voltando ao menor preço até agora na varejista. Isso também iguala o ponto mais baixo que vimos durante as promoções da Black Friday, um desconto enorme de 57% sobre o preço de tabela.",
+    "source": "IGN",
+    "category": "Notícias",
+    "published_at": "2026-12-08T17:18:58.000Z",
+    "link": "https://www.ign.com/articles/saros-on-sale-december-2026",
+    "has_body": false,
+    "has_summary": true,
+    "image": "https://assets-prd.ignimgs.com/2026/04/23/sarosthumb-1776950952747.png?width=1280&format=jpg&auto=webp&quality=80"
   }
 ]
