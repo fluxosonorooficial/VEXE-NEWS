@@ -193,6 +193,21 @@ footer b{color:var(--text)}
 .social-footer a{display:inline-flex;align-items:center;gap:6px;background:var(--card2);border:1px solid var(--line);color:var(--text);text-decoration:none;font-weight:800;font-size:13px;padding:8px 14px;border-radius:20px}
 .social-footer a:hover{border-color:var(--red)}
 @media(max-width:600px){.car-arrow{width:48px;height:48px;font-size:28px}.car-arrow.prev{left:6px}.car-arrow.next{right:6px}}
+/* SOBRE O SITE — link no menu, bloco no rodapé e janela com a história do
+   VEXGAME NEWS e do Vex. Reaproveita .modal/.box/.btn do leitor. */
+.tab-about{border-color:#f5b301 !important;color:#ffd76a !important}
+.about-hero{display:flex;gap:16px;align-items:center;margin:6px 0 4px}
+.about-hero img{width:88px;height:88px;border-radius:50%;object-fit:cover;border:3px solid var(--red);flex:none}
+.about-hero h2{margin:0}
+.about-hero p{margin:4px 0 0;color:var(--muted)}
+.about-sec{font-family:Anton,Impact,sans-serif;font-size:19px;letter-spacing:1px;margin:20px 0 4px;text-shadow:0 2px 8px rgba(0,0,0,.7)}
+.about-sec:first-of-type{margin-top:14px}
+.about-list{margin:8px 0 8px 18px;color:#e6e6f2}
+.about-list li{margin:6px 0}
+.about-block{border:1px solid #f5b301;border-radius:14px;padding:18px;margin-bottom:18px;background:linear-gradient(135deg,rgba(58,10,18,.5),rgba(42,10,74,.5))}
+.about-block h2{font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:1px;margin:0 0 6px;text-shadow:0 2px 8px rgba(0,0,0,.7)}
+.about-block p{margin:6px 0}
+@media(max-width:600px){.about-hero img{width:72px;height:72px}}
 </style>
 </head>
 <body>
@@ -206,6 +221,7 @@ footer b{color:var(--text)}
     <button id="tab-news" class="active" onclick="showTab('news')">📰 Notícias</button>
     <button id="tab-videos" onclick="showTab('videos')">🎬 Gameplay &amp; Trailers</button>
     <button id="tab-deals" onclick="showTab('deals')">🏷️ Promoções</button>
+    <button id="tab-about" class="tab-about" onclick="openAbout()">ℹ️ Sobre o site</button>
   </nav>
 </div></header>
 
@@ -243,6 +259,11 @@ footer b{color:var(--text)}
 </main>
 
 <footer><div class="wrap">
+  <div class="about-block">
+    <h2>ℹ️ SOBRE O VEXGAME NEWS</h2>
+    <p>O <b>VEXGAME NEWS</b> é um site de notícias de games em português, apresentado por <b>Vex</b>, apresentador virtual de notícias gamer — no TikTok e no Instagram como <b>@vexnewsbr</b>. As notícias chegam traduzidas das maiores fontes do mundo e do Brasil, são lidas completas dentro do próprio site e o site se atualiza sozinho a cada 15 minutos.</p>
+    <button class="btn" type="button" onclick="openAbout()">Ler mais sobre o site →</button>
+  </div>
   <p><b>VEXGAME NEWS</b> — apresentado por Vex. Fontes de notícias: IGN, Eurogamer, VG247, Rock Paper Shotgun, GameSpot, PC Gamer, GamesRadar+, Kotaku, Polygon, IGN Brasil, Adrenaline, Eurogamer PT, Canaltech, Flow Games e EiNerd. Promoções: Steam e Epic Games, tudo em reais (R$). Vídeos: canais oficiais de PlayStation, Xbox e Nintendo no YouTube.</p>
   <p style="margin-top:8px">Snapshot gerado em <b>08/12/2026, 18:51 (Brasília)</b> a partir do site VEXGAME NEWS. As 80 matérias trazem texto completo em português dentro do site, com o link da fonte original para conferir. Nenhuma matéria é exibida em inglês.</p>
   <p style="margin-top:8px">Atualização: esta versão estática é um retrato do site naquele horário. Para notícias novas, gere um novo snapshot (veja README-DEPLOY-GITHUB.md) ou use a versão com servidor, que atualiza sozinha a cada 15 minutos. As promoções são atualizadas 1 vez por dia pelo script update-deals.mjs.</p>
@@ -263,6 +284,35 @@ footer b{color:var(--text)}
 <div class="modal" id="player"><div class="box">
   <button class="close" onclick="closeModal('player')">✕ Fechar</button>
   <div id="player-content"></div>
+</div></div>
+
+<div class="modal" id="about"><div class="box">
+  <button class="close" onclick="closeModal('about')">✕ Fechar</button>
+  <div class="about-hero">
+    <img src="vex-avatar.webp" alt="Vex, apresentador do VEXGAME NEWS" onerror="this.style.display='none'">
+    <div><h2>SOBRE O SITE</h2>
+    <p>VEXGAME NEWS — notícias de games em português, apresentadas por Vex.</p></div>
+  </div>
+  <h3 class="about-sec">🎮 QUEM É O VEX?</h3>
+  <p>O Vex é um apresentador virtual de notícias gamer. Ele apresenta as notícias de games no TikTok e no Instagram, no perfil <b>@vexnewsbr</b> — e é ele quem apresenta o VEXGAME NEWS aqui no site.</p>
+  <h3 class="about-sec">📰 O QUE É O VEXGAME NEWS?</h3>
+  <p>O VEXGAME NEWS é um site de notícias de games em português: lançamentos, trailers, gameplays, anúncios e promoções. As matérias chegam das maiores fontes do mundo e do Brasil, já traduzidas, e são lidas completas dentro do próprio site — sem precisar sair daqui para ler a notícia.</p>
+  <h3 class="about-sec">🌍 DE ONDE VÊM AS NOTÍCIAS?</h3>
+  <p>Das maiores fontes gringas — IGN, Eurogamer, VG247, Rock Paper Shotgun, GameSpot, PC Gamer, GamesRadar+, Kotaku e Polygon — e das fontes brasileiras IGN Brasil, Adrenaline, Eurogamer PT, Canaltech, Flow Games e EiNerd. Toda matéria traz o link da fonte original, para conferir.</p>
+  <h3 class="about-sec">🔄 COMO O SITE SE ATUALIZA?</h3>
+  <ul class="about-list">
+    <li><b>Notícias:</b> atualização automática a cada 15 minutos.</li>
+    <li><b>Promoções:</b> ofertas da Steam em reais (R$) e jogos grátis, atualizadas 1 vez por dia, às 9h.</li>
+    <li><b>Vídeos e trailers:</b> gameplay e trailers oficiais, que tocam dentro do próprio site.</li>
+  </ul>
+  <h3 class="about-sec">📱 SIGA O VEX</h3>
+  <p>TikTok e Instagram: <b>@vexnewsbr</b></p>
+  <div class="share-row">
+    <a class="share-btn" style="background:#000;border:1px solid #444" href="https://www.tiktok.com/@vexnewsbr" target="_blank" rel="noopener">🎵 TikTok @vexnewsbr</a>
+    <a class="share-btn ig" href="https://www.instagram.com/vexnewsbr" target="_blank" rel="noopener">📸 Instagram @vexnewsbr</a>
+    <a class="share-btn wa" href="https://wa.me/?text=VEXGAME%20NEWS%20%E2%80%94%20not%C3%ADcias%20de%20games%20em%20portugu%C3%AAs%20https%3A%2F%2Fvexgamenews.com.br" target="_blank" rel="noopener">💬 Compartilhar o site no WhatsApp</a>
+  </div>
+  <button class="btn ghost" onclick="closeModal('about')">← Voltar ao site</button>
 </div></div>
 
 <script>
@@ -523,10 +573,12 @@ function openVideo(vid){
     <button class="btn ghost" onclick="closeModal('player')">← Voltar para os vídeos</button>`;
   document.getElementById('player').classList.add('open');
 }
+function openAbout(){ document.getElementById('about').classList.add('open'); }
 function closeModal(id){document.getElementById(id).classList.remove('open');if(id==='player')document.getElementById('player-content').innerHTML='';if(id==='reader'){ try{ history.replaceState(null, '', SITE_URL + '/'); }catch(e){} }}
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal('reader');closeModal('player');}else if(!document.getElementById('reader').classList.contains('open') && !document.getElementById('player').classList.contains('open')){if(e.key==='ArrowLeft')carGo(carIdx-1,true);if(e.key==='ArrowRight')carGo(carIdx+1,true);}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal('reader');closeModal('player');closeModal('about');}else if(!document.getElementById('reader').classList.contains('open') && !document.getElementById('player').classList.contains('open') && !document.getElementById('about').classList.contains('open')){if(e.key==='ArrowLeft')carGo(carIdx-1,true);if(e.key==='ArrowRight')carGo(carIdx+1,true);}});
 document.getElementById('reader').addEventListener('click',e=>{if(e.target.id==='reader')closeModal('reader')});
 document.getElementById('player').addEventListener('click',e=>{if(e.target.id==='player')closeModal('player')});
+document.getElementById('about').addEventListener('click',e=>{if(e.target.id==='about')closeModal('about')});
 render();
 // Link direto para uma matéria: https://vexgamenews.com.br/?noticia=<id>
 // (é o link que os botões de compartilhar usam). Abre a matéria na hora.
