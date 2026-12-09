@@ -11,6 +11,7 @@
 <script src="articles.js"></script>
 <script src="full-articles.js"></script>
 <script src="videos.js"></script>
+<script src="deals.js"></script>
 <style>
 :root{--bg:#0b0b14;--card:#171724;--card2:#1f1f30;--text:#f2f2f8;--muted:#a9a9c0;--red:#e63946;--purple:#7b2ff7;--line:#2a2a40}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -32,13 +33,40 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
 .filters{display:flex;gap:8px;flex-wrap:wrap;padding:12px 0}
 .filters button{background:var(--card2);color:var(--muted);border:1px solid var(--line);border-radius:16px;padding:6px 12px;cursor:pointer;font-size:13px}
 .filters button.active{background:var(--purple);color:#fff;border-color:var(--purple)}
-.hero{background:linear-gradient(135deg,#3a0a12,#2a0a4a);border:1px solid var(--line);border-radius:14px;padding:22px;margin:14px 0;cursor:pointer}
-.hero .kicker{color:#ffb3c1;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
-.hero h2{font-family:Anton,Impact,sans-serif;font-size:30px;line-height:1.15;margin:8px 0}
-.hero p{color:#d8d8ea}
+.hero{background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,.78)),linear-gradient(135deg,#3a0a12,#2a0a4a);border:1px solid var(--line);border-radius:14px;padding:22px;margin:14px 0;cursor:pointer}
+.hero .kicker{color:#ffc2cd;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.9)}
+.hero h2{font-family:Anton,Impact,sans-serif;font-size:30px;line-height:1.15;margin:8px 0;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.65),0 4px 16px rgba(0,0,0,.9)}
+.hero p{color:#ececf6;text-shadow:0 1px 6px rgba(0,0,0,.85)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;padding-bottom:24px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;cursor:pointer}
-.card:hover{border-color:var(--red)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;cursor:pointer;transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease}
+.card:hover{border-color:var(--red);transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.card h3{text-shadow:0 1px 4px rgba(0,0,0,.6)}
+.modal h2{text-shadow:0 2px 8px rgba(0,0,0,.7)}
+/* Promoções */
+.deals-head{background:linear-gradient(180deg,rgba(0,0,0,.5),rgba(0,0,0,.8)),linear-gradient(135deg,#0a2e12,#123a1a 55%,#2a0a4a);border:1px solid var(--line);border-radius:14px;padding:22px;margin:14px 0}
+.deals-head h2{font-family:Anton,Impact,sans-serif;font-size:30px;line-height:1.15;margin:6px 0;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.65),0 4px 16px rgba(0,0,0,.9)}
+.deals-head p{color:#ececf6;text-shadow:0 1px 6px rgba(0,0,0,.85)}
+.deal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;padding-bottom:24px}
+.deal-card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease}
+.deal-card:hover{border-color:#22c55e;transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.deal-cover{position:relative;aspect-ratio:16/9;overflow:hidden;background:linear-gradient(135deg,#0a2e12,#2a0a4a)}
+.deal-cover img{width:100%;height:100%;object-fit:cover;display:block}
+.deal-badge{position:absolute;top:8px;left:8px;background:#16a34a;color:#fff;font-weight:800;font-size:15px;padding:4px 10px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.6)}
+.deal-badge.free{background:#e63946}
+.deal-body{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.deal-body h3{font-size:15px;line-height:1.35}
+.deal-store{display:inline-block;background:var(--card2);border:1px solid var(--line);color:var(--text);font-size:11px;font-weight:800;padding:2px 8px;border-radius:20px}
+.deal-prices{display:flex;align-items:baseline;gap:8px;margin-top:auto}
+.deal-old{color:var(--muted);text-decoration:line-through;font-size:13px}
+.deal-new{color:#4ade80;font-size:20px;font-weight:800}
+.deal-new.free{color:#ff8fa3}
+.deal-link{display:inline-block;background:#16a34a;color:#fff;font-weight:800;text-decoration:none;text-align:center;padding:9px 12px;border-radius:8px;font-size:14px}
+.deal-link:hover{background:#22c55e}
+.deal-sec{font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:1px;margin:18px 0 4px;text-shadow:0 2px 8px rgba(0,0,0,.7)}
+.deal-sec-sub{color:var(--muted);font-size:13px;margin-bottom:12px}
+.deal-note{color:var(--muted);font-size:12px;padding-bottom:24px}
+.free-until{color:#4ade80;font-size:13px;font-weight:700}
+.free-until.soon{color:#fbbf24}
 .cover{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:10px 10px 0 0;margin:-16px -16px 12px;background:linear-gradient(135deg,#3a0a12,#2a0a4a)}
 .cover img{width:100%;height:100%;object-fit:cover;display:block}
 .cover .fallback-label{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:2px;color:#ff8fa3;opacity:.9}
@@ -82,11 +110,12 @@ footer b{color:var(--text)}
   <nav class="tabs">
     <button id="tab-news" class="active" onclick="showTab('news')">📰 Notícias</button>
     <button id="tab-videos" onclick="showTab('videos')">🎬 Gameplay &amp; Trailers</button>
+    <button id="tab-deals" onclick="showTab('deals')">🏷️ Promoções</button>
   </nav>
 </div></header>
 
 <main class="wrap">
-  <div class="search"><input id="q" type="search" placeholder="Buscar notícia ou jogo... (ex.: GTA 6, Portal 2, Marvel)" oninput="render()"></div>
+  <div class="search" id="search-bar"><input id="q" type="search" placeholder="Buscar notícia ou jogo... (ex.: GTA 6, Portal 2, Marvel)" oninput="render()"></div>
   <div id="news-view">
     <div class="filters" id="filters"></div>
     <div id="hero"></div>
@@ -96,12 +125,35 @@ footer b{color:var(--text)}
   <div id="videos-view" style="display:none">
     <div class="grid" id="vgrid" style="padding-top:16px"></div>
   </div>
+  <div id="deals-view" style="display:none">
+    <div class="deals-head">
+      <div class="kicker" style="color:#bbf7d0;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.9)">🏷️ Ofertas verificadas • Atualizado <span id="deals-date"></span></div>
+      <h2>PROMOÇÕES DE GAMES</h2>
+      <p>Os melhores descontos do momento — Steam em reais (R$) e outras lojas em dólares (US$). O preço é o da loja na hora da conferência e pode mudar.</p>
+    </div>
+    <div class="filters" id="deal-filters"></div>
+    <h3 class="deal-sec">🎮 JOGOS GRÁTIS AGORA</h3>
+    <p class="deal-sec-sub">Jogos gratuitos por tempo limitado na Epic Games Store — resgate antes do prazo acabar.</p>
+    <div class="deal-grid" id="free-grid"></div>
+    <h3 class="deal-sec">🆓 GRÁTIS PARA JOGAR NA STEAM</h3>
+    <p class="deal-sec-sub">Os jogos gratuitos mais jogados na Steam — sempre grátis, sem prazo.</p>
+    <div class="deal-grid" id="f2p-grid"></div>
+    <h3 class="deal-sec">🔥 MAIOR DESCONTO</h3>
+    <div id="deal-hero"></div>
+    <h3 class="deal-sec">💰 OFERTAS STEAM EM REAIS</h3>
+    <p class="deal-sec-sub">Preços direto da Steam Brasil, conferidos na data acima.</p>
+    <div class="deal-grid" id="deal-grid-br"></div>
+    <h3 class="deal-sec">🌍 MAIS OFERTAS — GOG, EPIC E OUTRAS</h3>
+    <p class="deal-sec-sub">Preços em dólares (US$) via CheapShark. <button class="btn ghost" style="margin:0;padding:6px 12px;font-size:13px" onclick="fetchLiveDeals()">🔄 Buscar ofertas ao vivo</button> <span id="live-status" style="color:var(--muted)"></span></p>
+    <div class="deal-grid" id="deal-grid-usd"></div>
+    <p class="deal-note">Fontes: Steam (preços em R$) e CheapShark (GOG, Epic Games, Fanatical e Steam — preços em US$). Ofertas por tempo limitado: o desconto pode acabar a qualquer momento. O VEXGAME NEWS não vende os jogos — o botão leva direto para a loja oficial.</p>
+  </div>
 </main>
 
 <footer><div class="wrap">
-  <p><b>VEXGAME NEWS</b> — apresentado por Vex. Fontes: IGN, Eurogamer, VG247, Rock Paper Shotgun, GameSpot, PC Gamer, GamesRadar+, Kotaku e Polygon. Vídeos: canais oficiais de PlayStation, Xbox e Nintendo no YouTube.</p>
-  <p style="margin-top:8px">Snapshot gerado em <b>08/12/2026, 18:51 (Brasília)</b> a partir do site VEXGAME NEWS. 70 das 80 matérias trazem a capa original da fonte; as 10 do GameSpot abrem com gradiente porque a fonte bloqueia o acesso à capa. Matérias com texto completo em português trazem o selo verde; as demais abrem com o resumo em português e o link da fonte original para conferir. Nenhuma matéria é exibida em inglês.</p>
-  <p style="margin-top:8px">Atualização: esta versão estática é um retrato do site naquele horário. Para notícias novas, gere um novo snapshot (veja README-DEPLOY-GITHUB.md) ou use a versão com servidor, que atualiza sozinha a cada 15 minutos.</p>
+  <p><b>VEXGAME NEWS</b> — apresentado por Vex. Fontes de notícias: IGN, Eurogamer, VG247, Rock Paper Shotgun, GameSpot, PC Gamer, GamesRadar+, Kotaku, Polygon, IGN Brasil, Adrenaline, Eurogamer PT, Canaltech, Flow Games e EiNerd. Promoções: Steam (preços em R$) e CheapShark (preços em US$). Vídeos: canais oficiais de PlayStation, Xbox e Nintendo no YouTube.</p>
+  <p style="margin-top:8px">Snapshot gerado em <b>08/12/2026, 18:51 (Brasília)</b> a partir do site VEXGAME NEWS. As 80 matérias trazem texto completo em português dentro do site, com o link da fonte original para conferir. Nenhuma matéria é exibida em inglês.</p>
+  <p style="margin-top:8px">Atualização: esta versão estática é um retrato do site naquele horário. Para notícias novas, gere um novo snapshot (veja README-DEPLOY-GITHUB.md) ou use a versão com servidor, que atualiza sozinha a cada 15 minutos. As promoções são atualizadas pelo script update-deals.mjs (veja COMO-SUBIR-PROMOCOES.md) ou ao vivo pelo botão na aba Promoções.</p>
 </div></footer>
 
 <div class="modal" id="reader"><div class="box">
@@ -122,12 +174,101 @@ let activeCat = 'Todas';
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
 function relTime(iso){const d=new Date(iso);const h=Math.floor((Date.now()-d)/1000/3600);if(h<1)return 'agora mesmo';if(h<24)return 'há '+h+'h';return d.toLocaleDateString('pt-BR')}
 function fmtDur(s){if(!s)return '';const m=Math.floor(s/60),r=s%60;return m+':'+String(r).padStart(2,'0')}
+const DEALS = window.VEX_DEALS || { steam_br: [], cheapshark_usd: [] };
+let activeDealStore = 'Todas';
 function showTab(t){
   document.getElementById('news-view').style.display=t==='news'?'block':'none';
   document.getElementById('videos-view').style.display=t==='videos'?'block':'none';
+  document.getElementById('deals-view').style.display=t==='deals'?'block':'none';
+  document.getElementById('search-bar').style.display=t==='deals'?'none':'block';
   document.getElementById('tab-news').classList.toggle('active',t==='news');
   document.getElementById('tab-videos').classList.toggle('active',t==='videos');
+  document.getElementById('tab-deals').classList.toggle('active',t==='deals');
   if(t==='videos')renderVideos();
+  if(t==='deals')renderDeals();
+}
+function dealCard(d){
+  const free = d.saleLabel==='GRÁTIS' || d.discount>=100;
+  return `<article class="deal-card">
+    <div class="deal-cover">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge${free?' free':''}">${free?'GRÁTIS':'-'+d.discount+'%'}</span></div>
+    <div class="deal-body">
+      <h3>${esc(d.title)}</h3>
+      <div><span class="deal-store">${esc(d.store)} • ${d.currency==='BRL'?'R$':'US$'}</span></div>
+      <div class="deal-prices"><span class="deal-old">${esc(d.normalLabel)}</span><span class="deal-new${free?' free':''}">${esc(d.saleLabel)}</span></div>
+      <a class="deal-link" href="${esc(d.link)}" target="_blank" rel="noopener">Ver oferta na ${esc(d.store)} ↗</a>
+    </div>
+  </article>`;
+}
+function freeCard(d, soon){
+  return `<article class="deal-card">
+    <div class="deal-cover">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge free">${soon?'EM BREVE':'GRÁTIS'}</span></div>
+    <div class="deal-body">
+      <h3>${esc(d.title)}</h3>
+      <div><span class="deal-store">${esc(d.store)}</span></div>
+      ${soon
+        ? `<p class="free-until soon">🕐 Grátis de ${esc(d.fromLabel)} até ${esc(d.untilLabel)}</p>`
+        : d.untilLabel ? `<p class="free-until">⏰ Grátis até ${esc(d.untilLabel)}</p>` : `<p class="free-until">Grátis para resgatar</p>`}
+      ${d.originalLabel?`<p style="color:var(--muted);font-size:13px">De <s>${esc(d.originalLabel)}</s> por <b style="color:#4ade80">R$ 0,00</b></p>`:''}
+      <a class="deal-link" href="${esc(d.link)}" target="_blank" rel="noopener">${soon?'Ver na Epic Games ↗':'Resgatar grátis ↗'}</a>
+    </div>
+  </article>`;
+}
+function renderDeals(){
+  const br = DEALS.steam_br || [];
+  const usd = DEALS.cheapshark_usd || [];
+  const fg = DEALS.free_games || { epic_current: [], epic_upcoming: [], steam_f2p: [] };
+  document.getElementById('deals-date').textContent = DEALS.generated_at || '';
+  const stores = ['Todas', ...new Set([...br, ...usd].map(d=>d.store))];
+  document.getElementById('deal-filters').innerHTML = stores.map(s=>`<button class="${s===activeDealStore?'active':''}" onclick="activeDealStore='${esc(s)}';renderDeals()">${esc(s)}</button>`).join('');
+  const all = [...br, ...usd].filter(d=>activeDealStore==='Todas'||d.store===activeDealStore);
+  const best = [...all].sort((a,b)=>b.discount-a.discount)[0];
+  document.getElementById('deal-hero').innerHTML = best ? `<div class="hero" style="margin-top:0" onclick="window.open('${esc(best.link)}','_blank','noopener')"><div class="kicker">🏆 Melhor desconto • ${esc(best.store)} • -${best.discount}%</div><h2>${esc(best.title)}</h2><p>De <s>${esc(best.normalLabel)}</s> por <b style="color:#4ade80">${esc(best.saleLabel)}</b> — clique para abrir a oferta na loja oficial.</p></div>` : '';
+  const brF = br.filter(d=>activeDealStore==='Todas'||d.store===activeDealStore);
+  const usdF = usd.filter(d=>activeDealStore==='Todas'||d.store===activeDealStore);
+  document.getElementById('deal-grid-br').innerHTML = brF.map(dealCard).join('') || '<p class="empty">Nenhuma oferta Steam neste filtro.</p>';
+  document.getElementById('deal-grid-usd').innerHTML = usdF.map(dealCard).join('') || '<p class="empty">Nenhuma oferta de outras lojas neste filtro.</p>';
+  const freeNow = [...(fg.epic_current||[]), ...(fg.epic_upcoming||[]).map(d=>({...d, _soon:true}))];
+  document.getElementById('free-grid').innerHTML = freeNow.length
+    ? freeNow.map(d=>freeCard(d, d._soon)).join('')
+    : '<p class="empty">Nenhum jogo grátis por tempo limitado no momento — volte na próxima atualização.</p>';
+  document.getElementById('f2p-grid').innerHTML = (fg.steam_f2p||[]).map(d=>`
+    <article class="deal-card">
+      <div class="deal-cover">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge free">GRÁTIS</span></div>
+      <div class="deal-body">
+        <h3>${esc(d.title)}</h3>
+        <div><span class="deal-store">${esc(d.store)}</span></div>
+        <p class="free-until">Sempre grátis para jogar</p>
+        <a class="deal-link" href="${esc(d.link)}" target="_blank" rel="noopener">Jogar grátis na Steam ↗</a>
+      </div>
+    </article>`).join('') || '<p class="empty">Sem destaques grátis no momento.</p>';
+}
+async function fetchLiveDeals(){
+  const st = document.getElementById('live-status');
+  st.textContent = 'buscando ofertas ao vivo...';
+  const CS = { 1: 'Steam', 7: 'GOG', 25: 'Epic Games', 15: 'Fanatical' };
+  try{
+    const out = [];
+    for (const [id, store] of Object.entries(CS)){
+      const r = await fetch('https://www.cheapshark.com/api/1.0/deals?storeID='+id+'&sortBy=DealRating&desc=0&pageSize=6', { signal: AbortSignal.timeout(12000) });
+      if(!r.ok) continue;
+      const list = await r.json();
+      for (const x of list){
+        const sale = parseFloat(x.salePrice), normal = parseFloat(x.normalPrice);
+        if(!isFinite(sale) || !isFinite(normal) || normal <= 0) continue;
+        const disc = Math.round(parseFloat(x.savings));
+        if(disc < 30) continue;
+        out.push({ title: x.title.trim(), image: x.thumb || null, store, currency: 'USD',
+          normalLabel: 'US$ ' + normal.toFixed(2), saleLabel: sale === 0 ? 'GRÁTIS' : 'US$ ' + sale.toFixed(2),
+          discount: disc, rating: parseFloat(x.dealRating) || 0,
+          link: 'https://www.cheapshark.com/redirect?dealID=' + x.dealID });
+      }
+    }
+    const seen = new Set();
+    DEALS.cheapshark_usd = out.filter(d=>{ const k=d.title.toLowerCase(); if(seen.has(k)) return false; seen.add(k); return true; })
+      .sort((a,b)=>b.rating-a.rating).slice(0,16);
+    st.textContent = 'atualizado agora — ' + DEALS.cheapshark_usd.length + ' ofertas ao vivo.';
+    renderDeals();
+  }catch(e){ st.textContent = 'não foi possível buscar ao vivo agora — mostrando as ofertas conferidas em ' + (DEALS.generated_at || '') + '.'; }
 }
 function coverHtml(img){return img?`<div class="cover"><img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:`<div class="cover"><span class="fallback-label">VEXGAME NEWS</span></div>`;}
 function render(){
