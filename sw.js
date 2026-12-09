@@ -10,7 +10,7 @@
  * e publique o sw.js novo junto com os arquivos alterados.
  */
 
-const CACHE_NAME = 'vexgame-v1';
+const CACHE_NAME = 'vexgame-v2';
 
 // Shell do app: arquivos estáticos que mudam raramente.
 const SHELL_FILES = [
@@ -21,24 +21,30 @@ const SHELL_FILES = [
   '/manifest.json'
 ];
 
-// Dados que mudam com frequência: sempre tentar a rede primeiro.
+// Dados e HTML que mudam com frequência: sempre tentar a rede primeiro.
+// O index.html entrou aqui em 09/12/2026: com cache-first ele ficava velho
+// no celular do visitante depois de cada atualização do site.
 const NETWORK_FIRST = [
   'articles.js',
   'articles.json',
   'full-articles.js',
   'deals.js',
-  'videos.js'
+  'videos.js',
+  'index.html'
 ];
 
 function isNetworkFirst(url) {
+  // A home (/) é o index.html — também network-first.
+  if (url.pathname === '/' || url.pathname === '/index.html') return true;
   return NETWORK_FIRST.some(function (name) {
     return url.pathname.endsWith('/' + name);
   });
 }
 
-// Instala: pré-carrega o shell. Não usa skipWaiting para não trocar
-// o SW no meio de uma sessão aberta do usuário.
+// Instala: pré-carrega o shell e assume na hora (skipWaiting), para o
+// visitante receber a versão nova sem precisar fechar todas as abas.
 self.addEventListener('install', function (event) {
+  self.skipWaiting();
   event.waitUntil(
     caches.open(CACHE_NAME)
       .then(function (cache) { return cache.addAll(SHELL_FILES); })
