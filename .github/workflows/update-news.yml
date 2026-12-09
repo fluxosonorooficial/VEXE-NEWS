@@ -6,7 +6,8 @@
 #   2. Traduz SÓ as matérias novas para PT-BR (Google Translate público,
 #      com MyMemory de reserva — nenhum dos dois precisa de chave paga).
 #   3. Se houver mudança, commita articles.js / articles.json /
-#      full-articles.js / sitemap.xml na branch main. O GitHub Pages reconstrói o site
+#      full-articles.js / sitemap.xml e as páginas de compartilhamento
+#      noticia/<id>/index.html na branch main. O GitHub Pages reconstrói o site
 #      sozinho em 1 a 3 minutos.
 #
 # Observações honestas:
@@ -57,7 +58,7 @@ jobs:
         run: |
           git config user.name "vexgame-news-bot"
           git config user.email "vexgame-news-bot@users.noreply.github.com"
-          git add articles.js articles.json full-articles.js sitemap.xml
+          git add articles.js articles.json full-articles.js sitemap.xml noticia/
           if git diff --cached --quiet; then
             echo "Nenhuma matéria nova. Nada para publicar."
           else
