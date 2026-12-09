@@ -1,7 +1,7 @@
 // update-news.mjs — Atualização automática do VEXGAME NEWS (GitHub Pages)
 // Versão 5 (v5): texto completo MAIS RÁPIDO e com prioridade para as BR.
 //   - O limite de texto completo por rodada subiu de 2 novas + 2 antigas
-//     para 8 novas + 4 antigas (12 por rodada), com o mesmo teto de 120s.
+//     para 12 novas + 6 antigas (18 por rodada), com o mesmo teto de 120s.
 //     Motivo: quando o agendamento do GitHub falha algumas rodadas,
 //     entram ~19 notícias novas de uma vez e só 2 ganhavam texto — o
 //     total com texto completo caía de 62 para 41 e depois para 25.
@@ -11,12 +11,13 @@
 // Matérias BR já chegam em PT-BR com texto completo — sem tradução,
 // sem gastar a cota gratuita — e entram no site junto com as gringas.
 // ---------------------------------------------------------------------------
-// Roda no GitHub Actions a cada 15 minutos (e manualmente, quando quiser).
+// Roda no GitHub Actions a cada 5 minutos (e manualmente, quando quiser).
 // O que ele faz:
 //   1. Baixa os RSS das fontes gringas (IGN, Eurogamer, VG247, Rock Paper
 //      Shotgun, GameSpot, PC Gamer, GamesRadar+, Kotaku, Polygon) e das
 //      fontes brasileiras (IGN Brasil, Adrenaline, Eurogamer PT, Canaltech
-//      Games e Flow Games). Adrenaline e Canaltech têm feeds gerais, então
+//      Games, Flow Games, EiNerd, MeuPS, PSX Brasil, GameVicio e Critical
+//      Hits). Adrenaline e Canaltech têm feeds gerais, então
 //      só entram as matérias de games (categoria "Games" no Adrenaline,
 //      link /games/ no Canaltech).
 //   2. Compara com as notícias que já estão no site (articles.json) e
@@ -29,11 +30,11 @@
 //       proxy images.weserv.nl, porque o navegador bloqueia o hotlink
 //       direto deles (Cloudflare/anti-robô) e a capa ficava em branco.
 //       Matérias antigas sem capa também são corrigidas (até 10/rodada).
-//   2c. Texto completo: as 8 primeiras matérias novas e as 4 matérias
+//   2c. Texto completo: as 12 primeiras matérias novas e as 6 matérias
 //       antigas sem texto ganham o corpo completo em PT-BR por rodada,
 //       com prioridade para as BR (corpo direto do RSS, sem tradução).
 //       Nas BR, o corpo vem direto do RSS ou da página original, já em
-//       português, sem traduzir — por isso ele conta no limite de 8+4
+//       português, sem traduzir — por isso ele conta no limite de 12+6
 //       corpos por rodada, mas NÃO no limite de tradução.
 //       Se a fonte bloquear ou a tradução falhar, a matéria fica só com
 //       o resumo e é tentada de novo depois (24h para bloqueio, 6h para
@@ -77,8 +78,8 @@ const ROOT = process.cwd(); // no Actions, o job roda na raiz do repositório
 const MAX_ARTICLES = 200;
 const MAX_NEW_PER_RUN = 12; // protege as cotas gratuitas de tradução (só as gringas contam)
 const MAX_BR_NEW_PER_RUN = 12; // matérias BR novas por rodada (já em PT-BR, sem tradução — o limite aqui é só para não virar o site de uma vez)
-const MAX_FULL_NEW_PER_RUN = 8; // v5: texto completo — 8 matérias novas por rodada (era 2). Quando o agendamento falha e entram ~19 novas de uma vez, 2 por rodada não davam conta e o total com texto caía rodada após rodada.
-const MAX_FULL_BACKFILL_PER_RUN = 4; // v5: texto completo — 4 matérias antigas sem texto por rodada (era 2). O teto de tempo (BODY_BUDGET_MS, 120s) continua valendo: se estourar, o resto fica para a próxima rodada.
+const MAX_FULL_NEW_PER_RUN = 12; // v5: texto completo — 12 matérias novas por rodada (era 8). Quando o agendamento falha e entram ~19 novas de uma vez, 2 por rodada não davam conta e o total com texto caía rodada após rodada.
+const MAX_FULL_BACKFILL_PER_RUN = 6; // v5: texto completo — 6 matérias antigas sem texto por rodada (era 4). O teto de tempo (BODY_BUDGET_MS, 120s) continua valendo: se estourar, o resto fica para a próxima rodada.
 const BODY_FETCH_TIMEOUT_MS = 12000; // buscar a página da matéria: 1 tentativa curta
 const BODY_MAX_CHARS = 6000; // corpo em inglês: no máximo 6 mil caracteres (o resto é cortado no fim de um parágrafo)
 const BODY_CHUNK_CHARS = 1200; // tradução do corpo: em pedaços de até 1.200 caracteres
@@ -140,6 +141,10 @@ const BR_FEEDS = [
   { source: "Canaltech", url: "https://canaltech.com.br/rss", filter: "games-link" },
   { source: "Flow Games", url: "https://flowgames.gg/feed" },
   { source: "EiNerd", url: "https://www.einerd.com/feed/" },
+  { source: "MeuPS", url: "https://meups.com.br/feed/" },
+  { source: "PSX Brasil", url: "https://psxbrasil.com.br/feed/" },
+  { source: "GameVicio", url: "https://www.gamevicio.com/feed", filter: "games-category" },
+  { source: "Critical Hits", url: "https://criticalhits.com.br/feed/" },
 ];
 
 // ---------------------------------------------------------------- util
@@ -674,7 +679,7 @@ function buildRss(articles) {
   lines.push("  <channel>");
   lines.push("    <title>VEXGAME NEWS</title>");
   lines.push(`    <link>${SITE_URL}/</link>`);
-  lines.push("    <description>Notícias de games em português, atualizadas a cada 15 minutos — lançamentos, trailers, ofertas e reviews.</description>");
+  lines.push("    <description>Notícias de games em português, atualizadas a cada 5 minutos — lançamentos, trailers, ofertas e reviews.</description>");
   lines.push("    <language>pt-BR</language>");
   lines.push(`    <lastBuildDate>${rfc822(newest)}</lastBuildDate>`);
   for (const a of valid) {
@@ -1030,7 +1035,7 @@ async function main() {
   console.log(`  Capas: novas diretas ${imgStats.newDirect} | novas via weserv ${imgStats.newWeserv} | via og:image ${imgStats.newOg} | novas sem capa ${imgStats.newMissing} | backfill ok ${imgStats.backfilled} (weserv ${imgStats.backfillWeserv}) | backfill sem capa ${imgStats.backfillFailed} | reparadas (direta -> weserv) ${imgStats.repaired}`);
 
   // 4c. Texto completo em PT-BR — matérias novas e backfill gradual.
-  // Limite duro v5: 8 novas + 4 antigas por rodada (era 2+2). O corpo é
+  // Limite duro v5: 12 novas + 6 antigas por rodada (era 8+4). O corpo é
   // longo e a tradução gratuita tem cota, mas 2+2 não dava conta quando
   // o agendamento falha e entram ~19 novas de uma vez — o total com
   // texto caía de 62 para 41 e depois para 25 em poucas rodadas. O teto
@@ -1047,7 +1052,7 @@ async function main() {
     if (new Date(entry.body_retry_after).getTime() > Date.now()) { bodyStats.skippedRetry++; return true; }
     return false;
   }
-  const BR_SOURCE_NAMES = new Set(["IGN Brasil", "Adrenaline", "Eurogamer PT", "Canaltech", "Flow Games", "EiNerd"]);
+  const BR_SOURCE_NAMES = new Set(["IGN Brasil", "Adrenaline", "Eurogamer PT", "Canaltech", "Flow Games", "EiNerd", "MeuPS", "PSX Brasil", "GameVicio", "Critical Hits"]);
   const isBrArticle = (a) => a.source_br === true || BR_SOURCE_NAMES.has(a.source);
   async function tryFullBody(article, isNew) {
     const label = isNew ? "novo" : "backfill";
@@ -1070,7 +1075,7 @@ async function main() {
     if (!bodyBudgetLeft()) { console.log(`  Texto completo (${label}): "${article.title.slice(0, 50)}..." -> sem orçamento de tempo nesta rodada`); return; }
     console.log(`  Texto completo (${label}): "${article.title.slice(0, 60)}..." (${article.source}${isBr ? " — BR" : ""})`);
     // BR: corpo já em português — o RSS já foi tentado acima; resta a
-    // página original, sem traduzir. O corpo BR conta no limite de 8+4
+    // página original, sem traduzir. O corpo BR conta no limite de 12+6
     // corpos por rodada, mas NÃO no limite de tradução (não há tradução
     // nenhuma aqui).
     if (isBr) {
@@ -1122,7 +1127,7 @@ async function main() {
       return new Date(b.published_at) - new Date(a.published_at);
     });
   }
-  // Novas: até 8 nesta rodada, BR primeiro, mais novas primeiro.
+  // Novas: até 12 nesta rodada, BR primeiro, mais novas primeiro.
   const newBodyQueue = sortBodyQueue(translated).slice(0, MAX_FULL_NEW_PER_RUN);
   console.log(`  Fila de texto completo (novas): ${newBodyQueue.length} na vez — BR ${newBodyQueue.filter((a) => isBrArticle(a)).length} | gringas ${newBodyQueue.filter((a) => !isBrArticle(a)).length}`);
   for (const item of newBodyQueue) await tryFullBody(item, true);
@@ -1172,7 +1177,7 @@ async function main() {
     `window.VEX_ARTICLES = ${JSON.stringify(merged)};\n`;
   const fullJs =
     `// Matérias completas em PT-BR — atualizado automaticamente em ${stamp} (Brasília).\n` +
-    `// Matérias com "body" abrem com o texto completo em português; as demais trazem o resumo em PT-BR e o link da fonte original. O texto completo chega aos poucos (8 novas + 4 antigas por rodada, BR primeiro). Fontes BR (IGN Brasil, Adrenaline, Eurogamer PT, Canaltech, Flow Games e EiNerd) já publicam em português: entram com texto completo sem tradução.\n` +
+    `// Matérias com "body" abrem com o texto completo em português; as demais trazem o resumo em PT-BR e o link da fonte original. O texto completo chega aos poucos (12 novas + 6 antigas por rodada, BR primeiro). Fontes BR (IGN Brasil, Adrenaline, Eurogamer PT, Canaltech, Flow Games, EiNerd, MeuPS, PSX Brasil, GameVicio e Critical Hits) já publicam em português: entram com texto completo sem tradução.\n` +
     `window.VEX_FULL = ${JSON.stringify(full, null, 0)};\n`;
 
   const brTotal = merged.filter((a) => isBrArticle(a)).length;
@@ -1186,7 +1191,7 @@ async function main() {
 
   if (DRY_RUN) { console.log("  --dry-run: nada foi gravado."); return; }
   // Sem matéria nova traduzida, o conteúdo é idêntico ao anterior:
-  // não gravar nada evita 1 commit vazio a cada 15 minutos.
+  // não gravar nada evita 1 commit vazio a cada 5 minutos.
   const sameArticles = JSON.stringify(merged) === existingBefore;
   const sameFull = JSON.stringify(full) === JSON.stringify(existingFull);
   if (sameArticles && sameFull) {
