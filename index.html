@@ -560,7 +560,8 @@ function renderDeals(){
    Se nenhuma matéria tiver capa + texto completo, usa a mais recente com capa. */
 const DESTAQUE_MAJOR = { 'IGN': 30, 'GameSpot': 30, 'Polygon': 30, 'IGN Brasil': 30,
   'Eurogamer': 20, 'GamesRadar+': 20, 'PC Gamer': 20, 'Kotaku': 20,
-  'Rock Paper Shotgun': 20, 'Adrenaline': 20 };
+  'Rock Paper Shotgun': 20, 'Adrenaline': 20, 'MeuPS': 20, 'PSX Brasil': 20,
+  'GameVicio': 20, 'Critical Hits': 20 };
 const DESTAQUE_TOPICS = ['gta','lançamento','lançamentos','trailer','anúncio','anuncia','revela','exclusivo','the game awards','game awards','vaza','vazamento','remake','grátis','gratuito','expansão','dlc','star wars'];
 function destaqueScore(a){
   const body = FULL[a.id] && FULL[a.id].body ? FULL[a.id].body.length : 0;
