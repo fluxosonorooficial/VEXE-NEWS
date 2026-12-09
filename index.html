@@ -720,7 +720,7 @@ function openArticle(id){
   renderMaisLidas();
   const f=FULL[id]||null;
   const body=f&&f.body?f.body.split('\n\n').map(p=>`<p>${esc(p)}</p>`).join(''):'';
-  const kps=f&&f.key_points?`<div class="kp"><b>Pontos principais</b><ul>${f.key_points.map(k=>`<li>${esc(k)}</li>`).join('')}</ul></div>`:'';
+  const kps=f&&f.key_points&&f.key_points.length?`<div class="kp"><b>Pontos principais</b><ul>${f.key_points.map(k=>`<li>${esc(k)}</li>`).join('')}</ul></div>`:'';
   const summary=f&&f.summary?`<p><b>Resumo em português:</b> ${esc(f.summary)}</p>`:`<p><b>Resumo em português:</b> ${esc(a.excerpt)}</p>`;
   document.getElementById('reader-content').innerHTML=`
     <div class="meta"><span class="src">${esc(a.source.toUpperCase())}</span><span>${esc(a.category)}</span><span>${relTime(a.published_at)}</span></div>
