@@ -1,5 +1,5 @@
 window.VEX_DEALS = {
- "generated_at": "09/12/2026, 00:21:11 (Brasília)",
+ "generated_at": "09/12/2026, 07:48:01 (Brasília)",
  "steam_br": [
   {
    "title": "The Walking Dead: The Telltale Definitive Series",
@@ -14,10 +14,10 @@ window.VEX_DEALS = {
   {
    "title": "Blasphemous",
    "discount": 90,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114740/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774361/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/2114740/?cc=br",
+   "link": "https://store.steampowered.com/app/774361/?cc=br",
    "saleLabel": "R$ 13,39",
    "normalLabel": "R$ 133,90"
   },
@@ -44,12 +44,22 @@ window.VEX_DEALS = {
   {
    "title": "MONSTER HUNTER RISE",
    "discount": 80,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12200/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/12200/?cc=br",
+   "link": "https://store.steampowered.com/app/1446780/?cc=br",
    "saleLabel": "R$ 33,80",
    "normalLabel": "R$ 169,00"
+  },
+  {
+   "title": "Fallout 76",
+   "discount": 80,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg",
+   "store": "Steam",
+   "currency": "BRL",
+   "link": "https://store.steampowered.com/app/526870/?cc=br",
+   "saleLabel": "R$ 31,00",
+   "normalLabel": "R$ 155,00"
   },
   {
    "title": "Chained Echoes",
@@ -84,10 +94,10 @@ window.VEX_DEALS = {
   {
    "title": "Resident Evil Village",
    "discount": 75,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975950/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/686060/?cc=br",
+   "link": "https://store.steampowered.com/app/2975950/?cc=br",
    "saleLabel": "R$ 42,25",
    "normalLabel": "R$ 169,00"
   },
@@ -114,10 +124,10 @@ window.VEX_DEALS = {
   {
    "title": "Blasphemous 2",
    "discount": 75,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg",
+   "image": null,
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/251570/?cc=br",
+   "link": "https://store.steampowered.com/app/3124540/?cc=br",
    "saleLabel": "R$ 27,25",
    "normalLabel": "R$ 109,00"
   },
@@ -174,10 +184,10 @@ window.VEX_DEALS = {
   {
    "title": "Bully: Scholarship Edition",
    "discount": 65,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1196590/?cc=br",
+   "link": "https://store.steampowered.com/app/1151340/?cc=br",
    "saleLabel": "R$ 13,99",
    "normalLabel": "R$ 39,99"
   },
@@ -204,10 +214,10 @@ window.VEX_DEALS = {
   {
    "title": "The Witcher 3: Wild Hunt — Remastered",
    "discount": 60,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1172710/?cc=br",
+   "link": "https://store.steampowered.com/app/292030/?cc=br",
    "saleLabel": "R$ 63,99",
    "normalLabel": "R$ 159,99"
   },
@@ -274,10 +284,10 @@ window.VEX_DEALS = {
   {
    "title": "Dune: Awakening",
    "discount": 50,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774361/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/774361/?cc=br",
+   "link": "https://store.steampowered.com/app/1172710/?cc=br",
    "saleLabel": "R$ 89,50",
    "normalLabel": "R$ 179,00"
   },
@@ -310,16 +320,6 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/1284190/?cc=br",
    "saleLabel": "R$ 36,99",
    "normalLabel": "R$ 73,99"
-  },
-  {
-   "title": "Hollow Knight",
-   "discount": 50,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/header.jpg",
-   "store": "Steam",
-   "currency": "BRL",
-   "link": "https://store.steampowered.com/app/367520/?cc=br",
-   "saleLabel": "R$ 23,49",
-   "normalLabel": "R$ 46,99"
   }
  ],
  "free_games": {
@@ -385,16 +385,16 @@ window.VEX_DEALS = {
     "link": "https://store.steampowered.com/app/2767030/?cc=br"
    },
    {
-    "title": "Warframe",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/header.jpg",
-    "store": "Steam",
-    "link": "https://store.steampowered.com/app/230410/?cc=br"
-   },
-   {
     "title": "Tom Clancy's Rainbow Six Siege",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/header.jpg",
     "store": "Steam",
     "link": "https://store.steampowered.com/app/359550/?cc=br"
+   },
+   {
+    "title": "Warframe",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/header.jpg",
+    "store": "Steam",
+    "link": "https://store.steampowered.com/app/230410/?cc=br"
    }
   ]
  }
