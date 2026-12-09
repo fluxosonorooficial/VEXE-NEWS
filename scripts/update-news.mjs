@@ -178,14 +178,12 @@ const BR_FEEDS = [
 // NUNCA entra com link do Google. Se a resolução continuar falhando no
 // GitHub Actions, as buscas não agregam nada; os feeds diretos BR
 // continuam sendo a fonte confiável.
-const GOOGLE_NEWS_SEARCHES = [
-  { source: "Google Notícias: games", query: "games when:1d" },
-  { source: "Google Notícias: GTA 6", query: "GTA 6 when:1d" },
-  { source: "Google Notícias: PS5", query: "PS5 when:1d" },
-  { source: "Google Notícias: Xbox", query: "Xbox when:1d" },
-  { source: "Google Notícias: Nintendo", query: "Nintendo when:1d" },
-  { source: "Google Notícias: lançamentos", query: "lançamentos de jogos when:1d" },
-];
+// DESLIGADO em 09/12/2026 às 19:33: o log do Actions (execução 48420487981)
+// mostrou 0 de 10 links resolvidos — o Google devolve só a página-visualizador
+// e não o link real da matéria. As buscas não agregam nada; os feeds diretos
+// BR continuam sendo a fonte confiável. Para religar, basta preencher o array
+// de novo (ver RELATORIO-FONTES-CACA.md).
+const GOOGLE_NEWS_SEARCHES = [];
 
 const GN_BASE = "https://news.google.com/rss/search";
 const GN_LOCALE = "hl=pt-BR&gl=BR&ceid=BR:pt-419";
