@@ -39,7 +39,8 @@
 //       o resumo e é tentada de novo depois (24h para bloqueio, 6h para
 //       tradução).
 //   3. Regrava articles.js / articles.json / full-articles.js na raiz do
-//      repositório. O GitHub Pages reconstrói o site sozinho.
+//      repositório, e o sitemap.xml com a home + uma URL por matéria.
+//      O GitHub Pages reconstrói o site sozinho.
 //   4. NUNCA publica matéria em inglês: se a tradução falhar, a matéria
 //      fica de fora desta rodada e é tentada de novo na próxima.
 //
@@ -591,6 +592,48 @@ async function fetchBrBody(link) {
   return fetched;
 }
 
+// ------------------------------------------------------------------ sitemap
+// Sitemap do site: home + uma URL por matéria (https://vexgamenews.com.br/noticia/<id>/).
+// Regra: <lastmod> é a data (YYYY-MM-DD) do published_at de cada matéria;
+// a home usa a data da matéria mais recente e changefreq daily, as notícias
+// usam weekly. Gerado a partir da lista final de artigos, no mesmo ponto
+// em que o script grava articles.js / articles.json / full-articles.js —
+// ou seja, o sitemap só muda quando o conteúdo muda, e nunca sai vazio
+// ou desatualizado em relação ao site. Sem dependências novas.
+const SITE_URL = "https://vexgamenews.com.br";
+
+function buildSitemap(articles) {
+  const esc = (s) =>
+    String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const day = (d) => {
+    const dt = new Date(d);
+    return Number.isNaN(dt.getTime()) ? null : dt.toISOString().slice(0, 10);
+  };
+  const valid = articles.filter((a) => a && a.id != null && day(a.published_at));
+  const newest = valid.length
+    ? valid.reduce((m, a) => (a.published_at > m ? a.published_at : m), valid[0].published_at)
+    : new Date().toISOString();
+  const lines = [];
+  lines.push('<?xml version="1.0" encoding="UTF-8"?>');
+  lines.push('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">');
+  lines.push("  <url>");
+  lines.push(`    <loc>${SITE_URL}/</loc>`);
+  lines.push(`    <lastmod>${day(newest)}</lastmod>`);
+  lines.push("    <changefreq>daily</changefreq>");
+  lines.push("    <priority>1.0</priority>");
+  lines.push("  </url>");
+  for (const a of valid) {
+    lines.push("  <url>");
+    lines.push(`    <loc>${esc(`${SITE_URL}/noticia/${a.id}/`)}</loc>`);
+    lines.push(`    <lastmod>${day(a.published_at)}</lastmod>`);
+    lines.push("    <changefreq>weekly</changefreq>");
+    lines.push("    <priority>0.8</priority>");
+    lines.push("  </url>");
+  }
+  lines.push("</urlset>");
+  return lines.join("\n") + "\n";
+}
+
 // ------------------------------------------------------------------ main
 async function main() {
   console.log(`== VEXGAME NEWS — atualização automática (${new Date().toISOString()}) ==`);
@@ -968,7 +1011,10 @@ async function main() {
   writeFileSync(join(ROOT, "articles.js"), articlesJs);
   writeFileSync(join(ROOT, "articles.json"), JSON.stringify(merged, null, 2));
   writeFileSync(join(ROOT, "full-articles.js"), fullJs);
-  console.log("  Arquivos gravados: articles.js, articles.json, full-articles.js");
+  // Sitemap gerado da lista final de artigos, no mesmo ponto em que o
+  // conteúdo muda: ele acompanha exatamente o que foi publicado.
+  writeFileSync(join(ROOT, "sitemap.xml"), buildSitemap(merged));
+  console.log("  Arquivos gravados: articles.js, articles.json, full-articles.js, sitemap.xml");
 }
 
 main().catch((e) => { console.error("ERRO FATAL:", e); process.exit(1); });
