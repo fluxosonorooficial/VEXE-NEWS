@@ -1,39 +1,38 @@
-# .github/workflows/update-news.yml
-# Atualização automática do VEXGAME NEWS — a cada 15 minutos.
+# .github/workflows/update-deals.yml
+# Atualização automática das PROMOÇÕES do VEXGAME NEWS — 1 vez por dia.
 #
-# O que acontece em cada rodada:
-#   1. Baixa os RSS das 9 fontes gringas.
-#   2. Traduz SÓ as matérias novas para PT-BR (Google Translate público,
-#      com MyMemory de reserva — nenhum dos dois precisa de chave paga).
-#   3. Se houver mudança, commita articles.js / articles.json /
-#      full-articles.js na branch main. O GitHub Pages reconstrói o site
-#      sozinho em 1 a 3 minutos.
+# O que acontece em cada rodada (09:00 de Brasília, 12:00 UTC):
+#   1. Roda scripts/update-deals.mjs, que busca ofertas reais na hora:
+#      Steam Brasil (preços em R$), jogos grátis da Epic Games Store e
+#      grátis para jogar na Steam.
+#   2. Se houver mudança, commita SÓ deals.js na branch main. O GitHub
+#      Pages reconstrói o site sozinho em 1 a 3 minutos.
+#
+# Tudo em reais (R$): não há seção em dólar nem conversão de câmbio.
+# Ofertas mudam de dia em dia, por isso 1 vez por dia basta — o workflow
+# de notícias continua separado, a cada 15 minutos.
 #
 # Observações honestas:
 #   - O cron do GitHub Actions não é um relógio exato: em horários de pico
 #     a rodada pode atrasar alguns minutos. É normal.
 #   - Se o repositório ficar 60 dias sem nenhum commit manual, o GitHub
 #     pode pausar os agendamentos; basta abrir a aba Actions e reativar.
-#   - Tradução gratuita tem cota: por isso o script traduz no máximo 12
-#     matérias novas por rodada e pula (sem publicar em inglês) as que
-#     não conseguirem tradução — elas são tentadas de novo na próxima.
-#   - Para subir a cota do MyMemory de 5 mil para 50 mil caracteres/dia,
-#     crie o segredo MYMEMORY_EMAIL em Settings > Secrets and variables >
-#     Actions, com o seu próprio e-mail. É opcional.
+#   - Se uma loja estiver fora do ar na hora da rodada, o script pula
+#     aquela fonte e segue com as outras — a aba nunca fica vazia por isso.
 
-name: Atualizar notícias do VEXGAME NEWS
+name: Atualizar promoções do VEXGAME NEWS
 
 on:
   schedule:
-    # A cada 15 minutos, igual à atualização do site fullstack.
-    - cron: "*/15 * * * *"
+    # 1 vez por dia, às 09:00 de Brasília (12:00 UTC).
+    - cron: "0 12 * * *"
   workflow_dispatch: # permite rodar manualmente em Actions > Run workflow
 
 permissions:
   contents: write
 
 concurrency:
-  group: vexgame-news-update
+  group: vexgame-news-deals
   cancel-in-progress: false
 
 jobs:
@@ -48,21 +47,18 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Buscar notícias e traduzir as novas
-        env:
-          MYMEMORY_EMAIL: ${{ secrets.MYMEMORY_EMAIL }}
-        run: node scripts/update-news.mjs
+      - name: Buscar ofertas e jogos grátis
+        run: node scripts/update-deals.mjs
 
       - name: Publicar mudanças (se houver)
         run: |
           git config user.name "vexgame-news-bot"
           git config user.email "vexgame-news-bot@users.noreply.github.com"
-          git add articles.js articles.json full-articles.js
+          git add deals.js
           if git diff --cached --quiet; then
-            echo "Nenhuma matéria nova. Nada para publicar."
+            echo "Nenhuma oferta nova. Nada para publicar."
           else
-            git commit -m "Atualização automática das notícias — $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git commit -m "Atualização automática das promoções — $(date -u +'%Y-%m-%d %H:%M UTC')"
             git push
-            echo "Site atualizado. O GitHub Pages reconstrói em 1 a 3 minutos."
+            echo "Promoções atualizadas. O GitHub Pages reconstrói em 1 a 3 minutos."
           fi
-
