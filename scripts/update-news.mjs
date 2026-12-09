@@ -1,938 +1,147 @@
-// update-news.mjs — Atualização automática do VEXGAME NEWS (GitHub Pages)
-// Versão 4 (v4): além do texto completo (v3), inclui FONTES BRASILEIRAS.
-// Matérias BR já chegam em PT-BR com texto completo — sem tradução,
-// sem gastar a cota gratuita — e entram no site junto com as gringas.
-// ---------------------------------------------------------------------------
-// Roda no GitHub Actions a cada 15 minutos (e manualmente, quando quiser).
-// O que ele faz:
-//   1. Baixa os RSS das fontes gringas (IGN, Eurogamer, VG247, Rock Paper
-//      Shotgun, GameSpot, PC Gamer, GamesRadar+, Kotaku, Polygon) e das
-//      fontes brasileiras (IGN Brasil, Adrenaline, Eurogamer PT, Canaltech
-//      Games e Flow Games). Adrenaline e Canaltech têm feeds gerais, então
-//      só entram as matérias de games (categoria "Games" no Adrenaline,
-//      link /games/ no Canaltech).
-//   2. Compara com as notícias que já estão no site (articles.json) e
-//      traduz SÓ as novas gringas — título e resumo — para PT-BR.
-//      As novas BR não passam por tradução nenhuma: título, resumo e
-//      texto já estão em português (source_br=true) e não contam no
-//      limite de 12 traduções por rodada.
-//   2b. Capa de cada matéria: usa a imagem do RSS e, quando ela falta,
-//       busca a og:image da matéria. Kotaku e GameSpot são servidos via
-//       proxy images.weserv.nl, porque o navegador bloqueia o hotlink
-//       direto deles (Cloudflare/anti-robô) e a capa ficava em branco.
-//       Matérias antigas sem capa também são corrigidas (até 10/rodada).
-//   2c. Texto completo: as 2 primeiras matérias novas e as 2 matérias
-//       antigas sem texto (as mais antigas) ganham o corpo completo em
-//       PT-BR por rodada. Nas BR, o corpo vem direto do RSS ou da página
-//       original, já em português, sem traduzir — por isso ele conta no
-//       limite de 2+2 corpos por rodada, mas NÃO no limite de tradução.
-//       Se a fonte bloquear ou a tradução falhar, a matéria fica só com
-//       o resumo e é tentada de novo depois (24h para bloqueio, 6h para
-//       tradução).
-//   3. Regrava articles.js / articles.json / full-articles.js na raiz do
-//      repositório. O GitHub Pages reconstrói o site sozinho.
-//   4. NUNCA publica matéria em inglês: se a tradução falhar, a matéria
-//      fica de fora desta rodada e é tentada de novo na próxima.
-//
-// Tradução gratuita, sem chave paga e sem segredo obrigatório:
-//   - 1º Google Translate (endpoint público, sem chave) — melhor qualidade.
-//   - 2º MyMemory (sem chave; com o e-mail do dono no segredo opcional
-//     MYMEMORY_EMAIL a cota diária sobe de 5 mil para 50 mil caracteres).
-//   - Se os dois falharem, a matéria é pulada (nunca em inglês, nunca
-//     inventada). O resumo, quando só ele falha, usa uma frase genérica
-//     em PT-BR que não inventa nenhum fato.
-//
-// Uso local (teste):
-//   node scripts/update-news.mjs --dry-run            (não grava nada)
-//   node scripts/update-news.mjs --no-translate       (só testa os feeds)
-//   node scripts/update-news.mjs --existing ./        (pasta com articles.json)
-//   MYMEMORY_EMAIL=voce@email.com node scripts/update-news.mjs
-//
-// Sem dependências: só Node 20+ (fetch embutido). Não precisa npm install.
+// update-deals.mjs — gera deals.js com ofertas reais de games, TUDO EM REAIS (R$).
+// Fontes: Steam Brasil (preços em R$) + Epic Games Store (jogos grátis, preço
+// original em R$) + Steam grátis para jogar. Nenhum preço é inventado e nada
+// é convertido de dólar: não há seção em US$ nem conversão de câmbio.
+// Uso:
+//   node update-deals.mjs            (escreve deals.js no diretório atual)
+//   node update-deals.mjs --out dir  (escreve deals.js em dir)
+// Para o GitHub Actions: colocar este arquivo em scripts/ e usar o workflow
+// .github/workflows/update-deals.yml (1x por dia), que roda
+// `node scripts/update-deals.mjs` e faz commit de deals.js quando mudar.
 
-import { readFileSync, writeFileSync, existsSync } from "node:fs";
-import { join, dirname } from "node:path";
-import { fileURLToPath } from "node:url";
+const UA = { "User-Agent": "VEXGAME-NEWS/1.0 (https://vexgamenews.com.br)" };
 
-const ROOT = process.cwd(); // no Actions, o job roda na raiz do repositório
-const MAX_ARTICLES = 80;
-const MAX_NEW_PER_RUN = 12; // protege as cotas gratuitas de tradução (só as gringas contam)
-const MAX_BR_NEW_PER_RUN = 12; // matérias BR novas por rodada (já em PT-BR, sem tradução — o limite aqui é só para não virar o site de uma vez)
-const MAX_FULL_NEW_PER_RUN = 2; // texto completo: só 2 matérias novas por rodada (o corpo é longo e a tradução gratuita tem cota)
-const MAX_FULL_BACKFILL_PER_RUN = 2; // texto completo: só 2 matérias antigas sem texto por rodada, das mais antigas
-const BODY_FETCH_TIMEOUT_MS = 12000; // buscar a página da matéria: 1 tentativa curta
-const BODY_MAX_CHARS = 6000; // corpo em inglês: no máximo 6 mil caracteres (o resto é cortado no fim de um parágrafo)
-const BODY_CHUNK_CHARS = 1200; // tradução do corpo: em pedaços de até 1.200 caracteres
-const BODY_BUDGET_MS = 120000; // teto total do trabalho de texto completo por rodada (busca + tradução)
-const BODY_RETRY_BLOCKED_HOURS = 24; // fonte bloqueou (403/tempo esgotado/sem texto): só tenta de novo depois de 24h
-const BODY_RETRY_TRANSLATE_HOURS = 6; // tradução do corpo falhou: tenta de novo depois de 6h
-const MAX_IMAGE_BACKFILL_PER_RUN = 10; // matérias antigas sem capa corrigidas por rodada
-const DELAY_MS = 400; // pausa entre chamadas de tradução
-const FETCH_TIMEOUT_MS = 30000;
-const OG_FETCH_TIMEOUT_MS = 8000; // capa: 1 tentativa curta por matéria
-const IMAGE_FETCH_BUDGET_MS = 90000; // teto total de busca de capas por rodada
-
-const args = new Set(process.argv.slice(2));
-const DRY_RUN = args.has("--dry-run");
-const NO_TRANSLATE = args.has("--no-translate");
-const existingDir = (() => {
-  const i = process.argv.indexOf("--existing");
-  return i >= 0 && process.argv[i + 1] ? process.argv[i + 1] : ROOT;
-})();
-
-// ---------------------------------------------------------------- feeds
-const FEEDS = [
-  // IGN bloqueia robôs no próprio site (página de desafio anti-robô);
-  // o espelho oficial via FeedBurner funciona sem bloqueio.
-  { source: "IGN", url: "https://feeds.feedburner.com/ign/games-all" },
-  { source: "Eurogamer", url: "https://www.eurogamer.net/feed" },
-  { source: "VG247", url: "https://www.vg247.com/feed" },
-  { source: "Rock Paper Shotgun", url: "https://www.rockpapershotgun.com/feed" },
-  { source: "GameSpot", url: "https://www.gamespot.com/feeds/news/" },
-  { source: "PC Gamer", url: "https://www.pcgamer.com/rss/" },
-  { source: "GamesRadar+", url: "https://www.gamesradar.com/rss" },
-  { source: "Kotaku", url: "https://kotaku.com/rss" },
-  { source: "Polygon", url: "https://www.polygon.com/rss/index.xml" },
-];
-
-// ------------------------------------------------------- feeds brasileiros
-// Testados em 09/12/2026 (curl, com User-Agent de navegador): só entram
-// os que devolveram RSS de verdade com itens. Fontes BR já publicam em
-// PT-BR — título, resumo e corpo não precisam de tradução e não gastam
-// a cota gratuita. Cada uma tem sua particularidade:
-//   - IGN Brasil: feed próprio (br.ign.com/rss), imagem em <enclosure> e
-//     texto no <description> (às vezes curto, aí o corpo vem da página).
-//   - Adrenaline: feed geral do site — só entram os itens com categoria
-//     "Games" (29 de 40 no teste), para não entrar notícia de tecnologia.
-//   - Eurogamer PT: feed de Portugal (eurogamer.pt) — português de
-//     Portugal, mas português: sem tradução. Imagem em media:content.
-//     O resumo do RSS é só um teaser, então o corpo vem da página.
-//   - Canaltech: feed geral — só entram links /games/ (12 de 50 no
-//     teste). O <description> já traz o corpo quase completo.
-//   - Flow Games: site BR só de games, <content:encoded> com o corpo
-//     completo. Só 10 itens por rodada, mas todos de games.
-// NÃO entraram (testado, sem feed usável): TecMundo e Voxel (feed vazio,
-// HTTP 204), Eurogamer Brasil (não responde), Jovem Nerd e Omelete
-// (feed 404), The Enemy (certificado inválido / não responde a robôs).
-const BR_FEEDS = [
-  { source: "IGN Brasil", url: "https://br.ign.com/rss" },
-  { source: "Adrenaline", url: "https://adrenaline.com.br/feed/", filter: "games-category" },
-  { source: "Eurogamer PT", url: "https://www.eurogamer.pt/feed" },
-  { source: "Canaltech", url: "https://canaltech.com.br/rss", filter: "games-link" },
-  { source: "Flow Games", url: "https://flowgames.gg/feed" },
-  { source: "EiNerd", url: "https://www.einerd.com/feed/" },
-];
-
-// ---------------------------------------------------------------- util
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-
-function decodeEntities(s) {
-  return s
-    .replace(/&amp;/g, "&")
-    .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">")
-    .replace(/&quot;/g, '"')
-    .replace(/&#0?39;/g, "'")
-    .replace(/&#8217;/g, "'")
-    .replace(/&#8220;/g, '"')
-    .replace(/&#8221;/g, '"')
-    .replace(/&#8211;/g, "–")
-    .replace(/&#8212;/g, "—")
-    .replace(/&#8230;/g, "…")
-    .replace(/&nbsp;/g, " ")
-    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
-    .replace(/&#x([0-9a-fA-F]+);/g, (_, n) => String.fromCodePoint(parseInt(n, 16)));
+function parseBRL(s) {
+  if (!s) return null;
+  const n = parseFloat(s.replace(/[^\d,]/g, "").replace(",", "."));
+  return Number.isFinite(n) ? n : null;
 }
-
-function stripHtml(s) {
-  return decodeEntities(s.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim());
+function fmtBRL(n) {
+  return "R$ " + n.toFixed(2).replace(".", ",");
 }
-
-function tag(block, name) {
-  const m = block.match(new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)</${name}>`, "i"));
-  return m ? decodeEntities(m[1].trim()) : "";
-}
-
-function attr(block, name, attrName) {
-  const m = block.match(new RegExp(`<${name}[^>]*${attrName}="([^"]+)"`, "i"));
-  return m ? decodeEntities(m[1]) : "";
-}
-
-function normalizeLink(link) {
+async function headOk(url) {
   try {
-    const u = new URL(link);
-    u.search = "";
-    u.hash = "";
-    return u.toString().replace(/\/$/, "");
-  } catch {
-    return link.trim().replace(/\?.*$/, "").replace(/\/$/, "");
-  }
+    const r = await fetch(url, { method: "HEAD", headers: UA, signal: AbortSignal.timeout(8000) });
+    return r.ok;
+  } catch { return false; }
 }
 
-// ------------------------------------------------------------- capa (imagem)
-// Kotaku e GameSpot bloqueiam o hotlink direto no navegador (Cloudflare /
-// anti-robô): a URL existe e o curl retorna 200, mas no navegador a capa
-// fica em branco e o card cai para o gradiente. O proxy images.weserv.nl
-// busca a imagem no servidor e a entrega com cabeçalhos cross-origin —
-// é o mesmo padrão do snapshot com capas (80/80), onde só Kotaku (11) e
-// GameSpot (10) foram proxados e as outras 59 ficaram diretas.
-const PROXY_HOSTS = ["kotaku.com", "gamespot.com"];
-
-function isProxyHost(host) {
-  const h = (host || "").toLowerCase().replace(/^www\./, "");
-  return PROXY_HOSTS.includes(h);
-}
-
-function proxyImageUrl(url) {
-  try {
-    const u = new URL(url);
-    // O weserv recebe só host+caminho, sem query (a query de tamanho
-    // das fontes — ?w=300, ?w=636 — não faz sentido proxada).
-    return `https://images.weserv.nl/?url=${u.host}${u.pathname}&w=1200`;
-  } catch {
-    return null;
-  }
-}
-
-// Normaliza a URL da capa: resolve relativa contra o link da matéria,
-// troca http por https, descarta o que não é imagem e proxa Kotaku /
-// GameSpot. Devolve null quando não há capa usável — nunca inventa URL.
-function normalizeImageUrl(raw, link) {
-  if (!raw) return null;
-  let url = decodeEntities(String(raw).trim());
-  if (!url || url.startsWith("data:")) return null;
-  try {
-    url = new URL(url, link).toString();
-  } catch {
-    return null;
-  }
-  if (!/^https?:\/\//i.test(url)) return null;
-  url = url.replace(/^http:\/\//i, "https://");
-  if (/\.svg(\?|$)/i.test(url)) return null;
-  if (/\/logo[-_.]/i.test(url) || /placeholder/i.test(url)) return null;
-  if (url.includes("images.weserv.nl")) return url; // já proxada: idempotente
-  try {
-    const host = new URL(url).hostname;
-    if (isProxyHost(host)) return proxyImageUrl(url);
-  } catch {
-    return null;
-  }
-  return url;
-}
-
-// Busca a og:image (ou twitter:image) da página da matéria. Só 1 tentativa
-// curta: Kotaku e GameSpot devolvem 403 para robôs, então para eles o
-// caminho confiável é a imagem do RSS, não esta função.
-async function fetchOgImage(link) {
-  try {
-    const res = await fetch(link, {
-      headers: {
-        "User-Agent":
-          "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
-        Accept: "text/html,application/xhtml+xml",
-      },
-      signal: AbortSignal.timeout(OG_FETCH_TIMEOUT_MS),
-    });
-    if (!res.ok) return null;
-    const html = await res.text();
-    const m =
-      html.match(/<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i) ||
-      html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["']/i) ||
-      html.match(/<meta[^>]+name=["']twitter:image["'][^>]+content=["']([^"']+)["']/i) ||
-      html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+name=["']twitter:image["']/i);
-    return m ? normalizeImageUrl(m[1], link) : null;
-  } catch {
-    return null;
-  }
-}
-
-function categorize(title) {
-  const t = title.toLowerCase();
-  if (/\breview\b|\banálise\b|reviewed/.test(t)) return "Reviews";
-  if (/\btrailer\b/.test(t)) return "Trailers";
-  if (/\bdeal\b|\bdiscount\b|\bsale\b|\boferta\b|\bdesconto\b|free\b.*\bgame\b/.test(t)) return "Ofertas";
-  if (/\besports?\b|tournament|championship/.test(t)) return "Esports";
-  if (/\blaunch\b|launches\b|released\b|release date\b|coming out|lançamento/.test(t)) return "Lançamentos";
-  return "Notícias";
-}
-
-function parseFeed(xml, source, opts = {}) {
-  // Os feeds usam <![CDATA[...]]> em título/descrição. Sem remover os
-  // marcadores, o stripHtml comeria o texto inteiro como se fosse tag.
-  xml = xml.replace(/<!\[CDATA\[/g, "").replace(/\]\]>/g, "");
-  const items = [];
-  const blocks = xml.match(/<item>[\s\S]*?<\/item>/gi) || [];
-  for (const b of blocks) {
-    const title = stripHtml(tag(b, "title"));
-    const link = tag(b, "link") || attr(b, "link", "href");
-    if (!title || !link) continue;
-    // Filtros dos feeds gerais: Adrenaline só entra com categoria Games;
-    // Canaltech só entra com link /games/. Sem isso, o site encheria de
-    // notícia de tecnologia que não é de games.
-    if (opts.filter === "games-category") {
-      const cats = [...b.matchAll(/<category[^>]*>([\s\S]*?)<\/category>/gi)].map((m) => m[1].trim().toLowerCase());
-      if (!cats.some((c) => c.includes("game"))) continue;
-    }
-    if (opts.filter === "games-link" && !/\/games\//i.test(link)) continue;
-    const rawDesc = tag(b, "description") || tag(b, "content:encoded") || "";
-    // Para o corpo: content:encoded (quando existe) traz o texto completo
-    // — o description do Adrenaline, por exemplo, é só um teaser de 119
-    // caracteres, enquanto o content:encoded tem 17 parágrafos.
-    const rawBodyHtml = tag(b, "content:encoded") || rawDesc;
-    const excerpt = stripHtml(rawDesc).slice(0, 220);
-    const pubRaw = tag(b, "pubDate") || tag(b, "updated") || tag(b, "dc:date") || "";
-    const parsed = pubRaw ? new Date(pubRaw) : new Date();
-    if (Number.isNaN(parsed.getTime())) continue;
-    const published_at = parsed.toISOString();
-    // Imagem do RSS: media:content costuma ser a capa em tamanho real.
-    // Exceção GameSpot: o media:content é só uma miniatura (w=300); a
-    // imagem da descrição (w=636) é maior e é a mesma usada no snapshot
-    // com capas. Por isso, no GameSpot a descrição ganha.
-    const mediaImg =
-      attr(b, "media:content", "url") ||
-      attr(b, "media:thumbnail", "url") ||
-      attr(b, "enclosure", "url") ||
-      null;
-    const descImg = (rawDesc.match(/<img[^>]+src="([^"]+)"/i) || [])[1] || null;
-    const image = source === "GameSpot" ? descImg || mediaImg : mediaImg || descImg;
-    items.push({
-      title,
-      excerpt,
-      source,
-      source_br: Boolean(opts.br), // matéria brasileira: já em PT-BR, sem tradução
-      link: normalizeLink(link),
-      published_at: new Date(published_at).toISOString(),
-      image: image ? decodeEntities(image) : null,
-      // HTML cru do RSS (content:encoded quando existe, senão o
-      // description). Nas fontes BR ele já traz o corpo da matéria em
-      // português — o texto completo pode vir daqui sem nem abrir a
-      // página original.
-      rawHtml: rawBodyHtml || null,
-    });
-  }
-  return items;
-}
-
-// ------------------------------------------------------- tradução gratuita
-async function googleTranslate(text) {
-  const url =
-    "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=pt&dt=t&q=" +
-    encodeURIComponent(text);
-  const res = await fetch(url, {
-    headers: { "User-Agent": "Mozilla/5.0 VEXGAME-NEWS/1.0" },
-    signal: AbortSignal.timeout(15000),
-  });
-  if (!res.ok) throw new Error(`Google gtx HTTP ${res.status}`);
+async function steamDeals() {
+  const url = "https://store.steampowered.com/search/results/?query&start=0&count=60&dynamic_data=&sort_by=_ASC&specials=1&infinite=1&cc=BR&l=portuguese";
+  const res = await fetch(url, { headers: UA, signal: AbortSignal.timeout(20000) });
+  if (!res.ok) throw new Error("Steam search HTTP " + res.status);
   const data = await res.json();
-  const out = (data?.[0] || []).map((x) => x?.[0] || "").join("");
-  if (!out) throw new Error("Google gtx: resposta vazia");
-  return out;
-}
-
-async function myMemoryTranslate(text) {
-  const email = process.env.MYMEMORY_EMAIL || "";
-  const url =
-    "https://api.mymemory.translated.net/get?q=" +
-    encodeURIComponent(text) +
-    "&langpair=en|pt-BR" +
-    (email ? `&de=${encodeURIComponent(email)}` : "");
-  const res = await fetch(url, {
-    headers: { "User-Agent": "Mozilla/5.0 VEXGAME-NEWS/1.0" },
-    signal: AbortSignal.timeout(15000),
-  });
-  if (!res.ok) throw new Error(`MyMemory HTTP ${res.status}`);
-  const data = await res.json();
-  const out = data?.responseData?.translatedText || "";
-  if (!out || /MYMEMORY WARNING/i.test(out)) throw new Error("MyMemory: cota esgotada ou sem tradução");
-  return out;
-}
-
-// Devolve null quando nenhum tradutor gratuito conseguiu — o chamador decide.
-async function translatePt(text) {
-  const clean = text.trim();
-  if (!clean) return null;
-  if (/[\u00c0-\u00ff]/.test(clean) && !/[a-z]{4,}/i.test(clean.replace(/[\u00c0-\u00ff]/g, ""))) {
-    // texto já parece PT-BR; não traduzir à toa
-  }
-  for (const fn of [googleTranslate, myMemoryTranslate]) {
-    try {
-      const out = (await fn(clean)).trim();
-      // Guarda: tradução idêntica ao original = tradutor não traduziu.
-      if (out && out.toLowerCase() !== clean.toLowerCase()) return out;
-    } catch (e) {
-      console.log(`    [tradutor] ${e.message}`);
-    }
-    await sleep(DELAY_MS);
-  }
-  return null;
-}
-
-const GENERIC_SUMMARY =
-  "Confira a matéria completa na fonte original — o link está no final desta página.";
-
-// ------------------------------------------------- texto completo (corpo)
-// O leitor do site mostra FULL[id].body quando existe; sem ele, mostra só
-// o resumo e o aviso "o texto completo ainda não estava no snapshot".
-// Por isso o script agora também busca o corpo da matéria original:
-//   1. Baixa a página da matéria (1 tentativa curta, 12s).
-//   2. Extrai SÓ os parágrafos do texto — tira menu, newsletter, rodapé,
-//      links relacionados, anúncios e banners de cookie.
-//   3. Traduz o corpo para PT-BR em pedaços, com o mesmo fluxo gratuito
-//      (Google, depois MyMemory). Se qualquer pedaço falhar, o corpo
-//      inteiro é descartado: nunca sai meio em inglês, nunca inventado.
-//   4. Se a fonte bloquear (403, tempo esgotado, página de desafio) ou
-//      não houver texto extraível, a matéria fica só com o resumo e é
-//      tentada de novo depois (24h para bloqueio, 6h para falha de
-//      tradução). Fontes que bloqueiam robôs de forma permanente
-//      (Kotaku e GameSpot, testado) não comem as vagas das outras:
-//      o adiamento fica guardado em body_retry_after na entrada da
-//      matéria em full-articles.js (o leitor ignora esse campo).
-
-const BODY_JUNK_PATTERNS = [
-  /image credit/i,
-  /^image:/i,
-  /^graphic:/i,
-  /affiliate commission/i,
-  /when you purchase through links/i,
-  /support independent journalism/i,
-  /add to favorites/i,
-  /jump links/i,
-  /keep up to date with the most important stories/i,
-  /weekly digests/i,
-  /subscribe/i,
-  /newsletter/i,
-  /sign up/i,
-  /\bcookie\b/i,
-  /all rights reserved/i,
-  /^by\s+\S+.*published/i,
-  /published\s+(on\s+)?(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\w*/i,
-  /alert\(|console\.error|a\]:text-inherit/i,
-  /^read more/i,
-  /^also read/i,
-  /^related:/i,
-  /^up next/i,
-];
-
-function isJunkParagraph(t) {
-  if (!t || t.length < 50) return true;
-  if (t.startsWith("{") || t.includes("=>")) return true;
-  if ((t.match(/ : /g) || []).length >= 2) return true; // lista de links relacionados
-  return BODY_JUNK_PATTERNS.some((re) => re.test(t));
-}
-
-function extractArticleBody(html) {
-  // Escopo: <article> quando existe; senão <main>; senão a página toda.
-  let scope = html;
-  const article = html.match(/<article[\s\S]*?<\/article>/i);
-  if (article) scope = article[0];
-  else {
-    const main = html.match(/<main[\s\S]*?<\/main>/i);
-    if (main) scope = main[0];
-  }
-  // Tira blocos que nunca são texto da matéria (script, menu, rodapé,
-  // figuras/legendas, formulários de newsletter, conteúdo relacionado).
-  scope = scope.replace(/<(script|style|noscript|aside|nav|footer|header|figure|figcaption|form)[\s\S]*?<\/\1>/gi, " ");
-  const paras = [...scope.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)]
-    .map((m) => stripHtml(m[1]))
-    .filter((t) => t);
-  const kept = [];
-  for (const t of paras) {
-    if (isJunkParagraph(t)) continue;
-    // Depois de 3 parágrafos bons, um parágrafo sem ponto final costuma
-    // ser o título de uma matéria relacionada — dali para frente não é
-    // mais o texto desta matéria.
-    if (kept.length >= 3 && !/[.!?…""'’]$/.test(t.trim())) break;
-    kept.push(t);
-    if (kept.join("\n\n").length >= BODY_MAX_CHARS) break;
-  }
-  let body = kept.join("\n\n");
-  if (body.length > BODY_MAX_CHARS) {
-    // Corta no fim de um parágrafo, sem deixar parágrafo pela metade.
-    body = body.slice(0, BODY_MAX_CHARS);
-    body = body.slice(0, body.lastIndexOf("\n\n"));
-  }
-  // Mínimo para valer como "texto completo": 3 parágrafos e 700 caracteres.
-  if (kept.length < 3 || body.length < 700) return null;
-  return body;
-}
-
-async function fetchArticleBody(link) {
-  // Devolve { ok: true, body } ou { ok: false, reason }.
-  // reason: "blocked" (403/429, tempo esgotado, página de desafio),
-  // "notext" (abriu, mas não há texto de matéria extraível) ou "error".
-  let res;
-  try {
-    res = await fetch(link, {
-      headers: {
-        "User-Agent":
-          "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
-        Accept: "text/html,application/xhtml+xml",
-      },
-      signal: AbortSignal.timeout(BODY_FETCH_TIMEOUT_MS),
-    });
-  } catch {
-    return { ok: false, reason: "blocked" };
-  }
-  if (!res.ok) return { ok: false, reason: res.status === 403 || res.status === 429 ? "blocked" : "error" };
-  let html;
-  try {
-    html = await res.text();
-  } catch {
-    return { ok: false, reason: "error" };
-  }
-  // Página de desafio anti-robô / paywall costuma ser bem curta.
-  if (html.length < 5000) return { ok: false, reason: "blocked" };
-  const body = extractArticleBody(html);
-  if (!body) return { ok: false, reason: "notext" };
-  return { ok: true, body };
-}
-
-const PT_STOPWORDS = new Set(
-  "de que o a os as em para com não é um uma se por dos das como mais mas ao aos seu sua seus suas ele ela eles foi são está estão esse essa isso também muito quando onde entre sobre após antes durante sem até já ainda só era eram tem têm pode podem vai vão ser estar".split(" ")
-);
-
-function looksPortuguese(text) {
-  const words = text.toLowerCase().match(/[a-zà-ú]+/g) || [];
-  if (words.length < 20) return false;
-  let hits = 0;
-  for (const w of words) if (PT_STOPWORDS.has(w)) hits++;
-  return hits >= 10 && hits / words.length >= 0.04;
-}
-
-function splitBodyChunks(body) {
-  const paras = body.split("\n\n");
-  const chunks = [];
-  let cur = "";
-  for (const p of paras) {
-    const next = cur ? `${cur}\n\n${p}` : p;
-    if (next.length > BODY_CHUNK_CHARS && cur) { chunks.push(cur); cur = p; }
-    else cur = next;
-  }
-  if (cur) chunks.push(cur);
-  return chunks;
-}
-
-// Traduz o corpo inteiro; devolve null se qualquer pedaço falhar ou se o
-// resultado não parecer PT-BR. Tudo-ou-nada: nunca publica corpo parcial.
-async function translateBodyToPt(bodyEn) {
-  const chunks = splitBodyChunks(bodyEn);
+  const html = data.results_html || "";
+  const rows = [...html.matchAll(/data-ds-appid="(\d+)"/g)].map((m) => m[1]);
+  const names = [...html.matchAll(/<span class="title">([^<]+)<\/span>/g)].map((m) => m[1]);
+  const finals = [...html.matchAll(/discount_final_price">([^<]+)</g)].map((m) => m[1]);
+  const origs = [...html.matchAll(/discount_original_price">([^<]+)</g)].map((m) => m[1]);
+  const seen = new Set();
   const out = [];
-  for (const chunk of chunks) {
-    const t = await translatePt(chunk);
-    if (!t) return null;
-    out.push(t);
+  for (let i = 0; i < Math.min(rows.length, names.length, finals.length, origs.length); i++) {
+    const appid = rows[i];
+    if (seen.has(appid)) continue;
+    seen.add(appid);
+    const sale = parseBRL(finals[i]);
+    const normal = parseBRL(origs[i]);
+    if (sale == null || normal == null || normal <= sale) continue;
+    const discount = Math.round((1 - sale / normal) * 100);
+    if (discount < 20) continue;
+    out.push({ appid, title: names[i].trim(), sale, normal, discount });
   }
-  const pt = out.join("\n\n");
-  if (!looksPortuguese(pt)) return null;
-  if (pt.toLowerCase() === bodyEn.toLowerCase()) return null;
-  return pt;
+  out.sort((a, b) => b.discount - a.discount || b.normal - a.normal);
+  const top = out.slice(0, 32);
+  // Verifica a capa de cada jogo (header.jpg, fallback capsule_231x87.jpg).
+  for (const d of top) {
+    const header = `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${d.appid}/header.jpg`;
+    const capsule = `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${d.appid}/capsule_231x87.jpg`;
+    d.image = (await headOk(header)) ? header : (await headOk(capsule)) ? capsule : null;
+    d.store = "Steam";
+    d.currency = "BRL";
+    d.link = `https://store.steampowered.com/app/${d.appid}/?cc=br`;
+    d.saleLabel = fmtBRL(d.sale);
+    d.normalLabel = fmtBRL(d.normal);
+    delete d.appid; delete d.sale; delete d.normal;
+  }
+  return top;
 }
 
-// Pontos principais tirados do próprio corpo traduzido (primeira frase dos
-// 3 primeiros parágrafos) — nada inventado, nada de outra fonte.
-function buildKeyPoints(bodyPt) {
-  const kps = [];
-  for (const p of bodyPt.split("\n\n").slice(0, 3)) {
-    const first = (p.split(/(?<=[.!?])\s/)[0] || p).trim();
-    if (first.length > 30) kps.push(first.length > 180 ? `${first.slice(0, 177).trimEnd()}…` : first);
+// Jogos grátis da Epic Games Store (API oficial de promoções gratuitas).
+// Retorna { current: [...], upcoming: [...] }. Um jogo é "grátis agora" quando
+// a oferta promocional tem discountPercentage 0 e preço com desconto 0.
+async function epicFreeGames() {
+  const res = await fetch("https://store-site-backend-static-ipv4.ak.epicgames.com/freeGamesPromotions?locale=pt-BR&country=BR&allowCountries=BR", { headers: UA, signal: AbortSignal.timeout(20000) });
+  if (!res.ok) throw new Error("Epic freeGames HTTP " + res.status);
+  const data = await res.json();
+  const els = (data.data?.Catalog?.searchStore?.elements) || [];
+  const fmtDate = (iso) => new Date(iso).toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" });
+  const pickImg = (e) => {
+    const imgs = (e.keyImages || []).filter((i) => ["OfferImageWide", "DieselStoreFrontWide", "Thumbnail"].includes(i.type));
+    return imgs.length ? imgs[0].url : null;
+  };
+  const out = { current: [], upcoming: [] };
+  for (const e of els) {
+    const prom = e.promotions || {};
+    const offers = (list) => (list || []).flatMap((p) => p.promotionalOffers || []);
+    const isFree = (o) => (o.discountSetting?.discountPercentage === 0);
+    const validSlug = (s) => typeof s === "string" && s.length > 1 && s !== "[]" && /[a-zA-Z0-9]/.test(s);
+    const slug = validSlug(e.productSlug) ? e.productSlug : validSlug(e.urlSlug) ? e.urlSlug : null;
+    const orig = e.price?.totalPrice?.fmtPrice?.originalPrice;
+    const base = {
+      title: e.title,
+      image: pickImg(e),
+      store: "Epic Games",
+      originalLabel: orig && orig !== "0" ? orig : null,
+      link: slug ? `https://store.epicgames.com/pt-BR/p/${slug}` : "https://store.epicgames.com/pt-BR/free-games",
+    };
+    for (const o of offers(prom.promotionalOffers)) {
+      if (isFree(o)) out.current.push({ ...base, until: o.endDate, untilLabel: fmtDate(o.endDate) });
+    }
+    for (const o of offers(prom.upcomingPromotionalOffers)) {
+      if (isFree(o)) out.upcoming.push({ ...base, title: e.title.startsWith("Mystery") ? "Jogo misterioso (a revelar)" : e.title, from: o.startDate, fromLabel: fmtDate(o.startDate), until: o.endDate, untilLabel: fmtDate(o.endDate) });
+    }
   }
-  return kps;
-}
-
-// ------------------------------------------------------- corpo BR (sem traduzir)
-// Matéria brasileira já está em português: o corpo vem direto, sem passar
-// por Google/MyMemory. Primeiro tenta o HTML do RSS (Adrenaline e
-// Canaltech já trazem o corpo quase completo; Flow Games traz o corpo
-// inteiro no content:encoded). Se o RSS só tiver um teaser (Eurogamer PT,
-// e às vezes a IGN Brasil), o corpo vem da página original — mesma
-// extração, sem tradução, validado com looksPortuguese.
-function bodyFromRssHtml(rawHtml) {
-  if (!rawHtml) return null;
-  const body = extractArticleBody(rawHtml);
-  if (body && looksPortuguese(body)) return body;
-  // Nem todo feed usa <p>: IGN Brasil e Adrenaline (description) trazem
-  // o texto corrido, sem tags de parágrafo. Nesse caso, monta o corpo a
-  // partir do texto puro, agrupando frases em parágrafos.
-  const plain = stripHtml(rawHtml);
-  if (plain.length < 700) return null;
-  const sentences = plain.split(/(?<=[.!?…])\s+/).map((s) => s.trim()).filter((s) => s.length >= 25);
-  const clean = sentences.filter((s) => !BODY_JUNK_PATTERNS.some((re) => re.test(s)));
-  if (clean.length < 6) return null;
-  const paras = [];
-  let cur = "";
-  for (const s of clean) {
-    const next = cur ? `${cur} ${s}` : s;
-    if (next.length > 600 && cur) { paras.push(cur); cur = s; }
-    else cur = next;
-  }
-  if (cur) paras.push(cur);
-  if (paras.length < 3) return null;
-  let out = paras.join("\n\n");
-  if (out.length > BODY_MAX_CHARS) out = out.slice(0, BODY_MAX_CHARS);
-  if (!looksPortuguese(out)) return null;
   return out;
 }
 
-async function fetchBrBody(link) {
-  // Como fetchArticleBody, mas sem traduzir: devolve o corpo em PT-BR
-  // direto da página, ou { ok: false, reason } quando não dá.
-  const fetched = await fetchArticleBody(link);
-  if (!fetched.ok) return fetched;
-  if (!looksPortuguese(fetched.body)) return { ok: false, reason: "notext" };
-  return fetched;
+// Destaques grátis para jogar na Steam (sempre gratuitos, não por tempo limitado).
+async function steamFreeToPlay() {
+  const url = "https://store.steampowered.com/search/results/?query&start=0&count=10&dynamic_data=&sort_by=_ASC&maxprice=free&infinite=1&cc=BR&l=portuguese";
+  const res = await fetch(url, { headers: UA, signal: AbortSignal.timeout(20000) });
+  if (!res.ok) throw new Error("Steam free HTTP " + res.status);
+  const data = await res.json();
+  const html = data.results_html || "";
+  const appids = [...html.matchAll(/data-ds-appid="(\d+)"/g)].map((m) => m[1]);
+  const names = [...html.matchAll(/<span class="title">([^<]+)<\/span>/g)].map((m) => m[1]);
+  const seen = new Set();
+  const out = [];
+  for (let i = 0; i < Math.min(appids.length, names.length) && out.length < 8; i++) {
+    if (seen.has(appids[i])) continue;
+    seen.add(appids[i]);
+    const header = `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${appids[i]}/header.jpg`;
+    out.push({
+      title: names[i].trim(),
+      image: (await headOk(header)) ? header : null,
+      store: "Steam",
+      link: `https://store.steampowered.com/app/${appids[i]}/?cc=br`,
+    });
+  }
+  return out;
 }
-
-// ------------------------------------------------------------------ main
 async function main() {
-  console.log(`== VEXGAME NEWS — atualização automática (${new Date().toISOString()}) ==`);
-
-  // 1. Notícias que já estão no site (para não retraduzir nem duplicar).
-  let existing = [];
-  let existingFull = {};
-  const articlesJsonPath = join(existingDir, "articles.json");
-  const fullPath = join(existingDir, "full-articles.js");
-  if (existsSync(articlesJsonPath)) {
-    try {
-      existing = JSON.parse(readFileSync(articlesJsonPath, "utf8"));
-    } catch { existing = []; }
-  }
-  if (existsSync(fullPath)) {
-    const m = readFileSync(fullPath, "utf8").match(/window\.VEX_FULL\s*=\s*(\{[\s\S]*\});?\s*$/);
-    if (m) { try { existingFull = JSON.parse(m[1]); } catch { existingFull = {}; } }
-  }
-  const seenLinks = new Set(existing.map((a) => normalizeLink(a.link)));
-  let maxId = existing.reduce((m, a) => Math.max(m, a.id || 0), 0);
-  // Foto do conteúdo ANTES do reparo/backfill: sem ela, a comparação de
-  // "sem mudanças" no final compararia a lista já alterada com ela mesma
-  // e as capas corrigidas nunca seriam gravadas.
-  const existingBefore = JSON.stringify(existing);
-  console.log(`Existentes no site: ${existing.length} matérias (maior id: ${maxId})`);
-
-  // 2. Baixar os feeds — gringos e brasileiros.
-  const stats = {};
-  let fresh = [];
-  const allFeeds = [
-    ...FEEDS.map((f) => ({ ...f, br: false })),
-    ...BR_FEEDS.map((f) => ({ ...f, br: true })),
-  ];
-  for (const feed of allFeeds) {
-    try {
-      const res = await fetch(feed.url, {
-        headers: { "User-Agent": "Mozilla/5.0 (compatible; VEXGAME-NEWS/1.0; +https://fluxosonorooficial.github.io/VEXE-NEWS/)" },
-        signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
-      });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const xml = await res.text();
-      if (!/<item>/i.test(xml)) throw new Error("resposta não é RSS (possível bloqueio anti-robô)");
-      const items = parseFeed(xml, feed.source, { br: feed.br, filter: feed.filter });
-      stats[feed.source] = { ok: true, items: items.length, br: feed.br };
-      fresh.push(...items);
-      console.log(`  ${feed.source}${feed.br ? " (BR)" : ""}: ${items.length} itens`);
-    } catch (e) {
-      stats[feed.source] = { ok: false, error: String(e.message || e), br: feed.br };
-      console.log(`  ${feed.source}${feed.br ? " (BR)" : ""}: FALHOU — ${e.message}`);
-    }
-  }
-  if (fresh.length === 0) {
-    console.log("ERRO: nenhum feed respondeu. Nada foi alterado.");
-    process.exit(1);
-  }
-
-  // 3. Deduplicar por link e separar as novas.
-  const byLink = new Map();
-  for (const item of fresh) if (!byLink.has(item.link)) byLink.set(item.link, item);
-  const news = [...byLink.values()]
-    .filter((i) => !seenLinks.has(i.link))
-    .sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
-  console.log(`Itens únicos nos feeds: ${byLink.size} | novos (ainda não no site): ${news.length}`);
-
-  // 3b. Mapa link -> capa do RSS (já normalizada, com proxy quando preciso).
-  // Serve para as matérias novas e para o backfill das antigas sem capa.
-  const rssImageByLink = new Map();
-  for (const item of byLink.values()) {
-    const img = normalizeImageUrl(item.image, item.link);
-    if (img) rssImageByLink.set(item.link, img);
-  }
-  // Mapa link -> HTML cru do RSS. Nas fontes BR, o corpo em português
-  // pode vir daqui sem abrir a página original (Adrenaline, Canaltech
-  // e Flow Games já trazem o texto no feed).
-  const rssBodyByLink = new Map();
-  for (const item of byLink.values()) {
-    if (item.source_br && item.rawHtml) rssBodyByLink.set(item.link, item.rawHtml);
-  }
-  const imageBudget = { startedAt: Date.now(), spent: 0 };
-  function imageBudgetLeft() {
-    return Date.now() - imageBudget.startedAt < IMAGE_FETCH_BUDGET_MS;
-  }
-  const imgStats = { newDirect: 0, newWeserv: 0, newOg: 0, newMissing: 0, backfilled: 0, backfillWeserv: 0, backfillFailed: 0, repaired: 0 };
-  async function resolveImage(item) {
-    // O link salvo no articles.json pode ter "/" no final e o do RSS não
-    // (ou vice-versa) — normalizar antes de procurar no mapa, senão
-    // a capa do RSS nunca casa com a matéria antiga.
-    const key = normalizeLink(item.link);
-    // 1º: imagem do RSS (a mais confiável — Kotaku/GameSpot não deixam
-    // buscar a página da matéria, que dá 403 para robôs).
-    const rssImg = rssImageByLink.get(key) || normalizeImageUrl(item.image, item.link);
-    if (rssImg) return { img: rssImg, viaOg: false };
-    // 2º: og:image da página (só se ainda houver orçamento de tempo).
-    if (!imageBudgetLeft()) return { img: null, viaOg: false };
-    const og = await fetchOgImage(item.link);
-    return { img: og, viaOg: Boolean(og) };
-  }
-  function tallyNewImage(img, viaOg) {
-    if (!img) { imgStats.newMissing++; return; }
-    if (viaOg) imgStats.newOg++;
-    if (img.includes("images.weserv.nl")) imgStats.newWeserv++;
-    else imgStats.newDirect++;
-  }
-
-  // 4. Matérias novas: as BR entram direto (já em PT-BR, sem tradução
-  // e sem gastar a cota); as gringas passam pela tradução (no máximo
-  // MAX_NEW_PER_RUN por rodada — o limite de tradução só conta elas).
-  const brNews = news.filter((i) => i.source_br).sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
-  const foreignNews = news.filter((i) => !i.source_br).sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
-  const toTranslate = foreignNews.slice(0, MAX_NEW_PER_RUN);
-  const toAddBr = brNews.slice(0, MAX_BR_NEW_PER_RUN);
-  const translated = [];
-  let translatedCount = 0, failedCount = 0, brCount = 0;
-  // 4a. Brasileiras: título e resumo já estão em português — entram como
-  // estão, com source_br=true. Sem chamada de tradução, sem cota gasta.
-  for (const item of toAddBr) {
-    console.log(`  BR (sem tradução): "${item.title.slice(0, 70)}..."`);
-    const { img: coverImg, viaOg } = await resolveImage(item);
-    tallyNewImage(coverImg, viaOg);
-    brCount++;
-    translated.push({
-      id: ++maxId,
-      title: item.title,
-      excerpt: item.excerpt || GENERIC_SUMMARY,
-      source: item.source,
-      source_br: true,
-      category: categorize(item.title),
-      published_at: item.published_at,
-      link: item.link,
-      image: coverImg || null,
-      has_body: false,
-      has_summary: true,
-    });
-    console.log(`    -> OK (BR): "${item.title.slice(0, 70)}..."${coverImg ? ` | capa: ${coverImg.includes("weserv") ? "weserv" : "direta"}` : " | sem capa (gradiente)"}`);
-  }
-  if (brNews.length > MAX_BR_NEW_PER_RUN) {
-    console.log(`  (${brNews.length - MAX_BR_NEW_PER_RUN} matérias BR novas ficaram para a próxima rodada — limite de ${MAX_BR_NEW_PER_RUN}/rodada)`);
-  }
-  // 4b. Gringas: traduzir título e resumo para PT-BR.
-  for (const item of toTranslate) {
-    console.log(`  Traduzindo: "${item.title.slice(0, 70)}..."`);
-    if (NO_TRANSLATE) { failedCount++; console.log("    [modo --no-translate: pulada]"); continue; }
-    const titlePt = await translatePt(item.title);
-    if (!titlePt) {
-      // REGRA DO SITE: nada em inglês. Sem título em PT-BR, fica fora
-      // desta rodada e é tentada de novo na próxima (o feed ainda tem ela).
-      failedCount++;
-      console.log("    -> sem tradução, pulada nesta rodada");
-      continue;
-    }
-    let excerptPt = null;
-    if (item.excerpt) excerptPt = await translatePt(item.excerpt);
-    translatedCount++;
-    const { img: coverImg, viaOg } = await resolveImage(item);
-    tallyNewImage(coverImg, viaOg);
-    translated.push({
-      id: ++maxId,
-      title: titlePt,
-      excerpt: excerptPt || GENERIC_SUMMARY,
-      source: item.source,
-      category: categorize(item.title),
-      published_at: item.published_at,
-      link: item.link,
-      image: coverImg || null,
-      has_body: false,
-      has_summary: true,
-    });
-    console.log(`    -> OK: "${titlePt.slice(0, 70)}..."${coverImg ? ` | capa: ${coverImg.includes("weserv") ? "weserv" : "direta"}` : " | sem capa (gradiente)"}`);
-  }
-  if (foreignNews.length > MAX_NEW_PER_RUN) {
-    console.log(`  (${foreignNews.length - MAX_NEW_PER_RUN} matérias novas ficaram para a próxima rodada — limite de ${MAX_NEW_PER_RUN}/rodada para proteger a cota gratuita)`);
-  }
-  // Ordem final das novas: mais recentes primeiro (o merge depois ordena
-  // por data mesmo, mas o texto completo pega as 2 primeiras da lista).
-  translated.sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
-
-  // 4b. Reparar e preencher capas das matérias que já estavam no site.
-  // Reparar (sem buscar nada, só reescrever a URL): capa direta de Kotaku
-  // ou GameSpot vira weserv — é o caso do herói "Stranger Than Heaven"
-  // (id 1222), que tinha a URL direta e aparecia em branco no navegador.
-  for (const a of existing) {
-    if (!a.image) continue;
-    const fixed = normalizeImageUrl(a.image, a.link);
-    if (fixed && fixed !== a.image) { a.image = fixed; imgStats.repaired++; }
-  }
-  // Backfill (até MAX_IMAGE_BACKFILL_PER_RUN por rodada): matérias antigas
-  // sem capa tentam primeiro a imagem do RSS desta rodada e, se não houver,
-  // a og:image da página. Sem capa encontrada, fica o gradiente.
-  const imageless = existing.filter((a) => !a.image);
-  const toBackfill = imageless.slice(0, MAX_IMAGE_BACKFILL_PER_RUN);
-  for (const a of toBackfill) {
-    const { img, viaOg } = await resolveImage(a);
-    if (img) {
-      a.image = img;
-      imgStats.backfilled++;
-      if (viaOg) imgStats.newOg++;
-      if (img.includes("images.weserv.nl")) imgStats.backfillWeserv++;
-      console.log(`  Backfill capa: "${a.title.slice(0, 60)}..." -> ${img.includes("weserv") ? "weserv" : "direta"}`);
-    } else {
-      imgStats.backfillFailed++;
-      console.log(`  Backfill capa: "${a.title.slice(0, 60)}..." -> sem capa encontrada`);
-    }
-    await sleep(200);
-  }
-  if (imageless.length > toBackfill.length) {
-    console.log(`  (${imageless.length - toBackfill.length} matérias antigas sem capa ficaram para a próxima rodada — limite de ${MAX_IMAGE_BACKFILL_PER_RUN}/rodada)`);
-  }
-  console.log(`  Capas: novas diretas ${imgStats.newDirect} | novas via weserv ${imgStats.newWeserv} | via og:image ${imgStats.newOg} | novas sem capa ${imgStats.newMissing} | backfill ok ${imgStats.backfilled} (weserv ${imgStats.backfillWeserv}) | backfill sem capa ${imgStats.backfillFailed} | reparadas (direta -> weserv) ${imgStats.repaired}`);
-
-  // 4c. Texto completo em PT-BR — matérias novas e backfill gradual.
-  // Limite duro: 2 novas + 2 antigas por rodada. O corpo é longo e a
-  // tradução gratuita tem cota; a cada 15 minutos, até 4 matérias ganham
-  // texto completo — em poucas horas as 80 ficam completas.
-  const bodyStats = { newOk: 0, newBlocked: 0, newNoText: 0, newTransFail: 0, backfillOk: 0, backfillBlocked: 0, backfillNoText: 0, backfillTransFail: 0, skippedRetry: 0 };
-  const bodyBudgetStart = Date.now();
-  const bodyBudgetLeft = () => Date.now() - bodyBudgetStart < BODY_BUDGET_MS;
-  const bodyResults = new Map(); // id -> { body, key_points } ou { retryAfter }
-  const retryAfterIso = (hours) => new Date(Date.now() + hours * 3600 * 1000).toISOString();
-  function retryBlocked(id) {
-    const entry = existingFull[String(id)];
-    if (!entry || !entry.body_retry_after) return false;
-    if (new Date(entry.body_retry_after).getTime() > Date.now()) { bodyStats.skippedRetry++; return true; }
-    return false;
-  }
-  const BR_SOURCE_NAMES = new Set(["IGN Brasil", "Adrenaline", "Eurogamer PT", "Canaltech", "Flow Games"]);
-  const isBrArticle = (a) => a.source_br === true || BR_SOURCE_NAMES.has(a.source);
-  async function tryFullBody(article, isNew) {
-    const label = isNew ? "novo" : "backfill";
-    const isBr = isBrArticle(article);
-    if (!bodyBudgetLeft()) { console.log(`  Texto completo (${label}): "${article.title.slice(0, 50)}..." -> sem orçamento de tempo nesta rodada`); return; }
-    console.log(`  Texto completo (${label}): "${article.title.slice(0, 60)}..." (${article.source}${isBr ? " — BR" : ""})`);
-    // BR: corpo já em português — primeiro o HTML do RSS desta rodada
-    // (sem nem abrir a página), depois a página original, sem traduzir.
-    // O corpo BR conta no limite de 2+2 corpos por rodada, mas NÃO no
-    // limite de tradução (não há tradução nenhuma aqui).
-    if (isBr) {
-      const rssHtml = rssBodyByLink.get(normalizeLink(article.link)) || article.rawHtml || null;
-      const rssBody = bodyFromRssHtml(rssHtml);
-      if (rssBody) {
-        bodyResults.set(article.id, { body: rssBody, key_points: buildKeyPoints(rssBody) });
-        if (isNew) bodyStats.newOk++; else bodyStats.backfillOk++;
-        console.log(`    -> OK: texto completo em PT-BR direto do RSS (${rssBody.length} caracteres, sem tradução)`);
-        return;
-      }
-      const fetched = await fetchBrBody(article.link);
-      if (!fetched.ok) {
-        const hours = fetched.reason === "blocked" || fetched.reason === "notext" ? BODY_RETRY_BLOCKED_HOURS : BODY_RETRY_TRANSLATE_HOURS;
-        bodyResults.set(article.id, { retryAfter: retryAfterIso(hours) });
-        if (isNew) { if (fetched.reason === "blocked") bodyStats.newBlocked++; else if (fetched.reason === "notext") bodyStats.newNoText++; else bodyStats.newTransFail++; }
-        else { if (fetched.reason === "blocked") bodyStats.backfillBlocked++; else if (fetched.reason === "notext") bodyStats.backfillNoText++; else bodyStats.backfillTransFail++; }
-        console.log(`    -> corpo não buscável (${fetched.reason}); fica só com o resumo, nova tentativa em ${hours}h`);
-        return;
-      }
-      bodyResults.set(article.id, { body: fetched.body, key_points: buildKeyPoints(fetched.body) });
-      if (isNew) bodyStats.newOk++; else bodyStats.backfillOk++;
-      console.log(`    -> OK: texto completo em PT-BR da página original (${fetched.body.length} caracteres, sem tradução)`);
-      return;
-    }
-    const fetched = await fetchArticleBody(article.link);
-    if (!fetched.ok) {
-      const hours = fetched.reason === "blocked" || fetched.reason === "notext" ? BODY_RETRY_BLOCKED_HOURS : BODY_RETRY_TRANSLATE_HOURS;
-      bodyResults.set(article.id, { retryAfter: retryAfterIso(hours) });
-      if (isNew) { if (fetched.reason === "blocked") bodyStats.newBlocked++; else if (fetched.reason === "notext") bodyStats.newNoText++; else bodyStats.newTransFail++; }
-      else { if (fetched.reason === "blocked") bodyStats.backfillBlocked++; else if (fetched.reason === "notext") bodyStats.backfillNoText++; else bodyStats.backfillTransFail++; }
-      console.log(`    -> corpo não buscável (${fetched.reason}); fica só com o resumo, nova tentativa em ${hours}h`);
-      return;
-    }
-    if (!bodyBudgetLeft()) { console.log("    -> sem orçamento de tempo para traduzir o corpo nesta rodada"); return; }
-    const bodyPt = await translateBodyToPt(fetched.body);
-    if (!bodyPt) {
-      bodyResults.set(article.id, { retryAfter: retryAfterIso(BODY_RETRY_TRANSLATE_HOURS) });
-      if (isNew) bodyStats.newTransFail++; else bodyStats.backfillTransFail++;
-      console.log("    -> tradução do corpo falhou; fica só com o resumo, nova tentativa em 6h");
-      return;
-    }
-    bodyResults.set(article.id, { body: bodyPt, key_points: buildKeyPoints(bodyPt) });
-    if (isNew) bodyStats.newOk++; else bodyStats.backfillOk++;
-    console.log(`    -> OK: texto completo em PT-BR (${bodyPt.length} caracteres)`);
-  }
-  // Novas: as 2 primeiras traduzidas nesta rodada.
-  for (const item of translated.slice(0, MAX_FULL_NEW_PER_RUN)) await tryFullBody(item, true);
-  // Backfill: as mais antigas sem texto completo, pulando as que estão
-  // no período de espera (bloqueio ou falha de tradução recente).
-  const backfillCandidates = [...existing]
-    .filter((a) => !(existingFull[String(a.id)] && existingFull[String(a.id)].body))
-    .filter((a) => !translated.some((t) => t.id === a.id))
-    .filter((a) => !retryBlocked(a.id))
-    .sort((a, b) => new Date(a.published_at) - new Date(b.published_at))
-    .slice(0, MAX_FULL_BACKFILL_PER_RUN);
-  for (const a of backfillCandidates) await tryFullBody(a, false);
-  console.log(`  Texto completo: novos ok ${bodyStats.newOk} | novos bloqueados ${bodyStats.newBlocked} | novos sem texto ${bodyStats.newNoText} | novos sem tradução ${bodyStats.newTransFail} | backfill ok ${bodyStats.backfillOk} | backfill bloqueados ${bodyStats.backfillBlocked} | backfill sem texto ${bodyStats.backfillNoText} | backfill sem tradução ${bodyStats.backfillTransFail} | adiados (aguardando retry) ${bodyStats.skippedRetry}`);
-
-  // 5. Montar a lista final: novas traduzidas + antigas, máx. 80.
-  const merged = [...translated, ...existing]
-    .sort((a, b) => new Date(b.published_at) - new Date(a.published_at))
-    .slice(0, MAX_ARTICLES);
-  const keptIds = new Set(merged.map((a) => String(a.id)));
-  const full = {};
-  for (const a of merged) {
-    const id = String(a.id);
-    const br = bodyResults.get(a.id);
-    const prev = existingFull[id];
-    if (br && br.body) {
-      // Texto completo conseguido nesta rodada (novo ou backfill).
-      full[id] = { body: br.body, summary: (prev && prev.summary) || a.excerpt, key_points: br.key_points };
-    } else if (prev) {
-      full[id] = { ...prev };
-      if (br && br.retryAfter) full[id].body_retry_after = br.retryAfter;
-    } else if (translated.some((t) => t.id === a.id) || (br && br.retryAfter)) {
-      full[id] = { summary: a.excerpt, key_points: [] };
-      if (br && br.retryAfter) full[id].body_retry_after = br.retryAfter;
-    }
-  }
-  // Remover entradas de matérias que saíram da lista.
-  for (const k of Object.keys(full)) if (!keptIds.has(k)) delete full[k];
-  // O selo "Matéria completa" do leitor depende de FULL[id].body, não do
-  // has_body antigo — sincroniza o campo com a realidade (antes, 60
-  // matérias diziam has_body:true sem ter corpo em full-articles.js).
-  for (const a of merged) a.has_body = Boolean(full[String(a.id)] && full[String(a.id)].body);
-
-  const stamp = new Date().toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo" });
-  const articlesJs =
-    `// ${merged.length} notícias em PT-BR — atualizado automaticamente em ${stamp} (Brasília) pelo GitHub Actions.\n` +
-    `window.VEX_ARTICLES = ${JSON.stringify(merged)};\n`;
-  const fullJs =
-    `// Matérias completas em PT-BR — atualizado automaticamente em ${stamp} (Brasília).\n` +
-    `// Matérias com "body" abrem com o texto completo em português; as demais trazem o resumo em PT-BR e o link da fonte original. O texto completo chega aos poucos (2 novas + 2 antigas por rodada). Fontes BR (IGN Brasil, Adrenaline, Eurogamer PT, Canaltech e Flow Games) já publicam em português: entram com texto completo sem tradução.\n` +
-    `window.VEX_FULL = ${JSON.stringify(full, null, 0)};\n`;
-
-  const brTotal = merged.filter((a) => isBrArticle(a)).length;
-  console.log("== RESUMO ==");
-  console.log(`  feeds ok: ${Object.values(stats).filter((s) => s.ok).length}/${allFeeds.length} (gringas ${Object.values(stats).filter((s) => s.ok && !s.br).length}/${FEEDS.length} | BR ${Object.values(stats).filter((s) => s.ok && s.br).length}/${BR_FEEDS.length})`);
-  console.log(`  novas encontradas: ${news.length} (BR ${brNews.length} | gringas ${foreignNews.length}) | BR adicionadas: ${brCount} | gringas traduzidas: ${translatedCount} | sem tradução (puladas): ${failedCount}`);
-  console.log(`  capas: novas com capa ${imgStats.newDirect + imgStats.newWeserv} (diretas ${imgStats.newDirect}, weserv ${imgStats.newWeserv}, via og:image ${imgStats.newOg}) | novas sem capa ${imgStats.newMissing} | backfill ${imgStats.backfilled} | reparadas ${imgStats.repaired}`);
-  console.log(`  texto completo: novos ${bodyStats.newOk} | backfill ${bodyStats.backfillOk} | bloqueados/sem texto ${bodyStats.newBlocked + bodyStats.backfillBlocked + bodyStats.newNoText + bodyStats.backfillNoText} | sem tradução ${bodyStats.newTransFail + bodyStats.backfillTransFail} | adiados ${bodyStats.skippedRetry}`);
-  console.log(`  total no site após esta rodada: ${merged.length} (BR ${brTotal} | gringas ${merged.length - brTotal}) (com texto completo: ${merged.filter((a) => a.has_body).length})`);
-  console.log(`  exemplo: ${translated[0] ? `"${translated[0].title}"` : "(nenhuma matéria nova traduzida)"}`);
-
-  if (DRY_RUN) { console.log("  --dry-run: nada foi gravado."); return; }
-  // Sem matéria nova traduzida, o conteúdo é idêntico ao anterior:
-  // não gravar nada evita 1 commit vazio a cada 15 minutos.
-  const sameArticles = JSON.stringify(merged) === existingBefore;
-  const sameFull = JSON.stringify(full) === JSON.stringify(existingFull);
-  if (sameArticles && sameFull) {
-    console.log("  Sem mudanças no conteúdo — nada gravado, nenhum commit.");
-    return;
-  }
-  writeFileSync(join(ROOT, "articles.js"), articlesJs);
-  writeFileSync(join(ROOT, "articles.json"), JSON.stringify(merged, null, 2));
-  writeFileSync(join(ROOT, "full-articles.js"), fullJs);
-  console.log("  Arquivos gravados: articles.js, articles.json, full-articles.js");
+  const outIdx = process.argv.indexOf("--out");
+  const outDir = outIdx >= 0 ? process.argv[outIdx + 1] : ".";
+  const steam = await steamDeals().catch((e) => { console.error("Steam falhou:", e.message); return []; });
+  const epic = await epicFreeGames().catch((e) => { console.error("Epic grátis falhou:", e.message); return { current: [], upcoming: [] }; });
+  const f2p = await steamFreeToPlay().catch((e) => { console.error("Steam F2P falhou:", e.message); return []; });
+  const now = new Date();
+  const generated = now.toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo" }) + " (Brasília)";
+  const payload = { generated_at: generated, steam_br: steam, free_games: { epic_current: epic.current, epic_upcoming: epic.upcoming, steam_f2p: f2p } };
+  const fs = await import("node:fs");
+  const path = await import("node:path");
+  fs.writeFileSync(path.join(outDir, "deals.js"), "window.VEX_DEALS = " + JSON.stringify(payload, null, 1) + ";\n");
+  console.log(`deals.js (tudo em R$): Steam BRL ${steam.length} | Epic grátis agora ${epic.current.length} | Epic em breve ${epic.upcoming.length} | Steam F2P ${f2p.length} | gerado ${generated}`);
+  console.log("Epic grátis:", epic.current.map((d) => `${d.title} até ${d.untilLabel}`).join(" | ") || "(nenhum no momento)");
+  console.log("Steam:", steam.slice(0, 5).map((d) => `${d.title} -${d.discount}% ${d.saleLabel}`).join(" | "));
 }
-
-main().catch((e) => { console.error("ERRO FATAL:", e); process.exit(1); });
+main();
