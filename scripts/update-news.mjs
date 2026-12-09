@@ -13,13 +13,13 @@
 // ---------------------------------------------------------------------------
 // Roda no GitHub Actions a cada 5 minutos (e manualmente, quando quiser).
 // O que ele faz:
-//   1. Baixa os RSS das fontes gringas (IGN, Eurogamer, VG247, Rock Paper
-//      Shotgun, GameSpot, PC Gamer, GamesRadar+, Kotaku, Polygon) e das
-//      fontes brasileiras (IGN Brasil, Adrenaline, Eurogamer PT, Canaltech
-//      Games, Flow Games, EiNerd, MeuPS, PSX Brasil, GameVicio e Critical
-//      Hits). Adrenaline e Canaltech têm feeds gerais, então
+//   1. Baixa os RSS das fontes brasileiras (IGN Brasil, Adrenaline,
+//      Eurogamer PT, Canaltech Games, Flow Games, EiNerd, MeuPS, PSX
+//      Brasil, GameVicio e Critical Hits). Adrenaline e Canaltech têm
+//      feeds gerais, então
 //      só entram as matérias de games (categoria "Games" no Adrenaline,
-//      link /games/ no Canaltech).
+//      link /games/ no Canaltech). Fontes gringas foram removidas em
+//      09/12/2026 por decisão do Wagner (só BR por enquanto).
 //   2. Compara com as notícias que já estão no site (articles.json) e
 //      traduz SÓ as novas gringas — título e resumo — para PT-BR.
 //      As novas BR não passam por tradução nenhuma: título, resumo e
@@ -101,19 +101,11 @@ const existingDir = (() => {
 })();
 
 // ---------------------------------------------------------------- feeds
-const FEEDS = [
-  // IGN bloqueia robôs no próprio site (página de desafio anti-robô);
-  // o espelho oficial via FeedBurner funciona sem bloqueio.
-  { source: "IGN", url: "https://feeds.feedburner.com/ign/games-all" },
-  { source: "Eurogamer", url: "https://www.eurogamer.net/feed" },
-  { source: "VG247", url: "https://www.vg247.com/feed" },
-  { source: "Rock Paper Shotgun", url: "https://www.rockpapershotgun.com/feed" },
-  { source: "GameSpot", url: "https://www.gamespot.com/feeds/news/" },
-  { source: "PC Gamer", url: "https://www.pcgamer.com/rss/" },
-  { source: "GamesRadar+", url: "https://www.gamesradar.com/rss" },
-  { source: "Kotaku", url: "https://kotaku.com/rss" },
-  { source: "Polygon", url: "https://www.polygon.com/rss/index.xml" },
-];
+// Fontes gringas REMOVIDAS em 09/12/2026, por decisão do Wagner: o site
+// fica SÓ com portais BR por enquanto — sem tradução, a matéria já chega
+// completa em PT-BR, e quem quiser vai pra fonte original. As 9 que saíram:
+// IGN, Eurogamer, VG247, Rock Paper Shotgun, GameSpot, PC Gamer,
+// GamesRadar+, Kotaku e Polygon.
 
 // ------------------------------------------------------- feeds brasileiros
 // Testados em 09/12/2026 (curl, com User-Agent de navegador): só entram
@@ -901,11 +893,10 @@ async function main() {
   const existingBefore = JSON.stringify(existing);
   console.log(`Existentes no site: ${existing.length} matérias (maior id: ${maxId})`);
 
-  // 2. Baixar os feeds — gringos e brasileiros.
+  // 2. Baixar os feeds — só brasileiros (gringos removidos em 09/12/2026).
   const stats = {};
   let fresh = [];
   const allFeeds = [
-    ...FEEDS.map((f) => ({ ...f, br: false })),
     ...BR_FEEDS.map((f) => ({ ...f, br: true })),
   ];
   for (const feed of allFeeds) {
@@ -1245,7 +1236,7 @@ async function main() {
 
   const brTotal = merged.filter((a) => isBrArticle(a)).length;
   console.log("== RESUMO ==");
-  console.log(`  feeds ok: ${Object.values(stats).filter((s) => s.ok).length}/${allFeeds.length} (gringas ${Object.values(stats).filter((s) => s.ok && !s.br).length}/${FEEDS.length} | BR ${Object.values(stats).filter((s) => s.ok && s.br).length}/${BR_FEEDS.length})`);
+  console.log(`  feeds ok: ${Object.values(stats).filter((s) => s.ok).length}/${allFeeds.length} (só BR: ${Object.values(stats).filter((s) => s.ok && s.br).length}/${BR_FEEDS.length})`);
   console.log(`  novas encontradas: ${news.length} (BR ${brNews.length} | gringas ${foreignNews.length}) | BR adicionadas: ${brCount} | gringas traduzidas: ${translatedCount} | sem tradução (puladas): ${failedCount}`);
   console.log(`  capas: novas com capa ${imgStats.newDirect + imgStats.newWeserv} (diretas ${imgStats.newDirect}, weserv ${imgStats.newWeserv}, via og:image ${imgStats.newOg}) | novas sem capa ${imgStats.newMissing} | backfill ${imgStats.backfilled} | reparadas ${imgStats.repaired}`);
   console.log(`  texto completo: novos ${bodyStats.newOk} | backfill ${bodyStats.backfillOk} | bloqueados/sem texto ${bodyStats.newBlocked + bodyStats.backfillBlocked + bodyStats.newNoText + bodyStats.backfillNoText} | sem tradução ${bodyStats.newTransFail + bodyStats.backfillTransFail} | adiados ${bodyStats.skippedRetry}`);
