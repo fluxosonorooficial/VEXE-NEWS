@@ -199,27 +199,12 @@ const GN_TITLE_SIMILARITY = 0.8; // Jaccard >= 0,8 = quase-duplicata
 // Testado em 09/12/2026 desta VM: o Reddit devolveu 429/404 em tudo
 // (bloqueio por IP) — nenhum item real foi lido aqui. O teste de verdade
 // é o --dry-run no GitHub Actions.
-const REDDIT_BR_FEEDS = [
-  { subreddit: "Jogos", source: "Reddit r/Jogos" }, // existência confirmada
-  { subreddit: "jogatina", source: "Reddit r/jogatina" },
-  { subreddit: "PS5Brasil", source: "Reddit r/PS5Brasil" },
-  { subreddit: "NintendoBrasil", source: "Reddit r/NintendoBrasil" },
-  { subreddit: "XboxBrasil", source: "Reddit r/XboxBrasil" },
-  { subreddit: "pcgamingbrasil", source: "Reddit r/pcgamingbrasil" },
-  { subreddit: "GamesBrasil", source: "Reddit r/GamesBrasil" },
-  { subreddit: "FortniteBrasil", source: "Reddit r/FortniteBrasil" },
-  { subreddit: "GTA6Brasil", source: "Reddit r/GTA6Brasil" },
-  { subreddit: "PlayStationBrasil", source: "Reddit r/PlayStationBrasil" },
-  // Candidatos secundários (só entram se existirem E trouxerem notícia;
-  // avaliar pelo log do dry-run antes de manter):
-  // { subreddit: "GamesBR", source: "Reddit r/GamesBR" },
-  // { subreddit: "BrasilGame", source: "Reddit r/BrasilGame" },
-  // { subreddit: "NintendoSwitchBrasil", source: "Reddit r/NintendoSwitchBrasil" },
-  // { subreddit: "MinecraftBrasil", source: "Reddit r/MinecraftBrasil" },
-  // { subreddit: "LoLBrasil", source: "Reddit r/LoLBrasil" },
-  // { subreddit: "valorantbr", source: "Reddit r/valorantbr" },
-  // { subreddit: "SteamBrasil", source: "Reddit r/SteamBrasil" },
-];
+// DESLIGADO em 09/12/2026 às 20:09: o teste na janela das 20h no Actions
+// (execução 48426538007) falhou em 100% dos subs — 404 em r/Jogos, r/brasil
+// e r/GamesBrasil; 429 nos demais. Nenhum item retornado. O bloco 1x/hora
+// continua, mas não busca nada. Para religar, basta preencher o array de
+// novo (lista original em RELATORIO-FONTES-CACA.md).
+const REDDIT_BR_FEEDS = [];
 
 // O robô roda a cada 5 min no Actions: bater no Reddit 12x/hora por
 // subreddit é pedir 429. Só busca o Reddit 1x por hora — na rodada cujo
