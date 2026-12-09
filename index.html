@@ -23,7 +23,7 @@
 <script src="full-articles.js"></script>
 <script src="videos.js"></script>
 <script src="deals.js"></script>
-<script src="anime.js"></script>
+<script src="anime.js?v=2"></script>
 <style>
 :root{--bg:#0b0b14;--card:#171724;--card2:#1f1f30;--text:#f2f2f8;--muted:#a9a9c0;--red:#e63946;--purple:#7b2ff7;--line:#2a2a40}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -468,12 +468,12 @@ function shareRow(id, compact){
   const url = articleUrl(id);
   const text = a.title + ' — VEXGAME NEWS';
   const eu = encodeURIComponent(url), et = encodeURIComponent(text);
-  const wa = `<a class="share-btn wa" href="https://wa.me/?text=${et}%20${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()">💬 WhatsApp</a>`;
-  const fb = `<a class="share-btn fb" href="https://www.facebook.com/sharer/sharer.php?u=${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()">👍 Facebook</a>`;
-  const x = `<a class="share-btn x" href="https://twitter.com/intent/tweet?text=${et}&amp;url=${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()">𝕏 X</a>`;
-  const tg = `<a class="share-btn tg" href="https://t.me/share/url?url=${eu}&amp;text=${et}" target="_blank" rel="noopener" onclick="event.stopPropagation()">✈️ Telegram</a>`;
+  const wa = `<a class="share-btn wa" href="https://wa.me/?text=${et}%20${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()">💬 Compartilhar no WhatsApp</a>`;
+  const fb = `<a class="share-btn fb" href="https://www.facebook.com/sharer/sharer.php?u=${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()">👍 Compartilhar no Facebook</a>`;
+  const x = `<a class="share-btn x" href="https://twitter.com/intent/tweet?text=${et}&amp;url=${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()">𝕏 Compartilhar no X</a>`;
+  const tg = `<a class="share-btn tg" href="https://t.me/share/url?url=${eu}&amp;text=${et}" target="_blank" rel="noopener" onclick="event.stopPropagation()">✈️ Compartilhar no Telegram</a>`;
   const cp = `<button class="share-btn cp" type="button" onclick="event.stopPropagation();copyLink(${id},this)">🔗 Copiar link</button>`;
-  const ig = `<button class="share-btn ig" type="button" onclick="event.stopPropagation();copyLink(${id},this,'Link copiado! Cole nos stories ou na bio 📸')">📸 Instagram</button>`;
+  const ig = `<button class="share-btn ig" type="button" onclick="event.stopPropagation();copyLink(${id},this,'Link copiado! Cole nos stories ou na bio 📸')">📸 Compartilhar no Instagram (copiar link)</button>`;
   if(compact) return wa + fb + cp;
   return wa + fb + x + tg + ig + cp;
 }
@@ -584,7 +584,7 @@ function openArticle(id){
     ${a.image?`<div class="cover reader-cover"><img src="${esc(a.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:''}
     ${summary}${kps}${body}
     ${!body?'<p style="color:var(--muted)">O texto completo desta matéria ainda não estava no snapshot. O resumo acima está em português, e a matéria original pode ser conferida no link abaixo.</p>':''}
-    <div class="share-block"><b>Compartilhar esta matéria:</b><div class="share-row">${shareRow(a.id, false)}</div><p class="share-note">No Instagram não há botão de compartilhar na web — toque em "Instagram" para copiar o link e colar nos stories ou na bio.</p></div>
+    <div class="share-block"><b>📣 Compartilhar esta matéria com seus amigos:</b><div class="share-row">${shareRow(a.id, false)}</div><p class="share-note">No Instagram não há botão de compartilhar na web — toque em "Instagram" para copiar o link e colar nos stories ou na bio.</p></div>
     <a class="btn" href="${esc(a.link)}" target="_blank" rel="noopener">Abrir matéria original (${esc(a.source)}) ↗</a>
     <button class="btn ghost" onclick="closeModal('reader')">← Voltar</button>`;
   document.getElementById('reader').classList.add('open');
@@ -619,10 +619,10 @@ function shareRowAnime(id){
   const url = a.link;
   const text = a.title + ' — VEXGAME NEWS (Anime)';
   const eu = encodeURIComponent(url), et = encodeURIComponent(text);
-  return `<a class="share-btn wa" href="https://wa.me/?text=${et}%20${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()">💬 WhatsApp</a>`
-    + `<a class="share-btn fb" href="https://www.facebook.com/sharer/sharer.php?u=${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()">👍 Facebook</a>`
-    + `<a class="share-btn x" href="https://twitter.com/intent/tweet?text=${et}&amp;url=${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()">𝕏 X</a>`
-    + `<a class="share-btn tg" href="https://t.me/share/url?url=${eu}&amp;text=${et}" target="_blank" rel="noopener" onclick="event.stopPropagation()">✈️ Telegram</a>`
+  return `<a class="share-btn wa" href="https://wa.me/?text=${et}%20${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()">💬 Compartilhar no WhatsApp</a>`
+    + `<a class="share-btn fb" href="https://www.facebook.com/sharer/sharer.php?u=${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()">👍 Compartilhar no Facebook</a>`
+    + `<a class="share-btn x" href="https://twitter.com/intent/tweet?text=${et}&amp;url=${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()">𝕏 Compartilhar no X</a>`
+    + `<a class="share-btn tg" href="https://t.me/share/url?url=${eu}&amp;text=${et}" target="_blank" rel="noopener" onclick="event.stopPropagation()">✈️ Compartilhar no Telegram</a>`
     + `<button class="share-btn cp" type="button" onclick="event.stopPropagation();copyAnimeLink('${id}',this)">🔗 Copiar link</button>`;
 }
 function copyAnimeLink(id, btn){
@@ -640,7 +640,7 @@ function openAnime(id){
     ${a.image?`<div class="cover reader-cover"><img src="${esc(a.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:''}
     <p><b>Resumo em português:</b> ${esc(a.summary)}</p>
     <p style="color:var(--muted)">A matéria completa está no site original, em inglês — o resumo acima está em português.</p>
-    <div class="share-block"><b>Compartilhar esta notícia:</b><div class="share-row">${shareRowAnime(a.id)}</div></div>
+    <div class="share-block"><b>📣 Compartilhar esta notícia com seus amigos:</b><div class="share-row">${shareRowAnime(a.id)}</div></div>
     <a class="btn" href="${esc(a.link)}" target="_blank" rel="noopener">Abrir matéria original (${esc(a.source)}) ↗</a>
     <button class="btn ghost" onclick="closeModal('reader')">← Voltar</button>`;
   document.getElementById('reader').classList.add('open');
