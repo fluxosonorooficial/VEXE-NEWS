@@ -1,5 +1,13 @@
 // update-news.mjs — Atualização automática do VEXGAME NEWS (GitHub Pages)
-// Versão 4 (v4): além do texto completo (v3), inclui FONTES BRASILEIRAS.
+// Versão 5 (v5): texto completo MAIS RÁPIDO e com prioridade para as BR.
+//   - O limite de texto completo por rodada subiu de 2 novas + 2 antigas
+//     para 8 novas + 4 antigas (12 por rodada), com o mesmo teto de 120s.
+//     Motivo: quando o agendamento do GitHub falha algumas rodadas,
+//     entram ~19 notícias novas de uma vez e só 2 ganhavam texto — o
+//     total com texto completo caía de 62 para 41 e depois para 25.
+//   - Fila de texto completo com prioridade BR: matérias brasileiras
+//     primeiro (corpo direto do RSS, sem tradução e sem gastar cota),
+//     depois as gringas. Dentro de cada grupo, as mais novas primeiro.
 // Matérias BR já chegam em PT-BR com texto completo — sem tradução,
 // sem gastar a cota gratuita — e entram no site junto com as gringas.
 // ---------------------------------------------------------------------------
@@ -21,11 +29,12 @@
 //       proxy images.weserv.nl, porque o navegador bloqueia o hotlink
 //       direto deles (Cloudflare/anti-robô) e a capa ficava em branco.
 //       Matérias antigas sem capa também são corrigidas (até 10/rodada).
-//   2c. Texto completo: as 2 primeiras matérias novas e as 2 matérias
-//       antigas sem texto (as mais antigas) ganham o corpo completo em
-//       PT-BR por rodada. Nas BR, o corpo vem direto do RSS ou da página
-//       original, já em português, sem traduzir — por isso ele conta no
-//       limite de 2+2 corpos por rodada, mas NÃO no limite de tradução.
+//   2c. Texto completo: as 8 primeiras matérias novas e as 4 matérias
+//       antigas sem texto ganham o corpo completo em PT-BR por rodada,
+//       com prioridade para as BR (corpo direto do RSS, sem tradução).
+//       Nas BR, o corpo vem direto do RSS ou da página original, já em
+//       português, sem traduzir — por isso ele conta no limite de 8+4
+//       corpos por rodada, mas NÃO no limite de tradução.
 //       Se a fonte bloquear ou a tradução falhar, a matéria fica só com
 //       o resumo e é tentada de novo depois (24h para bloqueio, 6h para
 //       tradução).
@@ -58,8 +67,8 @@ const ROOT = process.cwd(); // no Actions, o job roda na raiz do repositório
 const MAX_ARTICLES = 80;
 const MAX_NEW_PER_RUN = 12; // protege as cotas gratuitas de tradução (só as gringas contam)
 const MAX_BR_NEW_PER_RUN = 12; // matérias BR novas por rodada (já em PT-BR, sem tradução — o limite aqui é só para não virar o site de uma vez)
-const MAX_FULL_NEW_PER_RUN = 2; // texto completo: só 2 matérias novas por rodada (o corpo é longo e a tradução gratuita tem cota)
-const MAX_FULL_BACKFILL_PER_RUN = 2; // texto completo: só 2 matérias antigas sem texto por rodada, das mais antigas
+const MAX_FULL_NEW_PER_RUN = 8; // v5: texto completo — 8 matérias novas por rodada (era 2). Quando o agendamento falha e entram ~19 novas de uma vez, 2 por rodada não davam conta e o total com texto caía rodada após rodada.
+const MAX_FULL_BACKFILL_PER_RUN = 4; // v5: texto completo — 4 matérias antigas sem texto por rodada (era 2). O teto de tempo (BODY_BUDGET_MS, 120s) continua valendo: se estourar, o resto fica para a próxima rodada.
 const BODY_FETCH_TIMEOUT_MS = 12000; // buscar a página da matéria: 1 tentativa curta
 const BODY_MAX_CHARS = 6000; // corpo em inglês: no máximo 6 mil caracteres (o resto é cortado no fim de um parágrafo)
 const BODY_CHUNK_CHARS = 1200; // tradução do corpo: em pedaços de até 1.200 caracteres
@@ -755,7 +764,8 @@ async function main() {
     console.log(`  (${foreignNews.length - MAX_NEW_PER_RUN} matérias novas ficaram para a próxima rodada — limite de ${MAX_NEW_PER_RUN}/rodada para proteger a cota gratuita)`);
   }
   // Ordem final das novas: mais recentes primeiro (o merge depois ordena
-  // por data mesmo, mas o texto completo pega as 2 primeiras da lista).
+  // por data mesmo; o texto completo usa a fila BR-primeiro/mas novas
+  // primeiro, definida na seção 4c).
   translated.sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
 
   // 4b. Reparar e preencher capas das matérias que já estavam no site.
@@ -792,9 +802,12 @@ async function main() {
   console.log(`  Capas: novas diretas ${imgStats.newDirect} | novas via weserv ${imgStats.newWeserv} | via og:image ${imgStats.newOg} | novas sem capa ${imgStats.newMissing} | backfill ok ${imgStats.backfilled} (weserv ${imgStats.backfillWeserv}) | backfill sem capa ${imgStats.backfillFailed} | reparadas (direta -> weserv) ${imgStats.repaired}`);
 
   // 4c. Texto completo em PT-BR — matérias novas e backfill gradual.
-  // Limite duro: 2 novas + 2 antigas por rodada. O corpo é longo e a
-  // tradução gratuita tem cota; a cada 15 minutos, até 4 matérias ganham
-  // texto completo — em poucas horas as 80 ficam completas.
+  // Limite duro v5: 8 novas + 4 antigas por rodada (era 2+2). O corpo é
+  // longo e a tradução gratuita tem cota, mas 2+2 não dava conta quando
+  // o agendamento falha e entram ~19 novas de uma vez — o total com
+  // texto caía de 62 para 41 e depois para 25 em poucas rodadas. O teto
+  // de tempo (BODY_BUDGET_MS, 120s) continua valendo: se estourar, o
+  // resto fica para a próxima rodada.
   const bodyStats = { newOk: 0, newBlocked: 0, newNoText: 0, newTransFail: 0, backfillOk: 0, backfillBlocked: 0, backfillNoText: 0, backfillTransFail: 0, skippedRetry: 0 };
   const bodyBudgetStart = Date.now();
   const bodyBudgetLeft = () => Date.now() - bodyBudgetStart < BODY_BUDGET_MS;
@@ -806,26 +819,33 @@ async function main() {
     if (new Date(entry.body_retry_after).getTime() > Date.now()) { bodyStats.skippedRetry++; return true; }
     return false;
   }
-  const BR_SOURCE_NAMES = new Set(["IGN Brasil", "Adrenaline", "Eurogamer PT", "Canaltech", "Flow Games"]);
+  const BR_SOURCE_NAMES = new Set(["IGN Brasil", "Adrenaline", "Eurogamer PT", "Canaltech", "Flow Games", "EiNerd"]);
   const isBrArticle = (a) => a.source_br === true || BR_SOURCE_NAMES.has(a.source);
   async function tryFullBody(article, isNew) {
     const label = isNew ? "novo" : "backfill";
     const isBr = isBrArticle(article);
-    if (!bodyBudgetLeft()) { console.log(`  Texto completo (${label}): "${article.title.slice(0, 50)}..." -> sem orçamento de tempo nesta rodada`); return; }
-    console.log(`  Texto completo (${label}): "${article.title.slice(0, 60)}..." (${article.source}${isBr ? " — BR" : ""})`);
-    // BR: corpo já em português — primeiro o HTML do RSS desta rodada
-    // (sem nem abrir a página), depois a página original, sem traduzir.
-    // O corpo BR conta no limite de 2+2 corpos por rodada, mas NÃO no
-    // limite de tradução (não há tradução nenhuma aqui).
+    // v5: o corpo BR vindo do RSS é quase de graça (sem abrir página, sem
+    // traduzir) — tenta ele ANTES de checar o orçamento de tempo, para
+    // que uma BR nunca perca a vez por falta de orçamento gasto com
+    // traduções de corpos gringos.
     if (isBr) {
       const rssHtml = rssBodyByLink.get(normalizeLink(article.link)) || article.rawHtml || null;
       const rssBody = bodyFromRssHtml(rssHtml);
       if (rssBody) {
+        console.log(`  Texto completo (${label}): "${article.title.slice(0, 60)}..." (${article.source} — BR)`);
         bodyResults.set(article.id, { body: rssBody, key_points: buildKeyPoints(rssBody) });
         if (isNew) bodyStats.newOk++; else bodyStats.backfillOk++;
         console.log(`    -> OK: texto completo em PT-BR direto do RSS (${rssBody.length} caracteres, sem tradução)`);
         return;
       }
+    }
+    if (!bodyBudgetLeft()) { console.log(`  Texto completo (${label}): "${article.title.slice(0, 50)}..." -> sem orçamento de tempo nesta rodada`); return; }
+    console.log(`  Texto completo (${label}): "${article.title.slice(0, 60)}..." (${article.source}${isBr ? " — BR" : ""})`);
+    // BR: corpo já em português — o RSS já foi tentado acima; resta a
+    // página original, sem traduzir. O corpo BR conta no limite de 8+4
+    // corpos por rodada, mas NÃO no limite de tradução (não há tradução
+    // nenhuma aqui).
+    if (isBr) {
       const fetched = await fetchBrBody(article.link);
       if (!fetched.ok) {
         const hours = fetched.reason === "blocked" || fetched.reason === "notext" ? BODY_RETRY_BLOCKED_HOURS : BODY_RETRY_TRANSLATE_HOURS;
@@ -861,16 +881,32 @@ async function main() {
     if (isNew) bodyStats.newOk++; else bodyStats.backfillOk++;
     console.log(`    -> OK: texto completo em PT-BR (${bodyPt.length} caracteres)`);
   }
-  // Novas: as 2 primeiras traduzidas nesta rodada.
-  for (const item of translated.slice(0, MAX_FULL_NEW_PER_RUN)) await tryFullBody(item, true);
-  // Backfill: as mais antigas sem texto completo, pulando as que estão
-  // no período de espera (bloqueio ou falha de tradução recente).
-  const backfillCandidates = [...existing]
-    .filter((a) => !(existingFull[String(a.id)] && existingFull[String(a.id)].body))
-    .filter((a) => !translated.some((t) => t.id === a.id))
-    .filter((a) => !retryBlocked(a.id))
-    .sort((a, b) => new Date(a.published_at) - new Date(b.published_at))
-    .slice(0, MAX_FULL_BACKFILL_PER_RUN);
+  // v5 — ordem da fila de texto completo: BR primeiro (o corpo vem do
+  // RSS, sem tradução e sem gastar cota), depois as gringas; dentro de
+  // cada grupo, as mais novas primeiro. Assim, numa rodada com muitas
+  // notícias novas acumuladas, as BR — que são as mais baratas de
+  // completar — não ficam esperando atrás das gringas.
+  function sortBodyQueue(list) {
+    return [...list].sort((a, b) => {
+      const aBr = isBrArticle(a) ? 0 : 1;
+      const bBr = isBrArticle(b) ? 0 : 1;
+      if (aBr !== bBr) return aBr - bBr;
+      return new Date(b.published_at) - new Date(a.published_at);
+    });
+  }
+  // Novas: até 8 nesta rodada, BR primeiro, mais novas primeiro.
+  const newBodyQueue = sortBodyQueue(translated).slice(0, MAX_FULL_NEW_PER_RUN);
+  console.log(`  Fila de texto completo (novas): ${newBodyQueue.length} na vez — BR ${newBodyQueue.filter((a) => isBrArticle(a)).length} | gringas ${newBodyQueue.filter((a) => !isBrArticle(a)).length}`);
+  for (const item of newBodyQueue) await tryFullBody(item, true);
+  // Backfill: matérias que ficaram sem texto completo, pulando as que
+  // estão no período de espera (bloqueio ou falha de tradução recente).
+  // Mesma ordem da fila: BR primeiro, mais novas primeiro.
+  const backfillCandidates = sortBodyQueue(
+    [...existing]
+      .filter((a) => !(existingFull[String(a.id)] && existingFull[String(a.id)].body))
+      .filter((a) => !translated.some((t) => t.id === a.id))
+      .filter((a) => !retryBlocked(a.id))
+  ).slice(0, MAX_FULL_BACKFILL_PER_RUN);
   for (const a of backfillCandidates) await tryFullBody(a, false);
   console.log(`  Texto completo: novos ok ${bodyStats.newOk} | novos bloqueados ${bodyStats.newBlocked} | novos sem texto ${bodyStats.newNoText} | novos sem tradução ${bodyStats.newTransFail} | backfill ok ${bodyStats.backfillOk} | backfill bloqueados ${bodyStats.backfillBlocked} | backfill sem texto ${bodyStats.backfillNoText} | backfill sem tradução ${bodyStats.backfillTransFail} | adiados (aguardando retry) ${bodyStats.skippedRetry}`);
 
@@ -908,7 +944,7 @@ async function main() {
     `window.VEX_ARTICLES = ${JSON.stringify(merged)};\n`;
   const fullJs =
     `// Matérias completas em PT-BR — atualizado automaticamente em ${stamp} (Brasília).\n` +
-    `// Matérias com "body" abrem com o texto completo em português; as demais trazem o resumo em PT-BR e o link da fonte original. O texto completo chega aos poucos (2 novas + 2 antigas por rodada). Fontes BR (IGN Brasil, Adrenaline, Eurogamer PT, Canaltech e Flow Games) já publicam em português: entram com texto completo sem tradução.\n` +
+    `// Matérias com "body" abrem com o texto completo em português; as demais trazem o resumo em PT-BR e o link da fonte original. O texto completo chega aos poucos (8 novas + 4 antigas por rodada, BR primeiro). Fontes BR (IGN Brasil, Adrenaline, Eurogamer PT, Canaltech, Flow Games e EiNerd) já publicam em português: entram com texto completo sem tradução.\n` +
     `window.VEX_FULL = ${JSON.stringify(full, null, 0)};\n`;
 
   const brTotal = merged.filter((a) => isBrArticle(a)).length;
