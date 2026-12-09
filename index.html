@@ -71,6 +71,19 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
 .cover img{width:100%;height:100%;object-fit:cover;display:block}
 .cover .fallback-label{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:2px;color:#ff8fa3;opacity:.9}
 .hero .cover{margin:0 0 14px;border-radius:10px}
+/* DESTAQUE DO DIA — a melhor notícia, escolhida automaticamente (ver pickDestaque).
+   Visual distinto dos cards comuns: borda dourada, selo DESTAQUE e scrim mais
+   escuro + sombra forte, para o título branco ficar nítido (o usuário já
+   reclamou que o título da manchete ficava apagado). */
+.destaque{position:relative;background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.82)),linear-gradient(135deg,#3a0a12,#2a0a4a);border:2px solid #f5b301;border-radius:16px;padding:24px;margin:16px 0;cursor:pointer;box-shadow:0 10px 32px rgba(0,0,0,.5)}
+.destaque .cover{margin:0 0 14px;border-radius:10px}
+.destaque-badge{display:inline-block;background:#f5b301;color:#1a1200;font-size:13px;font-weight:800;letter-spacing:2px;padding:5px 12px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.7)}
+.destaque .kicker{color:#ffe9a8;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.95);margin-top:10px}
+.destaque h2{font-family:Anton,Impact,sans-serif;font-size:34px;line-height:1.12;margin:8px 0;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.7),0 5px 18px rgba(0,0,0,.95)}
+.destaque p{color:#f4f4fa;text-shadow:0 1px 6px rgba(0,0,0,.9)}
+.destaque .why{color:#ffd76a;font-size:13px;font-weight:700;margin-top:10px;text-shadow:0 1px 4px rgba(0,0,0,.9)}
+.destaque .btn{display:inline-block;margin-top:14px}
+.destaque .auto-note{color:var(--muted);font-size:11px;margin-top:12px;text-shadow:none}
 .reader-cover{margin:4px 0 6px;border-radius:10px}
 .card h3{font-size:16px;line-height:1.35;margin:8px 0}
 .card p{color:var(--muted);font-size:14px}
@@ -97,7 +110,42 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
 footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:13px}
 footer b{color:var(--text)}
 .empty{padding:30px;text-align:center;color:var(--muted)}
-@media(max-width:600px){.hero h2{font-size:24px}.top h1{font-size:22px}}
+@media(max-width:600px){.hero h2{font-size:24px}.destaque h2{font-size:26px}.destaque{padding:18px}.top h1{font-size:22px}}
+/* CARROSSEL DE DESTAQUES — vários destaques passando sozinhos (6s) + setas
+   grandes e bolinhas. As setas são grandes e óbvias no desktop e no celular.
+   O avanço automático pausa enquanto o visitante interage (mouse, toque ou
+   setas) e volta sozinho depois de alguns segundos sem interação. */
+.carrossel{position:relative;margin:16px 0}
+.car-slides{position:relative;overflow:hidden;border-radius:16px}
+.car-slide{display:none}
+.car-slide.active{display:block;animation:carFade .45s ease}
+@keyframes carFade{from{opacity:0}to{opacity:1}}
+.car-slide .destaque{margin:0}
+.car-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:6;width:56px;height:56px;border-radius:50%;background:rgba(0,0,0,.72);border:2px solid #f5b301;color:#ffd76a;font-size:32px;font-weight:800;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(0,0,0,.7);text-shadow:0 1px 4px rgba(0,0,0,.9)}
+.car-arrow:hover{background:#f5b301;color:#1a1200}
+.car-arrow.prev{left:10px}
+.car-arrow.next{right:10px}
+.car-dots{display:flex;gap:8px;justify-content:center;align-items:center;margin:14px 0 0}
+.car-dot{width:12px;height:12px;border-radius:50%;background:#4a4a63;border:0;cursor:pointer;padding:0;transition:all .2s ease}
+.car-dot.active{background:#f5b301;width:30px;border-radius:6px}
+.car-count{color:var(--muted);font-size:12px;font-weight:700;margin-left:6px}
+/* COMPARTILHAR — botões nas matérias e nos cards */
+.share-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.share-row.compact{margin-top:12px}
+.share-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:20px;font-weight:800;font-size:13px;text-decoration:none;color:#fff;border:0;cursor:pointer;line-height:1.2}
+.share-btn.wa{background:#25d366;color:#06281a}
+.share-btn.fb{background:#1877f2}
+.share-btn.x{background:#000;border:1px solid #444}
+.share-btn.tg{background:#229ed9}
+.share-btn.cp{background:#7b2ff7}
+.share-btn.ig{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:#fff}
+.share-note{color:var(--muted);font-size:12px;margin-top:8px}
+.share-block{border-top:1px solid var(--line);margin-top:18px;padding-top:14px}
+.share-block b{font-size:14px}
+.social-footer{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.social-footer a{display:inline-flex;align-items:center;gap:6px;background:var(--card2);border:1px solid var(--line);color:var(--text);text-decoration:none;font-weight:800;font-size:13px;padding:8px 14px;border-radius:20px}
+.social-footer a:hover{border-color:var(--red)}
+@media(max-width:600px){.car-arrow{width:48px;height:48px;font-size:28px}.car-arrow.prev{left:6px}.car-arrow.next{right:6px}}
 </style>
 </head>
 <body>
@@ -118,7 +166,7 @@ footer b{color:var(--text)}
   <div class="search" id="search-bar"><input id="q" type="search" placeholder="Buscar notícia ou jogo... (ex.: GTA 6, Portal 2, Marvel)" oninput="render()"></div>
   <div id="news-view">
     <div class="filters" id="filters"></div>
-    <div id="hero"></div>
+    <div id="destaque"></div>
     <div class="grid" id="grid"></div>
     <p style="color:var(--muted);font-size:13px;padding-bottom:20px">Mostrando <span id="count"></span> matérias desta atualização.</p>
   </div>
@@ -150,7 +198,14 @@ footer b{color:var(--text)}
 <footer><div class="wrap">
   <p><b>VEXGAME NEWS</b> — apresentado por Vex. Fontes de notícias: IGN, Eurogamer, VG247, Rock Paper Shotgun, GameSpot, PC Gamer, GamesRadar+, Kotaku, Polygon, IGN Brasil, Adrenaline, Eurogamer PT, Canaltech, Flow Games e EiNerd. Promoções: Steam e Epic Games, tudo em reais (R$). Vídeos: canais oficiais de PlayStation, Xbox e Nintendo no YouTube.</p>
   <p style="margin-top:8px">Snapshot gerado em <b>08/12/2026, 18:51 (Brasília)</b> a partir do site VEXGAME NEWS. As 80 matérias trazem texto completo em português dentro do site, com o link da fonte original para conferir. Nenhuma matéria é exibida em inglês.</p>
-  <p style="margin-top:8px">Atualização: esta versão estática é um retrato do site naquele horário. Para notícias novas, gere um novo snapshot (veja README-DEPLOY-GITHUB.md) ou use a versão com servidor, que atualiza sozinha a cada 15 minutos. As promoções são atualizadas 1 vez por dia pelo script update-deals.mjs (veja COMO-SUBIR-PROMOCOES.md).</p>
+  <p style="margin-top:8px">Atualização: esta versão estática é um retrato do site naquele horário. Para notícias novas, gere um novo snapshot (veja README-DEPLOY-GITHUB.md) ou use a versão com servidor, que atualiza sozinha a cada 15 minutos. As promoções são atualizadas 1 vez por dia pelo script update-deals.mjs.</p>
+  <div class="social-footer">
+    <span style="align-self:center;font-weight:800;color:var(--text)">Siga o Vex:</span>
+    <a href="https://www.tiktok.com/@vexnewsbr" target="_blank" rel="noopener">🎵 TikTok @vexnewsbr</a>
+    <a href="https://www.instagram.com/vexnewsbr" target="_blank" rel="noopener">📸 Instagram @vexnewsbr</a>
+    <a href="https://vexgamenews.com.br" target="_blank" rel="noopener">🌐 vexgamenews.com.br</a>
+    <a href="https://wa.me/?text=VEXGAME%20NEWS%20%E2%80%94%20not%C3%ADcias%20de%20games%20em%20portugu%C3%AAs%20https%3A%2F%2Fvexgamenews.com.br" target="_blank" rel="noopener">💬 Compartilhar o site no WhatsApp</a>
+  </div>
 </div></footer>
 
 <div class="modal" id="reader"><div class="box">
@@ -236,6 +291,116 @@ function renderDeals(){
       </div>
     </article>`).join('') || '<p class="empty">Sem destaques grátis no momento.</p>';
 }
+/* DESTAQUE DO DIA — regra de escolha automática (nada é fixo por id, para não
+   ficar desatualizado quando entrarem notícias novas):
+   - só entram matérias COM capa e COM texto completo em português (>700 caracteres);
+   - pontos: fonte principal (IGN, GameSpot, Polygon, IGN Brasil) = 30; fontes
+     grandes (Eurogamer, GamesRadar+, PC Gamer, Kotaku, Rock Paper Shotgun,
+     Adrenaline) = 20; demais = 10; +25 por ter texto completo; +10 por ter capa;
+     +8 por cada tema grande no título/resumo (GTA, lançamento, trailer, anúncio,
+     revela, exclusivo, The Game Awards, vazamento, remake, grátis, expansão,
+     DLC, Star Wars — no máximo +24); −0,3 ponto por hora de idade (teto 14,4).
+   - desempate: mais recente primeiro, depois texto maior, depois menor id.
+   Se nenhuma matéria tiver capa + texto completo, usa a mais recente com capa. */
+const DESTAQUE_MAJOR = { 'IGN': 30, 'GameSpot': 30, 'Polygon': 30, 'IGN Brasil': 30,
+  'Eurogamer': 20, 'GamesRadar+': 20, 'PC Gamer': 20, 'Kotaku': 20,
+  'Rock Paper Shotgun': 20, 'Adrenaline': 20 };
+const DESTAQUE_TOPICS = ['gta','lançamento','lançamentos','trailer','anúncio','anuncia','revela','exclusivo','the game awards','game awards','vaza','vazamento','remake','grátis','gratuito','expansão','dlc','star wars'];
+function destaqueScore(a){
+  const body = FULL[a.id] && FULL[a.id].body ? FULL[a.id].body.length : 0;
+  const text = (a.title + ' ' + a.excerpt).toLowerCase();
+  const hits = DESTAQUE_TOPICS.filter(k => text.includes(k)).length;
+  const ageH = Math.max(0, (Date.now() - new Date(a.published_at).getTime()) / 3600000);
+  return {
+    article: a,
+    body,
+    score: (DESTAQUE_MAJOR[a.source] || 10) + (body > 700 ? 25 : 0) + (a.image ? 10 : 0)
+      + Math.min(hits * 8, 24) - Math.min(ageH * 0.3, 14.4),
+    ageH
+  };
+}
+/* COMPARTILHAR — botões em cada matéria (leitor) e nos cards.
+   WhatsApp, Facebook, X e Telegram usam a URL oficial de compartilhar de
+   cada rede, com o link real da matéria: https://vexgamenews.com.br/?noticia=<id>
+   (o site abre a matéria direto quando chega com ?noticia= — ver o final do
+   script). O Instagram NÃO tem URL de compartilhar na web — por isso o botão
+   do Instagram só copia o link, para colar nos stories ou na bio. */
+const SITE_URL = 'https://vexgamenews.com.br';
+function articleUrl(id){ return SITE_URL + '/?noticia=' + id; }
+function shareRow(id, compact){
+  const a = ARTICLES.find(x=>x.id===id);
+  if(!a) return '';
+  const url = articleUrl(id);
+  const text = a.title + ' — VEXGAME NEWS';
+  const eu = encodeURIComponent(url), et = encodeURIComponent(text);
+  const wa = `<a class="share-btn wa" href="https://wa.me/?text=${et}%20${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()">💬 WhatsApp</a>`;
+  const fb = `<a class="share-btn fb" href="https://www.facebook.com/sharer/sharer.php?u=${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()">👍 Facebook</a>`;
+  const x = `<a class="share-btn x" href="https://twitter.com/intent/tweet?text=${et}&amp;url=${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()">𝕏 X</a>`;
+  const tg = `<a class="share-btn tg" href="https://t.me/share/url?url=${eu}&amp;text=${et}" target="_blank" rel="noopener" onclick="event.stopPropagation()">✈️ Telegram</a>`;
+  const cp = `<button class="share-btn cp" type="button" onclick="event.stopPropagation();copyLink(${id},this)">🔗 Copiar link</button>`;
+  const ig = `<button class="share-btn ig" type="button" onclick="event.stopPropagation();copyLink(${id},this,'Link copiado! Cole nos stories ou na bio 📸')">📸 Instagram</button>`;
+  if(compact) return wa + fb + cp;
+  return wa + fb + x + tg + ig + cp;
+}
+function copyLink(id, btn, doneMsg){
+  const url = articleUrl(id);
+  const done = function(){ if(!btn) return; const old = btn.dataset.label || btn.textContent; btn.dataset.label = old; btn.textContent = doneMsg || '✓ Link copiado!'; setTimeout(function(){ btn.textContent = old; }, 2500); };
+  const fallback = function(){ const ta = document.createElement('textarea'); ta.value = url; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); done(); }catch(e){ window.prompt('Copie o link da matéria:', url); } document.body.removeChild(ta); };
+  if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(done).catch(fallback); } else { fallback(); }
+}
+/* CARROSSEL DE DESTAQUES — os 5 melhores destaques (mesma regra de
+   pickDestaque, só que os 5 primeiros em vez de 1 só). Passa sozinho a cada
+   6 segundos E tem setas grandes e bolinhas: o visitante vê os slides
+   passando, e se quiser voltar a um destaque que viu, volta/avança com as
+   setas (mouse ou toque). O avanço automático pausa enquanto ele interage
+   (mouse em cima, toque, setas ou bolinhas) e volta sozinho depois de
+   8 segundos sem interação. */
+let carIdx = 0, carTimer = null, carResumeTimer = null, carSlides = [];
+function pickDestaques(){
+  const withAll = ARTICLES.filter(a => a.image && FULL[a.id] && FULL[a.id].body && FULL[a.id].body.length > 700);
+  const pool = withAll.length ? withAll : ARTICLES.filter(a => a.image);
+  if(!pool.length) return [];
+  return pool.map(destaqueScore).sort((x, y) =>
+    (y.score - x.score)
+    || (new Date(y.article.published_at) - new Date(x.article.published_at))
+    || (y.body - x.body)
+    || (x.article.id - y.article.id)).slice(0, 5);
+}
+function carShow(i){
+  if(!carSlides.length) return;
+  carIdx = (i + carSlides.length) % carSlides.length;
+  document.querySelectorAll('.car-slide').forEach((el, n)=>el.classList.toggle('active', n===carIdx));
+  document.querySelectorAll('.car-dot').forEach((el, n)=>el.classList.toggle('active', n===carIdx));
+  const c = document.getElementById('car-count'); if(c) c.textContent = (carIdx+1) + ' / ' + carSlides.length;
+}
+function carStopAuto(){ if(carTimer){ clearInterval(carTimer); carTimer = null; } }
+function carStartAuto(){ carStopAuto(); if(carSlides.length > 1) carTimer = setInterval(function(){ carShow(carIdx+1); }, 6000); }
+function carPause(){ carStopAuto(); if(carResumeTimer) clearTimeout(carResumeTimer); }
+function carResumeSoon(){ carPause(); carResumeTimer = setTimeout(function(){ carStartAuto(); }, 8000); }
+function carGo(i, user){ carShow(i); if(user) carResumeSoon(); }
+function pickDestaque(){
+  const withAll = ARTICLES.filter(a => a.image && FULL[a.id] && FULL[a.id].body && FULL[a.id].body.length > 700);
+  const pool = withAll.length ? withAll : ARTICLES.filter(a => a.image);
+  if (!pool.length) return null;
+  const scored = pool.map(destaqueScore).sort((x, y) =>
+    (y.score - x.score)
+    || (new Date(y.article.published_at) - new Date(x.article.published_at))
+    || (y.body - x.body)
+    || (x.article.id - y.article.id));
+  return scored[0];
+}
+function destaqueWhy(d){
+  const a = d.article;
+  const reasons = [];
+  if ((DESTAQUE_MAJOR[a.source] || 10) >= 30) reasons.push('fonte principal (' + a.source + ')');
+  else reasons.push('fonte ' + a.source);
+  const text = (a.title + ' ' + a.excerpt).toLowerCase();
+  const hit = DESTAQUE_TOPICS.find(k => text.includes(k));
+  if (hit) reasons.push('grande tema: ' + hit);
+  if (d.body > 700) reasons.push('matéria completa em português');
+  if (d.ageH < 24) reasons.push('publicada hoje');
+  return 'Por que é destaque: ' + reasons.join(' • ') + '.';
+}
 function coverHtml(img){return img?`<div class="cover"><img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:`<div class="cover"><span class="fallback-label">VEXGAME NEWS</span></div>`;}
 function render(){
   const q=(document.getElementById('q').value||'').toLowerCase();
@@ -243,14 +408,33 @@ function render(){
   document.getElementById('filters').innerHTML=cats.map(c=>`<button class="${c===activeCat?'active':''}" onclick="activeCat='${c}';render()">${esc(c)}</button>`).join('');
   let list=ARTICLES.filter(a=>(activeCat==='Todas'||a.category===activeCat)&&(!q||(a.title+' '+a.excerpt+' '+a.source).toLowerCase().includes(q)));
   document.getElementById('count').textContent=list.length;
-  const hero=list[0];
-  document.getElementById('hero').innerHTML=hero?`<div class="hero" onclick="openArticle(${hero.id})">${coverHtml(hero.image)}<div class="kicker">🔥 Manchete • ${esc(hero.source)} • ${relTime(hero.published_at)}</div><h2>${esc(hero.title)}</h2><p>${esc(hero.excerpt)}</p><p style="margin-top:10px;color:#ffb3c1;font-weight:700">Ler agora →</p></div>`:'';
-  document.getElementById('grid').innerHTML=list.slice(1).map(a=>`
+  // O destaque é a melhor notícia do dia (regra em pickDestaque), calculado
+  // sobre TODAS as matérias — não sobre a lista filtrada — e só aparece na
+  // visão geral (sem busca e sem filtro de categoria), para não confundir.
+  // A matéria em destaque não se repete na grade abaixo.
+  const showDestaque = activeCat==='Todas' && !q;
+  const ds = showDestaque ? pickDestaques() : [];
+  const heroIds = new Set(ds.map(d=>d.article.id));
+  const slides = ds.map((d, n) => { const a = d.article; return `<div class="car-slide${n===0?' active':''}"><div class="destaque" onclick="openArticle(${a.id})"><span class="destaque-badge">⭐ DESTAQUE DO DIA</span>${coverHtml(a.image)}<div class="kicker">${esc(a.source)} • ${relTime(a.published_at)}</div><h2>${esc(a.title)}</h2><p>${esc(a.excerpt)}</p><p class="why">${esc(destaqueWhy(d))}</p><span class="btn">Ler agora →</span><div class="share-row" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div><p class="auto-note">Escolhido automaticamente entre as notícias do dia — muda sozinho quando chega uma notícia maior.</p></div></div>`; }).join('');
+  carSlides = ds.map(d=>d.article.id);
+  document.getElementById('destaque').innerHTML = ds.length ? `<div class="carrossel" id="carrossel" onmouseenter="carPause()" onmouseleave="carResumeSoon()"><div class="car-slides" id="car-slides">${slides}</div><button class="car-arrow prev" type="button" aria-label="Destaque anterior" onclick="carGo(carIdx-1,true)">‹</button><button class="car-arrow next" type="button" aria-label="Próximo destaque" onclick="carGo(carIdx+1,true)">›</button><div class="car-dots">${ds.map((d, n)=>`<button class="car-dot${n===0?' active':''}" type="button" aria-label="Ir para o destaque ${n+1}" onclick="carGo(${n},true)"></button>`).join('')}<span class="car-count" id="car-count">1 / ${ds.length}</span></div></div>` : '';
+  carIdx = 0;
+  // Toque: arrastar para o lado troca de destaque (e pausa o automático).
+  const cs = document.getElementById('car-slides');
+  if(cs){
+    let tx = null;
+    cs.addEventListener('touchstart', function(e){ tx = e.touches[0].clientX; carPause(); }, { passive: true });
+    cs.addEventListener('touchend', function(e){ if(tx === null) return; const dx = e.changedTouches[0].clientX - tx; tx = null; if(Math.abs(dx) > 40) carGo(carIdx + (dx < 0 ? 1 : -1), true); else carResumeSoon(); }, { passive: true });
+  }
+  carStartAuto();
+  const gridList = list.filter(a=>!heroIds.has(a.id));
+  document.getElementById('grid').innerHTML=gridList.map(a=>`
     <article class="card" onclick="openArticle(${a.id})">
       ${coverHtml(a.image)}
       <div class="meta"><span class="src">${esc(a.source.toUpperCase())}</span><span>${esc(a.category)}</span><span>${relTime(a.published_at)}</span></div>
       <h3>${esc(a.title)}</h3><p>${esc(a.excerpt)}</p>
       <p style="margin-top:10px">${FULL[a.id]&&FULL[a.id].body?'<span class="tag-full">✓ Matéria completa em português</span>':'<span class="tag-resumo">Resumo em português</span>'}</p>
+      <div class="share-row compact" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div>
     </article>`).join('') || '<p class="empty">Nenhuma matéria encontrada para essa busca.</p>';
 }
 function openArticle(id){
@@ -265,9 +449,11 @@ function openArticle(id){
     ${a.image?`<div class="cover reader-cover"><img src="${esc(a.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:''}
     ${summary}${kps}${body}
     ${!body?'<p style="color:var(--muted)">O texto completo desta matéria ainda não estava no snapshot. O resumo acima está em português, e a matéria original pode ser conferida no link abaixo.</p>':''}
+    <div class="share-block"><b>Compartilhar esta matéria:</b><div class="share-row">${shareRow(a.id, false)}</div><p class="share-note">No Instagram não há botão de compartilhar na web — toque em "Instagram" para copiar o link e colar nos stories ou na bio.</p></div>
     <a class="btn" href="${esc(a.link)}" target="_blank" rel="noopener">Abrir matéria original (${esc(a.source)}) ↗</a>
     <button class="btn ghost" onclick="closeModal('reader')">← Voltar</button>`;
   document.getElementById('reader').classList.add('open');
+  try{ history.replaceState(null, '', articleUrl(id)); }catch(e){}
 }
 function renderVideos(){
   document.getElementById('vgrid').innerHTML=VIDEOS.map(v=>`
@@ -290,11 +476,14 @@ function openVideo(vid){
     <button class="btn ghost" onclick="closeModal('player')">← Voltar para os vídeos</button>`;
   document.getElementById('player').classList.add('open');
 }
-function closeModal(id){document.getElementById(id).classList.remove('open');if(id==='player')document.getElementById('player-content').innerHTML='';}
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal('reader');closeModal('player');}});
+function closeModal(id){document.getElementById(id).classList.remove('open');if(id==='player')document.getElementById('player-content').innerHTML='';if(id==='reader'){ try{ history.replaceState(null, '', SITE_URL + '/'); }catch(e){} }}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal('reader');closeModal('player');}else if(!document.getElementById('reader').classList.contains('open') && !document.getElementById('player').classList.contains('open')){if(e.key==='ArrowLeft')carGo(carIdx-1,true);if(e.key==='ArrowRight')carGo(carIdx+1,true);}});
 document.getElementById('reader').addEventListener('click',e=>{if(e.target.id==='reader')closeModal('reader')});
 document.getElementById('player').addEventListener('click',e=>{if(e.target.id==='player')closeModal('player')});
 render();
+// Link direto para uma matéria: https://vexgamenews.com.br/?noticia=<id>
+// (é o link que os botões de compartilhar usam). Abre a matéria na hora.
+(function(){ try{ const id = parseInt(new URLSearchParams(location.search).get('noticia') || '', 10); if(id && ARTICLES.some(a=>a.id===id)) openArticle(id); }catch(e){} })();
 </script>
 </body>
 </html>
