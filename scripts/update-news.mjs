@@ -39,8 +39,16 @@
 //       o resumo e é tentada de novo depois (24h para bloqueio, 6h para
 //       tradução).
 //   3. Regrava articles.js / articles.json / full-articles.js na raiz do
-//      repositório, e o sitemap.xml com a home + uma URL por matéria.
+//      repositório, o sitemap.xml com a home + uma URL por matéria, e as
+//      páginas estáticas de compartilhamento noticia/<id>/index.html —
+//      uma por matéria da lista final, com og:image real.
 //      O GitHub Pages reconstrói o site sozinho.
+//   3b. Por que as páginas noticia/<id>/ existem: os robôs de prévia do
+//      WhatsApp, Discord, Facebook e X NÃO executam JavaScript — sem a
+//      página estática, o link da matéria abre um 404 para o robô e a
+//      prévia sai sem imagem. A página tem og:title, og:description,
+//      og:image, og:url e Twitter Card, e redireciona o visitante para
+//      /?noticia=<id>. Sem elas, compartilhar no Discord não mostra imagem.
 //   4. NUNCA publica matéria em inglês: se a tradução falhar, a matéria
 //      fica de fora desta rodada e é tentada de novo na próxima.
 //
@@ -60,7 +68,7 @@
 //
 // Sem dependências: só Node 20+ (fetch embutido). Não precisa npm install.
 
-import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -634,6 +642,102 @@ function buildSitemap(articles) {
   return lines.join("\n") + "\n";
 }
 
+// ------------------------------------------------------------------ páginas de compartilhamento
+// Uma página estática por matéria: noticia/<id>/index.html, com Open Graph
+// + Twitter Card + redirecionamento para /?noticia=<id>.
+// Regras:
+//   - Só cria/atualiza as páginas das matérias da lista final (merged);
+//     páginas antigas de matérias que saíram da lista NÃO são apagadas
+//     (o link antigo continua funcionando com a imagem certa).
+//   - A página só é reescrita quando o conteúdo muda (título, resumo ou
+//     imagem) — o commit fica pequeno e o git não vê arquivo "novo" à toa.
+//   - og:image é SEMPRE a imagem real da matéria: o campo image do
+//     articles.json já vem com o tratamento weserv para Kotaku/GameSpot;
+//     quando ele é um embed de vídeo (YouTube), usa a imagem real da
+//     página original (SHARE_IMAGE_FIX) ou a miniatura do trailer.
+//     Nunca usa imagem genérica.
+// Sem dependências novas.
+const SHARE_IMAGE_FIX = {
+  1251: "https://flowgames.gg/wp-content/uploads/2026/12/flow-games-awards-2026.jpg",
+  1269: "https://flowgames.gg/wp-content/uploads/2026/12/fallout-shelter-nova-serie-trailer.jpg",
+};
+
+function shareOgImage(a) {
+  if (SHARE_IMAGE_FIX[a.id]) return SHARE_IMAGE_FIX[a.id];
+  const raw = String(a.image || "").trim();
+  if (!raw) return `${SITE_URL}/vex-avatar.webp`;
+  if (/\/embed\//.test(raw) || /\.mp4(\?|$)/i.test(raw)) {
+    const emb = raw.match(/\/embed\/([A-Za-z0-9_-]{6,})/);
+    if (emb) return `https://i.ytimg.com/vi/${emb[1]}/hqdefault.jpg`;
+    return `${SITE_URL}/vex-avatar.webp`;
+  }
+  return raw;
+}
+
+function buildSharePage(a) {
+  const esc = (s) =>
+    String(s ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  const title = a.title || "VEXGAME NEWS";
+  const desc = (a.excerpt || "").trim() || "Notícia de games em português no VEXGAME NEWS.";
+  const image = shareOgImage(a);
+  const pageUrl = `${SITE_URL}/noticia/${a.id}/`;
+  const target = `${SITE_URL}/?noticia=${a.id}`;
+  const t = esc(title), d = esc(desc), img = esc(image);
+  return `<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>${t} — VEXGAME NEWS</title>
+<meta name="description" content="${d}">
+<link rel="canonical" href="${pageUrl}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="VEXGAME NEWS">
+<meta property="og:title" content="${t}">
+<meta property="og:description" content="${d}">
+<meta property="og:image" content="${img}">
+<meta property="og:url" content="${pageUrl}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${t}">
+<meta name="twitter:description" content="${d}">
+<meta name="twitter:image" content="${img}">
+<meta http-equiv="refresh" content="0; url=${target}">
+<script>window.location.replace(${JSON.stringify(target)});</script>
+<style>body{background:#0b0b14;color:#f2f2f8;font-family:system-ui,sans-serif;text-align:center;padding:40px 16px}a{color:#ff8fa3}</style>
+</head>
+<body>
+<p>Você está sendo levado para a matéria…</p>
+<p><a href="${target}">Ler matéria: ${t} →</a></p>
+</body>
+</html>
+`;
+}
+
+function writeSharePages(articles) {
+  let created = 0, updated = 0, unchanged = 0;
+  for (const a of articles) {
+    if (!a || a.id == null || !a.title) continue;
+    const dir = join(ROOT, "noticia", String(a.id));
+    const file = join(dir, "index.html");
+    const html = buildSharePage(a);
+    let prev = null;
+    try {
+      if (existsSync(file)) prev = readFileSync(file, "utf-8");
+    } catch { prev = null; }
+    if (prev === html) { unchanged++; continue; }
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(file, html);
+    if (prev === null) created++;
+    else updated++;
+  }
+  return { created, updated, unchanged };
+}
+
 // ------------------------------------------------------------------ main
 async function main() {
   console.log(`== VEXGAME NEWS — atualização automática (${new Date().toISOString()}) ==`);
@@ -1014,7 +1118,12 @@ async function main() {
   // Sitemap gerado da lista final de artigos, no mesmo ponto em que o
   // conteúdo muda: ele acompanha exatamente o que foi publicado.
   writeFileSync(join(ROOT, "sitemap.xml"), buildSitemap(merged));
+  // Páginas de compartilhamento: uma por matéria da lista final, com
+  // og:image real — sem elas, Discord/WhatsApp abrem 404 e a prévia
+  // sai sem imagem. Só reescreve o que mudou.
+  const share = writeSharePages(merged);
   console.log("  Arquivos gravados: articles.js, articles.json, full-articles.js, sitemap.xml");
+  console.log(`  Páginas de compartilhamento: ${share.created} novas, ${share.updated} atualizadas, ${share.unchanged} sem mudança (lista: ${merged.length})`);
 }
 
 main().catch((e) => { console.error("ERRO FATAL:", e); process.exit(1); });
