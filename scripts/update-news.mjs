@@ -1,13 +1,21 @@
 // update-news.mjs — Atualização automática do VEXGAME NEWS (GitHub Pages)
-// Versão 3 (v3): além das capas (v2), busca o texto completo em PT-BR
-// das matérias novas e das antigas sem texto (2 + 2 por rodada).
+// Versão 4 (v4): além do texto completo (v3), inclui FONTES BRASILEIRAS.
+// Matérias BR já chegam em PT-BR com texto completo — sem tradução,
+// sem gastar a cota gratuita — e entram no site junto com as gringas.
 // ---------------------------------------------------------------------------
 // Roda no GitHub Actions a cada 15 minutos (e manualmente, quando quiser).
 // O que ele faz:
 //   1. Baixa os RSS das fontes gringas (IGN, Eurogamer, VG247, Rock Paper
-//      Shotgun, GameSpot, PC Gamer, GamesRadar+, Kotaku, Polygon).
+//      Shotgun, GameSpot, PC Gamer, GamesRadar+, Kotaku, Polygon) e das
+//      fontes brasileiras (IGN Brasil, Adrenaline, Eurogamer PT, Canaltech
+//      Games e Flow Games). Adrenaline e Canaltech têm feeds gerais, então
+//      só entram as matérias de games (categoria "Games" no Adrenaline,
+//      link /games/ no Canaltech).
 //   2. Compara com as notícias que já estão no site (articles.json) e
-//      traduz SÓ as novas — título e resumo — para PT-BR.
+//      traduz SÓ as novas gringas — título e resumo — para PT-BR.
+//      As novas BR não passam por tradução nenhuma: título, resumo e
+//      texto já estão em português (source_br=true) e não contam no
+//      limite de 12 traduções por rodada.
 //   2b. Capa de cada matéria: usa a imagem do RSS e, quando ela falta,
 //       busca a og:image da matéria. Kotaku e GameSpot são servidos via
 //       proxy images.weserv.nl, porque o navegador bloqueia o hotlink
@@ -15,10 +23,12 @@
 //       Matérias antigas sem capa também são corrigidas (até 10/rodada).
 //   2c. Texto completo: as 2 primeiras matérias novas e as 2 matérias
 //       antigas sem texto (as mais antigas) ganham o corpo completo em
-//       PT-BR por rodada — busca a página original, extrai só o texto
-//       da matéria e traduz em pedaços. Se a fonte bloquear ou a
-//       tradução falhar, a matéria fica só com o resumo e é tentada de
-//       novo depois (24h para bloqueio, 6h para tradução).
+//       PT-BR por rodada. Nas BR, o corpo vem direto do RSS ou da página
+//       original, já em português, sem traduzir — por isso ele conta no
+//       limite de 2+2 corpos por rodada, mas NÃO no limite de tradução.
+//       Se a fonte bloquear ou a tradução falhar, a matéria fica só com
+//       o resumo e é tentada de novo depois (24h para bloqueio, 6h para
+//       tradução).
 //   3. Regrava articles.js / articles.json / full-articles.js na raiz do
 //      repositório. O GitHub Pages reconstrói o site sozinho.
 //   4. NUNCA publica matéria em inglês: se a tradução falhar, a matéria
@@ -46,7 +56,8 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = process.cwd(); // no Actions, o job roda na raiz do repositório
 const MAX_ARTICLES = 80;
-const MAX_NEW_PER_RUN = 12; // protege as cotas gratuitas de tradução
+const MAX_NEW_PER_RUN = 12; // protege as cotas gratuitas de tradução (só as gringas contam)
+const MAX_BR_NEW_PER_RUN = 12; // matérias BR novas por rodada (já em PT-BR, sem tradução — o limite aqui é só para não virar o site de uma vez)
 const MAX_FULL_NEW_PER_RUN = 2; // texto completo: só 2 matérias novas por rodada (o corpo é longo e a tradução gratuita tem cota)
 const MAX_FULL_BACKFILL_PER_RUN = 2; // texto completo: só 2 matérias antigas sem texto por rodada, das mais antigas
 const BODY_FETCH_TIMEOUT_MS = 12000; // buscar a página da matéria: 1 tentativa curta
@@ -82,6 +93,34 @@ const FEEDS = [
   { source: "GamesRadar+", url: "https://www.gamesradar.com/rss" },
   { source: "Kotaku", url: "https://kotaku.com/rss" },
   { source: "Polygon", url: "https://www.polygon.com/rss/index.xml" },
+];
+
+// ------------------------------------------------------- feeds brasileiros
+// Testados em 09/12/2026 (curl, com User-Agent de navegador): só entram
+// os que devolveram RSS de verdade com itens. Fontes BR já publicam em
+// PT-BR — título, resumo e corpo não precisam de tradução e não gastam
+// a cota gratuita. Cada uma tem sua particularidade:
+//   - IGN Brasil: feed próprio (br.ign.com/rss), imagem em <enclosure> e
+//     texto no <description> (às vezes curto, aí o corpo vem da página).
+//   - Adrenaline: feed geral do site — só entram os itens com categoria
+//     "Games" (29 de 40 no teste), para não entrar notícia de tecnologia.
+//   - Eurogamer PT: feed de Portugal (eurogamer.pt) — português de
+//     Portugal, mas português: sem tradução. Imagem em media:content.
+//     O resumo do RSS é só um teaser, então o corpo vem da página.
+//   - Canaltech: feed geral — só entram links /games/ (12 de 50 no
+//     teste). O <description> já traz o corpo quase completo.
+//   - Flow Games: site BR só de games, <content:encoded> com o corpo
+//     completo. Só 10 itens por rodada, mas todos de games.
+// NÃO entraram (testado, sem feed usável): TecMundo e Voxel (feed vazio,
+// HTTP 204), Eurogamer Brasil (não responde), Jovem Nerd e Omelete
+// (feed 404), The Enemy (certificado inválido / não responde a robôs).
+const BR_FEEDS = [
+  { source: "IGN Brasil", url: "https://br.ign.com/rss" },
+  { source: "Adrenaline", url: "https://adrenaline.com.br/feed/", filter: "games-category" },
+  { source: "Eurogamer PT", url: "https://www.eurogamer.pt/feed" },
+  { source: "Canaltech", url: "https://canaltech.com.br/rss", filter: "games-link" },
+  { source: "Flow Games", url: "https://flowgames.gg/feed" },
+  { source: "EiNerd", url: "https://www.einerd.com/feed/" },
 ];
 
 // ---------------------------------------------------------------- util
@@ -217,7 +256,7 @@ function categorize(title) {
   return "Notícias";
 }
 
-function parseFeed(xml, source) {
+function parseFeed(xml, source, opts = {}) {
   // Os feeds usam <![CDATA[...]]> em título/descrição. Sem remover os
   // marcadores, o stripHtml comeria o texto inteiro como se fosse tag.
   xml = xml.replace(/<!\[CDATA\[/g, "").replace(/\]\]>/g, "");
@@ -227,7 +266,19 @@ function parseFeed(xml, source) {
     const title = stripHtml(tag(b, "title"));
     const link = tag(b, "link") || attr(b, "link", "href");
     if (!title || !link) continue;
+    // Filtros dos feeds gerais: Adrenaline só entra com categoria Games;
+    // Canaltech só entra com link /games/. Sem isso, o site encheria de
+    // notícia de tecnologia que não é de games.
+    if (opts.filter === "games-category") {
+      const cats = [...b.matchAll(/<category[^>]*>([\s\S]*?)<\/category>/gi)].map((m) => m[1].trim().toLowerCase());
+      if (!cats.some((c) => c.includes("game"))) continue;
+    }
+    if (opts.filter === "games-link" && !/\/games\//i.test(link)) continue;
     const rawDesc = tag(b, "description") || tag(b, "content:encoded") || "";
+    // Para o corpo: content:encoded (quando existe) traz o texto completo
+    // — o description do Adrenaline, por exemplo, é só um teaser de 119
+    // caracteres, enquanto o content:encoded tem 17 parágrafos.
+    const rawBodyHtml = tag(b, "content:encoded") || rawDesc;
     const excerpt = stripHtml(rawDesc).slice(0, 220);
     const pubRaw = tag(b, "pubDate") || tag(b, "updated") || tag(b, "dc:date") || "";
     const parsed = pubRaw ? new Date(pubRaw) : new Date();
@@ -248,9 +299,15 @@ function parseFeed(xml, source) {
       title,
       excerpt,
       source,
+      source_br: Boolean(opts.br), // matéria brasileira: já em PT-BR, sem tradução
       link: normalizeLink(link),
       published_at: new Date(published_at).toISOString(),
       image: image ? decodeEntities(image) : null,
+      // HTML cru do RSS (content:encoded quando existe, senão o
+      // description). Nas fontes BR ele já traz o corpo da matéria em
+      // português — o texto completo pode vir daqui sem nem abrir a
+      // página original.
+      rawHtml: rawBodyHtml || null,
     });
   }
   return items;
@@ -482,6 +539,49 @@ function buildKeyPoints(bodyPt) {
   return kps;
 }
 
+// ------------------------------------------------------- corpo BR (sem traduzir)
+// Matéria brasileira já está em português: o corpo vem direto, sem passar
+// por Google/MyMemory. Primeiro tenta o HTML do RSS (Adrenaline e
+// Canaltech já trazem o corpo quase completo; Flow Games traz o corpo
+// inteiro no content:encoded). Se o RSS só tiver um teaser (Eurogamer PT,
+// e às vezes a IGN Brasil), o corpo vem da página original — mesma
+// extração, sem tradução, validado com looksPortuguese.
+function bodyFromRssHtml(rawHtml) {
+  if (!rawHtml) return null;
+  const body = extractArticleBody(rawHtml);
+  if (body && looksPortuguese(body)) return body;
+  // Nem todo feed usa <p>: IGN Brasil e Adrenaline (description) trazem
+  // o texto corrido, sem tags de parágrafo. Nesse caso, monta o corpo a
+  // partir do texto puro, agrupando frases em parágrafos.
+  const plain = stripHtml(rawHtml);
+  if (plain.length < 700) return null;
+  const sentences = plain.split(/(?<=[.!?…])\s+/).map((s) => s.trim()).filter((s) => s.length >= 25);
+  const clean = sentences.filter((s) => !BODY_JUNK_PATTERNS.some((re) => re.test(s)));
+  if (clean.length < 6) return null;
+  const paras = [];
+  let cur = "";
+  for (const s of clean) {
+    const next = cur ? `${cur} ${s}` : s;
+    if (next.length > 600 && cur) { paras.push(cur); cur = s; }
+    else cur = next;
+  }
+  if (cur) paras.push(cur);
+  if (paras.length < 3) return null;
+  let out = paras.join("\n\n");
+  if (out.length > BODY_MAX_CHARS) out = out.slice(0, BODY_MAX_CHARS);
+  if (!looksPortuguese(out)) return null;
+  return out;
+}
+
+async function fetchBrBody(link) {
+  // Como fetchArticleBody, mas sem traduzir: devolve o corpo em PT-BR
+  // direto da página, ou { ok: false, reason } quando não dá.
+  const fetched = await fetchArticleBody(link);
+  if (!fetched.ok) return fetched;
+  if (!looksPortuguese(fetched.body)) return { ok: false, reason: "notext" };
+  return fetched;
+}
+
 // ------------------------------------------------------------------ main
 async function main() {
   console.log(`== VEXGAME NEWS — atualização automática (${new Date().toISOString()}) ==`);
@@ -508,10 +608,14 @@ async function main() {
   const existingBefore = JSON.stringify(existing);
   console.log(`Existentes no site: ${existing.length} matérias (maior id: ${maxId})`);
 
-  // 2. Baixar os feeds.
+  // 2. Baixar os feeds — gringos e brasileiros.
   const stats = {};
   let fresh = [];
-  for (const feed of FEEDS) {
+  const allFeeds = [
+    ...FEEDS.map((f) => ({ ...f, br: false })),
+    ...BR_FEEDS.map((f) => ({ ...f, br: true })),
+  ];
+  for (const feed of allFeeds) {
     try {
       const res = await fetch(feed.url, {
         headers: { "User-Agent": "Mozilla/5.0 (compatible; VEXGAME-NEWS/1.0; +https://fluxosonorooficial.github.io/VEXE-NEWS/)" },
@@ -520,13 +624,13 @@ async function main() {
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const xml = await res.text();
       if (!/<item>/i.test(xml)) throw new Error("resposta não é RSS (possível bloqueio anti-robô)");
-      const items = parseFeed(xml, feed.source);
-      stats[feed.source] = { ok: true, items: items.length };
+      const items = parseFeed(xml, feed.source, { br: feed.br, filter: feed.filter });
+      stats[feed.source] = { ok: true, items: items.length, br: feed.br };
       fresh.push(...items);
-      console.log(`  ${feed.source}: ${items.length} itens`);
+      console.log(`  ${feed.source}${feed.br ? " (BR)" : ""}: ${items.length} itens`);
     } catch (e) {
-      stats[feed.source] = { ok: false, error: String(e.message || e) };
-      console.log(`  ${feed.source}: FALHOU — ${e.message}`);
+      stats[feed.source] = { ok: false, error: String(e.message || e), br: feed.br };
+      console.log(`  ${feed.source}${feed.br ? " (BR)" : ""}: FALHOU — ${e.message}`);
     }
   }
   if (fresh.length === 0) {
@@ -548,6 +652,13 @@ async function main() {
   for (const item of byLink.values()) {
     const img = normalizeImageUrl(item.image, item.link);
     if (img) rssImageByLink.set(item.link, img);
+  }
+  // Mapa link -> HTML cru do RSS. Nas fontes BR, o corpo em português
+  // pode vir daqui sem abrir a página original (Adrenaline, Canaltech
+  // e Flow Games já trazem o texto no feed).
+  const rssBodyByLink = new Map();
+  for (const item of byLink.values()) {
+    if (item.source_br && item.rawHtml) rssBodyByLink.set(item.link, item.rawHtml);
   }
   const imageBudget = { startedAt: Date.now(), spent: 0 };
   function imageBudgetLeft() {
@@ -575,10 +686,41 @@ async function main() {
     else imgStats.newDirect++;
   }
 
-  // 4. Traduzir só as novas (no máximo MAX_NEW_PER_RUN por rodada).
-  const toTranslate = news.slice(0, MAX_NEW_PER_RUN);
+  // 4. Matérias novas: as BR entram direto (já em PT-BR, sem tradução
+  // e sem gastar a cota); as gringas passam pela tradução (no máximo
+  // MAX_NEW_PER_RUN por rodada — o limite de tradução só conta elas).
+  const brNews = news.filter((i) => i.source_br).sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
+  const foreignNews = news.filter((i) => !i.source_br).sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
+  const toTranslate = foreignNews.slice(0, MAX_NEW_PER_RUN);
+  const toAddBr = brNews.slice(0, MAX_BR_NEW_PER_RUN);
   const translated = [];
-  let translatedCount = 0, failedCount = 0;
+  let translatedCount = 0, failedCount = 0, brCount = 0;
+  // 4a. Brasileiras: título e resumo já estão em português — entram como
+  // estão, com source_br=true. Sem chamada de tradução, sem cota gasta.
+  for (const item of toAddBr) {
+    console.log(`  BR (sem tradução): "${item.title.slice(0, 70)}..."`);
+    const { img: coverImg, viaOg } = await resolveImage(item);
+    tallyNewImage(coverImg, viaOg);
+    brCount++;
+    translated.push({
+      id: ++maxId,
+      title: item.title,
+      excerpt: item.excerpt || GENERIC_SUMMARY,
+      source: item.source,
+      source_br: true,
+      category: categorize(item.title),
+      published_at: item.published_at,
+      link: item.link,
+      image: coverImg || null,
+      has_body: false,
+      has_summary: true,
+    });
+    console.log(`    -> OK (BR): "${item.title.slice(0, 70)}..."${coverImg ? ` | capa: ${coverImg.includes("weserv") ? "weserv" : "direta"}` : " | sem capa (gradiente)"}`);
+  }
+  if (brNews.length > MAX_BR_NEW_PER_RUN) {
+    console.log(`  (${brNews.length - MAX_BR_NEW_PER_RUN} matérias BR novas ficaram para a próxima rodada — limite de ${MAX_BR_NEW_PER_RUN}/rodada)`);
+  }
+  // 4b. Gringas: traduzir título e resumo para PT-BR.
   for (const item of toTranslate) {
     console.log(`  Traduzindo: "${item.title.slice(0, 70)}..."`);
     if (NO_TRANSLATE) { failedCount++; console.log("    [modo --no-translate: pulada]"); continue; }
@@ -609,9 +751,12 @@ async function main() {
     });
     console.log(`    -> OK: "${titlePt.slice(0, 70)}..."${coverImg ? ` | capa: ${coverImg.includes("weserv") ? "weserv" : "direta"}` : " | sem capa (gradiente)"}`);
   }
-  if (news.length > MAX_NEW_PER_RUN) {
-    console.log(`  (${news.length - MAX_NEW_PER_RUN} matérias novas ficaram para a próxima rodada — limite de ${MAX_NEW_PER_RUN}/rodada para proteger a cota gratuita)`);
+  if (foreignNews.length > MAX_NEW_PER_RUN) {
+    console.log(`  (${foreignNews.length - MAX_NEW_PER_RUN} matérias novas ficaram para a próxima rodada — limite de ${MAX_NEW_PER_RUN}/rodada para proteger a cota gratuita)`);
   }
+  // Ordem final das novas: mais recentes primeiro (o merge depois ordena
+  // por data mesmo, mas o texto completo pega as 2 primeiras da lista).
+  translated.sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
 
   // 4b. Reparar e preencher capas das matérias que já estavam no site.
   // Reparar (sem buscar nada, só reescrever a URL): capa direta de Kotaku
@@ -661,10 +806,40 @@ async function main() {
     if (new Date(entry.body_retry_after).getTime() > Date.now()) { bodyStats.skippedRetry++; return true; }
     return false;
   }
+  const BR_SOURCE_NAMES = new Set(["IGN Brasil", "Adrenaline", "Eurogamer PT", "Canaltech", "Flow Games"]);
+  const isBrArticle = (a) => a.source_br === true || BR_SOURCE_NAMES.has(a.source);
   async function tryFullBody(article, isNew) {
     const label = isNew ? "novo" : "backfill";
+    const isBr = isBrArticle(article);
     if (!bodyBudgetLeft()) { console.log(`  Texto completo (${label}): "${article.title.slice(0, 50)}..." -> sem orçamento de tempo nesta rodada`); return; }
-    console.log(`  Texto completo (${label}): "${article.title.slice(0, 60)}..." (${article.source})`);
+    console.log(`  Texto completo (${label}): "${article.title.slice(0, 60)}..." (${article.source}${isBr ? " — BR" : ""})`);
+    // BR: corpo já em português — primeiro o HTML do RSS desta rodada
+    // (sem nem abrir a página), depois a página original, sem traduzir.
+    // O corpo BR conta no limite de 2+2 corpos por rodada, mas NÃO no
+    // limite de tradução (não há tradução nenhuma aqui).
+    if (isBr) {
+      const rssHtml = rssBodyByLink.get(normalizeLink(article.link)) || article.rawHtml || null;
+      const rssBody = bodyFromRssHtml(rssHtml);
+      if (rssBody) {
+        bodyResults.set(article.id, { body: rssBody, key_points: buildKeyPoints(rssBody) });
+        if (isNew) bodyStats.newOk++; else bodyStats.backfillOk++;
+        console.log(`    -> OK: texto completo em PT-BR direto do RSS (${rssBody.length} caracteres, sem tradução)`);
+        return;
+      }
+      const fetched = await fetchBrBody(article.link);
+      if (!fetched.ok) {
+        const hours = fetched.reason === "blocked" || fetched.reason === "notext" ? BODY_RETRY_BLOCKED_HOURS : BODY_RETRY_TRANSLATE_HOURS;
+        bodyResults.set(article.id, { retryAfter: retryAfterIso(hours) });
+        if (isNew) { if (fetched.reason === "blocked") bodyStats.newBlocked++; else if (fetched.reason === "notext") bodyStats.newNoText++; else bodyStats.newTransFail++; }
+        else { if (fetched.reason === "blocked") bodyStats.backfillBlocked++; else if (fetched.reason === "notext") bodyStats.backfillNoText++; else bodyStats.backfillTransFail++; }
+        console.log(`    -> corpo não buscável (${fetched.reason}); fica só com o resumo, nova tentativa em ${hours}h`);
+        return;
+      }
+      bodyResults.set(article.id, { body: fetched.body, key_points: buildKeyPoints(fetched.body) });
+      if (isNew) bodyStats.newOk++; else bodyStats.backfillOk++;
+      console.log(`    -> OK: texto completo em PT-BR da página original (${fetched.body.length} caracteres, sem tradução)`);
+      return;
+    }
     const fetched = await fetchArticleBody(article.link);
     if (!fetched.ok) {
       const hours = fetched.reason === "blocked" || fetched.reason === "notext" ? BODY_RETRY_BLOCKED_HOURS : BODY_RETRY_TRANSLATE_HOURS;
@@ -733,15 +908,16 @@ async function main() {
     `window.VEX_ARTICLES = ${JSON.stringify(merged)};\n`;
   const fullJs =
     `// Matérias completas em PT-BR — atualizado automaticamente em ${stamp} (Brasília).\n` +
-    `// Matérias com "body" abrem com o texto completo em português; as demais trazem o resumo em PT-BR e o link da fonte original. O texto completo chega aos poucos (2 novas + 2 antigas por rodada).\n` +
+    `// Matérias com "body" abrem com o texto completo em português; as demais trazem o resumo em PT-BR e o link da fonte original. O texto completo chega aos poucos (2 novas + 2 antigas por rodada). Fontes BR (IGN Brasil, Adrenaline, Eurogamer PT, Canaltech e Flow Games) já publicam em português: entram com texto completo sem tradução.\n` +
     `window.VEX_FULL = ${JSON.stringify(full, null, 0)};\n`;
 
+  const brTotal = merged.filter((a) => isBrArticle(a)).length;
   console.log("== RESUMO ==");
-  console.log(`  feeds ok: ${Object.values(stats).filter((s) => s.ok).length}/${FEEDS.length}`);
-  console.log(`  novas encontradas: ${news.length} | traduzidas: ${translatedCount} | sem tradução (puladas): ${failedCount}`);
+  console.log(`  feeds ok: ${Object.values(stats).filter((s) => s.ok).length}/${allFeeds.length} (gringas ${Object.values(stats).filter((s) => s.ok && !s.br).length}/${FEEDS.length} | BR ${Object.values(stats).filter((s) => s.ok && s.br).length}/${BR_FEEDS.length})`);
+  console.log(`  novas encontradas: ${news.length} (BR ${brNews.length} | gringas ${foreignNews.length}) | BR adicionadas: ${brCount} | gringas traduzidas: ${translatedCount} | sem tradução (puladas): ${failedCount}`);
   console.log(`  capas: novas com capa ${imgStats.newDirect + imgStats.newWeserv} (diretas ${imgStats.newDirect}, weserv ${imgStats.newWeserv}, via og:image ${imgStats.newOg}) | novas sem capa ${imgStats.newMissing} | backfill ${imgStats.backfilled} | reparadas ${imgStats.repaired}`);
   console.log(`  texto completo: novos ${bodyStats.newOk} | backfill ${bodyStats.backfillOk} | bloqueados/sem texto ${bodyStats.newBlocked + bodyStats.backfillBlocked + bodyStats.newNoText + bodyStats.backfillNoText} | sem tradução ${bodyStats.newTransFail + bodyStats.backfillTransFail} | adiados ${bodyStats.skippedRetry}`);
-  console.log(`  total no site após esta rodada: ${merged.length} (com texto completo: ${merged.filter((a) => a.has_body).length})`);
+  console.log(`  total no site após esta rodada: ${merged.length} (BR ${brTotal} | gringas ${merged.length - brTotal}) (com texto completo: ${merged.filter((a) => a.has_body).length})`);
   console.log(`  exemplo: ${translated[0] ? `"${translated[0].title}"` : "(nenhuma matéria nova traduzida)"}`);
 
   if (DRY_RUN) { console.log("  --dry-run: nada foi gravado."); return; }
