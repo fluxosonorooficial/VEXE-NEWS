@@ -1,0 +1,114 @@
+/* VEXGAME NEWS — Service Worker
+ * Estratégia:
+ *  - App shell (estático): cache-first — carrega rápido e funciona offline.
+ *  - Dados de notícias (articles.js, articles.json, full-articles.js,
+ *    deals.js, videos.js): NETWORK-FIRST — a rede sempre vence; o cache
+ *    só entra se a rede falhar. As notícias nunca ficam velhas por
+ *    causa do cache.
+ *  - Qualquer outro recurso: rede com fallback para o cache.
+ * Para atualizar o cache do shell, mude CACHE_NAME (ex.: vexgame-v2)
+ * e publique o sw.js novo junto com os arquivos alterados.
+ */
+
+const CACHE_NAME = 'vexgame-v1';
+
+// Shell do app: arquivos estáticos que mudam raramente.
+const SHELL_FILES = [
+  '/',
+  '/index.html',
+  '/vex-avatar.webp',
+  '/capa-site.jpg',
+  '/manifest.json'
+];
+
+// Dados que mudam com frequência: sempre tentar a rede primeiro.
+const NETWORK_FIRST = [
+  'articles.js',
+  'articles.json',
+  'full-articles.js',
+  'deals.js',
+  'videos.js'
+];
+
+function isNetworkFirst(url) {
+  return NETWORK_FIRST.some(function (name) {
+    return url.pathname.endsWith('/' + name);
+  });
+}
+
+// Instala: pré-carrega o shell. Não usa skipWaiting para não trocar
+// o SW no meio de uma sessão aberta do usuário.
+self.addEventListener('install', function (event) {
+  event.waitUntil(
+    caches.open(CACHE_NAME)
+      .then(function (cache) { return cache.addAll(SHELL_FILES); })
+      .catch(function (err) {
+        // Se algum arquivo do shell falhar, o SW ainda instala;
+        // o cache-first completa o cache sob demanda depois.
+        console.warn('[VEXGAME SW] Falha ao pré-carregar shell:', err);
+      })
+  );
+});
+
+// Ativa: apaga caches antigos (ex.: vexgame-v0) e assume o controle
+// das páginas já abertas.
+self.addEventListener('activate', function (event) {
+  event.waitUntil(
+    caches.keys().then(function (keys) {
+      return Promise.all(keys.map(function (key) {
+        if (key !== CACHE_NAME) {
+          return caches.delete(key);
+        }
+      }));
+    }).then(function () { return self.clients.claim(); })
+  );
+});
+
+self.addEventListener('fetch', function (event) {
+  // Só intercepta GET de mesma origem (http/https). Deixa passar
+  // POST, requisições de outras origens (ex.: fontes externas) e
+  // esquemas como chrome-extension:.
+  if (event.request.method !== 'GET') return;
+  const url = new URL(event.request.url);
+  if (url.origin !== self.location.origin) return;
+
+  // 1) Dados de notícias: NETWORK-FIRST.
+  if (isNetworkFirst(url)) {
+    event.respondWith(
+      fetch(event.request)
+        .then(function (response) {
+          // Guarda uma cópia fresca no cache para uso offline.
+          if (response && response.ok) {
+            const copy = response.clone();
+            caches.open(CACHE_NAME).then(function (cache) {
+              cache.put(event.request, copy);
+            });
+          }
+          return response;
+        })
+        .catch(function () {
+          // Sem rede: usa a última cópia em cache (pode estar
+          // desatualizada, mas é melhor que página quebrada).
+          return caches.match(event.request);
+        })
+    );
+    return;
+  }
+
+  // 2) Shell e demais recursos de mesma origem: CACHE-FIRST.
+  event.respondWith(
+    caches.match(event.request).then(function (cached) {
+      if (cached) return cached;
+      return fetch(event.request).then(function (response) {
+        // Guarda no cache apenas respostas válidas.
+        if (response && response.ok) {
+          const copy = response.clone();
+          caches.open(CACHE_NAME).then(function (cache) {
+            cache.put(event.request, copy);
+          });
+        }
+        return response;
+      });
+    })
+  );
+});

@@ -3,7 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#0b0b14">
+<!-- PWA: VEXGAME NEWS -->
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#e63946">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="VEXGAME NEWS">
 <title>VEXGAME NEWS — Notícias de games em português</title>
 <meta name="description" content="VEXGAME NEWS: notícias de games das maiores fontes gringas, traduzidas para o português. Apresentado por Vex.">
 <meta property="og:type" content="website">
@@ -240,6 +246,42 @@ footer b{color:var(--text)}
 .about-block h2{font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:1px;margin:0 0 6px;text-shadow:0 2px 8px rgba(0,0,0,.7)}
 .about-block p{margin:6px 0}
 @media(max-width:600px){.about-hero img{width:72px;height:72px}}
+/* ===== NOVAS FEATURES ===== */
+/* 🔥 MAIS LIDAS DA SEMANA — ranking local por cliques (localStorage) */
+.mais-lidas{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}
+.mais-lidas h2{font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:1px;text-shadow:0 2px 8px rgba(0,0,0,.7)}
+.ml-item{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line);cursor:pointer}
+.ml-item:first-of-type{border-top:0}
+.ml-item:hover h3{color:#ff8fa3}
+.ml-rank{font-family:Anton,Impact,sans-serif;font-size:26px;line-height:1;color:#ffd76a;min-width:28px;text-align:center;flex:none}
+.ml-item h3{font-size:15px;line-height:1.35}
+.ml-item .meta{margin-top:4px}
+.ml-note{color:var(--muted);font-size:12px;margin-top:10px}
+.hot-badge{display:inline-block;background:var(--red);color:#fff;font-size:11px;font-weight:800;padding:2px 8px;border-radius:20px;margin-left:8px;vertical-align:middle}
+/* ⭐ SALVAR PRA LER DEPOIS */
+.save-btn{background:var(--card2);color:var(--text);border:1px solid var(--line);border-radius:20px;padding:7px 12px;font-size:13px;font-weight:800;cursor:pointer;font-family:inherit}
+.save-btn.saved{background:#f5b301;border-color:#f5b301;color:#1a1200}
+.save-btn.big{margin:10px 0 4px;padding:10px 16px;font-size:14px}
+.save-row{margin-top:12px}
+/* 📊 ENQUETE DO DIA — voto local, % só dos votos deste aparelho */
+.poll{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}
+.poll h2{font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:1px;text-shadow:0 2px 8px rgba(0,0,0,.7)}
+.poll-opt{display:block;width:100%;text-align:left;background:var(--card2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
+.poll-opt:hover{border-color:var(--red)}
+.poll-bar{height:10px;background:var(--card2);border-radius:6px;overflow:hidden;margin-top:6px}
+.poll-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--red),var(--purple))}
+.poll-res{margin-top:12px}
+.poll-res .poll-line{display:flex;justify-content:space-between;gap:10px;font-size:14px}
+.poll-note{color:var(--muted);font-size:12px;margin-top:12px}
+/* ⭐ REVIEWS — notas da crítica (Metacritic) */
+.review-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.review-card h3{font-size:18px;line-height:1.3}
+.review-score{font-family:Anton,Impact,sans-serif;font-size:44px;line-height:1;color:#4ade80}
+.review-score small{font-size:20px;color:var(--muted)}
+.review-seal{display:inline-block;background:#f5b301;color:#1a1200;font-size:12px;font-weight:800;padding:3px 10px;border-radius:20px;letter-spacing:1px;margin-top:4px}
+.review-seal.otimo{background:#7b2ff7;color:#fff}
+.review-meta{color:var(--muted);font-size:13px}
+@media(max-width:600px){.review-score{font-size:36px}}
 </style>
 </head>
 <body>
@@ -254,6 +296,7 @@ footer b{color:var(--text)}
     <button id="tab-rel" onclick="showTab('rel')">📅 Lançamentos</button>
     <button id="tab-videos" onclick="showTab('videos')">🎬 Gameplay &amp; Trailers</button>
     <button id="tab-deals" onclick="showTab('deals')">🏷️ Promoções</button>
+    <button id="tab-reviews" onclick="showTab('reviews')">⭐ Reviews</button>
     <button id="tab-about" class="tab-about" onclick="openAbout()">ℹ️ Sobre o site</button>
   </nav>
 </div></header>
@@ -263,6 +306,8 @@ footer b{color:var(--text)}
   <div id="news-view">
     <div class="filters" id="filters"></div>
     <div id="destaque"></div>
+    <div id="poll-box"></div>
+    <div id="mais-lidas"></div>
     <div class="grid" id="grid"></div>
     <div id="load-more-wrap" style="text-align:center;margin:18px 0 6px"><button class="btn" id="load-more-btn" type="button" onclick="loadMoreNews()">Carregar mais notícias ↓</button></div>
     <p style="color:var(--muted);font-size:13px;padding-bottom:20px">Mostrando <span id="count"></span> matérias desta atualização.</p>
@@ -303,6 +348,16 @@ footer b{color:var(--text)}
     <div class="filters" id="rel-filters"></div>
     <div class="grid" id="rgrid" style="padding-top:8px"></div>
     <p style="color:var(--muted);font-size:13px;padding-bottom:20px">Mostrando <span id="rcount"></span> jogos com data confirmada. As datas são as anunciadas pelas publicadoras e podem mudar.</p>
+  </div>
+  <div id="reviews-view" style="display:none">
+    <div class="lanc-head">
+      <div class="kicker" style="color:#ffd76a;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.9)">⭐ Análises da crítica</div>
+      <h2>REVIEWS</h2>
+      <p>As notas da crítica especializada para os grandes lançamentos — com o resumo do que a imprensa achou de cada jogo.</p>
+    </div>
+    <div class="search" style="margin-top:6px"><input id="rvq" type="search" placeholder="Buscar jogo... (ex.: Silksong, Clair Obscur)" oninput="renderReviews()"></div>
+    <div class="grid" id="rvgrid" style="padding-top:8px"></div>
+    <p style="color:var(--muted);font-size:13px;padding-bottom:20px">Mostrando <span id="rvcount"></span> reviews. Notas do Metacritic, com link para a página original de cada jogo.</p>
   </div>
 </main>
 
@@ -380,14 +435,17 @@ function showTab(t){
   document.getElementById('videos-view').style.display=t==='videos'?'block':'none';
   document.getElementById('deals-view').style.display=t==='deals'?'block':'none';
   document.getElementById('rel-view').style.display=t==='rel'?'block':'none';
-  document.getElementById('search-bar').style.display=(t==='deals'||t==='rel')?'none':'block';
+  document.getElementById('reviews-view').style.display=t==='reviews'?'block':'none';
+  document.getElementById('search-bar').style.display=(t==='deals'||t==='rel'||t==='reviews')?'none':'block';
   document.getElementById('tab-news').classList.toggle('active',t==='news');
   document.getElementById('tab-videos').classList.toggle('active',t==='videos');
   document.getElementById('tab-deals').classList.toggle('active',t==='deals');
   document.getElementById('tab-rel').classList.toggle('active',t==='rel');
+  document.getElementById('tab-reviews').classList.toggle('active',t==='reviews');
   if(t==='videos')renderVideos();
   if(t==='deals')renderDeals();
   if(t==='rel')renderRel();
+  if(t==='reviews')renderReviews();
 }
 function dealCard(d){
   const free = d.saleLabel==='GRÁTIS' || d.discount>=100;
@@ -555,8 +613,10 @@ function coverHtml(img){return img?`<div class="cover"><img src="${esc(img)}" al
 function render(){
   const q=(document.getElementById('q').value||'').toLowerCase();
   const cats=['Todas',...new Set(ARTICLES.map(a=>a.category))];
-  document.getElementById('filters').innerHTML=cats.map(c=>`<button class="${c===activeCat?'active':''}" onclick="activeCat='${c}';render()">${esc(c)}</button>`).join('');
-  let list=ARTICLES.filter(a=>(activeCat==='Todas'||a.category===activeCat)&&(!q||(a.title+' '+a.excerpt+' '+a.source).toLowerCase().includes(q)));
+  document.getElementById('filters').innerHTML=cats.map(c=>`<button class="${c===activeCat?'active':''}" onclick="activeCat='${c}';render()">${esc(c)}</button>`).join('')+`<button class="${savedOnly?'active':''}" onclick="savedOnly=!savedOnly;render()">⭐ Salvos (${getSaved().length})</button>`;
+  let list=ARTICLES.filter(a=>(activeCat==='Todas'||a.category===activeCat)&&(!q||(a.title+' '+a.excerpt+' '+a.source).toLowerCase().includes(q))&&(!savedOnly||isSaved(a.id)));
+  renderMaisLidas();
+  renderPoll();
   document.getElementById('count').textContent=list.length;
   // O destaque é a melhor notícia do dia (regra em pickDestaque), calculado
   // sobre TODAS as matérias — não sobre a lista filtrada — e só aparece na
@@ -578,10 +638,10 @@ function render(){
   }
   carStartAuto();
   // Arquivo: com até 200 notícias guardadas, a grade mostra 40 por vez e o
-  // botão "Carregar mais" soma 40. Trocar busca/categoria volta para 40.
-  const newsKey = activeCat + '|' + q;
+  // botão "Carregar mais" soma 40. Trocar busca/categoria/Salvos volta para 40.
+  const newsKey = activeCat + '|' + q + '|' + savedOnly;
   if (newsKey !== lastNewsKey) { newsShown = 40; lastNewsKey = newsKey; }
-  const gridList = list.filter(a=>!heroIds.has(a.id));
+  const gridList = list.filter(a=>!heroIds.has(a.id) || savedOnly); // no filtro Salvos, a matéria em destaque também aparece na grade, para não sumir da lista de salvas
   const shownList = gridList.slice(0, newsShown);
   const moreBtn = document.getElementById('load-more-btn');
   const moreWrap = document.getElementById('load-more-wrap');
@@ -593,11 +653,14 @@ function render(){
       <div class="meta"><span class="src">${esc(a.source.toUpperCase())}</span><span>${esc(a.category)}</span><span>${relTime(a.published_at)}</span></div>
       <h3>${esc(a.title)}</h3><p>${esc(a.excerpt)}</p>
       <p style="margin-top:10px">${FULL[a.id]&&FULL[a.id].body?'<span class="tag-full">✓ Matéria completa em português</span>':'<span class="tag-resumo">Resumo em português</span>'}</p>
+      <div class="save-row"><button class="save-btn${isSaved(a.id)?' saved':''}" type="button" onclick="event.stopPropagation();toggleSave(${a.id},event)">${isSaved(a.id)?'★ Salvo':'☆ Salvar'}</button></div>
       <div class="share-row compact" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div>
-    </article>`).join('') || '<p class="empty">Nenhuma matéria encontrada para essa busca.</p>';
+    </article>`).join('') || (savedOnly ? '<p class="empty">Nenhuma matéria salva ainda. Toque em "☆ Salvar" numa matéria para guardá-la aqui.</p>' : '<p class="empty">Nenhuma matéria encontrada para essa busca.</p>');
 }
 function openArticle(id){
   const a=ARTICLES.find(x=>x.id===id); if(!a)return;
+  regClick(id); // 🔥 Mais lidas: conta o clique neste aparelho
+  renderMaisLidas();
   const f=FULL[id]||null;
   const body=f&&f.body?f.body.split('\n\n').map(p=>`<p>${esc(p)}</p>`).join(''):'';
   const kps=f&&f.key_points?`<div class="kp"><b>Pontos principais</b><ul>${f.key_points.map(k=>`<li>${esc(k)}</li>`).join('')}</ul></div>`:'';
@@ -605,6 +668,7 @@ function openArticle(id){
   document.getElementById('reader-content').innerHTML=`
     <div class="meta"><span class="src">${esc(a.source.toUpperCase())}</span><span>${esc(a.category)}</span><span>${relTime(a.published_at)}</span></div>
     <h2>${esc(a.title)}</h2>
+    <button class="save-btn big${isSaved(a.id)?' saved':''}" id="reader-save-btn" type="button" onclick="toggleSave(${a.id})">${isSaved(a.id)?'★ Salvo':'☆ Salvar'}</button>
     ${a.image?`<div class="cover reader-cover"><img src="${esc(a.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:''}
     ${summary}${kps}${body}
     ${!body?'<p style="color:var(--muted)">O texto completo desta matéria ainda não estava no snapshot. O resumo acima está em português, e a matéria original pode ser conferida no link abaixo.</p>':''}
@@ -613,6 +677,117 @@ function openArticle(id){
     <button class="btn ghost" onclick="closeModal('reader')">← Voltar</button>`;
   document.getElementById('reader').classList.add('open');
   try{ history.replaceState(null, '', articleUrl(id)); }catch(e){}
+}
+
+/* ===== NOVAS FEATURES ===== */
+/* 🔥 MAIS LIDAS DA SEMANA — contagem por clique, só neste aparelho
+   (localStorage 'vex_clicks', formato {id: n}). Sem cliques ainda, mostra
+   as 5 mais recentes com o selo "Em alta". Nenhum número global é
+   inventado: tudo que aparece aqui foi registrado neste aparelho. */
+function getClicks(){ try{ return JSON.parse(localStorage.getItem('vex_clicks')||'{}'); }catch(e){ return {}; } }
+function regClick(id){
+  try{ const c=getClicks(); c[id]=(c[id]||0)+1; localStorage.setItem('vex_clicks', JSON.stringify(c)); }catch(e){}
+}
+function renderMaisLidas(){
+  const el=document.getElementById('mais-lidas'); if(!el) return;
+  const clicks=getClicks();
+  const hasClicks=Object.keys(clicks).length>0;
+  let top;
+  if(hasClicks){
+    top=ARTICLES.filter(a=>clicks[a.id]).sort((a,b)=>(clicks[b.id]-clicks[a.id])||(new Date(b.published_at)-new Date(a.published_at)));
+    if(top.length<5){
+      const rest=ARTICLES.filter(a=>!clicks[a.id]).sort((a,b)=>new Date(b.published_at)-new Date(a.published_at));
+      top=top.concat(rest.slice(0,5-top.length));
+    }
+    top=top.slice(0,5);
+  }else{
+    top=[...ARTICLES].sort((a,b)=>new Date(b.published_at)-new Date(a.published_at)).slice(0,5);
+  }
+  el.innerHTML=`<div class="mais-lidas"><h2>🔥 MAIS LIDAS${hasClicks?'':'<span class="hot-badge">EM ALTA</span>'}</h2>
+  ${top.map((a,i)=>`<div class="ml-item" onclick="openArticle(${a.id})"><span class="ml-rank">${i+1}</span><div><h3>${esc(a.title)}</h3><div class="meta"><span class="src">${esc(a.source.toUpperCase())}</span><span>${relTime(a.published_at)}</span>${hasClicks&&clicks[a.id]?`<span>• ${clicks[a.id]} ${clicks[a.id]===1?'clique':'cliques'}</span>`:''}</div></div></div>`).join('')}
+  <p class="ml-note">${hasClicks?'Contagem registrada neste aparelho — toque numa matéria para ler.':'Ainda não há cliques registrados neste aparelho — mostrando as 5 mais recentes. Contagem registrada neste aparelho.'}</p></div>`;
+}
+/* ⭐ SALVAR PRA LER DEPOIS — ids em localStorage ('vex_saved', array).
+   O filtro "Salvos" funciona junto com a busca e com o "Carregar mais". */
+let savedOnly=false;
+function getSaved(){ try{ return JSON.parse(localStorage.getItem('vex_saved')||'[]'); }catch(e){ return []; } }
+function isSaved(id){ return getSaved().indexOf(id)!==-1; }
+function toggleSave(id, ev){
+  if(ev) ev.stopPropagation();
+  const s=getSaved(); const i=s.indexOf(id);
+  if(i===-1) s.push(id); else s.splice(i,1);
+  try{ localStorage.setItem('vex_saved', JSON.stringify(s)); }catch(e){}
+  const rb=document.getElementById('reader-save-btn');
+  if(rb){ const saved=isSaved(id); rb.textContent=saved?'★ Salvo':'☆ Salvar'; rb.classList.toggle('saved',saved); }
+  render();
+}
+/* 📊 ENQUETE DO DIA — uma pergunta por dia da semana (0=domingo).
+   Voto salvo em localStorage ('vex_poll_voto' + data do dia) e os votos
+   acumulados ficam em 'vex_poll_votos' por pergunta. As % são calculadas
+   SOMENTE com os votos registrados neste aparelho — nunca há votos de
+   outras pessoas. No dia seguinte a pergunta muda e dá para votar de novo. */
+const POLLS=[
+ {q:'Qual lançamento você mais espera?', opts:['Attack on Titan 3','Professor Layton and the New World of Steam','Stage Tour','Path of Exile 2 v1.0']},
+ {q:'Qual gênero de jogo você mais joga?', opts:['Ação','RPG','Terror','Corrida']},
+ {q:'Qual plataforma é a sua favorita?', opts:['PC','PlayStation 5','Xbox Series X|S','Nintendo Switch 2']},
+ {q:'O que você mais quer ver no VEXGAME NEWS?', opts:['Mais notícias','Mais trailers','Mais promoções','Mais reviews']},
+ {q:'Qual série clássica merecia um remake?', opts:['Resident Evil','Silent Hill','Metal Gear','Final Fantasy']},
+ {q:'Você prefere jogar sozinho ou com amigos?', opts:['Sozinho','Com amigos online','Com amigos no sofá','Tanto faz']},
+ {q:'Qual tipo de notícia você mais lê?', opts:['Lançamentos','Promoções','Trailers','Análises']}
+];
+function todayStr(){ const d=new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+function renderPoll(){
+  const el=document.getElementById('poll-box'); if(!el) return;
+  const idx=new Date().getDay();
+  const p=POLLS[idx];
+  let vote=null; try{ vote=JSON.parse(localStorage.getItem('vex_poll_voto')||'null'); }catch(e){}
+  const votedToday=vote&&vote.date===todayStr();
+  let counts=[0,0,0,0];
+  try{ const all=JSON.parse(localStorage.getItem('vex_poll_votos')||'{}'); if(all[idx]) counts=all[idx]; }catch(e){}
+  const total=counts.reduce((a,b)=>a+b,0);
+  let body='';
+  if(votedToday){
+    body=p.opts.map((o,i)=>{ const pct=total?Math.round(counts[i]/total*100):0;
+      return `<div class="poll-res"><div class="poll-line"><span>${i===vote.opt?'✓ ':''}${esc(o)}</span><b>${pct}%</b></div><div class="poll-bar"><i style="width:${pct}%"></i></div></div>`; }).join('')
+      + `<p class="poll-note">Resultado entre os votos registrados neste aparelho (${total} ${total===1?'voto':'votos'}). Amanhã tem uma pergunta nova.</p>`;
+  }else{
+    body=p.opts.map((o,i)=>`<button class="poll-opt" type="button" onclick="votePoll(${i})">${esc(o)}</button>`).join('')
+      + `<p class="poll-note">Toque numa opção para votar — o voto fica salvo neste aparelho.</p>`;
+  }
+  el.innerHTML=`<div class="poll"><h2>📊 ENQUETE DO DIA</h2><p style="margin-top:6px;font-size:16px;font-weight:700">${esc(p.q)}</p>${body}</div>`;
+}
+function votePoll(i){
+  const idx=new Date().getDay();
+  let all={}; try{ all=JSON.parse(localStorage.getItem('vex_poll_votos')||'{}'); }catch(e){}
+  const arr=all[idx]||[0,0,0,0];
+  arr[i]=(arr[i]||0)+1; all[idx]=arr;
+  try{ localStorage.setItem('vex_poll_votos', JSON.stringify(all)); localStorage.setItem('vex_poll_voto', JSON.stringify({date:todayStr(), opt:i})); }catch(e){}
+  renderPoll();
+}
+/* ⭐ REVIEWS — notas da crítica (Metacritic). Para adicionar um jogo,
+   basta incluir um item no array REVIEWS abaixo, no mesmo formato. */
+const REVIEWS=[
+ {title:'Hollow Knight: Silksong', score:90, platform:'PC', date:'04/09/2025', link:'https://www.metacritic.com/game/hollow-knight-silksong/', summary:'A crítica o trata como uma obra-prima que correspondeu a seis anos de espera, com um mundo vasto e interligado e a movimentação precisa de Hornet transformando a exploração numa dança.'},
+ {title:'Ghost of Yotei', score:86, platform:'PS5', date:'02/10/2025', link:'https://www.metacritic.com/game/ghost-of-yotei/', summary:'Sequência elogiada pelo visual deslumbrante, combate refinado e pela jornada de vingança de Atsu, embora a história seja previsível, porém bem executada.'},
+ {title:'Clair Obscur: Expedition 33', score:92, platform:'PC', date:'24/04/2025', link:'https://www.metacritic.com/game/clair-obscur-expedition-33/', summary:'RPG de turnos aclamado quase por unanimidade, com combate dinâmico que reinventa o gênero e uma história emocionante que o coloca entre os favoritos ao GOTY de 2025.'},
+ {title:'Donkey Kong Bananza', score:91, platform:'Switch 2', date:'17/07/2025', link:'https://www.metacritic.com/game/donkey-kong-bananza/', summary:'Considerado a primeira obra-prima do Switch 2 e um sucessor brilhante de Super Mario Odyssey, com destruição de cenários e desafios de plataforma inventivos.'},
+ {title:'The Outer Worlds 2', score:82, platform:'PC', date:'29/10/2025', link:'https://www.metacritic.com/game/the-outer-worlds-2/', summary:'Sequência maior e melhor que o original em quase tudo, com escrita mais afiada e liberdade de escolhas, mas criticada por uma missão principal pouco inspirada e pouca inovação.'},
+ {title:'Metaphor: ReFantazio', score:94, platform:'PS5', date:'11/10/2024', link:'https://www.metacritic.com/game/metaphor-refantazio/', summary:'A Atlus refina sua fórmula de RPG com combate por turnos e mecânicas sociais, entregando um drama político poderoso que foi eleito Jogo do Ano de 2024 por IGN e GameSpot.'}
+];
+function reviewSeal(s){ return s>=90?'Obra-prima':'Ótimo'; }
+function renderReviews(){
+  const q=(document.getElementById('rvq').value||'').toLowerCase();
+  const list=REVIEWS.filter(r=>!q||(r.title+' '+r.summary).toLowerCase().includes(q));
+  document.getElementById('rvcount').textContent=list.length;
+  document.getElementById('rvgrid').innerHTML=list.map(r=>`
+    <article class="review-card">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px">
+        <div><h3>${esc(r.title)}</h3><div class="review-meta">${esc(r.platform)} • Lançado em ${esc(r.date)}</div></div>
+        <div style="text-align:right;flex:none"><div class="review-score">${r.score}<small>/100</small></div><span class="review-seal${r.score>=90?'':' otimo'}">${reviewSeal(r.score)}</span></div>
+      </div>
+      <p>${esc(r.summary)}</p>
+      <p style="margin-top:auto">Fonte: <a href="${esc(r.link)}" target="_blank" rel="noopener">Metacritic ↗</a></p>
+    </article>`).join('') || '<p class="empty">Nenhum review encontrado para essa busca.</p>';
 }
 
 /* ABA LANÇAMENTOS — calendário de lançamentos de jogos com datas
@@ -758,6 +933,15 @@ render();
 // Link direto para uma matéria: https://vexgamenews.com.br/?noticia=<id>
 // (é o link que os botões de compartilhar usam). Abre a matéria na hora.
 (function(){ try{ const q = new URLSearchParams(location.search); const id = parseInt(q.get('noticia') || '', 10); if(id && ARTICLES.some(a=>a.id===id)) openArticle(id); const rid = q.get('lancamento') || ''; if(rid && REL.some(g=>g.id===rid)){ showTab('rel'); openRel(rid); } }catch(e){} })();
+</script>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('/sw.js')
+        .then(function (reg) { console.log('[VEXGAME] Service Worker registrado:', reg.scope); })
+        .catch(function (err) { console.warn('[VEXGAME] Falha ao registrar Service Worker:', err); });
+    });
+  }
 </script>
 </body>
 </html>
