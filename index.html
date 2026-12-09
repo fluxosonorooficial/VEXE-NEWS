@@ -258,6 +258,16 @@ footer b{color:var(--text)}
 .ml-item .meta{margin-top:4px}
 .ml-note{color:var(--muted);font-size:12px;margin-top:10px}
 .hot-badge{display:inline-block;background:var(--red);color:#fff;font-size:11px;font-weight:800;padding:2px 8px;border-radius:20px;margin-left:8px;vertical-align:middle}
+/* 🔴 SELO AGORA — matéria publicada há menos de 60 minutos */
+.badge-agora{display:inline-block;background:#e63946;color:#fff;font-size:11px;font-weight:800;letter-spacing:1px;padding:2px 8px;border-radius:20px;margin-left:6px;vertical-align:middle}
+/* 🎬 ÚLTIMO VÍDEO DO VEX — seção na home, abaixo do Destaque */
+.vex-video{display:flex;gap:16px;align-items:center;background:linear-gradient(135deg,#3a0a12,#2a0a4a);border:2px solid #f5b301;border-radius:16px;padding:18px 20px;margin:16px 0}
+.vex-video-avatar{width:84px;height:84px;border-radius:50%;border:3px solid #f5b301;object-fit:cover;flex:none}
+.vex-video-kicker{color:#ffd76a;font-size:12px;font-weight:800;letter-spacing:2px}
+.vex-video-info h3{font-family:Anton,Impact,sans-serif;font-size:22px;line-height:1.2;margin:6px 0;color:#fff}
+.vex-video-info p{color:#f4f4fa;font-size:13px;margin:0 0 12px}
+.vex-video-info .btn{display:inline-block}
+@media(max-width:600px){.vex-video{flex-direction:column;text-align:center}.vex-video-avatar{width:72px;height:72px}}
 /* ⭐ SALVAR PRA LER DEPOIS */
 .save-btn{background:var(--card2);color:var(--text);border:1px solid var(--line);border-radius:20px;padding:7px 12px;font-size:13px;font-weight:800;cursor:pointer;font-family:inherit}
 .save-btn.saved{background:#f5b301;border-color:#f5b301;color:#1a1200}
@@ -306,6 +316,7 @@ footer b{color:var(--text)}
   <div id="news-view">
     <div class="filters" id="filters"></div>
     <div id="destaque"></div>
+    <div id="vex-video"></div>
     <div id="poll-box"></div>
     <div id="mais-lidas"></div>
     <div class="grid" id="grid"></div>
@@ -422,8 +433,30 @@ let lastNewsKey = '';
 function loadMoreNews(){ newsShown += 40; render(); }
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
 function relTime(iso){const d=new Date(iso);const h=Math.floor((Date.now()-d)/1000/3600);if(h<1)return 'agora mesmo';if(h<24)return 'há '+h+'h';return d.toLocaleDateString('pt-BR')}
+/* 🔴 SELO AGORA — matéria publicada há menos de 60 minutos (e não no futuro). */
+function isFresh(iso){const t=new Date(iso).getTime();if(isNaN(t))return false;const age=Date.now()-t;return age>=0&&age<60*60*1000}
+function agoraBadge(iso){return isFresh(iso)?'<span class="badge-agora">🔴 AGORA</span>':''}
+/* 🎬 ÚLTIMO VÍDEO DO VEX — avatar + título + botão para o TikTok. */
+function renderVexVideo(){
+  const el=document.getElementById('vex-video');if(!el)return;
+  const v=VEX_VIDEO;const url=v.videoUrl||v.profileUrl;
+  const label=v.videoUrl?'▶ Assistir o vídeo':'▶ Assistir no TikTok';
+  el.innerHTML=`<div class="vex-video"><img class="vex-video-avatar" src="vex-avatar.webp" alt="Vex, apresentador do VEXGAME NEWS" onerror="this.style.display='none'"><div class="vex-video-info"><span class="vex-video-kicker">🎬 ÚLTIMO VÍDEO DO VEX</span><h3>${esc(v.title)}</h3><p>Assista no TikTok @vexnewsbr • ${esc(v.date)}</p><a class="btn" href="${esc(url)}" target="_blank" rel="noopener">${label}</a></div></div>`;
+}
 function fmtDur(s){if(!s)return '';const m=Math.floor(s/60),r=s%60;return m+':'+String(r).padStart(2,'0')}
 const DEALS = window.VEX_DEALS || { steam_br: [] };
+/* 🎬 VÍDEO DO VEX NA HOME — para trocar o vídeo, edite SÓ este objeto:
+   - videoUrl: link DIRETO do vídeo no TikTok, ex.: https://www.tiktok.com/@vexnewsbr/video/1234567890123456789
+     (cole o link de "Compartilhar > Copiar link" do vídeo no TikTok). Com videoUrl preenchido,
+     o botão leva direto ao vídeo; para embutir o player na página, use o bloco blockquote do TikTok.
+   - Sem URL direta verificada, deixe videoUrl: '' e o botão leva ao perfil @vexnewsbr.
+   Título/data abaixo são do vídeo postado em 08/12/2026, confirmado pelo Wagner. */
+const VEX_VIDEO = {
+  title: '5 LANÇAMENTOS ESSA SEMANA e 1 é DE GRAÇA!',
+  date: '08/12/2026',
+  profileUrl: 'https://www.tiktok.com/@vexnewsbr',
+  videoUrl: ''
+};
 let activeDealStore = 'Todas';
 function showTab(t){
   document.getElementById('news-view').style.display=t==='news'?'block':'none';
@@ -612,6 +645,7 @@ function render(){
   let list=ARTICLES.filter(a=>(activeCat==='Todas'||a.category===activeCat)&&(!q||(a.title+' '+a.excerpt+' '+a.source).toLowerCase().includes(q))&&(!savedOnly||isSaved(a.id)));
   renderMaisLidas();
   renderPoll();
+  renderVexVideo();
   document.getElementById('count').textContent=list.length;
   // O destaque é a melhor notícia do dia (regra em pickDestaque), calculado
   // sobre TODAS as matérias — não sobre a lista filtrada — e só aparece na
@@ -620,7 +654,7 @@ function render(){
   const showDestaque = activeCat==='Todas' && !q;
   const ds = showDestaque ? pickDestaques() : [];
   const heroIds = new Set(ds.map(d=>d.article.id));
-  const slides = ds.map((d, n) => { const a = d.article; return `<div class="car-slide${n===0?' active':''}"><div class="destaque" onclick="openArticle(${a.id})"><span class="destaque-badge">⭐ DESTAQUE DO DIA</span>${coverHtml(a.image)}<div class="kicker">${esc(a.source)} • ${relTime(a.published_at)}</div><h2>${esc(a.title)}</h2><p>${esc(a.excerpt)}</p><p class="why">${esc(destaqueWhy(d))}</p><span class="btn">Ler agora →</span><div class="share-row" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div><p class="auto-note">Escolhido automaticamente entre as notícias do dia — muda sozinho quando chega uma notícia maior.</p></div></div>`; }).join('');
+  const slides = ds.map((d, n) => { const a = d.article; return `<div class="car-slide${n===0?' active':''}"><div class="destaque" onclick="openArticle(${a.id})"><span class="destaque-badge">⭐ DESTAQUE DO DIA</span>${coverHtml(a.image)}<div class="kicker">${esc(a.source)} • ${relTime(a.published_at)} ${agoraBadge(a.published_at)}</div><h2>${esc(a.title)}</h2><p>${esc(a.excerpt)}</p><p class="why">${esc(destaqueWhy(d))}</p><span class="btn">Ler agora →</span><div class="share-row" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div><p class="auto-note">Escolhido automaticamente entre as notícias do dia — muda sozinho quando chega uma notícia maior.</p></div></div>`; }).join('');
   carSlides = ds.map(d=>d.article.id);
   document.getElementById('destaque').innerHTML = ds.length ? `<div class="carrossel" id="carrossel" onmouseenter="carPause()" onmouseleave="carResumeSoon()"><div class="car-slides" id="car-slides">${slides}<button class="car-arrow prev" type="button" aria-label="Destaque anterior" onclick="carGo(carIdx-1,true)">‹</button><button class="car-arrow next" type="button" aria-label="Próximo destaque" onclick="carGo(carIdx+1,true)">›</button></div><div class="car-dots">${ds.map((d, n)=>`<button class="car-dot${n===0?' active':''}" type="button" aria-label="Ir para o destaque ${n+1}" onclick="carGo(${n},true)"></button>`).join('')}<span class="car-count" id="car-count">1 / ${ds.length}</span></div></div>` : '';
   carIdx = 0;
@@ -645,7 +679,7 @@ function render(){
   document.getElementById('grid').innerHTML=shownList.map(a=>`
     <article class="card" onclick="openArticle(${a.id})">
       ${coverHtml(a.image)}
-      <div class="meta"><span class="src">${esc(a.source.toUpperCase())}</span><span>${esc(a.category)}</span><span>${relTime(a.published_at)}</span></div>
+      <div class="meta"><span class="src">${esc(a.source.toUpperCase())}</span><span>${esc(a.category)}</span><span>${relTime(a.published_at)}</span>${agoraBadge(a.published_at)}</div>
       <h3>${esc(a.title)}</h3><p>${esc(a.excerpt)}</p>
       <p style="margin-top:10px">${FULL[a.id]&&FULL[a.id].body?'<span class="tag-full">✓ Matéria completa em português</span>':'<span class="tag-resumo">Resumo em português</span>'}</p>
       <div class="save-row"><button class="save-btn${isSaved(a.id)?' saved':''}" type="button" onclick="event.stopPropagation();toggleSave(${a.id},event)">${isSaved(a.id)?'★ Salvo':'☆ Salvar'}</button></div>
