@@ -1,35 +1,55 @@
 // update-news.mjs — Atualização automática do VEXGAME NEWS (GitHub Pages)
-// Versão 5 (v5): texto completo MAIS RÁPIDO e com prioridade para as BR.
-//   - O limite de texto completo por rodada subiu de 2 novas + 2 antigas
-//     para 12 novas + 6 antigas (18 por rodada), com o mesmo teto de 120s.
-//     Motivo: quando o agendamento do GitHub falha algumas rodadas,
-//     entram ~19 notícias novas de uma vez e só 2 ganhavam texto — o
-//     total com texto completo caía de 62 para 41 e depois para 25.
-//   - Fila de texto completo com prioridade BR: matérias brasileiras
-//     primeiro (corpo direto do RSS, sem tradução e sem gastar cota),
-//     depois as gringas. Dentro de cada grupo, as mais novas primeiro.
-// Matérias BR já chegam em PT-BR com texto completo — sem tradução,
-// sem gastar a cota gratuita — e entram no site junto com as gringas.
+// Versão 6 (v6): SÓ FONTES BRASILEIRAS + caça de notícias.
+//   - Base: o script ao vivo do repo (commit 6f55df3, 09/12/2026 19:18),
+//     que já veio SÓ BR — os 9 feeds gringos já tinham sido removidos lá
+//     (IGN, Eurogamer, VG247, Rock Paper Shotgun, GameSpot, PC Gamer,
+//     GamesRadar+, Kotaku, Polygon), por decisão do Wagner (09/12/2026,
+//     19:08). A v6 mantém a remoção e soma a caça; o loop morto de
+//     tradução de gringas novas (4b) foi retirado — tradução só para o
+//     corpo das matérias gringas LEGADAS que ainda estão no site.
+//     Exclusivas que estouram primeiro lá fora chegam depois, via
+//     portal BR — ressalva conhecida e aceita.
+//   - Fontes BR diretas (10 feeds RSS): IGN Brasil, Adrenaline, Eurogamer
+//     PT, Canaltech, Flow Games, EiNerd, MeuPS, PSX Brasil, GameVicio e
+//     Critical Hits. Matérias BR já chegam em PT-BR com texto completo —
+//     sem tradução, sem gastar a cota gratuita.
+//   - Caça (novo na v6): 6 buscas do Google Notícias PT-BR (games, GTA 6,
+//     PS5, Xbox, Nintendo, lançamentos de jogos — todas com when:1d),
+//     10 subreddits BR (r/Jogos + 9 candidatos, 1x/hora) e 9 canais BR no
+//     YouTube (Opção A: o robô gera videos.js, zero mudança no index.html).
+//     A caça tem sub-tetos próprios (Google 6, Reddit 4, YouTube 8/rodada)
+//     e nunca expulsa os feeds diretos do limite de 12 BR/rodada.
+//   - Tradução: o código de tradução (Google gtx + MyMemory) FICOU no
+//     script, mas SÓ serve para completar o corpo das matérias gringas
+//     LEGADAS que ainda estão no site (backfill 12+6). Nenhum item novo
+//     em inglês pode ser publicado em hipótese alguma: não há mais fonte
+//     gringa; item do Google com título em inglês é descartado
+//     (looksEnglishTitle) e corpo que não parecer PT-BR é descartado
+//     (looksPortuguese); item do Reddit só entra com link para veículo
+//     BR da allowlist. Se a tradução falhar, a matéria fica de fora.
+//   - Limites preservados da v5: MAX_ARTICLES=200, MAX_BR_NEW_PER_RUN=12,
+//     texto completo 12 novas + 6 antigas por rodada (teto 120s),
+//     validação de imagens (embed de vídeo vira capa, URL não-imagem
+//     rejeitada, nunca URL quebrada guardada), sitemap, feed.xml, share
+//     pages e JSON-LD.
 // ---------------------------------------------------------------------------
 // Roda no GitHub Actions a cada 5 minutos (e manualmente, quando quiser).
 // O que ele faz:
 //   1. Baixa os RSS das fontes brasileiras (IGN Brasil, Adrenaline,
 //      Eurogamer PT, Canaltech Games, Flow Games, EiNerd, MeuPS, PSX
 //      Brasil, GameVicio e Critical Hits). Adrenaline e Canaltech têm
-//      feeds gerais, então
-//      só entram as matérias de games (categoria "Games" no Adrenaline,
-//      link /games/ no Canaltech). Fontes gringas foram removidas em
-//      09/12/2026 por decisão do Wagner (só BR por enquanto).
-//   2. Compara com as notícias que já estão no site (articles.json) e
-//      traduz SÓ as novas gringas — título e resumo — para PT-BR.
-//      As novas BR não passam por tradução nenhuma: título, resumo e
-//      texto já estão em português (source_br=true) e não contam no
-//      limite de 12 traduções por rodada.
+//      feeds gerais, então só entram as matérias de games (categoria
+//      "Games" no Adrenaline, link /games/ no Canaltech).
+//   1b. Caça: busca o Google Notícias PT-BR (6 buscas), os subreddits BR
+//      (1x por hora) e os canais BR no YouTube (Opção A — gera videos.js).
+//      A caça só soma: item sem link real resolvido (Google) ou sem link
+//      para veículo BR confiável (Reddit) fica fora da rodada.
+//   2. Compara com as notícias que já estão no site (articles.json).
+//      As novas BR entram direto (já em PT-BR, sem tradução e sem gastar
+//      a cota). Não há mais matéria gringa nova para traduzir.
 //   2b. Capa de cada matéria: usa a imagem do RSS e, quando ela falta,
-//       busca a og:image da matéria. Kotaku e GameSpot são servidos via
-//       proxy images.weserv.nl, porque o navegador bloqueia o hotlink
-//       direto deles (Cloudflare/anti-robô) e a capa ficava em branco.
-//       Matérias antigas sem capa também são corrigidas (até 10/rodada).
+//       busca a og:image da matéria. Matérias antigas sem capa também
+//       são corrigidas (até 10/rodada).
 //   2c. Texto completo: as 12 primeiras matérias novas e as 6 matérias
 //       antigas sem texto ganham o corpo completo em PT-BR por rodada,
 //       com prioridade para as BR (corpo direto do RSS, sem tradução).
@@ -51,6 +71,11 @@
 //      prévia sai sem imagem. A página tem og:title, og:description,
 //      og:image, og:url e Twitter Card, e redireciona o visitante para
 //      /?noticia=<id>. Sem elas, compartilhar no Discord não mostra imagem.
+//   3c. Vídeos (YouTube BR, Opção A): o robô também grava videos.js
+//      (window.VEX_VIDEOS, máx. 60) para a aba "Gameplay & Trailers".
+//      Vídeo NÃO entra em articles.json, NÃO conta no limite de texto
+//      completo e NÃO ocupa vaga das 200 matérias. Vídeo não tem texto
+//      completo: fica só com resumo + link/player.
 //   4. NUNCA publica matéria em inglês: se a tradução falhar, a matéria
 //      fica de fora desta rodada e é tentada de novo na próxima.
 //
@@ -69,6 +94,7 @@
 //   MYMEMORY_EMAIL=voce@email.com node scripts/update-news.mjs
 //
 // Sem dependências: só Node 20+ (fetch embutido). Não precisa npm install.
+
 
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { join, dirname } from "node:path";
@@ -138,6 +164,154 @@ const BR_FEEDS = [
   { source: "GameVicio", url: "https://www.gamevicio.com/feed", filter: "games-category" },
   { source: "Critical Hits", url: "https://criticalhits.com.br/feed/" },
 ];
+
+// ------------------------------------------------- caça: Google Notícias (PT-BR)
+// Buscas RSS em PT-BR (testadas em 09/12/2026 — ver RELATORIO-FONTES-CACA.md).
+// when:1d = só últimas 24h. "jogos" NÃO entra: 15/105 fora do tema
+// (esporte). "games" é mais limpo (3/101).
+// ATENÇÃO — ponto fraco conhecido: o link do RSS é um redirect do Google
+// (news.google.com/rss/articles/CBMi...) e, em 09/12/2026, NENHUM método
+// por HTTP simples resolveu esse link para a URL real (o redirect cai na
+// página-visualizador do Google; a variante /articles/ cai em
+// google.com/sorry + 429). Por isso resolveGoogleNewsLink é best-effort
+// COM SKIP SEGURO: sem link resolvido, o item fica fora da rodada —
+// NUNCA entra com link do Google. Se a resolução continuar falhando no
+// GitHub Actions, as buscas não agregam nada; os feeds diretos BR
+// continuam sendo a fonte confiável.
+const GOOGLE_NEWS_SEARCHES = [
+  { source: "Google Notícias: games", query: "games when:1d" },
+  { source: "Google Notícias: GTA 6", query: "GTA 6 when:1d" },
+  { source: "Google Notícias: PS5", query: "PS5 when:1d" },
+  { source: "Google Notícias: Xbox", query: "Xbox when:1d" },
+  { source: "Google Notícias: Nintendo", query: "Nintendo when:1d" },
+  { source: "Google Notícias: lançamentos", query: "lançamentos de jogos when:1d" },
+];
+
+const GN_BASE = "https://news.google.com/rss/search";
+const GN_LOCALE = "hl=pt-BR&gl=BR&ceid=BR:pt-419";
+const GN_RESOLVE_TIMEOUT_MS = 10000; // 1 tentativa curta por item, como BODY_FETCH_TIMEOUT_MS
+const GN_MAX_RESOLVE_PER_RUN = 10; // teto de resoluções/rodada: o Google 429/503 escala com volume
+const GN_MAX_NEW_PER_RUN = 6; // sub-teto: itens do Google por rodada (dentro do teto BR)
+const GN_TITLE_SIMILARITY = 0.8; // Jaccard >= 0,8 = quase-duplicata
+
+// ------------------------------------------------- caça: Reddit BR (Atom)
+// Feeds de subreddits BRASILEIROS. Só r/Jogos tem existência confirmada
+// por fonte externa; os demais são candidatos a validar no dry-run do
+// Actions (sub inexistente só loga FALHOU — ver RELATORIO-FONTES-CACA.md).
+// Testado em 09/12/2026 desta VM: o Reddit devolveu 429/404 em tudo
+// (bloqueio por IP) — nenhum item real foi lido aqui. O teste de verdade
+// é o --dry-run no GitHub Actions.
+const REDDIT_BR_FEEDS = [
+  { subreddit: "Jogos", source: "Reddit r/Jogos" }, // existência confirmada
+  { subreddit: "jogatina", source: "Reddit r/jogatina" },
+  { subreddit: "PS5Brasil", source: "Reddit r/PS5Brasil" },
+  { subreddit: "NintendoBrasil", source: "Reddit r/NintendoBrasil" },
+  { subreddit: "XboxBrasil", source: "Reddit r/XboxBrasil" },
+  { subreddit: "pcgamingbrasil", source: "Reddit r/pcgamingbrasil" },
+  { subreddit: "GamesBrasil", source: "Reddit r/GamesBrasil" },
+  { subreddit: "FortniteBrasil", source: "Reddit r/FortniteBrasil" },
+  { subreddit: "GTA6Brasil", source: "Reddit r/GTA6Brasil" },
+  { subreddit: "PlayStationBrasil", source: "Reddit r/PlayStationBrasil" },
+  // Candidatos secundários (só entram se existirem E trouxerem notícia;
+  // avaliar pelo log do dry-run antes de manter):
+  // { subreddit: "GamesBR", source: "Reddit r/GamesBR" },
+  // { subreddit: "BrasilGame", source: "Reddit r/BrasilGame" },
+  // { subreddit: "NintendoSwitchBrasil", source: "Reddit r/NintendoSwitchBrasil" },
+  // { subreddit: "MinecraftBrasil", source: "Reddit r/MinecraftBrasil" },
+  // { subreddit: "LoLBrasil", source: "Reddit r/LoLBrasil" },
+  // { subreddit: "valorantbr", source: "Reddit r/valorantbr" },
+  // { subreddit: "SteamBrasil", source: "Reddit r/SteamBrasil" },
+];
+
+// O robô roda a cada 5 min no Actions: bater no Reddit 12x/hora por
+// subreddit é pedir 429. Só busca o Reddit 1x por hora — na rodada cujo
+// minuto está entre 0 e 4 (uma rodada por hora cai nessa janela).
+const REDDIT_WINDOW_MINUTES = 5; // buscar só quando getMinutes() < 5
+const REDDIT_DELAY_MS = 2000; // pausa entre um subreddit e o próximo
+const REDDIT_BR_MAX_NEW_PER_RUN = 4; // teto de itens do Reddit BR por rodada
+// O User-Agent de navegador é o que o Reddit menos bloqueia; o UA de robô
+// (VEXGAME-NEWS/1.0) também tomou 429 no teste desta VM.
+const REDDIT_UA =
+  "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36";
+
+// Só entra link externo para veículo BRASILEIRO de notícia / vídeo.
+// Allowlist, não blocklist: um domínio novo e desconhecido fica de fora
+// até ser avaliado (melhor perder uma matéria do que publicar link de
+// fórum/meme). SITE BR-ONLY: veículo gringo (ign.com, gamespot.com,
+// theverge.com...) NÃO entra — a mesma notícia chega via portal BR.
+// Blogs oficiais em inglês (blog.playstation.com, news.xbox.com) também
+// ficam fora pelo mesmo motivo.
+const REDDIT_BR_TRUSTED_HOSTS = [
+  // veículos que o robô já usa como fonte BR (BR_FEEDS)
+  "br.ign.com", "adrenaline.com.br", "eurogamer.pt", "canaltech.com.br",
+  "flowgames.gg", "einerd.com", "meups.com.br", "psxbrasil.com.br",
+  "gamevicio.com", "criticalhits.com.br",
+  // outros veículos BR de games/tecnologia
+  "tecmundo.com.br", "voxel.com.br", "olhardigital.com.br",
+  "uol.com.br", "terra.com.br", "jovemnerd.com.br", "omelete.com.br",
+  "nintendoblast.com.br", "comboinfinito.com.br", "gameoverdrive.com.br",
+  "ultracombo.com.br", "dropsdejogos.com.br", "centralxbox.com.br",
+  // vídeo (a capa vira a miniatura do YouTube via normalizeImageUrl)
+  "youtube.com", "youtu.be",
+];
+
+// Hosts que NUNCA valem como "matéria": mídia do próprio Reddit, redes
+// sociais, encurtadores e fóruns (mesmo que o domínio passe na allowlist
+// por engano, esta lista ganha).
+const REDDIT_BLOCKED_HOSTS = [
+  "reddit.com", "old.reddit.com", "new.reddit.com", "i.redd.it",
+  "preview.redd.it", "v.redd.it", "imgur.com", "i.imgur.com",
+  "gfycat.com", "streamable.com", "twitter.com", "x.com", "t.co",
+  "discord.com", "discord.gg", "facebook.com", "instagram.com",
+  "tiktok.com", "twitch.tv", "clips.twitch.tv", "bit.ly", "trib.al",
+];
+
+// Títulos de fórum em PT-BR — descartados mesmo com link bom.
+// Cobre pergunta, pedido de opinião/ajuda/recomendação, desabafo, meme,
+// "olhem meu/minha..." e gíria de post ("eai galera", "só passando").
+const REDDIT_FORUM_TITLE_RE =
+  /^(o que voc[eê]s|o que voce|algu[eé]m (mais|a[ií])|voc[eê]s|ser[aá] que|e se|qual ([ée]|o|a|jogo)|quais|por ?que|como (fa[cç]o|fazer|consigo|jogo|roda)|vale a pena|opini[aã]o impopular|hot take|comprei|terminei|zerei|avalie|avaliem|ajuda|me ajuda|recomenda|procuro|procurando|discuss[aã]o|d[uú]vida|pergunta|desabafo|rant|meme|meu (pc|setup|primeiro)|minha (primeira|cole[cç][aã]o)|setup|olhem|vejam|eai|e a[ií]|galera|s[oó] (passando|vim|pra))/i;
+const REDDIT_RUMOR_RE = /\b(rumor|rumour|leak|leaked|vazamento|vazou|vazado|vazada|supostamente|segundo fontes|insider)\b/i;
+
+// ------------------------------------------------- caça: YouTube BR (Opção A)
+// O robô GERA o videos.js da aba "Gameplay & Trailers" (window.VEX_VIDEOS).
+// Zero mudança no index.html — aba, cards e player (youtube-nocookie) já
+// existem. Vídeo NÃO entra em articles.json, NÃO conta no limite de texto
+// completo (12+6/rodada) e NÃO ocupa vaga das 200 matérias.
+// IDs confirmados pelo CONTEÚDO DO FEED (<name>), não pelo @handle —
+// não trocar (ex.: @PSXBrasil aponta para "Fábio Cunha"; o certo é
+// @psx-brasil). Ver RELATORIO-FONTES-CACA.md.
+const YT_BR_FEEDS = [
+  { source: "PlayStation Brasil", channelId: "UC6i4mzH3OPrZV0p64zoz-Ww", br: true },
+  { source: "Xbox Brasil", channelId: "UCi9Uzh14BHqkN7UO_2lbrMw", br: true },
+  { source: "GameBlast", channelId: "UCDWxl1MaYfdmJt4Cbi7aZOw", br: true },
+  { source: "Nintendo Blast", channelId: "UCCvUSvAX9E1S4UE71bCtOPQ", br: true },
+  { source: "IGN Brasil", channelId: "UCfg4PAgKIurlvYJRhhukv_g", br: true },
+  { source: "Combo Infinito", channelId: "UC_GqAJpzUzTkXzTIXBYXk1w", br: true },
+  { source: "PSX Brasil", channelId: "UCgo8qP50yVGHCaF03qo4ovw", br: true },
+  { source: "Flow Games Trailers", channelId: "UC-gFN7bHEyvtevqhd86z-JQ", br: true },
+  { source: "Omelete Z", channelId: "UCr5OeB8s6JolHpT8aLtyB_Q", br: true },
+];
+
+// Tetos dos vídeos (fora dos limites de matérias e de texto completo).
+const MAX_YT_PER_CHANNEL = 3; // vídeos novos por canal, por rodada
+const MAX_YT_NEW_PER_RUN = 8; // vídeos novos no total, por rodada
+const MAX_VIDEOS = 60; // vídeos guardados no videos.js
+
+// Títulos que NÃO são notícia/trailer: lives, VOD de live, podcast,
+// AMA, spoilercast e cortes de podcast. O RSS não marca live/Short nem
+// traz duração — o filtro por título é o que existe.
+// "ao vivo": 9/15 do Combo Infinito e 2/15 da IGN Brasil são lives.
+// "#shorts": pega parte dos Shorts (os que trazem a tag no título).
+// "corte": a IGN Brasil marca cortes de podcast/debate como "Corte Controle²".
+const YT_SKIP_TITLE_RE =
+  /🔴|\blive\b|livestream|live stream|\bao vivo\b|#shorts|\bama\b|podcast|spoilercast|\bcorte\b|gamescoop|backseat gaming/i;
+
+// Resumo genérico de vídeo: não inventa nenhum fato (mesmo papel do
+// GENERIC_SUMMARY, mas falando de vídeo e não de matéria).
+const YT_GENERIC_SUMMARY =
+  "Assista ao vídeo no YouTube — o link está no final desta página.";
+
 
 // ---------------------------------------------------------------- util
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -378,6 +552,425 @@ function parseFeed(xml, source, opts = {}) {
     });
   }
   return items;
+}
+
+
+// ------------------------------------------------- caça: Google Notícias
+// O Google anexa " - NomeDaFonte" ao título. O nome real da fonte vem da
+// tag <source>; sem ela, usa o sufixo.
+function stripGoogleNewsSourceSuffix(title) {
+  return title.replace(/\s+-\s+[^-]{2,60}$/, "").trim() || title;
+}
+
+// Guarda anti-inglês (regra permanente: nada em inglês). Permissiva de
+// propósito: título PT-BR com "The Game Awards" ou "trailer" NÃO pode ser
+// descartado — só barra quando há stopwords EN e nenhum marcador PT.
+// Teste em 09/12: 0 títulos realmente em inglês nos 6 feeds.
+function looksEnglishTitle(title) {
+  const t = ` ${title.toLowerCase()} `;
+  const hasPt = /[àáâãéêíóôõúç]| de | que | os | as | para | com | não | uma? | dos | das | no | na | por | jogo/i.test(t);
+  if (hasPt) return false;
+  const enHits = (t.match(/ (the|and|with|from|review|trailer|gameplay|update|launch|announced|reveals|shows|free|new|best|top) /g) || []).length;
+  return enHits >= 2;
+}
+
+function parseGoogleNewsFeed(xml, source) {
+  // Mesmo esqueleto de parseFeed, mas com as particularidades do Google:
+  // description é só link (sem resumo), não há imagem, guid é o token CBM.
+  xml = xml.replace(/<!\[CDATA\[/g, "").replace(/\]\]>/g, "");
+  const items = [];
+  const blocks = xml.match(/<item>[\s\S]*?<\/item>/gi) || [];
+  for (const b of blocks) {
+    const rawTitle = stripHtml(tag(b, "title"));
+    const googleLink = tag(b, "link");
+    const guid = tag(b, "guid");
+    if (!rawTitle || !googleLink || !guid) continue;
+    const sourceName =
+      (b.match(/<source[^>]*>([\s\S]*?)<\/source>/i) || [])[1]?.trim() || source;
+    const title = stripGoogleNewsSourceSuffix(rawTitle);
+    if (looksEnglishTitle(title)) continue; // nunca publica inglês
+    const pubRaw = tag(b, "pubDate") || "";
+    const parsed = pubRaw ? new Date(pubRaw) : new Date();
+    if (Number.isNaN(parsed.getTime())) continue;
+    items.push({
+      title,
+      excerpt: "", // sem resumo no RSS do Google; o corpo vem da página (fetchBrBody) ou fica GENERIC_SUMMARY
+      source: sourceName,
+      source_br: true, // PT-BR: sem tradução, igual aos BR_FEEDS
+      google_news: true,
+      google_guid: guid,
+      google_link: googleLink,
+      link: null, // preenchido por resolveGoogleNewsLink; null = descartar
+      published_at: parsed.toISOString(),
+      image: null, // sem <media:content> no RSS do Google; a capa vem da og:image (resolveImage)
+      rawHtml: null,
+    });
+  }
+  return items;
+}
+
+// ------------------------------------------------- resolver o redirect (best-effort)
+// Tenta 1: o próprio link do RSS, seguindo redirects com fetch (o fetch do
+// Node segue redirect por padrão; res.url é a URL final).
+// Tenta 2: a variante /articles/ (sem /rss) — em navegador ela redireciona
+// para a fonte, mas em IP de datacenter costuma cair em google.com/sorry +
+// 429; mantida só como segunda chance, com a mesma validação.
+// Validação (qualquer falha = null = item descartado, nunca link do Google):
+//   - HTTP 2xx; host final NÃO pode ser news.google.com nem google.com
+//     (visualizador / sorry); tem que ser http(s).
+//   - 429/503/timeout contam como falha silenciosa (log + próxima rodada).
+// Em 09/12/2026, a partir desta VM, as duas tentativas falharam em 5/5
+// itens reais — o código está pronto para o dia em que o Google voltar a
+// redirecionar, mas hoje o esperado é que quase tudo seja descartado.
+async function resolveGoogleNewsLink(googleLink) {
+  const candidates = [googleLink];
+  const m = googleLink.match(/\/rss\/articles\/([A-Za-z0-9_-]+)/);
+  if (m) candidates.push(`https://news.google.com/articles/${m[1]}?${GN_LOCALE}`);
+  for (const url of candidates) {
+    try {
+      const res = await fetch(url, {
+        headers: {
+          "User-Agent":
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+          Accept: "text/html,application/xhtml+xml",
+          "Accept-Language": "pt-BR,pt;q=0.9",
+        },
+        redirect: "follow",
+        signal: AbortSignal.timeout(GN_RESOLVE_TIMEOUT_MS),
+      });
+      if (!res.ok) continue; // 429/503/etc: sem link real, sem item
+      let finalUrl;
+      try { finalUrl = new URL(res.url); } catch { continue; }
+      if (!/^https?:$/.test(finalUrl.protocol)) continue;
+      const host = finalUrl.hostname.toLowerCase();
+      if (host === "news.google.com" || host.endsWith(".google.com")) continue; // visualizador ou sorry
+      return normalizeLink(finalUrl.toString()); // link real da matéria
+    } catch {
+      continue;
+    }
+  }
+  return null;
+}
+
+// ------------------------------------------- dedup por título parecido
+// Mesma história em outra fonte com URL diferente: a dedup por link não
+// casa. Jaccard sobre palavras normalizadas (sem acento/pontuação, sem o
+// sufixo " - Fonte"). Pega quase-duplicatas; NÃO pega paráfrases
+// (ex.: Estadão x Tecnoblog sobre GTA 6 na TV Samsung, Jaccard ~0,4).
+// Aplicada só aos itens do Google, para não mudar os feeds diretos.
+function normalizeTitleKey(title) {
+  return title
+    .toLowerCase()
+    .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9\s]/g, " ")
+    .split(/\s+/)
+    .filter((w) => w.length > 2)
+    .sort()
+    .join(" ");
+}
+
+function titleSimilarity(a, b) {
+  const A = new Set(normalizeTitleKey(a).split(" ").filter(Boolean));
+  const B = new Set(normalizeTitleKey(b).split(" ").filter(Boolean));
+  if (!A.size || !B.size) return 0;
+  let inter = 0;
+  for (const w of A) if (B.has(w)) inter++;
+  return inter / (A.size + B.size - inter);
+}
+
+function isNearDuplicateTitle(title, titles) {
+  for (const t of titles) {
+    if (titleSimilarity(title, t) >= GN_TITLE_SIMILARITY) return true;
+  }
+  return false;
+}
+
+// Busca as 6 pesquisas do Google Notícias PT-BR. Devolve os itens já com
+// link real resolvido, prontos para o fresh.push(...). Itens sem link
+// resolvido são descartados aqui — nunca chegam ao site.
+async function fetchGoogleNewsSearches(existing, fresh, stats) {
+  const out = [];
+  const seenGuids = new Set(); // mesmo link CBM em 2+ buscas (41 em 552 no teste)
+  const knownTitles = [
+    ...existing.map((a) => a.title || ""),
+    ...fresh.map((i) => i.title || ""),
+  ];
+  let resolved = 0;
+  for (const search of GOOGLE_NEWS_SEARCHES) {
+    const url = `${GN_BASE}?q=${encodeURIComponent(search.query)}&${GN_LOCALE}`;
+    let items = [];
+    try {
+      const res = await fetch(url, {
+        headers: {
+          "User-Agent":
+            "Mozilla/5.0 (compatible; VEXGAME-NEWS/1.0; +https://fluxosonorooficial.github.io/VEXE-NEWS/)",
+        },
+        signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const xml = await res.text();
+      if (!/<item>/i.test(xml)) throw new Error("resposta não é RSS (possível bloqueio anti-robô)");
+      items = parseGoogleNewsFeed(xml, search.source);
+      stats[search.source] = { ok: true, items: items.length, br: true, google: true };
+      console.log(`  ${search.source} (Google Notícias, BR): ${items.length} itens`);
+    } catch (e) {
+      stats[search.source] = { ok: false, error: String(e.message || e), br: true, google: true };
+      console.log(`  ${search.source} (Google Notícias, BR): FALHOU — ${e.message}`);
+      continue;
+    }
+    for (const item of items) {
+      if (seenGuids.has(item.google_guid)) continue;
+      seenGuids.add(item.google_guid);
+      if (isNearDuplicateTitle(item.title, knownTitles)) continue;
+      if (resolved >= GN_MAX_RESOLVE_PER_RUN) break;
+      const realLink = await resolveGoogleNewsLink(item.google_link);
+      resolved++;
+      if (!realLink) {
+        console.log(`    [google] sem link real, descartado: "${item.title.slice(0, 60)}..." (${item.source})`);
+        continue;
+      }
+      item.link = realLink;
+      delete item.google_link;
+      out.push(item);
+      knownTitles.push(item.title);
+      console.log(`    [google] OK: "${item.title.slice(0, 60)}..." (${item.source}) -> ${realLink.slice(0, 80)}`);
+    }
+  }
+  return out;
+}
+
+// ------------------------------------------------- caça: Reddit BR
+function redditHost(url) {
+  try {
+    return new URL(url).hostname.toLowerCase().replace(/^www\./, "");
+  } catch {
+    return "";
+  }
+}
+
+function redditIsTrustedLink(url) {
+  const host = redditHost(url);
+  if (!host || !/^https?:\/\//i.test(url)) return false;
+  if (REDDIT_BLOCKED_HOSTS.some((b) => host === b || host.endsWith(`.${b}`))) return false;
+  return REDDIT_BR_TRUSTED_HOSTS.some((t) => host === t || host.endsWith(`.${t}`));
+}
+
+// Normaliza o link externo para guardar: o normalizeLink() do robô tira
+// a query string — certo para matéria, mas DESTRÓI link de YouTube
+// (?v=<id> é o vídeo). Por isso o link do YouTube vira youtu.be/<id>
+// (sem query) ANTES de normalizar. Sem isso, todos os vídeos virariam
+// "https://www.youtube.com/watch" e deduplicariam entre si.
+function normalizeRedditLink(url) {
+  const ytId = youtubeVideoId(url);
+  if (ytId) return `https://youtu.be/${ytId}`;
+  return normalizeLink(url);
+}
+
+function cleanRedditTitle(title) {
+  // Tira tags no começo ("[Rumor] GTA 6..." / "[Vazamento] ..." -> "GTA 6...";
+  // o fato de ser rumor fica no campo rumor, não no título cru).
+  return title.replace(/^(\[[^\]]+\]\s*)+/, "").trim();
+}
+
+// Lê o Atom do Reddit e devolve itens NO MESMO FORMATO do parseFeed()
+// (title, excerpt, source, source_br, link, published_at, image, rawHtml),
+// já filtrados. Devolve [] quando o feed falha ou nada passa no filtro.
+// O `link` é o link EXTERNO da matéria — é ele que entra no dedup por
+// normalizeLink(), no corpo e na capa. O link do post no Reddit fica em
+// reddit_link, só para referência no log.
+// source_br: true — o item entra no fluxo 4a (BR, sem tradução). O título
+// já está em PT-BR e fica como postado.
+function parseRedditFeed(xml, feed) {
+  xml = xml.replace(/<!\[CDATA\[/g, "").replace(/\]\]>/g, "");
+  const items = [];
+  const blocks = xml.match(/<entry>[\s\S]*?<\/entry>/gi) || [];
+  for (const b of blocks) {
+    const titleRaw = stripHtml(tag(b, "title"));
+    if (!titleRaw) continue;
+    const linkM = b.match(/<link[^>]+href="([^"]+)"/i);
+    const redditLink = linkM ? decodeEntities(linkM[1]) : "";
+    const contentRaw = tag(b, "content") || "";
+    // O link externo é a âncora "[link]" dentro do <content>. Self-post,
+    // imagem, vídeo e enquete não têm essa âncora -> descartados aqui.
+    const linkAnchor = [...contentRaw.matchAll(/<a[^>]+href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/gi)]
+      .map((m) => ({ href: decodeEntities(m[1]), text: stripHtml(m[2]).trim() }))
+      .find((a) => a.text === "[link]");
+    const external = linkAnchor ? linkAnchor.href : null;
+    if (!external) continue; // sem link externo: self-post, meme, imagem, pergunta
+    if (!redditIsTrustedLink(external)) continue; // fora da allowlist BR ou host bloqueado
+    const title = cleanRedditTitle(titleRaw);
+    if (!title || title.length < 15) continue;
+    if (REDDIT_FORUM_TITLE_RE.test(title)) continue; // pergunta/discussão de fórum em PT-BR
+    if (title.endsWith("?")) continue; // título-pergunta que sobrou do filtro acima
+    const pubRaw = tag(b, "updated") || tag(b, "published") || "";
+    const parsed = pubRaw ? new Date(pubRaw) : new Date();
+    if (Number.isNaN(parsed.getTime())) continue;
+    const published_at = parsed.toISOString();
+    items.push({
+      title,
+      excerpt: "", // o RSS do Reddit não traz resumo útil; o corpo vem da matéria
+      source: feed.source,
+      source_br: true, // BR: título já em PT-BR, entra no fluxo 4a sem tradução
+      link: normalizeRedditLink(external),
+      reddit_link: redditLink,
+      rumor: REDDIT_RUMOR_RE.test(titleRaw),
+      published_at,
+      image: null, // RSS do Reddit não traz capa; resolveImage() busca a og:image
+      rawHtml: null,
+    });
+  }
+  // Mais novos primeiro (o fluxo principal já ordena, mas o teto por
+  // rodada precisa cortar os mais velhos).
+  items.sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
+  return items;
+}
+
+// ------------------------------------------------- caça: YouTube BR (Opção A)
+// O feed do YouTube é ATOM (<entry>), não RSS 2.0 (<item>).
+// O primeiro <published> do XML é o do CANAL: só lemos o <published>
+// dentro de cada <entry>, então ele é ignorado sozinho. A descrição vem
+// em <media:description> (texto corrido, em PT-BR nos canais BR); a
+// miniatura do feed é só hqdefault — a capa usada é a maxresdefault
+// (youtubeThumbUrl), verificada depois.
+function parseYoutubeFeed(xml, source, opts = {}) {
+  xml = xml.replace(/<!\[CDATA\[/g, "").replace(/\]\]>/g, "");
+  const items = [];
+  const blocks = xml.match(/<entry>[\s\S]*?<\/entry>/gi) || [];
+  for (const b of blocks) {
+    const videoId = tag(b, "yt:videoId");
+    if (!videoId || !/^[A-Za-z0-9_-]{6,20}$/.test(videoId)) continue;
+    const title = stripHtml(tag(b, "title"));
+    if (!title) continue;
+    if (YT_SKIP_TITLE_RE.test(title)) continue; // live / podcast / AMA / corte / #shorts
+    const pubRaw = tag(b, "published") || tag(b, "updated") || "";
+    const parsed = pubRaw ? new Date(pubRaw) : new Date();
+    if (Number.isNaN(parsed.getTime())) continue;
+    // Resumo: primeiro parágrafo da descrição, sem hashtags e sem links.
+    const rawDesc = stripHtml(tag(b, "media:description") || "");
+    const firstPara = rawDesc.split(/\n\s*\n/)[0] || rawDesc;
+    const clean = firstPara
+      .split("\n")
+      .filter((l) => !/^\s*#/.test(l) && !/^\s*https?:\/\//.test(l))
+      .join(" ")
+      .replace(/\s+/g, " ")
+      .trim();
+    items.push({
+      video_id: videoId,
+      title,
+      excerpt: clean.slice(0, 220),
+      source,
+      source_br: Boolean(opts.br),
+      // Link curto: o id vai no CAMINHO e sobrevive ao normalizeLink()
+      // (watch?v=… seria apagado e todos os vídeos virariam 1 link só).
+      link: `https://youtu.be/${videoId}`,
+      published_at: parsed.toISOString(),
+    });
+  }
+  return items;
+}
+
+// Título -> nome do jogo (para o campo `game` do videos.js): tira os
+// sufixos mais comuns de trailer. Se não sobrar nada útil, usa o título
+// inteiro — nunca inventa nome de jogo.
+function ytGameFromTitle(title) {
+  let g = String(title || "")
+    .replace(/\s*[|–—-]\s*(official\s+)?(reveal|launch|announcement|gameplay|story|teaser|accolades|overview)\s+trailer.*$/i, "")
+    .replace(/\s*[|–—-]\s*(PS5|PS4|PS VR2|Xbox Series X\|S|Nintendo Switch 2?|PC|Steam).*/i, "")
+    .replace(/\s*[|–—-]\s*Official\s+Trailer.*$/i, "")
+    // PT-BR: "Pokémon Legends: Z-A - Trailer de Gameplay | Legendado PT BR"
+    // e "Guns of Eschaton (PS5) - Gameplay - Primeiros 17 Minutos - Legendado PT-BR"
+    .replace(/\s*[|–—-]\s*(trailer|legendado|oficial).*/i, "")
+    .replace(/\s*\(\s*(PS5|PS4|PS VR2|Xbox|Nintendo Switch 2?|PC)\s*\)\s*[-–—]\s*Gameplay.*$/i, "")
+    .trim();
+  return g || title;
+}
+
+function ytKindFromTitle(title) {
+  const t = title.toLowerCase();
+  if (t.includes("trailer")) return "Trailer";
+  if (t.includes("gameplay")) return "Gameplay";
+  return "Vídeo";
+}
+
+// Coleta os vídeos novos dos 9 canais BR. BR: título e resumo já em
+// PT-BR — entram como estão, sem passar por translatePt() e sem gastar
+// a cota gratuita. Devolve { built, ytStats }.
+// IMPORTANTE — o que NÃO fazer com vídeos:
+//   - NÃO colocar itens de vídeo na fila de texto completo (newBodyQueue):
+//     não há corpo para buscar; o tryFullBody tentaria extrair "texto"
+//     da página do YouTube e traria lixo. Vídeo = resumo + link.
+//   - NÃO contar vídeos no MAX_NEW_PER_RUN de tradução das matérias:
+//     eles têm teto próprio (MAX_YT_NEW_PER_RUN) — e, sendo todos BR,
+//     nem gastam tradução.
+//   - NÃO usar o link watch?v=… como `link`: sempre https://youtu.be/<id>.
+async function collectYoutubeVideos(existingVideos) {
+  const seenVideoIds = new Set((existingVideos || []).map((v) => v.video_id));
+  let maxVideoId = (existingVideos || []).reduce((m, v) => Math.max(m, v.id || 0), 0);
+  const fresh = [];
+  const ytStats = {};
+  for (const feed of YT_BR_FEEDS) {
+    try {
+      const res = await fetch(
+        `https://www.youtube.com/feeds/videos.xml?channel_id=${feed.channelId}`,
+        {
+          headers: {
+            "User-Agent":
+              "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+          },
+          signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+        }
+      );
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const xml = await res.text();
+      if (!/<entry>/i.test(xml)) throw new Error("resposta não é Atom (possível bloqueio anti-robô)");
+      const items = parseYoutubeFeed(xml, feed.source, { br: feed.br });
+      ytStats[`YouTube: ${feed.source}`] = { ok: true, items: items.length, br: true, youtube: true };
+      // Só os novos (ainda não no videos.js), mais recentes primeiro,
+      // no máximo MAX_YT_PER_CHANNEL por canal nesta rodada.
+      const news = items
+        .filter((i) => !seenVideoIds.has(i.video_id))
+        .sort((a, b) => new Date(b.published_at) - new Date(a.published_at))
+        .slice(0, MAX_YT_PER_CHANNEL);
+      // BR: título e resumo já em PT-BR — entram como estão.
+      for (const item of news) {
+        fresh.push({ ...item, title_pt: item.title, excerpt_pt: item.excerpt || YT_GENERIC_SUMMARY });
+      }
+      console.log(`  YouTube ${feed.source}: ${items.length} itens no feed, ${news.length} novos`);
+    } catch (e) {
+      ytStats[`YouTube: ${feed.source}`] = { ok: false, error: String(e.message || e), br: true, youtube: true };
+      console.log(`  YouTube ${feed.source}: FALHOU — ${e.message}`);
+    }
+  }
+  // Teto global por rodada + mais recentes primeiro.
+  const picked = fresh
+    .sort((a, b) => new Date(b.published_at) - new Date(a.published_at))
+    .slice(0, MAX_YT_NEW_PER_RUN);
+  const built = [];
+  for (const item of picked) {
+    // Capa maxresdefault (com fallback para hqdefault quando 404) —
+    // os mesmos helpers já usados para capas de matéria com embed.
+    const image = await verifyYoutubeThumb(youtubeThumbUrl(item.video_id));
+    built.push({
+      id: ++maxVideoId,
+      video_id: item.video_id,
+      title: item.title_pt,
+      game: ytGameFromTitle(item.title_pt),
+      channel: item.source,
+      kind: ytKindFromTitle(item.title_pt),
+      link: item.link, // https://youtu.be/<id>
+      published_at: item.published_at,
+      summary: item.excerpt_pt,
+      duration_seconds: null, // o RSS do YouTube não informa duração
+      platforms: null, // idem: não dá para extrair do RSS sem inventar
+      release_info: null,
+      genre: null,
+      week_launch: false,
+      // Campo interno, só para o log (não vai para o videos.js):
+      _image: image,
+    });
+    console.log(`  YouTube novo: "${item.title_pt.slice(0, 60)}..." (${item.source})`);
+  }
+  return { built, ytStats };
 }
 
 // ------------------------------------------------------- tradução gratuita
@@ -885,6 +1478,13 @@ async function main() {
     const m = readFileSync(fullPath, "utf8").match(/window\.VEX_FULL\s*=\s*(\{[\s\S]*\});?\s*$/);
     if (m) { try { existingFull = JSON.parse(m[1]); } catch { existingFull = {}; } }
   }
+  // Vídeos atuais da aba "Gameplay & Trailers" (videos.js, formato VEX_VIDEOS).
+  let existingVideos = [];
+  const videosPath = join(existingDir, "videos.js");
+  if (existsSync(videosPath)) {
+    const m = readFileSync(videosPath, "utf8").match(/window\.VEX_VIDEOS\s*=\s*(\[[\s\S]*\]);?\s*$/);
+    if (m) { try { existingVideos = JSON.parse(m[1]); } catch { existingVideos = []; } }
+  }
   const seenLinks = new Set(existing.map((a) => normalizeLink(a.link)));
   let maxId = existing.reduce((m, a) => Math.max(m, a.id || 0), 0);
   // Foto do conteúdo ANTES do reparo/backfill: sem ela, a comparação de
@@ -896,9 +1496,7 @@ async function main() {
   // 2. Baixar os feeds — só brasileiros (gringos removidos em 09/12/2026).
   const stats = {};
   let fresh = [];
-  const allFeeds = [
-    ...BR_FEEDS.map((f) => ({ ...f, br: true })),
-  ];
+  const allFeeds = BR_FEEDS.map((f) => ({ ...f, br: true }));
   for (const feed of allFeeds) {
     try {
       const res = await fetch(feed.url, {
@@ -917,7 +1515,45 @@ async function main() {
       console.log(`  ${feed.source}${feed.br ? " (BR)" : ""}: FALHOU — ${e.message}`);
     }
   }
-  if (fresh.length === 0) {
+  // 2b. Caça — Google Notícias PT-BR (6 buscas, best-effort com skip seguro).
+  // Item sem link real resolvido fica fora da rodada (nunca com link do Google).
+  const gnItems = await fetchGoogleNewsSearches(existing, fresh, stats);
+  fresh.push(...gnItems);
+  // 2c. Caça — Reddit BR (1x por hora, não a cada 5 min).
+  // O Reddit limita robô sem login (429) — buscar 10 subreddits a cada 5 min
+  // é pedir bloqueio. Na janela de 1x/hora são ~10 req/hora. Se o Reddit
+  // responder 429/404, o feed só é pulado nesta rodada (mesmo padrão dos
+  // outros feeds: log FALHOU e segue — o site não depende do Reddit).
+  if (new Date().getMinutes() < REDDIT_WINDOW_MINUTES) {
+    for (const feed of REDDIT_BR_FEEDS) {
+      try {
+        const res = await fetch(`https://www.reddit.com/r/${feed.subreddit}/.rss`, {
+          headers: {
+            "User-Agent": REDDIT_UA,
+            Accept: "application/atom+xml,application/xml;q=0.9,*/*;q=0.8",
+          },
+          signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+        });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const xml = await res.text();
+        if (!/<entry>/i.test(xml)) throw new Error("resposta não é Atom (possível bloqueio anti-robô)");
+        const items = parseRedditFeed(xml, feed);
+        stats[feed.source] = { ok: true, items: items.length, br: true, reddit: true };
+        fresh.push(...items);
+        console.log(`  ${feed.source} (Reddit BR): ${items.length} itens após o filtro`);
+      } catch (e) {
+        stats[feed.source] = { ok: false, error: String(e.message || e), br: true, reddit: true };
+        console.log(`  ${feed.source} (Reddit BR): FALHOU — ${e.message}`);
+      }
+      await sleep(REDDIT_DELAY_MS);
+    }
+  } else {
+    console.log(`  Reddit BR: fora da janela horária (só roda quando o minuto < ${REDDIT_WINDOW_MINUTES})`);
+  }
+  // 2d. Caça — YouTube BR (Opção A: gera videos.js, zero mudança no index.html).
+  const { built: newVideos, ytStats } = await collectYoutubeVideos(existingVideos);
+  Object.assign(stats, ytStats);
+  if (fresh.length === 0 && newVideos.length === 0) {
     console.log("ERRO: nenhum feed respondeu. Nada foi alterado.");
     process.exit(1);
   }
@@ -972,73 +1608,53 @@ async function main() {
     else imgStats.newDirect++;
   }
 
-  // 4. Matérias novas: as BR entram direto (já em PT-BR, sem tradução
-  // e sem gastar a cota); as gringas passam pela tradução (no máximo
-  // MAX_NEW_PER_RUN por rodada — o limite de tradução só conta elas).
+  // 4. Matérias novas — SÓ BR (v6: sem fonte gringa, sem tradução de novas).
+  // Sub-tetos: a caça (Google/Reddit) não pode expulsar os feeds diretos
+  // do limite de 12/rodada; o Reddit tem teto próprio de 4 e o Google de 6.
   const brNews = news.filter((i) => i.source_br).sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
-  const foreignNews = news.filter((i) => !i.source_br).sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
-  const toTranslate = foreignNews.slice(0, MAX_NEW_PER_RUN);
-  const toAddBr = brNews.slice(0, MAX_BR_NEW_PER_RUN);
+  const gnNews = brNews.filter((i) => i.google_news);
+  const redditNews = brNews.filter((i) => i.source && i.source.startsWith("Reddit"));
+  const directBrNews = brNews.filter((i) => !i.google_news && !(i.source && i.source.startsWith("Reddit")));
+  const toAddBr = [...directBrNews, ...gnNews.slice(0, GN_MAX_NEW_PER_RUN), ...redditNews.slice(0, REDDIT_BR_MAX_NEW_PER_RUN)]
+    .sort((a, b) => new Date(b.published_at) - new Date(a.published_at))
+    .slice(0, MAX_BR_NEW_PER_RUN);
   const translated = [];
-  let translatedCount = 0, failedCount = 0, brCount = 0;
+  let brCount = 0, gnCount = 0, redditCount = 0;
   // 4a. Brasileiras: título e resumo já estão em português — entram como
   // estão, com source_br=true. Sem chamada de tradução, sem cota gasta.
+  // Rumor de fórum nunca vira fato: item com rumor:true sai com "Rumor: ".
   for (const item of toAddBr) {
-    console.log(`  BR (sem tradução): "${item.title.slice(0, 70)}..."`);
+    const titleFinal = item.rumor ? `Rumor: ${item.title}` : item.title;
+    const origin = item.google_news ? "Google Notícias" : item.source && item.source.startsWith("Reddit") ? "Reddit BR" : "BR";
+    console.log(`  BR (sem tradução, ${origin}): "${titleFinal.slice(0, 70)}..."`);
     const { img: coverImg, viaOg } = await resolveImage(item);
     tallyNewImage(coverImg, viaOg);
     brCount++;
+    if (item.google_news) gnCount++;
+    if (item.source && item.source.startsWith("Reddit")) redditCount++;
     translated.push({
       id: ++maxId,
-      title: item.title,
+      title: titleFinal,
       excerpt: item.excerpt || GENERIC_SUMMARY,
       source: item.source,
       source_br: true,
-      category: categorize(item.title),
+      category: categorize(titleFinal),
       published_at: item.published_at,
       link: item.link,
       image: coverImg || null,
       has_body: false,
       has_summary: true,
     });
-    console.log(`    -> OK (BR): "${item.title.slice(0, 70)}..."${coverImg ? ` | capa: ${coverImg.includes("weserv") ? "weserv" : "direta"}` : " | sem capa (gradiente)"}`);
+    console.log(`    -> OK (BR): "${titleFinal.slice(0, 70)}..."${coverImg ? ` | capa: ${coverImg.includes("weserv") ? "weserv" : "direta"}` : " | sem capa (gradiente)"}`);
   }
   if (brNews.length > MAX_BR_NEW_PER_RUN) {
     console.log(`  (${brNews.length - MAX_BR_NEW_PER_RUN} matérias BR novas ficaram para a próxima rodada — limite de ${MAX_BR_NEW_PER_RUN}/rodada)`);
   }
-  // 4b. Gringas: traduzir título e resumo para PT-BR.
-  for (const item of toTranslate) {
-    console.log(`  Traduzindo: "${item.title.slice(0, 70)}..."`);
-    if (NO_TRANSLATE) { failedCount++; console.log("    [modo --no-translate: pulada]"); continue; }
-    const titlePt = await translatePt(item.title);
-    if (!titlePt) {
-      // REGRA DO SITE: nada em inglês. Sem título em PT-BR, fica fora
-      // desta rodada e é tentada de novo na próxima (o feed ainda tem ela).
-      failedCount++;
-      console.log("    -> sem tradução, pulada nesta rodada");
-      continue;
-    }
-    let excerptPt = null;
-    if (item.excerpt) excerptPt = await translatePt(item.excerpt);
-    translatedCount++;
-    const { img: coverImg, viaOg } = await resolveImage(item);
-    tallyNewImage(coverImg, viaOg);
-    translated.push({
-      id: ++maxId,
-      title: titlePt,
-      excerpt: excerptPt || GENERIC_SUMMARY,
-      source: item.source,
-      category: categorize(item.title),
-      published_at: item.published_at,
-      link: item.link,
-      image: coverImg || null,
-      has_body: false,
-      has_summary: true,
-    });
-    console.log(`    -> OK: "${titlePt.slice(0, 70)}..."${coverImg ? ` | capa: ${coverImg.includes("weserv") ? "weserv" : "direta"}` : " | sem capa (gradiente)"}`);
+  if (gnNews.length > GN_MAX_NEW_PER_RUN) {
+    console.log(`  (${gnNews.length - GN_MAX_NEW_PER_RUN} itens do Google Notícias ficaram para a próxima rodada — sub-teto de ${GN_MAX_NEW_PER_RUN}/rodada)`);
   }
-  if (foreignNews.length > MAX_NEW_PER_RUN) {
-    console.log(`  (${foreignNews.length - MAX_NEW_PER_RUN} matérias novas ficaram para a próxima rodada — limite de ${MAX_NEW_PER_RUN}/rodada para proteger a cota gratuita)`);
+  if (redditNews.length > REDDIT_BR_MAX_NEW_PER_RUN) {
+    console.log(`  (${redditNews.length - REDDIT_BR_MAX_NEW_PER_RUN} itens do Reddit BR ficaram para a próxima rodada — sub-teto de ${REDDIT_BR_MAX_NEW_PER_RUN}/rodada)`);
   }
   // Ordem final das novas: mais recentes primeiro (o merge depois ordena
   // por data mesmo; o texto completo usa a fila BR-primeiro/mas novas
@@ -1197,7 +1813,7 @@ async function main() {
   for (const a of backfillCandidates) await tryFullBody(a, false);
   console.log(`  Texto completo: novos ok ${bodyStats.newOk} | novos bloqueados ${bodyStats.newBlocked} | novos sem texto ${bodyStats.newNoText} | novos sem tradução ${bodyStats.newTransFail} | backfill ok ${bodyStats.backfillOk} | backfill bloqueados ${bodyStats.backfillBlocked} | backfill sem texto ${bodyStats.backfillNoText} | backfill sem tradução ${bodyStats.backfillTransFail} | adiados (aguardando retry) ${bodyStats.skippedRetry}`);
 
-  // 5. Montar a lista final: novas traduzidas + antigas, máx. 80.
+  // 5. Montar a lista final: novas BR + antigas, máx. 200 (MAX_ARTICLES).
   const merged = [...translated, ...existing]
     .sort((a, b) => new Date(b.published_at) - new Date(a.published_at))
     .slice(0, MAX_ARTICLES);
@@ -1236,11 +1852,16 @@ async function main() {
 
   const brTotal = merged.filter((a) => isBrArticle(a)).length;
   console.log("== RESUMO ==");
-  console.log(`  feeds ok: ${Object.values(stats).filter((s) => s.ok).length}/${allFeeds.length} (só BR: ${Object.values(stats).filter((s) => s.ok && s.br).length}/${BR_FEEDS.length})`);
-  console.log(`  novas encontradas: ${news.length} (BR ${brNews.length} | gringas ${foreignNews.length}) | BR adicionadas: ${brCount} | gringas traduzidas: ${translatedCount} | sem tradução (puladas): ${failedCount}`);
+  const directOk = Object.values(stats).filter((s) => s.ok && s.br && !s.google && !s.reddit && !s.youtube).length;
+  const gnOk = Object.values(stats).filter((s) => s.ok && s.google).length;
+  const redditOk = Object.values(stats).filter((s) => s.ok && s.reddit).length;
+  const ytOk = Object.values(stats).filter((s) => s.ok && s.youtube).length;
+  console.log(`  feeds ok: BR diretos ${directOk}/${BR_FEEDS.length} | Google Notícias ${gnOk}/${GOOGLE_NEWS_SEARCHES.length} | Reddit BR ${redditOk}/${REDDIT_BR_FEEDS.length} | YouTube BR ${ytOk}/${YT_BR_FEEDS.length}`);
+  console.log(`  novas encontradas: ${news.length} (BR diretos ${directBrNews.length} | Google ${gnNews.length} | Reddit ${redditNews.length}) | BR adicionadas: ${brCount} (Google ${gnCount} | Reddit ${redditCount})`);
+  console.log(`  vídeos novos: ${newVideos.length} (YouTube BR, teto ${MAX_YT_NEW_PER_RUN}/rodada)`);
   console.log(`  capas: novas com capa ${imgStats.newDirect + imgStats.newWeserv} (diretas ${imgStats.newDirect}, weserv ${imgStats.newWeserv}, via og:image ${imgStats.newOg}) | novas sem capa ${imgStats.newMissing} | backfill ${imgStats.backfilled} | reparadas ${imgStats.repaired}`);
   console.log(`  texto completo: novos ${bodyStats.newOk} | backfill ${bodyStats.backfillOk} | bloqueados/sem texto ${bodyStats.newBlocked + bodyStats.backfillBlocked + bodyStats.newNoText + bodyStats.backfillNoText} | sem tradução ${bodyStats.newTransFail + bodyStats.backfillTransFail} | adiados ${bodyStats.skippedRetry}`);
-  console.log(`  total no site após esta rodada: ${merged.length} (BR ${brTotal} | gringas ${merged.length - brTotal}) (com texto completo: ${merged.filter((a) => a.has_body).length})`);
+  console.log(`  total no site após esta rodada: ${merged.length} (BR ${brTotal} | legado gringo ${merged.length - brTotal}, sem fonte nova) (com texto completo: ${merged.filter((a) => a.has_body).length})`);
   // Matérias que ficaram sem capa (ficam com o gradiente no card, nunca
   // com URL quebrada): lista explícita no log para acompanhar.
   const noCover = merged.filter((a) => !a.image);
@@ -1248,6 +1869,26 @@ async function main() {
   else console.log("  sem capa no site: 0 — todas as matérias têm imagem.");
   console.log(`  exemplo: ${translated[0] ? `"${translated[0].title}"` : "(nenhuma matéria nova traduzida)"}`);
 
+  // Vídeos (YouTube BR, Opção A): o videos.js só é reescrito quando há
+  // vídeo novo; sem vídeo novo, nada muda. Gravado antes do teste de
+  // "sem mudanças", para uma rodada só de vídeos não ser descartada.
+  const mergedVideos = [...newVideos, ...existingVideos]
+    .sort((a, b) => new Date(b.published_at) - new Date(a.published_at))
+    .slice(0, MAX_VIDEOS);
+  const cleanVideos = mergedVideos.map(({ _image, ...v }) => v);
+  if (newVideos.length > 0) {
+    if (DRY_RUN) {
+      console.log(`  videos.js: ${newVideos.length} vídeos novos (dry-run, não gravado) — total seria ${cleanVideos.length}`);
+    } else {
+      const videosJs =
+        `// Trailers e gameplays — atualizado automaticamente em ${stamp} (Brasília) pelo GitHub Actions.\n` +
+        `// Fonte: canais brasileiros no YouTube: PlayStation Brasil, Xbox Brasil, GameBlast, Nintendo Blast, IGN Brasil, Combo Infinito, PSX Brasil, Flow Games Trailers e Omelete Z.\n` +
+        `// video_id permite o player embutido (youtube-nocookie) e a capa via i.ytimg.com.\n` +
+        `window.VEX_VIDEOS = ${JSON.stringify(cleanVideos)};\n`;
+      writeFileSync(join(ROOT, "videos.js"), videosJs);
+      console.log(`  Arquivo gravado: videos.js (${cleanVideos.length} vídeos, ${newVideos.length} novos)`);
+    }
+  }
   if (DRY_RUN) { console.log("  --dry-run: nada foi gravado."); return; }
   // Sem matéria nova traduzida, o conteúdo é idêntico ao anterior:
   // não gravar nada evita 1 commit vazio a cada 5 minutos.
