@@ -218,9 +218,46 @@ function proxyImageUrl(url) {
   }
 }
 
+// --- Imagens que não são imagem ---------------------------------------
+// Feeds às vezes entregam o link de um VÍDEO no campo de imagem (ex.:
+// PSX Brasil e Flow Games mandam youtube.com/embed/<id>). O card
+// tentava carregar uma página HTML como foto e a capa quebrava. Regra:
+// embed de vídeo vira a capa do vídeo; URL que não parece imagem vira
+// null e o fluxo cai para a og:image da matéria (ou fica sem capa —
+// nunca URL quebrada guardada).
+const IMAGE_EXT_RE = /\.(jpg|jpeg|png|webp|gif|avif|bmp)(\?|#|$)/i;
+
+function youtubeVideoId(raw) {
+  if (!raw) return null;
+  const s = String(raw).trim();
+  const m = s.match(/(?:youtube\.com\/(?:embed\/|shorts\/|watch\?(?:[^#]*&)?v=)|youtu\.be\/)([A-Za-z0-9_-]{6,20})/i);
+  return m ? m[1] : null;
+}
+
+function youtubeThumbUrl(videoId) {
+  return `https://i.ytimg.com/vi/${videoId}/maxresdefault.jpg`;
+}
+
+// Confere se a capa maxresdefault do YouTube existe de verdade (nem
+// todo vídeo tem: os mais antigos ou sem miniatura HD devolvem 404).
+// Se for 404, cai para hqdefault, que existe para todo vídeo público.
+// Outro erro HTTP ou falha de rede mantém a maxresdefault.
+async function verifyYoutubeThumb(url) {
+  if (!url || !url.startsWith("https://i.ytimg.com/vi/") || !url.endsWith("/maxresdefault.jpg")) return url;
+  try {
+    const res = await fetch(url, { method: "HEAD", signal: AbortSignal.timeout(8000) });
+    if (res.ok) return url;
+    if (res.status === 404) return url.replace(/\/maxresdefault\.jpg$/, "/hqdefault.jpg");
+    return url;
+  } catch {
+    return url;
+  }
+}
+
 // Normaliza a URL da capa: resolve relativa contra o link da matéria,
-// troca http por https, descarta o que não é imagem e proxa Kotaku /
-// GameSpot. Devolve null quando não há capa usável — nunca inventa URL.
+// troca http por https, converte embed de vídeo para a capa do vídeo,
+// descarta o que não é imagem e proxa Kotaku / GameSpot. Devolve null
+// quando não há capa usável — nunca inventa URL.
 function normalizeImageUrl(raw, link) {
   if (!raw) return null;
   let url = decodeEntities(String(raw).trim());
@@ -232,9 +269,23 @@ function normalizeImageUrl(raw, link) {
   }
   if (!/^https?:\/\//i.test(url)) return null;
   url = url.replace(/^http:\/\//i, "https://");
+  // Vídeo no lugar da imagem: vira a capa do vídeo (maxresdefault; a
+  // conferência com fallback para hqdefault acontece em resolveImage e
+  // no reparo das antigas, que são assíncronos).
+  const ytId = youtubeVideoId(url);
+  if (ytId) return youtubeThumbUrl(ytId);
   if (/\.svg(\?|$)/i.test(url)) return null;
   if (/\/logo[-_.]/i.test(url) || /placeholder/i.test(url)) return null;
   if (url.includes("images.weserv.nl")) return url; // já proxada: idempotente
+  // A URL precisa parecer imagem: sem extensão de imagem no caminho, é
+  // página HTML (ou outro arquivo) — não serve como capa. Devolve null
+  // para o fluxo tentar a og:image da matéria.
+  try {
+    const path = new URL(url).pathname;
+    if (!IMAGE_EXT_RE.test(path)) return null;
+  } catch {
+    return null;
+  }
   try {
     const host = new URL(url).hostname;
     if (isProxyHost(host)) return proxyImageUrl(url);
@@ -915,11 +966,13 @@ async function main() {
     // 1º: imagem do RSS (a mais confiável — Kotaku/GameSpot não deixam
     // buscar a página da matéria, que dá 403 para robôs).
     const rssImg = rssImageByLink.get(key) || normalizeImageUrl(item.image, item.link);
-    if (rssImg) return { img: rssImg, viaOg: false };
+    // Capa de vídeo do YouTube: confere se a maxresdefault existe; se
+    // for 404, cai para hqdefault (verifyYoutubeThumb só mexe nisso).
+    if (rssImg) return { img: await verifyYoutubeThumb(rssImg), viaOg: false };
     // 2º: og:image da página (só se ainda houver orçamento de tempo).
     if (!imageBudgetLeft()) return { img: null, viaOg: false };
     const og = await fetchOgImage(item.link);
-    return { img: og, viaOg: Boolean(og) };
+    return { img: og ? await verifyYoutubeThumb(og) : null, viaOg: Boolean(og) };
   }
   function tallyNewImage(img, viaOg) {
     if (!img) { imgStats.newMissing++; return; }
@@ -1005,10 +1058,20 @@ async function main() {
   // Reparar (sem buscar nada, só reescrever a URL): capa direta de Kotaku
   // ou GameSpot vira weserv — é o caso do herói "Stranger Than Heaven"
   // (id 1222), que tinha a URL direta e aparecia em branco no navegador.
+  // Embed de vídeo vira a capa do vídeo; capa que não é imagem (ex.:
+  // URL de página HTML) é limpa para o backfill tentar RSS/og:image
+  // nesta mesma rodada — nunca fica URL quebrada guardada.
   for (const a of existing) {
     if (!a.image) continue;
     const fixed = normalizeImageUrl(a.image, a.link);
-    if (fixed && fixed !== a.image) { a.image = fixed; imgStats.repaired++; }
+    if (!fixed) {
+      console.log(`  Capa inválida removida: "${a.title.slice(0, 60)}..." (${a.source}) — era ${String(a.image).slice(0, 70)}`);
+      a.image = null;
+      imgStats.repaired++;
+      continue;
+    }
+    const verified = await verifyYoutubeThumb(fixed);
+    if (verified !== a.image) { a.image = verified; imgStats.repaired++; }
   }
   // Backfill (até MAX_IMAGE_BACKFILL_PER_RUN por rodada): matérias antigas
   // sem capa tentam primeiro a imagem do RSS desta rodada e, se não houver,
@@ -1032,7 +1095,7 @@ async function main() {
   if (imageless.length > toBackfill.length) {
     console.log(`  (${imageless.length - toBackfill.length} matérias antigas sem capa ficaram para a próxima rodada — limite de ${MAX_IMAGE_BACKFILL_PER_RUN}/rodada)`);
   }
-  console.log(`  Capas: novas diretas ${imgStats.newDirect} | novas via weserv ${imgStats.newWeserv} | via og:image ${imgStats.newOg} | novas sem capa ${imgStats.newMissing} | backfill ok ${imgStats.backfilled} (weserv ${imgStats.backfillWeserv}) | backfill sem capa ${imgStats.backfillFailed} | reparadas (direta -> weserv) ${imgStats.repaired}`);
+  console.log(`  Capas: novas diretas ${imgStats.newDirect} | novas via weserv ${imgStats.newWeserv} | via og:image ${imgStats.newOg} | novas sem capa ${imgStats.newMissing} | backfill ok ${imgStats.backfilled} (weserv ${imgStats.backfillWeserv}) | backfill sem capa ${imgStats.backfillFailed} | reparadas ${imgStats.repaired}`);
 
   // 4c. Texto completo em PT-BR — matérias novas e backfill gradual.
   // Limite duro v5: 12 novas + 6 antigas por rodada (era 8+4). O corpo é
@@ -1187,6 +1250,11 @@ async function main() {
   console.log(`  capas: novas com capa ${imgStats.newDirect + imgStats.newWeserv} (diretas ${imgStats.newDirect}, weserv ${imgStats.newWeserv}, via og:image ${imgStats.newOg}) | novas sem capa ${imgStats.newMissing} | backfill ${imgStats.backfilled} | reparadas ${imgStats.repaired}`);
   console.log(`  texto completo: novos ${bodyStats.newOk} | backfill ${bodyStats.backfillOk} | bloqueados/sem texto ${bodyStats.newBlocked + bodyStats.backfillBlocked + bodyStats.newNoText + bodyStats.backfillNoText} | sem tradução ${bodyStats.newTransFail + bodyStats.backfillTransFail} | adiados ${bodyStats.skippedRetry}`);
   console.log(`  total no site após esta rodada: ${merged.length} (BR ${brTotal} | gringas ${merged.length - brTotal}) (com texto completo: ${merged.filter((a) => a.has_body).length})`);
+  // Matérias que ficaram sem capa (ficam com o gradiente no card, nunca
+  // com URL quebrada): lista explícita no log para acompanhar.
+  const noCover = merged.filter((a) => !a.image);
+  if (noCover.length) console.log(`  sem capa no site: ${noCover.length} — ${noCover.map((a) => `${a.id} (${a.source})`).join(", ")}`);
+  else console.log("  sem capa no site: 0 — todas as matérias têm imagem.");
   console.log(`  exemplo: ${translated[0] ? `"${translated[0].title}"` : "(nenhuma matéria nova traduzida)"}`);
 
   if (DRY_RUN) { console.log("  --dry-run: nada foi gravado."); return; }
