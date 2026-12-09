@@ -1,33 +1,21 @@
-# VEXGAME NEWS — GitHub Pages (com capas nas matérias)
+# VEXGAME NEWS — GitHub Pages (texto completo em todas as matérias, v2)
 
-Snapshot do site em **08/12/2026, 18:51 (Brasília)** — 80 notícias em PT-BR, 70 com capa original da fonte e 18 trailers/gameplays.
+## O que mudou nesta versão
 
-## Arquivos (todos na raiz, sem pastas)
+- **Texto completo em PT-BR dentro do site: 80 das 80 matérias.** Ao clicar numa matéria, ela abre no próprio site com o texto completo traduzido, resumo e pontos principais — sem precisar sair para a fonte original. O botão da fonte continua lá no final, só para conferir.
+- **Todas as 80 matérias têm capa (80/80).** As capas do Kotaku e do GameSpot são servidas pelo proxy público de imagens `images.weserv.nl`, porque os sites originais bloqueiam o carregamento direto da imagem no navegador do visitante. As demais fontes usam a imagem original direta.
+- **Lista atualizada:** retrato das 80 notícias ao vivo em 08/12/2026, 23:14 (Brasília), incluindo as mais recentes (Teardown, BAFTA 2027, Warframe, Kojima, Valve, Camouflaj).
+- **Aviso honesto:** IGN, GamesRadar+, PC Gamer, Kotaku e GameSpot bloqueiam a leitura direta da página original. Os corpos dessas matérias foram feitos a partir da mesma história contada em outra fonte confiável — são fiéis à notícia, mas não são a tradução palavra por palavra do original. A matéria 621 ("Os 25 melhores filmes de 2026") usa o ranking da Inverse, com aviso no próprio texto, porque a lista da GamesRadar+ bloqueou o acesso.
 
-- `index.html` — a página do site
-- `articles.js` — as 80 notícias (com o campo `image` da capa)
-- `articles.json` — as mesmas notícias em JSON
-- `full-articles.js` — texto completo em PT-BR das 4 matérias mais recentes
-- `videos.js` — os 18 trailers/gameplays mais recentes
-- `vex-avatar.webp` — o avatar do Vex
-- `.nojekyll` — arquivo vazio, deixa o GitHub Pages servir o site como está
+## Como subir (upload flat, na raiz)
 
-## Como subir (do zero, no computador)
+1. Extraia o ZIP.
+2. No repositório `VEXE-NEWS`, clique em **Add file → Upload files**.
+3. Selecione **tudo que está dentro da pasta extraída** (não a pasta em si): `index.html`, `articles.js`, `articles.json`, `full-articles.js`, `videos.js`, `vex-avatar.webp`, `.nojekyll`, `README-DEPLOY-GITHUB.md`.
+4. Clique em **Commit changes** e aguarde 1 a 3 minutos para o Pages reconstruir.
 
-1. No GitHub, crie (ou abra) o repositório público `VEXE-NEWS`, na conta `fluxosonorooficial`.
-2. Baixe o ZIP `vexgame-news-com-imagens.zip` e extraia.
-3. Abra a pasta extraída, **selecione tudo que está dentro dela** e arraste para o repositório (Add file → Upload files).
-4. Importante: os arquivos têm que ficar **direto na raiz** do repositório, e não dentro de outra pasta. O `index.html` tem que aparecer na lista principal do repositório.
-5. Clique em **Commit changes**.
-6. Vá em **Settings → Pages → Source: Deploy from a branch → main → / (root) → Save**.
-7. Espere 1 a 3 minutos e abra: https://fluxosonorooficial.github.io/VEXE-NEWS/
+O `index.html` tem que ficar na raiz do repositório, junto com os outros arquivos — sem pasta no meio.
 
-## Para atualizar depois
+## Atualização
 
-Peça um novo snapshot ("atualiza o snapshot do VEXGAME NEWS"), baixe o novo ZIP e suba os arquivos por cima dos antigos, no mesmo repositório. O link continua o mesmo.
-
-## Sobre as capas
-
-- 70 das 80 matérias trazem a capa original da fonte (a imagem `og:image` da matéria, verificada).
-- As 10 matérias do **GameSpot** não têm capa: o site do GameSpot bloqueia o acesso (erro 403) e não libera a imagem. Nesses cartões aparece um gradiente vermelho/roxo com "VEXGAME NEWS", sem imagem quebrada.
-- Se alguma capa falhar ao carregar no celular de alguém, o cartão mostra só o gradiente — nunca o ícone de imagem quebrada.
+Esta é uma versão estática (retrato das notícias de 08/12/2026, horário de Brasília). O script de atualização automática (v3, já instalado no repositório) preserva estes textos completos e vai completando as notícias novas aos poucos (2 novas + 2 antigas por rodada, a cada 15 minutos).
