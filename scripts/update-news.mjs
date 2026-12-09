@@ -64,7 +64,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = process.cwd(); // no Actions, o job roda na raiz do repositório
-const MAX_ARTICLES = 80;
+const MAX_ARTICLES = 200;
 const MAX_NEW_PER_RUN = 12; // protege as cotas gratuitas de tradução (só as gringas contam)
 const MAX_BR_NEW_PER_RUN = 12; // matérias BR novas por rodada (já em PT-BR, sem tradução — o limite aqui é só para não virar o site de uma vez)
 const MAX_FULL_NEW_PER_RUN = 8; // v5: texto completo — 8 matérias novas por rodada (era 2). Quando o agendamento falha e entram ~19 novas de uma vez, 2 por rodada não davam conta e o total com texto caía rodada após rodada.
