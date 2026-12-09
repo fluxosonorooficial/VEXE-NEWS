@@ -2,9 +2,8 @@
 # Atualização automática do VEXGAME NEWS — a cada 5 minutos.
 #
 # O que acontece em cada rodada:
-#   1. Baixa os RSS das 9 fontes gringas.
-#   2. Traduz SÓ as matérias novas para PT-BR (Google Translate público,
-#      com MyMemory de reserva — nenhum dos dois precisa de chave paga).
+#   1. Baixa os RSS das 10 fontes BR + Google Notícias PT-BR, Reddit BR
+#      e YouTube BR (caça de notícias v6, só BR — sem tradução).
 #   3. Se houver mudança, commita articles.js / articles.json /
 #      full-articles.js / sitemap.xml e as páginas de compartilhamento
 #      noticia/<id>/index.html na branch main. O GitHub Pages reconstrói o site
@@ -59,7 +58,7 @@ jobs:
         run: |
           git config user.name "vexgame-news-bot"
           git config user.email "vexgame-news-bot@users.noreply.github.com"
-          git add articles.js articles.json full-articles.js sitemap.xml feed.xml noticia/
+          git add articles.js articles.json full-articles.js sitemap.xml feed.xml videos.js noticia/
           if git diff --cached --quiet; then
             echo "Nenhuma matéria nova. Nada para publicar."
           else
