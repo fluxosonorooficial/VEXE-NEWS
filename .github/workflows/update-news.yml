@@ -58,7 +58,7 @@ jobs:
         run: |
           git config user.name "vexgame-news-bot"
           git config user.email "vexgame-news-bot@users.noreply.github.com"
-          git add articles.js articles.json full-articles.js sitemap.xml noticia/
+          git add articles.js articles.json full-articles.js sitemap.xml feed.xml noticia/
           if git diff --cached --quiet; then
             echo "Nenhuma matéria nova. Nada para publicar."
           else
