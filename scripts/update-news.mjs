@@ -1,4 +1,6 @@
 // update-news.mjs — Atualização automática do VEXGAME NEWS (GitHub Pages)
+// Versão 3 (v3): além das capas (v2), busca o texto completo em PT-BR
+// das matérias novas e das antigas sem texto (2 + 2 por rodada).
 // ---------------------------------------------------------------------------
 // Roda no GitHub Actions a cada 15 minutos (e manualmente, quando quiser).
 // O que ele faz:
@@ -11,6 +13,12 @@
 //       proxy images.weserv.nl, porque o navegador bloqueia o hotlink
 //       direto deles (Cloudflare/anti-robô) e a capa ficava em branco.
 //       Matérias antigas sem capa também são corrigidas (até 10/rodada).
+//   2c. Texto completo: as 2 primeiras matérias novas e as 2 matérias
+//       antigas sem texto (as mais antigas) ganham o corpo completo em
+//       PT-BR por rodada — busca a página original, extrai só o texto
+//       da matéria e traduz em pedaços. Se a fonte bloquear ou a
+//       tradução falhar, a matéria fica só com o resumo e é tentada de
+//       novo depois (24h para bloqueio, 6h para tradução).
 //   3. Regrava articles.js / articles.json / full-articles.js na raiz do
 //      repositório. O GitHub Pages reconstrói o site sozinho.
 //   4. NUNCA publica matéria em inglês: se a tradução falhar, a matéria
@@ -39,6 +47,14 @@ import { fileURLToPath } from "node:url";
 const ROOT = process.cwd(); // no Actions, o job roda na raiz do repositório
 const MAX_ARTICLES = 80;
 const MAX_NEW_PER_RUN = 12; // protege as cotas gratuitas de tradução
+const MAX_FULL_NEW_PER_RUN = 2; // texto completo: só 2 matérias novas por rodada (o corpo é longo e a tradução gratuita tem cota)
+const MAX_FULL_BACKFILL_PER_RUN = 2; // texto completo: só 2 matérias antigas sem texto por rodada, das mais antigas
+const BODY_FETCH_TIMEOUT_MS = 12000; // buscar a página da matéria: 1 tentativa curta
+const BODY_MAX_CHARS = 6000; // corpo em inglês: no máximo 6 mil caracteres (o resto é cortado no fim de um parágrafo)
+const BODY_CHUNK_CHARS = 1200; // tradução do corpo: em pedaços de até 1.200 caracteres
+const BODY_BUDGET_MS = 120000; // teto total do trabalho de texto completo por rodada (busca + tradução)
+const BODY_RETRY_BLOCKED_HOURS = 24; // fonte bloqueou (403/tempo esgotado/sem texto): só tenta de novo depois de 24h
+const BODY_RETRY_TRANSLATE_HOURS = 6; // tradução do corpo falhou: tenta de novo depois de 6h
 const MAX_IMAGE_BACKFILL_PER_RUN = 10; // matérias antigas sem capa corrigidas por rodada
 const DELAY_MS = 400; // pausa entre chamadas de tradução
 const FETCH_TIMEOUT_MS = 30000;
@@ -84,6 +100,7 @@ function decodeEntities(s) {
     .replace(/&#8211;/g, "–")
     .replace(/&#8212;/g, "—")
     .replace(/&#8230;/g, "…")
+    .replace(/&nbsp;/g, " ")
     .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
     .replace(/&#x([0-9a-fA-F]+);/g, (_, n) => String.fromCodePoint(parseInt(n, 16)));
 }
@@ -296,6 +313,175 @@ async function translatePt(text) {
 const GENERIC_SUMMARY =
   "Confira a matéria completa na fonte original — o link está no final desta página.";
 
+// ------------------------------------------------- texto completo (corpo)
+// O leitor do site mostra FULL[id].body quando existe; sem ele, mostra só
+// o resumo e o aviso "o texto completo ainda não estava no snapshot".
+// Por isso o script agora também busca o corpo da matéria original:
+//   1. Baixa a página da matéria (1 tentativa curta, 12s).
+//   2. Extrai SÓ os parágrafos do texto — tira menu, newsletter, rodapé,
+//      links relacionados, anúncios e banners de cookie.
+//   3. Traduz o corpo para PT-BR em pedaços, com o mesmo fluxo gratuito
+//      (Google, depois MyMemory). Se qualquer pedaço falhar, o corpo
+//      inteiro é descartado: nunca sai meio em inglês, nunca inventado.
+//   4. Se a fonte bloquear (403, tempo esgotado, página de desafio) ou
+//      não houver texto extraível, a matéria fica só com o resumo e é
+//      tentada de novo depois (24h para bloqueio, 6h para falha de
+//      tradução). Fontes que bloqueiam robôs de forma permanente
+//      (Kotaku e GameSpot, testado) não comem as vagas das outras:
+//      o adiamento fica guardado em body_retry_after na entrada da
+//      matéria em full-articles.js (o leitor ignora esse campo).
+
+const BODY_JUNK_PATTERNS = [
+  /image credit/i,
+  /^image:/i,
+  /^graphic:/i,
+  /affiliate commission/i,
+  /when you purchase through links/i,
+  /support independent journalism/i,
+  /add to favorites/i,
+  /jump links/i,
+  /keep up to date with the most important stories/i,
+  /weekly digests/i,
+  /subscribe/i,
+  /newsletter/i,
+  /sign up/i,
+  /\bcookie\b/i,
+  /all rights reserved/i,
+  /^by\s+\S+.*published/i,
+  /published\s+(on\s+)?(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\w*/i,
+  /alert\(|console\.error|a\]:text-inherit/i,
+  /^read more/i,
+  /^also read/i,
+  /^related:/i,
+  /^up next/i,
+];
+
+function isJunkParagraph(t) {
+  if (!t || t.length < 50) return true;
+  if (t.startsWith("{") || t.includes("=>")) return true;
+  if ((t.match(/ : /g) || []).length >= 2) return true; // lista de links relacionados
+  return BODY_JUNK_PATTERNS.some((re) => re.test(t));
+}
+
+function extractArticleBody(html) {
+  // Escopo: <article> quando existe; senão <main>; senão a página toda.
+  let scope = html;
+  const article = html.match(/<article[\s\S]*?<\/article>/i);
+  if (article) scope = article[0];
+  else {
+    const main = html.match(/<main[\s\S]*?<\/main>/i);
+    if (main) scope = main[0];
+  }
+  // Tira blocos que nunca são texto da matéria (script, menu, rodapé,
+  // figuras/legendas, formulários de newsletter, conteúdo relacionado).
+  scope = scope.replace(/<(script|style|noscript|aside|nav|footer|header|figure|figcaption|form)[\s\S]*?<\/\1>/gi, " ");
+  const paras = [...scope.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)]
+    .map((m) => stripHtml(m[1]))
+    .filter((t) => t);
+  const kept = [];
+  for (const t of paras) {
+    if (isJunkParagraph(t)) continue;
+    // Depois de 3 parágrafos bons, um parágrafo sem ponto final costuma
+    // ser o título de uma matéria relacionada — dali para frente não é
+    // mais o texto desta matéria.
+    if (kept.length >= 3 && !/[.!?…""'’]$/.test(t.trim())) break;
+    kept.push(t);
+    if (kept.join("\n\n").length >= BODY_MAX_CHARS) break;
+  }
+  let body = kept.join("\n\n");
+  if (body.length > BODY_MAX_CHARS) {
+    // Corta no fim de um parágrafo, sem deixar parágrafo pela metade.
+    body = body.slice(0, BODY_MAX_CHARS);
+    body = body.slice(0, body.lastIndexOf("\n\n"));
+  }
+  // Mínimo para valer como "texto completo": 3 parágrafos e 700 caracteres.
+  if (kept.length < 3 || body.length < 700) return null;
+  return body;
+}
+
+async function fetchArticleBody(link) {
+  // Devolve { ok: true, body } ou { ok: false, reason }.
+  // reason: "blocked" (403/429, tempo esgotado, página de desafio),
+  // "notext" (abriu, mas não há texto de matéria extraível) ou "error".
+  let res;
+  try {
+    res = await fetch(link, {
+      headers: {
+        "User-Agent":
+          "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+        Accept: "text/html,application/xhtml+xml",
+      },
+      signal: AbortSignal.timeout(BODY_FETCH_TIMEOUT_MS),
+    });
+  } catch {
+    return { ok: false, reason: "blocked" };
+  }
+  if (!res.ok) return { ok: false, reason: res.status === 403 || res.status === 429 ? "blocked" : "error" };
+  let html;
+  try {
+    html = await res.text();
+  } catch {
+    return { ok: false, reason: "error" };
+  }
+  // Página de desafio anti-robô / paywall costuma ser bem curta.
+  if (html.length < 5000) return { ok: false, reason: "blocked" };
+  const body = extractArticleBody(html);
+  if (!body) return { ok: false, reason: "notext" };
+  return { ok: true, body };
+}
+
+const PT_STOPWORDS = new Set(
+  "de que o a os as em para com não é um uma se por dos das como mais mas ao aos seu sua seus suas ele ela eles foi são está estão esse essa isso também muito quando onde entre sobre após antes durante sem até já ainda só era eram tem têm pode podem vai vão ser estar".split(" ")
+);
+
+function looksPortuguese(text) {
+  const words = text.toLowerCase().match(/[a-zà-ú]+/g) || [];
+  if (words.length < 20) return false;
+  let hits = 0;
+  for (const w of words) if (PT_STOPWORDS.has(w)) hits++;
+  return hits >= 10 && hits / words.length >= 0.04;
+}
+
+function splitBodyChunks(body) {
+  const paras = body.split("\n\n");
+  const chunks = [];
+  let cur = "";
+  for (const p of paras) {
+    const next = cur ? `${cur}\n\n${p}` : p;
+    if (next.length > BODY_CHUNK_CHARS && cur) { chunks.push(cur); cur = p; }
+    else cur = next;
+  }
+  if (cur) chunks.push(cur);
+  return chunks;
+}
+
+// Traduz o corpo inteiro; devolve null se qualquer pedaço falhar ou se o
+// resultado não parecer PT-BR. Tudo-ou-nada: nunca publica corpo parcial.
+async function translateBodyToPt(bodyEn) {
+  const chunks = splitBodyChunks(bodyEn);
+  const out = [];
+  for (const chunk of chunks) {
+    const t = await translatePt(chunk);
+    if (!t) return null;
+    out.push(t);
+  }
+  const pt = out.join("\n\n");
+  if (!looksPortuguese(pt)) return null;
+  if (pt.toLowerCase() === bodyEn.toLowerCase()) return null;
+  return pt;
+}
+
+// Pontos principais tirados do próprio corpo traduzido (primeira frase dos
+// 3 primeiros parágrafos) — nada inventado, nada de outra fonte.
+function buildKeyPoints(bodyPt) {
+  const kps = [];
+  for (const p of bodyPt.split("\n\n").slice(0, 3)) {
+    const first = (p.split(/(?<=[.!?])\s/)[0] || p).trim();
+    if (first.length > 30) kps.push(first.length > 180 ? `${first.slice(0, 177).trimEnd()}…` : first);
+  }
+  return kps;
+}
+
 // ------------------------------------------------------------------ main
 async function main() {
   console.log(`== VEXGAME NEWS — atualização automática (${new Date().toISOString()}) ==`);
@@ -460,6 +646,59 @@ async function main() {
   }
   console.log(`  Capas: novas diretas ${imgStats.newDirect} | novas via weserv ${imgStats.newWeserv} | via og:image ${imgStats.newOg} | novas sem capa ${imgStats.newMissing} | backfill ok ${imgStats.backfilled} (weserv ${imgStats.backfillWeserv}) | backfill sem capa ${imgStats.backfillFailed} | reparadas (direta -> weserv) ${imgStats.repaired}`);
 
+  // 4c. Texto completo em PT-BR — matérias novas e backfill gradual.
+  // Limite duro: 2 novas + 2 antigas por rodada. O corpo é longo e a
+  // tradução gratuita tem cota; a cada 15 minutos, até 4 matérias ganham
+  // texto completo — em poucas horas as 80 ficam completas.
+  const bodyStats = { newOk: 0, newBlocked: 0, newNoText: 0, newTransFail: 0, backfillOk: 0, backfillBlocked: 0, backfillNoText: 0, backfillTransFail: 0, skippedRetry: 0 };
+  const bodyBudgetStart = Date.now();
+  const bodyBudgetLeft = () => Date.now() - bodyBudgetStart < BODY_BUDGET_MS;
+  const bodyResults = new Map(); // id -> { body, key_points } ou { retryAfter }
+  const retryAfterIso = (hours) => new Date(Date.now() + hours * 3600 * 1000).toISOString();
+  function retryBlocked(id) {
+    const entry = existingFull[String(id)];
+    if (!entry || !entry.body_retry_after) return false;
+    if (new Date(entry.body_retry_after).getTime() > Date.now()) { bodyStats.skippedRetry++; return true; }
+    return false;
+  }
+  async function tryFullBody(article, isNew) {
+    const label = isNew ? "novo" : "backfill";
+    if (!bodyBudgetLeft()) { console.log(`  Texto completo (${label}): "${article.title.slice(0, 50)}..." -> sem orçamento de tempo nesta rodada`); return; }
+    console.log(`  Texto completo (${label}): "${article.title.slice(0, 60)}..." (${article.source})`);
+    const fetched = await fetchArticleBody(article.link);
+    if (!fetched.ok) {
+      const hours = fetched.reason === "blocked" || fetched.reason === "notext" ? BODY_RETRY_BLOCKED_HOURS : BODY_RETRY_TRANSLATE_HOURS;
+      bodyResults.set(article.id, { retryAfter: retryAfterIso(hours) });
+      if (isNew) { if (fetched.reason === "blocked") bodyStats.newBlocked++; else if (fetched.reason === "notext") bodyStats.newNoText++; else bodyStats.newTransFail++; }
+      else { if (fetched.reason === "blocked") bodyStats.backfillBlocked++; else if (fetched.reason === "notext") bodyStats.backfillNoText++; else bodyStats.backfillTransFail++; }
+      console.log(`    -> corpo não buscável (${fetched.reason}); fica só com o resumo, nova tentativa em ${hours}h`);
+      return;
+    }
+    if (!bodyBudgetLeft()) { console.log("    -> sem orçamento de tempo para traduzir o corpo nesta rodada"); return; }
+    const bodyPt = await translateBodyToPt(fetched.body);
+    if (!bodyPt) {
+      bodyResults.set(article.id, { retryAfter: retryAfterIso(BODY_RETRY_TRANSLATE_HOURS) });
+      if (isNew) bodyStats.newTransFail++; else bodyStats.backfillTransFail++;
+      console.log("    -> tradução do corpo falhou; fica só com o resumo, nova tentativa em 6h");
+      return;
+    }
+    bodyResults.set(article.id, { body: bodyPt, key_points: buildKeyPoints(bodyPt) });
+    if (isNew) bodyStats.newOk++; else bodyStats.backfillOk++;
+    console.log(`    -> OK: texto completo em PT-BR (${bodyPt.length} caracteres)`);
+  }
+  // Novas: as 2 primeiras traduzidas nesta rodada.
+  for (const item of translated.slice(0, MAX_FULL_NEW_PER_RUN)) await tryFullBody(item, true);
+  // Backfill: as mais antigas sem texto completo, pulando as que estão
+  // no período de espera (bloqueio ou falha de tradução recente).
+  const backfillCandidates = [...existing]
+    .filter((a) => !(existingFull[String(a.id)] && existingFull[String(a.id)].body))
+    .filter((a) => !translated.some((t) => t.id === a.id))
+    .filter((a) => !retryBlocked(a.id))
+    .sort((a, b) => new Date(a.published_at) - new Date(b.published_at))
+    .slice(0, MAX_FULL_BACKFILL_PER_RUN);
+  for (const a of backfillCandidates) await tryFullBody(a, false);
+  console.log(`  Texto completo: novos ok ${bodyStats.newOk} | novos bloqueados ${bodyStats.newBlocked} | novos sem texto ${bodyStats.newNoText} | novos sem tradução ${bodyStats.newTransFail} | backfill ok ${bodyStats.backfillOk} | backfill bloqueados ${bodyStats.backfillBlocked} | backfill sem texto ${bodyStats.backfillNoText} | backfill sem tradução ${bodyStats.backfillTransFail} | adiados (aguardando retry) ${bodyStats.skippedRetry}`);
+
   // 5. Montar a lista final: novas traduzidas + antigas, máx. 80.
   const merged = [...translated, ...existing]
     .sort((a, b) => new Date(b.published_at) - new Date(a.published_at))
@@ -467,13 +706,26 @@ async function main() {
   const keptIds = new Set(merged.map((a) => String(a.id)));
   const full = {};
   for (const a of merged) {
-    if (existingFull[String(a.id)]) full[String(a.id)] = existingFull[String(a.id)];
-    else if (translated.some((t) => t.id === a.id)) {
-      full[String(a.id)] = { summary: a.excerpt, key_points: [] };
+    const id = String(a.id);
+    const br = bodyResults.get(a.id);
+    const prev = existingFull[id];
+    if (br && br.body) {
+      // Texto completo conseguido nesta rodada (novo ou backfill).
+      full[id] = { body: br.body, summary: (prev && prev.summary) || a.excerpt, key_points: br.key_points };
+    } else if (prev) {
+      full[id] = { ...prev };
+      if (br && br.retryAfter) full[id].body_retry_after = br.retryAfter;
+    } else if (translated.some((t) => t.id === a.id) || (br && br.retryAfter)) {
+      full[id] = { summary: a.excerpt, key_points: [] };
+      if (br && br.retryAfter) full[id].body_retry_after = br.retryAfter;
     }
   }
   // Remover entradas de matérias que saíram da lista.
   for (const k of Object.keys(full)) if (!keptIds.has(k)) delete full[k];
+  // O selo "Matéria completa" do leitor depende de FULL[id].body, não do
+  // has_body antigo — sincroniza o campo com a realidade (antes, 60
+  // matérias diziam has_body:true sem ter corpo em full-articles.js).
+  for (const a of merged) a.has_body = Boolean(full[String(a.id)] && full[String(a.id)].body);
 
   const stamp = new Date().toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo" });
   const articlesJs =
@@ -481,14 +733,15 @@ async function main() {
     `window.VEX_ARTICLES = ${JSON.stringify(merged)};\n`;
   const fullJs =
     `// Matérias completas em PT-BR — atualizado automaticamente em ${stamp} (Brasília).\n` +
-    `// Matérias novas trazem o resumo em PT-BR; as demais abrem com o resumo e o link da fonte original.\n` +
+    `// Matérias com "body" abrem com o texto completo em português; as demais trazem o resumo em PT-BR e o link da fonte original. O texto completo chega aos poucos (2 novas + 2 antigas por rodada).\n` +
     `window.VEX_FULL = ${JSON.stringify(full, null, 0)};\n`;
 
   console.log("== RESUMO ==");
   console.log(`  feeds ok: ${Object.values(stats).filter((s) => s.ok).length}/${FEEDS.length}`);
   console.log(`  novas encontradas: ${news.length} | traduzidas: ${translatedCount} | sem tradução (puladas): ${failedCount}`);
   console.log(`  capas: novas com capa ${imgStats.newDirect + imgStats.newWeserv} (diretas ${imgStats.newDirect}, weserv ${imgStats.newWeserv}, via og:image ${imgStats.newOg}) | novas sem capa ${imgStats.newMissing} | backfill ${imgStats.backfilled} | reparadas ${imgStats.repaired}`);
-  console.log(`  total no site após esta rodada: ${merged.length}`);
+  console.log(`  texto completo: novos ${bodyStats.newOk} | backfill ${bodyStats.backfillOk} | bloqueados/sem texto ${bodyStats.newBlocked + bodyStats.backfillBlocked + bodyStats.newNoText + bodyStats.backfillNoText} | sem tradução ${bodyStats.newTransFail + bodyStats.backfillTransFail} | adiados ${bodyStats.skippedRetry}`);
+  console.log(`  total no site após esta rodada: ${merged.length} (com texto completo: ${merged.filter((a) => a.has_body).length})`);
   console.log(`  exemplo: ${translated[0] ? `"${translated[0].title}"` : "(nenhuma matéria nova traduzida)"}`);
 
   if (DRY_RUN) { console.log("  --dry-run: nada foi gravado."); return; }
