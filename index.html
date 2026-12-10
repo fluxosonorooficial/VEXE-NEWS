@@ -133,14 +133,18 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
 .destaque .btn{display:inline-block;margin-top:14px}
 .destaque .auto-note{color:var(--muted);font-size:11px;margin-top:12px;text-shadow:none}
 /* DESTAQUE HORIZONTAL (desktop): imagem à esquerda, texto à direita.
-   A imagem preenche TODA a altura do card (sem espaço vazio embaixo dela)
-   e o texto fica mais enxuto: resumo em no máximo 2 linhas e sem a nota
-   explicativa no desktop. No celular continua empilhado. */
+   A imagem ocupa a coluna da esquerda sem invadir o texto e preenche
+   TODA a altura do card, de borda a borda (sem espaço vazio embaixo).
+   O texto fica mais enxuto: resumo em no máximo 2 linhas e sem a nota
+   explicativa no desktop. No celular continua empilhado.
+   Atenção: a regra .cover tem aspect-ratio:16/9 — sem aspect-ratio:auto
+   aqui, a altura 100% faz a largura ser calculada pela proporção e a
+   imagem estoura a coluna e cobre o título (bug visto em 10/12/2026). */
 @media(min-width:901px){
-  .destaque{display:flex;gap:20px}
+  .destaque{display:flex;gap:20px;padding:0;overflow:hidden}
   .destaque-media{flex:0 0 460px}
-  .destaque-media .cover{height:100%;margin:0}
-  .destaque-body{min-width:0}
+  .destaque-media .cover{height:100%;margin:0;aspect-ratio:auto;border-radius:0}
+  .destaque-body{min-width:0;padding:18px 20px 18px 0}
   .destaque-body p:nth-of-type(1){display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   .destaque-body .auto-note{display:none}
 }
