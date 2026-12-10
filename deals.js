@@ -1,5 +1,5 @@
 window.VEX_DEALS = {
- "generated_at": "10/12/2026, 20:19:47 (Brasília)",
+ "generated_at": "10/12/2026, 20:23:43 (Brasília)",
  "steam_br": [
   {
    "title": "Dying Light 2 Stay Human: Reloaded Edition",
@@ -214,7 +214,7 @@ window.VEX_DEALS = {
   {
    "title": "EA SPORTS FC™ 27",
    "discount": 60,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1796407205",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1796407205",
    "store": "Steam",
    "currency": "BRL",
    "link": "https://store.steampowered.com/app/4080220/?cc=br",
@@ -571,13 +571,13 @@ window.VEX_DEALS = {
    },
    {
     "title": "ROB RUN",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/0cef00dbfabf5f15adbf8b18e84cc8ef53dce963/capsule_231x87.jpg?t=1795595062",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4262460/0cef00dbfabf5f15adbf8b18e84cc8ef53dce963/capsule_231x87.jpg?t=1795595062",
     "store": "Steam",
     "link": "https://store.steampowered.com/app/4262460/?cc=br"
    },
    {
     "title": "AION 2",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3393110/a5a6447c5d72174e8e9eb7dfc68d37a9597bf619/capsule_231x87.jpg?t=1796236569",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3393110/a5a6447c5d72174e8e9eb7dfc68d37a9597bf619/capsule_231x87.jpg?t=1796236569",
     "store": "Steam",
     "link": "https://store.steampowered.com/app/3393110/?cc=br"
    },
@@ -595,7 +595,7 @@ window.VEX_DEALS = {
    },
    {
     "title": "Aniimo",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4126040/980f28e5edf08dda3c80dfe65aaa6ec074e2c138/capsule_231x87.jpg?t=1796866956",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4126040/980f28e5edf08dda3c80dfe65aaa6ec074e2c138/capsule_231x87.jpg?t=1796866956",
     "store": "Steam",
     "link": "https://store.steampowered.com/app/4126040/?cc=br"
    }
