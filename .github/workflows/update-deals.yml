@@ -3,13 +3,16 @@
 #
 # O que acontece em cada rodada (09:00 e 13:30 de Brasília, 12:00 e 16:30 UTC):
 #   1. Roda scripts/update-deals.mjs, que busca ofertas reais na hora:
-#      Steam Brasil (preços em R$), jogos grátis da Epic Games Store e
-#      grátis para jogar na Steam.
+#      Steam Brasil (preços em R$), Nuuvem (preços em R$), Instant Gaming
+#      (preços em EUR convertidos pela taxa BRL da própria loja), jogos
+#      grátis da Epic Games Store e grátis para jogar na Steam.
 #   2. Se houver mudança, commita deals.js e as páginas de compartilhamento
 #      promocao/<slug>/ na branch main. O GitHub Pages reconstrói o site
 #      sozinho em 1 a 3 minutos.
 #
-# Tudo em reais (R$): não há seção em dólar nem conversão de câmbio.
+# Tudo em reais (R$): não há seção em dólar nem conversão de câmbio — a
+# única conversão é EUR→BRL na Instant Gaming, pela taxa publicada pela
+# própria loja e conferida a cada rodada.
 # A rodada das 13:30 existe porque a Epic revela o jogo grátis novo toda
 # quinta às 13:00 — depois da rodada das 9h. O workflow de notícias
 # continua separado, a cada 15 minutos.
