@@ -224,6 +224,12 @@ footer b{color:var(--text)}
 .share-btn.tg{background:#229ed9}
 .share-btn.cp{background:#7b2ff7}
 .share-btn.ig{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:#fff}
+.share-btn.dc{background:#5865f2}
+.share-toggle{display:inline-flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:44px;padding:10px 12px;border-radius:20px;border:1px solid var(--line);background:var(--card2);color:var(--text);font-weight:800;font-size:13px;cursor:pointer}
+.share-toggle.open{background:#7b2ff7;color:#fff;border-color:#7b2ff7}
+.deal-share{display:none;flex-wrap:wrap;gap:8px;margin-top:4px}
+.deal-share.open{display:flex}
+.deal-card.flash{outline:3px solid #facc15;outline-offset:3px}
 .share-note{color:var(--muted);font-size:12px;margin-top:8px}
 .share-block{border-top:1px solid var(--line);margin-top:18px;padding-top:14px}
 .share-block b{font-size:14px}
@@ -499,32 +505,81 @@ function showTab(t){
   if(t==='rel')renderRel();
   if(t==='reviews')renderReviews();
 }
+/* COMPARTILHAR PROMOÇÕES — igual às notícias, mas para ofertas: cada card tem
+   botão Compartilhar (WhatsApp, Facebook, X, Telegram, Discord via copiar link
+   e Copiar link). O link levado é a página promocao/<slug>/, que tem OG tags
+   com a capa do jogo — por isso a prévia sempre mostra a imagem, em qualquer
+   plataforma (WhatsApp, Telegram, Discord, Facebook e X). O slug é gerado do
+   título (mesma regra do robô de promoções), então o link do card sempre
+   bate com a página estática gerada a cada rodada. */
+function slugify(t){ return (t||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,80) || 'jogo'; }
+function dealUrl(slug){ return SITE_URL + '/promocao/' + slug + '/'; }
+function dealShareLine(d){
+  if(d.store==='Epic Games' && d.untilLabel) return d.title + ' — GRÁTIS na Epic Games até ' + d.untilLabel;
+  if(d.discount) return d.title + ' — ' + d.discount + '% OFF, de ' + d.normalLabel + ' por ' + d.saleLabel + ' na ' + d.store;
+  if(d.saleLabel==='GRÁTIS' || d.discount>=100) return d.title + ' — GRÁTIS! Resgate no VEXGAME NEWS';
+  return d.title + ' — grátis para jogar';
+}
+function dealShareRow(d){
+  const slug = slugify(d.title);
+  const url = dealUrl(slug);
+  const text = dealShareLine(d) + ' — VEXGAME NEWS';
+  const eu = encodeURIComponent(url), et = encodeURIComponent(text);
+  const wa = `<a class="share-btn wa" href="https://wa.me/?text=${et}%20${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()">💬 WhatsApp</a>`;
+  const fb = `<a class="share-btn fb" href="https://www.facebook.com/sharer/sharer.php?u=${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()">👍 Facebook</a>`;
+  const x = `<a class="share-btn x" href="https://twitter.com/intent/tweet?text=${et}&amp;url=${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()">𝕏 X</a>`;
+  const tg = `<a class="share-btn tg" href="https://t.me/share/url?url=${eu}&amp;text=${et}" target="_blank" rel="noopener" onclick="event.stopPropagation()">✈️ Telegram</a>`;
+  const dc = `<button class="share-btn dc" type="button" onclick="event.stopPropagation();copyDealLink('${slug}',this,'✓ Link copiado! Cola no Discord 💬')">💬 Discord (copiar link)</button>`;
+  const cp = `<button class="share-btn cp" type="button" onclick="event.stopPropagation();copyDealLink('${slug}',this)">🔗 Copiar link</button>`;
+  return wa + fb + x + tg + dc + cp;
+}
+function copyDealLink(slug, btn, doneMsg){
+  const url = dealUrl(slug);
+  const done = function(){ if(!btn) return; const old = btn.dataset.label || btn.textContent; btn.dataset.label = old; btn.textContent = doneMsg || '✓ Link copiado!'; setTimeout(function(){ btn.textContent = old; }, 2500); };
+  const fallback = function(){ const ta = document.createElement('textarea'); ta.value = url; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); done(); }catch(e){ window.prompt('Copie o link da promoção:', url); } document.body.removeChild(ta); };
+  if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(done).catch(fallback); } else { fallback(); }
+}
+function toggleDealShare(slug, btn){
+  const box = document.getElementById('deal-share-' + slug);
+  if(!box) return;
+  const willOpen = !box.classList.contains('open');
+  document.querySelectorAll('.deal-share.open').forEach(el=>el.classList.remove('open'));
+  document.querySelectorAll('.share-toggle.open').forEach(el=>el.classList.remove('open'));
+  if(willOpen){ box.classList.add('open'); if(btn) btn.classList.add('open'); }
+}
 function dealCard(d){
   const free = d.saleLabel==='GRÁTIS' || d.discount>=100;
-  return `<article class="deal-card">
+  const slug = slugify(d.title);
+  return `<article class="deal-card" data-deal="${slug}">
     <div class="deal-cover">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge${free?' free':''}">${free?'GRÁTIS':'-'+d.discount+'%'}</span></div>
     <div class="deal-body">
       <h3>${esc(d.title)}</h3>
       <div><span class="deal-store">${esc(d.store)} • R$</span></div>
       <div class="deal-prices"><span class="deal-old">${esc(d.normalLabel)}</span><span class="deal-new${free?' free':''}">${esc(d.saleLabel)}</span></div>
       <a class="deal-link" href="${esc(d.link)}" target="_blank" rel="noopener">Ver oferta na ${esc(d.store)} ↗</a>
+      <button class="share-toggle" type="button" onclick="event.stopPropagation();toggleDealShare('${slug}',this)">📤 Compartilhar</button>
+      <div class="deal-share" id="deal-share-${slug}">${dealShareRow(d)}</div>
     </div>
   </article>`;
 }
 function topDealCard(d, rank){
   const free = d.saleLabel==='GRÁTIS' || d.discount>=100;
-  return `<article class="deal-card top">
+  const slug = slugify(d.title);
+  return `<article class="deal-card top" data-deal="${slug}">
     <div class="deal-cover">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge${free?' free':''}">${free?'GRÁTIS':'-'+d.discount+'%'}</span><span class="deal-rank">#${rank}</span></div>
     <div class="deal-body">
       <h3>${esc(d.title)}</h3>
       <div><span class="deal-store">${esc(d.store)} • R$</span></div>
       <div class="deal-prices"><span class="deal-old">${esc(d.normalLabel)}</span><span class="deal-new${free?' free':''}">${esc(d.saleLabel)}</span></div>
       <a class="deal-link" href="${esc(d.link)}" target="_blank" rel="noopener">Ver oferta na ${esc(d.store)} ↗</a>
+      <button class="share-toggle" type="button" onclick="event.stopPropagation();toggleDealShare('${slug}',this)">📤 Compartilhar</button>
+      <div class="deal-share" id="deal-share-${slug}">${dealShareRow(d)}</div>
     </div>
   </article>`;
 }
 function freeCard(d, soon){
-  return `<article class="deal-card">
+  const slug = slugify(d.title);
+  return `<article class="deal-card" data-deal="${slug}">
     <div class="deal-cover">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge free">${soon?'EM BREVE':'GRÁTIS'}</span></div>
     <div class="deal-body">
       <h3>${esc(d.title)}</h3>
@@ -534,6 +589,8 @@ function freeCard(d, soon){
         : d.untilLabel ? `<p class="free-until">⏰ Grátis até ${esc(d.untilLabel)}</p>` : `<p class="free-until">Grátis para resgatar</p>`}
       ${d.originalLabel?`<p style="color:var(--muted);font-size:13px">De <s>${esc(d.originalLabel)}</s> por <b style="color:#4ade80">R$ 0,00</b></p>`:''}
       <a class="deal-link" href="${esc(d.link)}" target="_blank" rel="noopener">${soon?'Ver na Epic Games ↗':'Resgatar grátis ↗'}</a>
+      <button class="share-toggle" type="button" onclick="event.stopPropagation();toggleDealShare('${slug}',this)">📤 Compartilhar</button>
+      <div class="deal-share" id="deal-share-${slug}">${dealShareRow(d)}</div>
     </div>
   </article>`;
 }
@@ -546,7 +603,7 @@ function renderDeals(){
   const all = [...br].filter(d=>activeDealStore==='Todas'||d.store===activeDealStore);
   const top5 = [...all].sort((a,b)=>b.discount-a.discount).slice(0,5);
   const best = top5[0];
-  document.getElementById('deal-hero').innerHTML = best ? `<div class="hero" style="margin-top:0" onclick="window.open('${esc(best.link)}','_blank','noopener')"><div class="kicker">🏆 Melhor desconto • ${esc(best.store)} • -${best.discount}%</div><h2>${esc(best.title)}</h2><p>De <s>${esc(best.normalLabel)}</s> por <b style="color:#4ade80">${esc(best.saleLabel)}</b> — clique para abrir a oferta na loja oficial.</p></div>` : '';
+  document.getElementById('deal-hero').innerHTML = best ? `<div class="hero" style="margin-top:0" onclick="window.open('${esc(best.link)}','_blank','noopener')"><div class="kicker">🏆 Melhor desconto • ${esc(best.store)} • -${best.discount}%</div><h2>${esc(best.title)}</h2><p>De <s>${esc(best.normalLabel)}</s> por <b style="color:#4ade80">${esc(best.saleLabel)}</b> — clique para abrir a oferta na loja oficial.</p><button class="share-toggle" type="button" onclick="event.stopPropagation();toggleDealShare('${slugify(best.title)}',this)">📤 Compartilhar</button><div class="deal-share" id="deal-share-${slugify(best.title)}">${dealShareRow(best)}</div></div>` : '';
   document.getElementById('deal-top5').innerHTML = top5.slice(1).map((d,i)=>topDealCard(d,i+2)).join('');
   const brF = br.filter(d=>activeDealStore==='Todas'||d.store===activeDealStore);
   document.getElementById('deal-grid-br').innerHTML = brF.map(dealCard).join('') || '<p class="empty">Nenhuma oferta Steam neste filtro.</p>';
@@ -555,13 +612,15 @@ function renderDeals(){
     ? freeNow.map(d=>freeCard(d, d._soon)).join('')
     : '<p class="empty">Nenhum jogo grátis por tempo limitado no momento — volte na próxima atualização.</p>';
   document.getElementById('f2p-grid').innerHTML = (fg.steam_f2p||[]).map(d=>`
-    <article class="deal-card">
+    <article class="deal-card" data-deal="${slugify(d.title)}">
       <div class="deal-cover">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge free">GRÁTIS</span></div>
       <div class="deal-body">
         <h3>${esc(d.title)}</h3>
         <div><span class="deal-store">${esc(d.store)}</span></div>
         <p class="free-until">Sempre grátis para jogar</p>
         <a class="deal-link" href="${esc(d.link)}" target="_blank" rel="noopener">Jogar grátis na Steam ↗</a>
+        <button class="share-toggle" type="button" onclick="event.stopPropagation();toggleDealShare('${slugify(d.title)}',this)">📤 Compartilhar</button>
+        <div class="deal-share" id="deal-share-${slugify(d.title)}">${dealShareRow(d)}</div>
       </div>
     </article>`).join('') || '<p class="empty">Sem destaques grátis no momento.</p>';
 }
@@ -1040,7 +1099,7 @@ document.getElementById('about').addEventListener('click',e=>{if(e.target.id==='
 render();
 // Link direto para uma matéria: https://vexgamenews.com.br/?noticia=<id>
 // (é o link que os botões de compartilhar usam). Abre a matéria na hora.
-(function(){ try{ const q = new URLSearchParams(location.search); const id = parseInt(q.get('noticia') || '', 10); if(id && ARTICLES.some(a=>a.id===id)) openArticle(id); const rid = q.get('lancamento') || ''; if(rid && REL.some(g=>g.id===rid)){ showTab('rel'); openRel(rid); } }catch(e){} })();
+(function(){ try{ const q = new URLSearchParams(location.search); const id = parseInt(q.get('noticia') || '', 10); if(id && ARTICLES.some(a=>a.id===id)) openArticle(id); const rid = q.get('lancamento') || ''; if(rid && REL.some(g=>g.id===rid)){ showTab('rel'); openRel(rid); } const pid = q.get('promocao') || ''; if(pid){ showTab('deals'); setTimeout(function(){ const el = document.querySelector('[data-deal="'+pid+'"]'); if(el){ el.scrollIntoView({behavior:'smooth', block:'center'}); el.classList.add('flash'); setTimeout(function(){ el.classList.remove('flash'); }, 3000); } }, 300); } }catch(e){} })();
 </script>
 <script>
   if ('serviceWorker' in navigator) {

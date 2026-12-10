@@ -6,8 +6,83 @@
 //   node update-deals.mjs            (escreve deals.js no diretório atual)
 //   node update-deals.mjs --out dir  (escreve deals.js em dir)
 // Para o GitHub Actions: colocar este arquivo em scripts/ e usar o workflow
-// .github/workflows/update-deals.yml (1x por dia), que roda
-// `node scripts/update-deals.mjs` e faz commit de deals.js quando mudar.
+// .github/workflows/update-deals.yml (2x por dia: 09:00 e 13:30 de Brasília),
+// que roda `node scripts/update-deals.mjs` e faz commit de deals.js e das
+// páginas de compartilhamento promocao/<slug>/ quando mudarem.
+//
+// Páginas de compartilhamento (promocao/<slug>/): igual às páginas
+// noticia/<id>/ do robô de notícias — cada oferta ganha uma página estática
+// com OG tags (título, descrição e CAPA do jogo). É ela que faz a prévia
+// sempre mostrar a imagem quando o link é colado no WhatsApp, Telegram,
+// Discord, Facebook ou X. O slug é gerado do título (mesma regra do
+// index.html), então o botão Compartilhar do card sempre bate com a página.
+// As páginas são regeneradas a cada rodada; as de ofertas que saíram da
+// lista são apagadas.
+
+function slugify(t) {
+  return (t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 80) || "jogo";
+}
+function escHtml(s) {
+  return String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+function shareMeta(d) {
+  if (d.store === "Epic Games" && d.untilLabel && !d._soon)
+    return { ogTitle: `${d.title} — GRÁTIS na Epic Games`, desc: `Resgate grátis até ${d.untilLabel}. Fica pra sempre na sua biblioteca — VEXGAME NEWS` };
+  if (d.store === "Epic Games" && d._soon)
+    return { ogTitle: `${d.title} — em breve grátis na Epic Games`, desc: `Grátis de ${d.fromLabel} até ${d.untilLabel} — VEXGAME NEWS` };
+  if (d.discount)
+    return { ogTitle: `${d.title} — ${d.discount}% OFF por ${d.saleLabel}`, desc: `De ${d.normalLabel} por ${d.saleLabel} na ${d.store}. Oferta por tempo limitado — VEXGAME NEWS` };
+  return { ogTitle: `${d.title} — grátis para jogar`, desc: `Sempre grátis para jogar na ${d.store} — VEXGAME NEWS` };
+}
+async function writeSharePages(fs, path, outDir, deals) {
+  const dir = path.join(outDir, "promocao");
+  fs.mkdirSync(dir, { recursive: true });
+  const used = new Set();
+  const live = new Set();
+  for (const d of deals) {
+    let slug = slugify(d.title);
+    let n = 2;
+    while (used.has(slug)) slug = slugify(d.title) + "-" + (n++);
+    used.add(slug);
+    live.add(slug);
+    const meta = shareMeta(d);
+    const img = d.image || "https://vexgamenews.com.br/capa-site.jpg";
+    const url = `https://vexgamenews.com.br/promocao/${slug}/`;
+    const html = `<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>${escHtml(meta.ogTitle)} — VEXGAME NEWS</title>
+<meta name="description" content="${escHtml(meta.desc)}">
+<link rel="canonical" href="${url}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VEXGAME NEWS">
+<meta property="og:title" content="${escHtml(meta.ogTitle)}">
+<meta property="og:description" content="${escHtml(meta.desc)}">
+<meta property="og:image" content="${escHtml(img)}">
+<meta property="og:url" content="${url}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${escHtml(meta.ogTitle)}">
+<meta name="twitter:description" content="${escHtml(meta.desc)}">
+<meta name="twitter:image" content="${escHtml(img)}">
+<meta http-equiv="refresh" content="0; url=/?promocao=${slug}">
+<script>location.replace('/?promocao=${slug}');</script>
+</head>
+<body><p><a href="/?promocao=${slug}">Abrir promoção no VEXGAME NEWS</a></p></body>
+</html>
+`;
+    const pageDir = path.join(dir, slug);
+    fs.mkdirSync(pageDir, { recursive: true });
+    fs.writeFileSync(path.join(pageDir, "index.html"), html);
+  }
+  // Apaga páginas de ofertas que saíram da lista.
+  for (const name of fs.readdirSync(dir)) {
+    const p = path.join(dir, name);
+    if (fs.statSync(p).isDirectory() && !live.has(name)) fs.rmSync(p, { recursive: true, force: true });
+  }
+  console.log(`páginas promocao/: ${live.size} ativas`);
+}
 
 const UA = { "User-Agent": "VEXGAME-NEWS/1.0 (https://vexgamenews.com.br)" };
 
@@ -140,6 +215,13 @@ async function main() {
   const fs = await import("node:fs");
   const path = await import("node:path");
   fs.writeFileSync(path.join(outDir, "deals.js"), "window.VEX_DEALS = " + JSON.stringify(payload, null, 1) + ";\n");
+  const allDeals = [
+    ...steam,
+    ...epic.current,
+    ...epic.upcoming.map((d) => ({ ...d, _soon: true })),
+    ...f2p,
+  ];
+  await writeSharePages(fs, path, outDir, allDeals);
   console.log(`deals.js (tudo em R$): Steam BRL ${steam.length} | Epic grátis agora ${epic.current.length} | Epic em breve ${epic.upcoming.length} | Steam F2P ${f2p.length} | gerado ${generated}`);
   console.log("Epic grátis:", epic.current.map((d) => `${d.title} até ${d.untilLabel}`).join(" | ") || "(nenhum no momento)");
   console.log("Steam:", steam.slice(0, 5).map((d) => `${d.title} -${d.discount}% ${d.saleLabel}`).join(" | "));
