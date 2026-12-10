@@ -1,5 +1,5 @@
 window.VEX_DEALS = {
- "generated_at": "10/12/2026, 20:23:43 (Brasília)",
+ "generated_at": "10/12/2026, 20:29:25 (Brasília)",
  "steam_br": [
   {
    "title": "Dying Light 2 Stay Human: Reloaded Edition",
@@ -322,7 +322,208 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 249,00"
   }
  ],
- "nuuvem_br": [],
+ "nuuvem_br": [
+  {
+   "title": "Suicide Squad: Kill the Justice League",
+   "image": "https://assets.nuuvem.com/image/upload/v1/products/65567b5a8383610019c6fd37/banners/oh5q8uedrxzncy22rlrh.jpg",
+   "store": "Nuuvem",
+   "currency": "BRL",
+   "link": "https://www.nuuvem.com/br-pt/item/suicide-squad-kill-the-justice-league",
+   "saleLabel": "R$ 12,51",
+   "normalLabel": "R$ 279,99",
+   "discount": 96
+  },
+  {
+   "title": "Mortal Kombat 11",
+   "image": "https://assets.nuuvem.com/image/upload/v1/products/5c5093428810242173c0bb5c/banners/d2m04tkhgphzxvcskrwk.jpg",
+   "store": "Nuuvem",
+   "currency": "BRL",
+   "link": "https://www.nuuvem.com/br-pt/item/mortal-kombat-11",
+   "saleLabel": "R$ 11,49",
+   "normalLabel": "R$ 229,99",
+   "discount": 95
+  },
+  {
+   "title": "LEGO DC Super-Villains - Deluxe Edition",
+   "image": "https://assets.nuuvem.com/image/upload/v1/products/5bb5534b881024716290d5c4/banners/unj08go4hio7q1x7xsrr.jpg",
+   "store": "Nuuvem",
+   "currency": "BRL",
+   "link": "https://www.nuuvem.com/br-pt/item/lego-dc-super-villains-deluxe",
+   "saleLabel": "R$ 12,74",
+   "normalLabel": "R$ 254,99",
+   "discount": 95
+  },
+  {
+   "title": "Suicide Squad: Kill the Justice League - Deluxe Edition",
+   "image": "https://assets.nuuvem.com/image/upload/v1/products/655686388383610015c6fd57/banners/atbtehaghdb4oubcepsm.jpg",
+   "store": "Nuuvem",
+   "currency": "BRL",
+   "link": "https://www.nuuvem.com/br-pt/item/suicide-squad-kill-the-justice-league-deluxe-edition",
+   "saleLabel": "R$ 19,99",
+   "normalLabel": "R$ 399,99",
+   "discount": 95
+  },
+  {
+   "title": "LEGO BATMAN 3: Beyond Gotham - Premium Edition",
+   "image": "https://assets.nuuvem.com/image/upload/v1/products/614ded86c883e6469e6e6e25/banners/mqnsj1szlgzapneaheiu.jpg",
+   "store": "Nuuvem",
+   "currency": "BRL",
+   "link": "https://www.nuuvem.com/br-pt/item/lego-batman-3-beyond-gotham-premium-edition",
+   "saleLabel": "R$ 11,19",
+   "normalLabel": "R$ 159,99",
+   "discount": 93
+  },
+  {
+   "title": "LEGO DC Super-Villains",
+   "image": "https://assets.nuuvem.com/image/upload/v1/products/5bb54b2a2a1c6e3d35b8938d/banners/rysuzjgbfh6p9crwh7op.jpg",
+   "store": "Nuuvem",
+   "currency": "BRL",
+   "link": "https://www.nuuvem.com/br-pt/item/lego-dc-super-villains",
+   "saleLabel": "R$ 12,59",
+   "normalLabel": "R$ 179,99",
+   "discount": 93
+  },
+  {
+   "title": "LEGO Batman Trilogy",
+   "image": "https://assets.nuuvem.com/image/upload/v1/products/557dbaf169702d0a9cb55f00/banners/qmrmazvxanriqg37lsrx.jpg",
+   "store": "Nuuvem",
+   "currency": "BRL",
+   "link": "https://www.nuuvem.com/br-pt/item/lego-batman-trilogy",
+   "saleLabel": "R$ 20,00",
+   "normalLabel": "R$ 229,99",
+   "discount": 91
+  },
+  {
+   "title": "Batman Arkham Collection",
+   "image": "https://assets.nuuvem.com/image/upload/v1/products/61437f66a3f8b1386fb570e3/banners/dzgtvpre3btb2l6i9ife.jpg",
+   "store": "Nuuvem",
+   "currency": "BRL",
+   "link": "https://www.nuuvem.com/br-pt/item/batman-arkham-collection",
+   "saleLabel": "R$ 24,49",
+   "normalLabel": "R$ 279,99",
+   "discount": 91
+  },
+  {
+   "title": "ONE PIECE WORLD SEEKER",
+   "image": "https://assets.nuuvem.com/image/upload/v1/products/5c8a9afb2a1c6e3e1ec311e5/banners/jnx5f8yucq0740myhdo1.jpg",
+   "store": "Nuuvem",
+   "currency": "BRL",
+   "link": "https://www.nuuvem.com/br-pt/item/one-piece-world-seeker",
+   "saleLabel": "R$ 22,51",
+   "normalLabel": "R$ 249,90",
+   "discount": 91
+  },
+  {
+   "title": "Sniper Ghost Warrior Contracts 2",
+   "image": "https://assets.nuuvem.com/image/upload/v1/products/60900a0ea3f8b10417b7a4cc/banners/iow3swtubpbfksnqtzg3.jpg",
+   "store": "Nuuvem",
+   "currency": "BRL",
+   "link": "https://www.nuuvem.com/br-pt/item/sniper-ghost-warrior-contracts-2",
+   "saleLabel": "R$ 12,96",
+   "normalLabel": "R$ 129,90",
+   "discount": 90
+  },
+  {
+   "title": "Mortal Kombat XL",
+   "image": "https://assets.nuuvem.com/image/upload/v1/products/57f805367b323f6f97001220/banners/yrcnej87u8v5gwnlwq0r.jpg",
+   "store": "Nuuvem",
+   "currency": "BRL",
+   "link": "https://www.nuuvem.com/br-pt/bundle/mortal-kombat-xl",
+   "saleLabel": "R$ 12,98",
+   "normalLabel": "R$ 129,99",
+   "discount": 90
+  },
+  {
+   "title": "Digimon Story Cyber Sleuth: Complete Edition",
+   "image": "https://assets.nuuvem.com/image/upload/v1/products/5da8eb87e8d4f27b58c8011f/banners/ovfnceohr8kblbvqgomw.jpg",
+   "store": "Nuuvem",
+   "currency": "BRL",
+   "link": "https://www.nuuvem.com/br-pt/item/digimon-story-cyber-sleuth-complete-edition",
+   "saleLabel": "R$ 12,99",
+   "normalLabel": "R$ 129,99",
+   "discount": 90
+  },
+  {
+   "title": "One Piece: Burning Blood",
+   "image": "https://assets.nuuvem.com/image/upload/v1/products/57c72ba0d27734529f000226/banners/dogkikbl99h2tunyy6zp.jpg",
+   "store": "Nuuvem",
+   "currency": "BRL",
+   "link": "https://www.nuuvem.com/br-pt/item/one-piece-burning-blood",
+   "saleLabel": "R$ 12,99",
+   "normalLabel": "R$ 129,99",
+   "discount": 90
+  },
+  {
+   "title": "CODE VEIN",
+   "image": "https://assets.nuuvem.com/image/upload/v1/products/5d1c9fb688102468f8a427dc/banners/hgzxb6ssjlaxpa2ibyqc.jpg",
+   "store": "Nuuvem",
+   "currency": "BRL",
+   "link": "https://www.nuuvem.com/br-pt/item/code-vein",
+   "saleLabel": "R$ 14,99",
+   "normalLabel": "R$ 149,99",
+   "discount": 90
+  },
+  {
+   "title": "Sniper Ghost Warrior Contracts 2 Deluxe Arsenal Edition",
+   "image": "https://assets.nuuvem.com/image/upload/v1/products/6090135fa3f8b10413b7a505/banners/mbdwilap4h8w93qdaefo.jpg",
+   "store": "Nuuvem",
+   "currency": "BRL",
+   "link": "https://www.nuuvem.com/br-pt/item/sniper-ghost-warrior-contracts-2-deluxe-arsenal-edition",
+   "saleLabel": "R$ 15,36",
+   "normalLabel": "R$ 153,77",
+   "discount": 90
+  },
+  {
+   "title": "ONE PUNCH MAN: A HERO NOBODY KNOWS",
+   "image": "https://assets.nuuvem.com/image/upload/v1/products/5e1e2bd0e8d4f26202b9aa5f/banners/eerwfkewxetasprhrz1k.jpg",
+   "store": "Nuuvem",
+   "currency": "BRL",
+   "link": "https://www.nuuvem.com/br-pt/item/one-punch-man-a-hero-nobody-knows",
+   "saleLabel": "R$ 15,98",
+   "normalLabel": "R$ 159,90",
+   "discount": 90
+  },
+  {
+   "title": "Batman: Arkham Knight - Premium Edition",
+   "image": "https://assets.nuuvem.com/image/upload/v1/products/557dbbf769702d0a9cc6c600/banners/qujvddkinximwmrl0apn.jpg",
+   "store": "Nuuvem",
+   "currency": "BRL",
+   "link": "https://www.nuuvem.com/br-pt/item/batman-arkham-knight-premium-edition",
+   "saleLabel": "R$ 17,99",
+   "normalLabel": "R$ 179,99",
+   "discount": 90
+  },
+  {
+   "title": "Immortals Fenyx Rising",
+   "image": "https://assets.nuuvem.com/image/upload/v1/products/6373f783e8f9de21748f63ad/banners/ycxyk5dsqxzhrb7pdtci.jpg",
+   "store": "Nuuvem",
+   "currency": "BRL",
+   "link": "https://www.nuuvem.com/br-pt/item/immortals-fenyx-rising",
+   "saleLabel": "R$ 18,99",
+   "normalLabel": "R$ 189,99",
+   "discount": 90
+  },
+  {
+   "title": "SUPER DRAGON BALL HEROES WORLD MISSION",
+   "image": "https://assets.nuuvem.com/image/upload/v1/products/5c9e62232a1c6e2579c39989/banners/lxa9cizcmt9k39i5kpsu.jpg",
+   "store": "Nuuvem",
+   "currency": "BRL",
+   "link": "https://www.nuuvem.com/br-pt/item/super-dragon-ball-heroes-world-mission",
+   "saleLabel": "R$ 19,98",
+   "normalLabel": "R$ 199,90",
+   "discount": 90
+  },
+  {
+   "title": "Assassin&#39;s Creed Valhalla",
+   "image": "https://assets.nuuvem.com/image/upload/v1/products/618bc9cae127655db9dc19d4/banners/ie4k27rcpytepvqfhtoz.jpg",
+   "store": "Nuuvem",
+   "currency": "BRL",
+   "link": "https://www.nuuvem.com/br-pt/item/assassins-creed-valhalla",
+   "saleLabel": "R$ 19,99",
+   "normalLabel": "R$ 199,99",
+   "discount": 90
+  }
+ ],
  "ig_br": [
   {
    "title": "Conan Exiles Enhanced - Complete Edition",
