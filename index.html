@@ -90,6 +90,8 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
 .deal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:14px;padding-bottom:24px}
 .deal-card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease}
 .deal-card:hover{border-color:#22c55e;transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.deal-card.top{border:2px solid #facc15;box-shadow:0 0 0 1px rgba(250,204,21,.4),0 8px 24px rgba(0,0,0,.4)}
+.deal-rank{position:absolute;top:8px;right:8px;background:#facc15;color:#111;font-weight:900;font-size:13px;padding:4px 9px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.6)}
 .deal-cover{position:relative;aspect-ratio:16/9;overflow:hidden;background:linear-gradient(135deg,#0a2e12,#2a0a4a)}
 .deal-cover img{width:100%;height:100%;object-fit:cover;display:block}
 .deal-badge{position:absolute;top:8px;left:8px;background:#16a34a;color:#fff;font-weight:800;font-size:15px;padding:4px 10px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.6)}
@@ -359,8 +361,10 @@ footer b{color:var(--text)}
     <h3 class="deal-sec">🆓 GRÁTIS PARA JOGAR NA STEAM</h3>
     <p class="deal-sec-sub">Os jogos gratuitos mais jogados na Steam — sempre grátis, sem prazo.</p>
     <div class="deal-grid" id="f2p-grid"></div>
-    <h3 class="deal-sec">🔥 MAIOR DESCONTO</h3>
+    <h3 class="deal-sec">🔥 MELHORES OFERTAS</h3>
+    <p class="deal-sec-sub">Os 5 maiores descontos do momento — atualiza sozinho a cada rodada de promoções.</p>
     <div id="deal-hero"></div>
+    <div class="deal-grid" id="deal-top5" style="margin-top:12px"></div>
     <h3 class="deal-sec">💰 OFERTAS STEAM EM REAIS</h3>
     <p class="deal-sec-sub">Preços direto da Steam Brasil, conferidos na data acima.</p>
     <div class="deal-grid" id="deal-grid-br"></div>
@@ -507,6 +511,18 @@ function dealCard(d){
     </div>
   </article>`;
 }
+function topDealCard(d, rank){
+  const free = d.saleLabel==='GRÁTIS' || d.discount>=100;
+  return `<article class="deal-card top">
+    <div class="deal-cover">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge${free?' free':''}">${free?'GRÁTIS':'-'+d.discount+'%'}</span><span class="deal-rank">#${rank}</span></div>
+    <div class="deal-body">
+      <h3>${esc(d.title)}</h3>
+      <div><span class="deal-store">${esc(d.store)} • R$</span></div>
+      <div class="deal-prices"><span class="deal-old">${esc(d.normalLabel)}</span><span class="deal-new${free?' free':''}">${esc(d.saleLabel)}</span></div>
+      <a class="deal-link" href="${esc(d.link)}" target="_blank" rel="noopener">Ver oferta na ${esc(d.store)} ↗</a>
+    </div>
+  </article>`;
+}
 function freeCard(d, soon){
   return `<article class="deal-card">
     <div class="deal-cover">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge free">${soon?'EM BREVE':'GRÁTIS'}</span></div>
@@ -528,8 +544,10 @@ function renderDeals(){
   const stores = ['Todas', ...new Set(br.map(d=>d.store))];
   document.getElementById('deal-filters').innerHTML = stores.map(s=>`<button class="${s===activeDealStore?'active':''}" onclick="activeDealStore='${esc(s)}';renderDeals()">${esc(s)}</button>`).join('');
   const all = [...br].filter(d=>activeDealStore==='Todas'||d.store===activeDealStore);
-  const best = [...all].sort((a,b)=>b.discount-a.discount)[0];
+  const top5 = [...all].sort((a,b)=>b.discount-a.discount).slice(0,5);
+  const best = top5[0];
   document.getElementById('deal-hero').innerHTML = best ? `<div class="hero" style="margin-top:0" onclick="window.open('${esc(best.link)}','_blank','noopener')"><div class="kicker">🏆 Melhor desconto • ${esc(best.store)} • -${best.discount}%</div><h2>${esc(best.title)}</h2><p>De <s>${esc(best.normalLabel)}</s> por <b style="color:#4ade80">${esc(best.saleLabel)}</b> — clique para abrir a oferta na loja oficial.</p></div>` : '';
+  document.getElementById('deal-top5').innerHTML = top5.slice(1).map((d,i)=>topDealCard(d,i+2)).join('');
   const brF = br.filter(d=>activeDealStore==='Todas'||d.store===activeDealStore);
   document.getElementById('deal-grid-br').innerHTML = brF.map(dealCard).join('') || '<p class="empty">Nenhuma oferta Steam neste filtro.</p>';
   const freeNow = [...(fg.epic_current||[]), ...(fg.epic_upcoming||[]).map(d=>({...d, _soon:true}))];
