@@ -1,5 +1,31 @@
 [
   {
+    "id": 1675,
+    "title": "Warframe: Tau está disponível; trailer de lançamento",
+    "excerpt": "A Digital Extremes anunciou que Warframe: Tau\" está disponível. Confira a descrição (via site oficial): Desperte para um novo sistema Com a Lótus temporariamente livre das garras da Indiferença, o tão aguardado caminho p",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Trailers",
+    "published_at": "2026-12-10T02:59:35.000Z",
+    "link": "https://psxbrasil.com.br/warframe-tau-esta-disponivel-trailer-de-lancamento",
+    "image": "https://i.ytimg.com/vi/hcfQbzCHVvk/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true
+  },
+  {
+    "id": 1676,
+    "title": "Pokémon TCG no 12.12! Nova coleção Reinado Delta aparece com 20% de desconto na Amazon",
+    "excerpt": "Mega Rayquaza ex lidera a expansão em português, com boosters, blisters, bundle e box display na loja oficial de Pokémon na Amazon. Compare as opções, escolha a sua e clique para aproveitar os 20% de desconto do 12.12 e ",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-10T02:52:36.000Z",
+    "link": "https://br.ign.com/descontos/158349/pokemon-tcg-no-1212-nova-colecao-reinado-delta-aparece-com-20-de-desconto-na-amazon",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/pokemon-tcg-reinado-delta-booster-bundle-q17u_366607_y7b4.png",
+    "has_body": false,
+    "has_summary": true
+  },
+  {
     "id": 1669,
     "title": "Os 7 Animes de Super-Heróis Mais Difíceis de Assistir",
     "excerpt": "Nem toda história de heróis com poderes especiais consegue transformar uma boa ideia em uma aventura envolvente. Entre adaptações apressadas, protagonistas pouco desenvolvidos e ação repetitiva, estes sete animes de supe",
@@ -2495,31 +2521,6 @@
     "published_at": "2026-12-09T16:41:20.000Z",
     "link": "https://www.eurogamer.pt/ps5-lidera-em-espanha-onde-a-xbox-quase-nao-existe",
     "image": "https://assetsio.gnwcdn.com/PS5-Digital-Edition-Black-Japan_10-12-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true
-  },
-  {
-    "id": 1530,
-    "title": "O DokeV, o adorável jogo de coleta de criaturas em mundo aberto dos desenvolvedores de Crimson Desert, reaparece com a revelação de um teaser de jogabilidade",
-    "excerpt": "A Pearl Abyss está quase pronta para mostrar mais de DokeV, seu simulador fofinho de mundo aberto para colecionar criaturas que ela anunciou há sete anos, mas não será no The Game Awards. A desenvolvedora de Crimson Desert lançou um pequeno teaser antes do evento.",
-    "source": "IGN",
-    "category": "Notícias",
-    "published_at": "2026-12-09T16:39:16.000Z",
-    "link": "https://www.ign.com/articles/crimson-desert-dev-teases-dokev-gameplay-2026",
-    "image": "https://assets-prd.ignimgs.com/2026/12/09/dokev-1796834307103.png",
-    "has_body": true,
-    "has_summary": true
-  },
-  {
-    "id": 1651,
-    "title": "PS Plus Extra e Deluxe de dezembro de 2026: jogos são revelados oficialmente",
-    "excerpt": "MeuPlayStation | Tudo sobre PS5 e PS4 no Brasil Jogos estarão disponíveis para download a partir da terça-feira (15) O post PS Plus Extra e Deluxe de dezembro de 2026: jogos são revelados oficialmente apareceu primeiro e",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Notícias",
-    "published_at": "2026-12-09T16:38:42.000Z",
-    "link": "https://meups.com.br/ps-plus/ps-plus-extra-e-deluxe-de-dezembro-de-2026-jogos-revelados",
-    "image": null,
     "has_body": true,
     "has_summary": true
   }
