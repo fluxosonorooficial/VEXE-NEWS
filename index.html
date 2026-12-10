@@ -332,16 +332,6 @@ footer b{color:var(--text)}
 .save-btn.saved{background:#f5b301;border-color:#f5b301;color:#1a1200}
 .save-btn.big{margin:10px 0 4px;padding:10px 16px;font-size:14px}
 .save-row{margin-top:12px}
-/* 📊 ENQUETE DO DIA — voto local, % só dos votos deste aparelho */
-.poll{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}
-.poll h2{font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:1px;text-shadow:0 2px 8px rgba(0,0,0,.7)}
-.poll-opt{display:block;width:100%;text-align:left;background:var(--card2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
-.poll-opt:hover{border-color:var(--red)}
-.poll-bar{height:10px;background:var(--card2);border-radius:6px;overflow:hidden;margin-top:6px}
-.poll-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--red),var(--purple))}
-.poll-res{margin-top:12px}
-.poll-res .poll-line{display:flex;justify-content:space-between;gap:10px;font-size:14px}
-.poll-note{color:var(--muted);font-size:12px;margin-top:12px}
 /* ⭐ REVIEWS — notas da crítica (Metacritic) */
 .review-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:8px}
 .review-card h3{font-size:18px;line-height:1.3}
@@ -377,7 +367,6 @@ footer b{color:var(--text)}
     <div class="filters" id="filters"></div>
     <div id="destaque"></div>
     <div id="vex-video"></div>
-    <div id="poll-box"></div>
     <div id="mais-lidas"></div>
     <div class="grid" id="grid"></div>
     <div id="load-more-wrap" style="text-align:center;margin:18px 0 6px"><button class="btn" id="load-more-btn" type="button" onclick="loadMoreNews()">Carregar mais notícias ↓</button></div>
@@ -778,7 +767,6 @@ function render(){
   document.getElementById('filters').innerHTML=cats.map(c=>`<button class="${c===activeCat?'active':''}" onclick="activeCat='${c}';render()">${esc(c)}</button>`).join('')+`<button class="${savedOnly?'active':''}" onclick="savedOnly=!savedOnly;render()">⭐ Salvos (${getSaved().length})</button>`;
   let list=ARTICLES.filter(a=>(activeCat==='Todas'||a.category===activeCat)&&(!q||(a.title+' '+a.excerpt+' '+a.source).toLowerCase().includes(q))&&(!savedOnly||isSaved(a.id)));
   renderMaisLidas();
-  renderPoll();
   // Seção "Último vídeo do Vex" DESATIVADA a pedido do Wagner em 10/12/2026
   // (sem TikTok no site por enquanto). Para voltar, descomente a linha abaixo.
   // renderVexVideo();
@@ -891,49 +879,6 @@ function toggleSave(id, ev){
   const rb=document.getElementById('reader-save-btn');
   if(rb){ const saved=isSaved(id); rb.textContent=saved?'★ Salvo':'☆ Salvar'; rb.classList.toggle('saved',saved); }
   render();
-}
-/* 📊 ENQUETE DO DIA — uma pergunta por dia da semana (0=domingo).
-   Voto salvo em localStorage ('vex_poll_voto' + data do dia) e os votos
-   acumulados ficam em 'vex_poll_votos' por pergunta. As % são calculadas
-   SOMENTE com os votos registrados neste aparelho — nunca há votos de
-   outras pessoas. No dia seguinte a pergunta muda e dá para votar de novo. */
-const POLLS=[
- {q:'Qual lançamento você mais espera?', opts:['Attack on Titan 3','Professor Layton and the New World of Steam','Stage Tour','Path of Exile 2 v1.0']},
- {q:'Qual gênero de jogo você mais joga?', opts:['Ação','RPG','Terror','Corrida']},
- {q:'Qual plataforma é a sua favorita?', opts:['PC','PlayStation 5','Xbox Series X|S','Nintendo Switch 2']},
- {q:'O que você mais quer ver no VEXGAME NEWS?', opts:['Mais notícias','Mais trailers','Mais promoções','Mais reviews']},
- {q:'Qual série clássica merecia um remake?', opts:['Resident Evil','Silent Hill','Metal Gear','Final Fantasy']},
- {q:'Você prefere jogar sozinho ou com amigos?', opts:['Sozinho','Com amigos online','Com amigos no sofá','Tanto faz']},
- {q:'Qual tipo de notícia você mais lê?', opts:['Lançamentos','Promoções','Trailers','Análises']}
-];
-function todayStr(){ const d=new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
-function renderPoll(){
-  const el=document.getElementById('poll-box'); if(!el) return;
-  const idx=new Date().getDay();
-  const p=POLLS[idx];
-  let vote=null; try{ vote=JSON.parse(localStorage.getItem('vex_poll_voto')||'null'); }catch(e){}
-  const votedToday=vote&&vote.date===todayStr();
-  let counts=[0,0,0,0];
-  try{ const all=JSON.parse(localStorage.getItem('vex_poll_votos')||'{}'); if(all[idx]) counts=all[idx]; }catch(e){}
-  const total=counts.reduce((a,b)=>a+b,0);
-  let body='';
-  if(votedToday){
-    body=p.opts.map((o,i)=>{ const pct=total?Math.round(counts[i]/total*100):0;
-      return `<div class="poll-res"><div class="poll-line"><span>${i===vote.opt?'✓ ':''}${esc(o)}</span><b>${pct}%</b></div><div class="poll-bar"><i style="width:${pct}%"></i></div></div>`; }).join('')
-      + `<p class="poll-note">Resultado entre os votos registrados neste aparelho (${total} ${total===1?'voto':'votos'}). Amanhã tem uma pergunta nova.</p>`;
-  }else{
-    body=p.opts.map((o,i)=>`<button class="poll-opt" type="button" onclick="votePoll(${i})">${esc(o)}</button>`).join('')
-      + `<p class="poll-note">Toque numa opção para votar — o voto fica salvo neste aparelho.</p>`;
-  }
-  el.innerHTML=`<div class="poll"><h2>📊 ENQUETE DO DIA</h2><p style="margin-top:6px;font-size:16px;font-weight:700">${esc(p.q)}</p>${body}</div>`;
-}
-function votePoll(i){
-  const idx=new Date().getDay();
-  let all={}; try{ all=JSON.parse(localStorage.getItem('vex_poll_votos')||'{}'); }catch(e){}
-  const arr=all[idx]||[0,0,0,0];
-  arr[i]=(arr[i]||0)+1; all[idx]=arr;
-  try{ localStorage.setItem('vex_poll_votos', JSON.stringify(all)); localStorage.setItem('vex_poll_voto', JSON.stringify({date:todayStr(), opt:i})); }catch(e){}
-  renderPoll();
 }
 /* ⭐ REVIEWS — notas da crítica (Metacritic). Para adicionar um jogo,
    basta incluir um item no array REVIEWS abaixo, no mesmo formato. */
