@@ -226,7 +226,10 @@ footer b{color:var(--text)}
    O avanço automático pausa enquanto o visitante interage (mouse, toque ou
    setas) e volta sozinho depois de alguns segundos sem interação.
    Layout horizontal e compacto no desktop (ver .destaque abaixo): imagem do
-   lado, texto do lado — o card fica bem menor sem cortar a capa. */
+   lado, texto do lado — o card fica bem menor sem cortar a capa.
+   Extras: barra de progresso estilo stories, miniaturas clicáveis abaixo
+   das bolinhas, zoom suave na imagem + fade no texto a cada troca de slide
+   e selo com a categoria da matéria — pedidos do Wagner em 10/12/2026. */
 .carrossel{position:relative;margin:16px 0}
 .car-slides{position:relative;overflow:hidden;border-radius:16px;touch-action:pan-y}
 .car-slide{display:none}
@@ -245,6 +248,26 @@ footer b{color:var(--text)}
 .car-dot{width:12px;height:12px;border-radius:50%;background:#4a4a63;border:0;cursor:pointer;padding:0;transition:all .2s ease}
 .car-dot.active{background:#f5b301;width:30px;border-radius:6px}
 .car-count{color:var(--muted);font-size:12px;font-weight:700;margin-left:6px}
+/* Barra de progresso do carrossel (estilo stories): enche em 6s, o tempo
+   até trocar de slide sozinho; pausa junto com o carrossel. */
+.car-progress{height:4px;background:rgba(255,255,255,.14);border-radius:4px;overflow:hidden;margin:0 0 10px}
+.car-progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,#f5b301,#ff5a3c)}
+.car-progress i.run{animation:carProg 6s linear forwards}
+@keyframes carProg{from{width:0}to{width:100%}}
+/* Miniaturas dos destaques: capinhas clicáveis abaixo das bolinhas. */
+.car-thumbs{display:flex;gap:8px;justify-content:center;margin-top:10px}
+.car-thumb{width:104px;height:58px;border-radius:8px;overflow:hidden;border:2px solid transparent;padding:0;cursor:pointer;background:#181225;flex:0 0 auto}
+.car-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.car-thumb.active{border-color:#f5b301}
+.car-thumb-fb{display:flex;align-items:center;justify-content:center;height:100%;font-size:9px;font-weight:800;color:var(--muted);text-align:center;padding:4px}
+/* Transição animada do slide: zoom lento na imagem + texto entrando com fade. */
+.car-slide.active .destaque-media .cover img{animation:carZoom 6.5s ease-out forwards}
+@keyframes carZoom{from{transform:scale(1)}to{transform:scale(1.07)}}
+.car-slide.active .destaque-body{animation:carFadeUp .5s ease-out}
+@keyframes carFadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+/* Selo de categoria do destaque, ao lado do selo "DESTAQUE DO DIA". */
+.destaque-cat{display:inline-block;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:5px 9px;border-radius:20px;background:rgba(245,179,1,.14);border:1px solid #f5b301;color:#ffd76a;margin-left:8px;vertical-align:middle}
+@media(max-width:600px){.car-thumb{width:60px;height:34px}}
 /* COMPARTILHAR — botões nas matérias e nos cards */
 .share-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
 .share-row.compact{margin-top:12px}
@@ -730,11 +753,14 @@ function carShow(i){
   try{sessionStorage.setItem('vex-car',String(carIdx));}catch(e){}
   document.querySelectorAll('.car-slide').forEach((el, n)=>el.classList.toggle('active', n===carIdx));
   document.querySelectorAll('.car-dot').forEach((el, n)=>el.classList.toggle('active', n===carIdx));
+  document.querySelectorAll('.car-thumb').forEach((el, n)=>el.classList.toggle('active', n===carIdx));
   const c = document.getElementById('car-count'); if(c) c.textContent = (carIdx+1) + ' / ' + carSlides.length;
+  carBar('restart');
 }
+function carBar(mode){ var b=document.getElementById('car-progress'); if(!b) return; if(mode==='restart'){ b.classList.remove('run'); void b.offsetWidth; b.classList.add('run'); b.style.animationPlayState='running'; } else if(mode==='pause'){ b.style.animationPlayState='paused'; } }
 function carStopAuto(){ if(carTimer){ clearInterval(carTimer); carTimer = null; } }
-function carStartAuto(){ carStopAuto(); if(carSlides.length > 1) carTimer = setInterval(function(){ carShow(carIdx+1); }, 6000); }
-function carPause(){ carStopAuto(); if(carResumeTimer) clearTimeout(carResumeTimer); }
+function carStartAuto(){ carStopAuto(); if(carSlides.length > 1) carTimer = setInterval(function(){ carShow(carIdx+1); }, 6000); carBar('restart'); }
+function carPause(){ carStopAuto(); if(carResumeTimer) clearTimeout(carResumeTimer); carBar('pause'); }
 function carResumeSoon(){ carPause(); carResumeTimer = setTimeout(function(){ carStartAuto(); }, 8000); }
 function carGo(i, user){ carShow(i); if(user) carResumeSoon(); }
 function pickDestaque(){
@@ -779,9 +805,9 @@ function render(){
   const showDestaque = activeCat==='Todas' && !q;
   const ds = showDestaque ? pickDestaques() : [];
   const heroIds = new Set(ds.map(d=>d.article.id));
-  const slides = ds.map((d, n) => { const a = d.article; return `<div class="car-slide${n===0?' active':''}"><div class="destaque" onclick="openArticle(${a.id})"><div class="destaque-media">${coverHtml(a.image)}</div><div class="destaque-body"><span class="destaque-badge">⭐ DESTAQUE DO DIA</span><div class="kicker">${esc(a.source)} • ${relTime(a.published_at)} ${agoraBadge(a.published_at)}${n===0?' • 🆕 Mais recente':''}</div><h2>${esc(a.title)}</h2><p>${esc(a.excerpt)}</p><p class="why">${esc(destaqueWhy(d))}</p><span class="btn">Ler agora →</span><div class="share-row" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div><p class="auto-note">O primeiro destaque é sempre a notícia mais recente — os outros são as maiores do dia e mudam sozinhos quando chega uma notícia maior.</p></div></div></div>`; }).join('');
+  const slides = ds.map((d, n) => { const a = d.article; return `<div class="car-slide${n===0?' active':''}"><div class="destaque" onclick="openArticle(${a.id})"><div class="destaque-media">${coverHtml(a.image)}</div><div class="destaque-body"><span class="destaque-badge">⭐ DESTAQUE DO DIA</span>${a.category?`<span class="destaque-cat">${esc(a.category)}</span>`:''}<div class="kicker">${esc(a.source)} • ${relTime(a.published_at)} ${agoraBadge(a.published_at)}${n===0?' • 🆕 Mais recente':''}</div><h2>${esc(a.title)}</h2><p>${esc(a.excerpt)}</p><p class="why">${esc(destaqueWhy(d))}</p><span class="btn">Ler agora →</span><div class="share-row" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div><p class="auto-note">O primeiro destaque é sempre a notícia mais recente — os outros são as maiores do dia e mudam sozinhos quando chega uma notícia maior.</p></div></div></div>`; }).join('');
   carSlides = ds.map(d=>d.article.id);
-  document.getElementById('destaque').innerHTML = ds.length ? `<div class="carrossel" id="carrossel" onmouseenter="carPause()" onmouseleave="carResumeSoon()"><div class="car-slides" id="car-slides">${slides}</div><div class="car-dots"><button class="car-arrow prev" type="button" aria-label="Destaque anterior" onclick="carGo(carIdx-1,true)">‹</button>${ds.map((d, n)=>`<button class="car-dot${n===0?' active':''}" type="button" aria-label="Ir para o destaque ${n+1}" onclick="carGo(${n},true)"></button>`).join('')}<span class="car-count" id="car-count">1 / ${ds.length}</span><button class="car-arrow next" type="button" aria-label="Próximo destaque" onclick="carGo(carIdx+1,true)">›</button></div></div>` : '';
+  document.getElementById('destaque').innerHTML = ds.length ? `<div class="carrossel" id="carrossel" onmouseenter="carPause()" onmouseleave="carResumeSoon()"><div class="car-progress"><i id="car-progress"></i></div><div class="car-slides" id="car-slides">${slides}</div><div class="car-dots"><button class="car-arrow prev" type="button" aria-label="Destaque anterior" onclick="carGo(carIdx-1,true)">‹</button>${ds.map((d, n)=>`<button class="car-dot${n===0?' active':''}" type="button" aria-label="Ir para o destaque ${n+1}" onclick="carGo(${n},true)"></button>`).join('')}<span class="car-count" id="car-count">1 / ${ds.length}</span><button class="car-arrow next" type="button" aria-label="Próximo destaque" onclick="carGo(carIdx+1,true)">›</button></div><div class="car-thumbs">${ds.map((d, n)=>`<button class="car-thumb${n===0?' active':''}" type="button" aria-label="Ir para o destaque ${n+1}" onclick="carGo(${n},true)">${d.article.image?`<img src="${esc(d.article.image)}" alt="" loading="lazy">`:'<span class="car-thumb-fb">VEXGAME NEWS</span>'}</button>`).join('')}</div></div>` : '';
   // Lembra o destaque que o visitante estava vendo: ao recarregar a página
   // o carrossel volta para o mesmo slide, em vez de voltar sempre ao 1º.
   let savedCar = 0;
