@@ -1,16 +1,6 @@
 window.VEX_DEALS = {
- "generated_at": "10/12/2026, 20:11:16 (Brasília)",
+ "generated_at": "10/12/2026, 20:19:47 (Brasília)",
  "steam_br": [
-  {
-   "title": "Dying Light 2: Stay Human Digital Extras Edition",
-   "discount": 90,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/header.jpg",
-   "store": "Steam",
-   "currency": "BRL",
-   "link": "https://store.steampowered.com/app/2399830/?cc=br",
-   "saleLabel": "R$ 29,00",
-   "normalLabel": "R$ 290,00"
-  },
   {
    "title": "Dying Light 2 Stay Human: Reloaded Edition",
    "discount": 90,
@@ -44,150 +34,150 @@ window.VEX_DEALS = {
   {
    "title": "REMNANT II®",
    "discount": 90,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/367520/?cc=br",
+   "link": "https://store.steampowered.com/app/1282100/?cc=br",
    "saleLabel": "R$ 19,99",
    "normalLabel": "R$ 199,99"
   },
   {
    "title": "The Walking Dead: The Telltale Definitive Series",
    "discount": 90,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/7670/?cc=br",
+   "link": "https://store.steampowered.com/app/1449690/?cc=br",
    "saleLabel": "R$ 13,49",
    "normalLabel": "R$ 134,99"
   },
   {
    "title": "Dying Light",
    "discount": 90,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/252490/?cc=br",
+   "link": "https://store.steampowered.com/app/239140/?cc=br",
    "saleLabel": "R$ 9,90",
    "normalLabel": "R$ 99,00"
   },
   {
    "title": "ASTRONEER",
    "discount": 90,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1030300/?cc=br",
+   "link": "https://store.steampowered.com/app/361420/?cc=br",
    "saleLabel": "R$ 8,89",
    "normalLabel": "R$ 88,99"
   },
   {
    "title": "Assassin's Creed® Origins",
    "discount": 85,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582160/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1092790/?cc=br",
+   "link": "https://store.steampowered.com/app/582160/?cc=br",
    "saleLabel": "R$ 26,99",
    "normalLabel": "R$ 179,99"
   },
   {
    "title": "theHunter: Call of the Wild™",
    "discount": 85,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518790/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/2246340/?cc=br",
+   "link": "https://store.steampowered.com/app/518790/?cc=br",
    "saleLabel": "R$ 8,99",
    "normalLabel": "R$ 59,99"
   },
   {
    "title": "Assassin's Creed® Odyssey",
    "discount": 80,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/292030/?cc=br",
+   "link": "https://store.steampowered.com/app/812140/?cc=br",
    "saleLabel": "R$ 35,99",
    "normalLabel": "R$ 179,99"
   },
   {
    "title": "Resident Evil 2",
    "discount": 80,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1799840/?cc=br",
+   "link": "https://store.steampowered.com/app/883710/?cc=br",
    "saleLabel": "R$ 33,80",
    "normalLabel": "R$ 169,00"
   },
   {
    "title": "BioShock™ (2007)",
    "discount": 80,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/582010/?cc=br",
+   "link": "https://store.steampowered.com/app/7670/?cc=br",
    "saleLabel": "R$ 6,00",
    "normalLabel": "R$ 29,99"
   },
   {
    "title": "ARK: Survival Ascended",
    "discount": 75,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138330/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/2138330/?cc=br",
+   "link": "https://store.steampowered.com/app/2399830/?cc=br",
    "saleLabel": "R$ 55,00",
    "normalLabel": "R$ 220,00"
   },
   {
    "title": "Resident Evil 4",
    "discount": 75,
-   "image": null,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/5275590/?cc=br",
+   "link": "https://store.steampowered.com/app/2050650/?cc=br",
    "saleLabel": "R$ 42,25",
    "normalLabel": "R$ 169,00"
   },
   {
    "title": "Warhammer 40,000: Rogue Trader",
    "discount": 75,
-   "image": null,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/3797790/?cc=br",
+   "link": "https://store.steampowered.com/app/2186680/?cc=br",
    "saleLabel": "R$ 31,24",
    "normalLabel": "R$ 124,99"
   },
   {
    "title": "Inscryption",
    "discount": 75,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790600/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1790600/?cc=br",
+   "link": "https://store.steampowered.com/app/1092790/?cc=br",
    "saleLabel": "R$ 12,49",
    "normalLabel": "R$ 49,99"
   },
   {
    "title": "Monster Hunter: World",
    "discount": 74,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2054970/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/2054970/?cc=br",
+   "link": "https://store.steampowered.com/app/582010/?cc=br",
    "saleLabel": "R$ 33,54",
    "normalLabel": "R$ 129,00"
   },
   {
    "title": "Wartales",
    "discount": 72,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1888160/?cc=br",
+   "link": "https://store.steampowered.com/app/1527950/?cc=br",
    "saleLabel": "R$ 36,39",
    "normalLabel": "R$ 129,99"
   },
@@ -204,27 +194,27 @@ window.VEX_DEALS = {
   {
    "title": "The Outlast Trials",
    "discount": 70,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/3065800/?cc=br",
+   "link": "https://store.steampowered.com/app/1304930/?cc=br",
    "saleLabel": "R$ 32,39",
    "normalLabel": "R$ 107,99"
   },
   {
    "title": "BioShock Infinite: Legacy Edition",
    "discount": 65,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8870/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/275850/?cc=br",
+   "link": "https://store.steampowered.com/app/8870/?cc=br",
    "saleLabel": "R$ 10,50",
    "normalLabel": "R$ 29,99"
   },
   {
    "title": "EA SPORTS FC™ 27",
    "discount": 60,
-   "image": null,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1796407205",
    "store": "Steam",
    "currency": "BRL",
    "link": "https://store.steampowered.com/app/4080220/?cc=br",
@@ -234,72 +224,82 @@ window.VEX_DEALS = {
   {
    "title": "Assassin’s Creed Shadows",
    "discount": 60,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/812140/?cc=br",
+   "link": "https://store.steampowered.com/app/3159330/?cc=br",
    "saleLabel": "R$ 139,99",
    "normalLabel": "R$ 349,99"
   },
   {
    "title": "Red Dead Redemption",
    "discount": 60,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/361420/?cc=br",
+   "link": "https://store.steampowered.com/app/2668510/?cc=br",
    "saleLabel": "R$ 99,80",
    "normalLabel": "R$ 249,50"
   },
   {
    "title": "Mount &amp; Blade II: Bannerlord",
    "discount": 60,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/3159330/?cc=br",
+   "link": "https://store.steampowered.com/app/261550/?cc=br",
    "saleLabel": "R$ 79,99",
    "normalLabel": "R$ 199,99"
   },
   {
    "title": "No Man's Sky",
    "discount": 60,
-   "image": null,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1867240/?cc=br",
+   "link": "https://store.steampowered.com/app/275850/?cc=br",
    "saleLabel": "R$ 64,80",
    "normalLabel": "R$ 162,00"
   },
   {
    "title": "The Witcher 3: Wild Hunt — Remastered",
    "discount": 60,
-   "image": null,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/2958130/?cc=br",
+   "link": "https://store.steampowered.com/app/292030/?cc=br",
    "saleLabel": "R$ 63,99",
    "normalLabel": "R$ 159,99"
   },
   {
    "title": "Resident Evil 7 Biohazard",
    "discount": 60,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1527950/?cc=br",
+   "link": "https://store.steampowered.com/app/418370/?cc=br",
    "saleLabel": "R$ 35,60",
    "normalLabel": "R$ 89,00"
   },
   {
    "title": "Hunt: Showdown 1896",
    "discount": 60,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518790/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/594650/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/518790/?cc=br",
+   "link": "https://store.steampowered.com/app/594650/?cc=br",
    "saleLabel": "R$ 35,19",
    "normalLabel": "R$ 87,99"
+  },
+  {
+   "title": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4",
+   "discount": 60,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/349040/header.jpg",
+   "store": "Steam",
+   "currency": "BRL",
+   "link": "https://store.steampowered.com/app/349040/?cc=br",
+   "saleLabel": "R$ 31,00",
+   "normalLabel": "R$ 77,50"
   },
   {
    "title": "Dead by Daylight",
@@ -314,216 +314,15 @@ window.VEX_DEALS = {
   {
    "title": "Dying Light: The Beast",
    "discount": 55,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1282100/?cc=br",
+   "link": "https://store.steampowered.com/app/3008130/?cc=br",
    "saleLabel": "R$ 112,05",
    "normalLabel": "R$ 249,00"
   }
  ],
- "nuuvem_br": [
-  {
-   "title": "Suicide Squad: Kill the Justice League",
-   "image": "https://assets.nuuvem.com/image/upload/v1/products/65567b5a8383610019c6fd37/banners/oh5q8uedrxzncy22rlrh.jpg",
-   "store": "Nuuvem",
-   "currency": "BRL",
-   "link": "https://www.nuuvem.com/br-pt/item/suicide-squad-kill-the-justice-league",
-   "saleLabel": "R$ 12,51",
-   "normalLabel": "R$ 279,99",
-   "discount": 96
-  },
-  {
-   "title": "Mortal Kombat 11",
-   "image": "https://assets.nuuvem.com/image/upload/v1/products/5c5093428810242173c0bb5c/banners/d2m04tkhgphzxvcskrwk.jpg",
-   "store": "Nuuvem",
-   "currency": "BRL",
-   "link": "https://www.nuuvem.com/br-pt/item/mortal-kombat-11",
-   "saleLabel": "R$ 11,49",
-   "normalLabel": "R$ 229,99",
-   "discount": 95
-  },
-  {
-   "title": "LEGO DC Super-Villains - Deluxe Edition",
-   "image": "https://assets.nuuvem.com/image/upload/v1/products/5bb5534b881024716290d5c4/banners/unj08go4hio7q1x7xsrr.jpg",
-   "store": "Nuuvem",
-   "currency": "BRL",
-   "link": "https://www.nuuvem.com/br-pt/item/lego-dc-super-villains-deluxe",
-   "saleLabel": "R$ 12,74",
-   "normalLabel": "R$ 254,99",
-   "discount": 95
-  },
-  {
-   "title": "Suicide Squad: Kill the Justice League - Deluxe Edition",
-   "image": "https://assets.nuuvem.com/image/upload/v1/products/655686388383610015c6fd57/banners/atbtehaghdb4oubcepsm.jpg",
-   "store": "Nuuvem",
-   "currency": "BRL",
-   "link": "https://www.nuuvem.com/br-pt/item/suicide-squad-kill-the-justice-league-deluxe-edition",
-   "saleLabel": "R$ 19,99",
-   "normalLabel": "R$ 399,99",
-   "discount": 95
-  },
-  {
-   "title": "LEGO BATMAN 3: Beyond Gotham - Premium Edition",
-   "image": "https://assets.nuuvem.com/image/upload/v1/products/614ded86c883e6469e6e6e25/banners/mqnsj1szlgzapneaheiu.jpg",
-   "store": "Nuuvem",
-   "currency": "BRL",
-   "link": "https://www.nuuvem.com/br-pt/item/lego-batman-3-beyond-gotham-premium-edition",
-   "saleLabel": "R$ 11,19",
-   "normalLabel": "R$ 159,99",
-   "discount": 93
-  },
-  {
-   "title": "LEGO DC Super-Villains",
-   "image": "https://assets.nuuvem.com/image/upload/v1/products/5bb54b2a2a1c6e3d35b8938d/banners/rysuzjgbfh6p9crwh7op.jpg",
-   "store": "Nuuvem",
-   "currency": "BRL",
-   "link": "https://www.nuuvem.com/br-pt/item/lego-dc-super-villains",
-   "saleLabel": "R$ 12,59",
-   "normalLabel": "R$ 179,99",
-   "discount": 93
-  },
-  {
-   "title": "LEGO Batman Trilogy",
-   "image": "https://assets.nuuvem.com/image/upload/v1/products/557dbaf169702d0a9cb55f00/banners/qmrmazvxanriqg37lsrx.jpg",
-   "store": "Nuuvem",
-   "currency": "BRL",
-   "link": "https://www.nuuvem.com/br-pt/item/lego-batman-trilogy",
-   "saleLabel": "R$ 20,00",
-   "normalLabel": "R$ 229,99",
-   "discount": 91
-  },
-  {
-   "title": "Batman Arkham Collection",
-   "image": "https://assets.nuuvem.com/image/upload/v1/products/61437f66a3f8b1386fb570e3/banners/dzgtvpre3btb2l6i9ife.jpg",
-   "store": "Nuuvem",
-   "currency": "BRL",
-   "link": "https://www.nuuvem.com/br-pt/item/batman-arkham-collection",
-   "saleLabel": "R$ 24,49",
-   "normalLabel": "R$ 279,99",
-   "discount": 91
-  },
-  {
-   "title": "ONE PIECE WORLD SEEKER",
-   "image": "https://assets.nuuvem.com/image/upload/v1/products/5c8a9afb2a1c6e3e1ec311e5/banners/jnx5f8yucq0740myhdo1.jpg",
-   "store": "Nuuvem",
-   "currency": "BRL",
-   "link": "https://www.nuuvem.com/br-pt/item/one-piece-world-seeker",
-   "saleLabel": "R$ 22,51",
-   "normalLabel": "R$ 249,90",
-   "discount": 91
-  },
-  {
-   "title": "Sniper Ghost Warrior Contracts 2",
-   "image": "https://assets.nuuvem.com/image/upload/v1/products/60900a0ea3f8b10417b7a4cc/banners/iow3swtubpbfksnqtzg3.jpg",
-   "store": "Nuuvem",
-   "currency": "BRL",
-   "link": "https://www.nuuvem.com/br-pt/item/sniper-ghost-warrior-contracts-2",
-   "saleLabel": "R$ 12,96",
-   "normalLabel": "R$ 129,90",
-   "discount": 90
-  },
-  {
-   "title": "Mortal Kombat XL",
-   "image": "https://assets.nuuvem.com/image/upload/v1/products/57f805367b323f6f97001220/banners/yrcnej87u8v5gwnlwq0r.jpg",
-   "store": "Nuuvem",
-   "currency": "BRL",
-   "link": "https://www.nuuvem.com/br-pt/bundle/mortal-kombat-xl",
-   "saleLabel": "R$ 12,98",
-   "normalLabel": "R$ 129,99",
-   "discount": 90
-  },
-  {
-   "title": "Digimon Story Cyber Sleuth: Complete Edition",
-   "image": "https://assets.nuuvem.com/image/upload/v1/products/5da8eb87e8d4f27b58c8011f/banners/ovfnceohr8kblbvqgomw.jpg",
-   "store": "Nuuvem",
-   "currency": "BRL",
-   "link": "https://www.nuuvem.com/br-pt/item/digimon-story-cyber-sleuth-complete-edition",
-   "saleLabel": "R$ 12,99",
-   "normalLabel": "R$ 129,99",
-   "discount": 90
-  },
-  {
-   "title": "One Piece: Burning Blood",
-   "image": "https://assets.nuuvem.com/image/upload/v1/products/57c72ba0d27734529f000226/banners/dogkikbl99h2tunyy6zp.jpg",
-   "store": "Nuuvem",
-   "currency": "BRL",
-   "link": "https://www.nuuvem.com/br-pt/item/one-piece-burning-blood",
-   "saleLabel": "R$ 12,99",
-   "normalLabel": "R$ 129,99",
-   "discount": 90
-  },
-  {
-   "title": "CODE VEIN",
-   "image": "https://assets.nuuvem.com/image/upload/v1/products/5d1c9fb688102468f8a427dc/banners/hgzxb6ssjlaxpa2ibyqc.jpg",
-   "store": "Nuuvem",
-   "currency": "BRL",
-   "link": "https://www.nuuvem.com/br-pt/item/code-vein",
-   "saleLabel": "R$ 14,99",
-   "normalLabel": "R$ 149,99",
-   "discount": 90
-  },
-  {
-   "title": "Sniper Ghost Warrior Contracts 2 Deluxe Arsenal Edition",
-   "image": "https://assets.nuuvem.com/image/upload/v1/products/6090135fa3f8b10413b7a505/banners/mbdwilap4h8w93qdaefo.jpg",
-   "store": "Nuuvem",
-   "currency": "BRL",
-   "link": "https://www.nuuvem.com/br-pt/item/sniper-ghost-warrior-contracts-2-deluxe-arsenal-edition",
-   "saleLabel": "R$ 15,36",
-   "normalLabel": "R$ 153,77",
-   "discount": 90
-  },
-  {
-   "title": "ONE PUNCH MAN: A HERO NOBODY KNOWS",
-   "image": "https://assets.nuuvem.com/image/upload/v1/products/5e1e2bd0e8d4f26202b9aa5f/banners/eerwfkewxetasprhrz1k.jpg",
-   "store": "Nuuvem",
-   "currency": "BRL",
-   "link": "https://www.nuuvem.com/br-pt/item/one-punch-man-a-hero-nobody-knows",
-   "saleLabel": "R$ 15,98",
-   "normalLabel": "R$ 159,90",
-   "discount": 90
-  },
-  {
-   "title": "Batman: Arkham Knight - Premium Edition",
-   "image": "https://assets.nuuvem.com/image/upload/v1/products/557dbbf769702d0a9cc6c600/banners/qujvddkinximwmrl0apn.jpg",
-   "store": "Nuuvem",
-   "currency": "BRL",
-   "link": "https://www.nuuvem.com/br-pt/item/batman-arkham-knight-premium-edition",
-   "saleLabel": "R$ 17,99",
-   "normalLabel": "R$ 179,99",
-   "discount": 90
-  },
-  {
-   "title": "Immortals Fenyx Rising",
-   "image": "https://assets.nuuvem.com/image/upload/v1/products/6373f783e8f9de21748f63ad/banners/ycxyk5dsqxzhrb7pdtci.jpg",
-   "store": "Nuuvem",
-   "currency": "BRL",
-   "link": "https://www.nuuvem.com/br-pt/item/immortals-fenyx-rising",
-   "saleLabel": "R$ 18,99",
-   "normalLabel": "R$ 189,99",
-   "discount": 90
-  },
-  {
-   "title": "SUPER DRAGON BALL HEROES WORLD MISSION",
-   "image": "https://assets.nuuvem.com/image/upload/v1/products/5c9e62232a1c6e2579c39989/banners/lxa9cizcmt9k39i5kpsu.jpg",
-   "store": "Nuuvem",
-   "currency": "BRL",
-   "link": "https://www.nuuvem.com/br-pt/item/super-dragon-ball-heroes-world-mission",
-   "saleLabel": "R$ 19,98",
-   "normalLabel": "R$ 199,90",
-   "discount": 90
-  },
-  {
-   "title": "Assassin&#39;s Creed Valhalla",
-   "image": "https://assets.nuuvem.com/image/upload/v1/products/618bc9cae127655db9dc19d4/banners/ie4k27rcpytepvqfhtoz.jpg",
-   "store": "Nuuvem",
-   "currency": "BRL",
-   "link": "https://www.nuuvem.com/br-pt/item/assassins-creed-valhalla",
-   "saleLabel": "R$ 19,99",
-   "normalLabel": "R$ 199,99",
-   "discount": 90
-  }
- ],
+ "nuuvem_br": [],
  "ig_br": [
   {
    "title": "Conan Exiles Enhanced - Complete Edition",
@@ -772,13 +571,13 @@ window.VEX_DEALS = {
    },
    {
     "title": "ROB RUN",
-    "image": null,
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/0cef00dbfabf5f15adbf8b18e84cc8ef53dce963/capsule_231x87.jpg?t=1795595062",
     "store": "Steam",
     "link": "https://store.steampowered.com/app/4262460/?cc=br"
    },
    {
     "title": "AION 2",
-    "image": null,
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3393110/a5a6447c5d72174e8e9eb7dfc68d37a9597bf619/capsule_231x87.jpg?t=1796236569",
     "store": "Steam",
     "link": "https://store.steampowered.com/app/3393110/?cc=br"
    },
@@ -796,7 +595,7 @@ window.VEX_DEALS = {
    },
    {
     "title": "Aniimo",
-    "image": null,
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4126040/980f28e5edf08dda3c80dfe65aaa6ec074e2c138/capsule_231x87.jpg?t=1796866956",
     "store": "Steam",
     "link": "https://store.steampowered.com/app/4126040/?cc=br"
    }
