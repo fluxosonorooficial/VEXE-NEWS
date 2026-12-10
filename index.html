@@ -133,13 +133,16 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
 .destaque .btn{display:inline-block;margin-top:14px}
 .destaque .auto-note{color:var(--muted);font-size:11px;margin-top:12px;text-shadow:none}
 /* DESTAQUE HORIZONTAL (desktop): imagem à esquerda, texto à direita.
-   O card fica bem mais baixo (cerca de 1/3 da altura do formato empilhado)
-   e a capa mantém 16/9 sem corte. No celular continua empilhado. */
+   A imagem preenche TODA a altura do card (sem espaço vazio embaixo dela)
+   e o texto fica mais enxuto: resumo em no máximo 2 linhas e sem a nota
+   explicativa no desktop. No celular continua empilhado. */
 @media(min-width:901px){
-  .destaque{display:flex;gap:20px;align-items:flex-start}
-  .destaque-media{flex:0 0 400px}
-  .destaque-media .cover{margin:0}
+  .destaque{display:flex;gap:20px}
+  .destaque-media{flex:0 0 460px}
+  .destaque-media .cover{height:100%;margin:0}
   .destaque-body{min-width:0}
+  .destaque-body p:nth-of-type(1){display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .destaque-body .auto-note{display:none}
 }
 .reader-cover{margin:4px 0 6px;border-radius:10px}
 .card h3{font-size:16px;line-height:1.35;margin:8px 0}
