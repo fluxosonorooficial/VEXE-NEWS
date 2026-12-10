@@ -112,36 +112,41 @@ async function steamDeals() {
   if (!res.ok) throw new Error("Steam search HTTP " + res.status);
   const data = await res.json();
   const html = data.results_html || "";
-  const rows = [...html.matchAll(/data-ds-appid="(\d+)"/g)].map((m) => m[1]);
-  const names = [...html.matchAll(/<span class="title">([^<]+)<\/span>/g)].map((m) => m[1]);
-  const finals = [...html.matchAll(/discount_final_price">([^<]+)</g)].map((m) => m[1]);
-  const origs = [...html.matchAll(/discount_original_price">([^<]+)</g)].map((m) => m[1]);
+  // Extrai por LINHA (cada <a class="search_result_row">): appid, título e
+  // preços do mesmo bloco. Nunca em 4 listas separadas — a lista de
+  // promoções mistura pacotes (data-ds-packageid, sem appid) entre os
+  // jogos, e as listas separadas desalinham: o appid de um jogo vira o do
+  // jogo seguinte, trocando link e capa (bug encontrado em 10/12/2026).
   const seen = new Set();
   const out = [];
-  for (let i = 0; i < Math.min(rows.length, names.length, finals.length, origs.length); i++) {
-    const appid = rows[i];
-    if (seen.has(appid)) continue;
-    seen.add(appid);
-    const sale = parseBRL(finals[i]);
-    const normal = parseBRL(origs[i]);
-    if (sale == null || normal == null || normal <= sale) continue;
+  for (const m of html.matchAll(/<a\b[^>]*class="search_result_row[\s\S]*?<\/a>/g)) {
+    const row = m[0];
+    const appid = row.match(/data-ds-appid="(\d+)"/)?.[1];
+    if (!appid || seen.has(appid)) continue;
+    const title = row.match(/<span class="title">([^<]+)<\/span>/)?.[1]?.trim();
+    const sale = parseBRL(row.match(/discount_final_price">([^<]+)</)?.[1]);
+    const normal = parseBRL(row.match(/discount_original_price">([^<]+)</)?.[1]);
+    if (!title || sale == null || normal == null || normal <= sale) continue;
     const discount = Math.round((1 - sale / normal) * 100);
     if (discount < 20) continue;
-    out.push({ appid, title: names[i].trim(), sale, normal, discount });
+    seen.add(appid);
+    // Capa que a própria Steam mostra na linha (sempre existe) — usada
+    // como fallback se o header.jpg não existir.
+    const capsule = row.match(/search_capsule"><img src="([^"]+)"/)?.[1] || null;
+    out.push({ appid, title, sale, normal, discount, capsule });
   }
   out.sort((a, b) => b.discount - a.discount || b.normal - a.normal);
   const top = out.slice(0, 32);
-  // Verifica a capa de cada jogo (header.jpg, fallback capsule_231x87.jpg).
+  // Verifica a capa de cada jogo (header.jpg, fallback a capa da linha).
   for (const d of top) {
     const header = `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${d.appid}/header.jpg`;
-    const capsule = `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${d.appid}/capsule_231x87.jpg`;
-    d.image = (await headOk(header)) ? header : (await headOk(capsule)) ? capsule : null;
+    d.image = (await headOk(header)) ? header : (d.capsule || null);
     d.store = "Steam";
     d.currency = "BRL";
     d.link = `https://store.steampowered.com/app/${d.appid}/?cc=br`;
     d.saleLabel = fmtBRL(d.sale);
     d.normalLabel = fmtBRL(d.normal);
-    delete d.appid; delete d.sale; delete d.normal;
+    delete d.appid; delete d.sale; delete d.normal; delete d.capsule;
   }
   return top;
 }
@@ -191,20 +196,26 @@ async function steamFreeToPlay() {
   if (!res.ok) throw new Error("Steam free HTTP " + res.status);
   const data = await res.json();
   const html = data.results_html || "";
-  const appids = [...html.matchAll(/data-ds-appid="(\d+)"/g)].map((m) => m[1]);
-  const names = [...html.matchAll(/<span class="title">([^<]+)<\/span>/g)].map((m) => m[1]);
+  // Por LINHA, igual ao steamDeals(): appid e título do mesmo bloco, para
+  // não desalinhar quando a lista mistura pacotes entre os jogos.
   const seen = new Set();
   const out = [];
-  for (let i = 0; i < Math.min(appids.length, names.length) && out.length < 8; i++) {
-    if (seen.has(appids[i])) continue;
-    seen.add(appids[i]);
-    const header = `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${appids[i]}/header.jpg`;
+  for (const m of html.matchAll(/<a\b[^>]*class="search_result_row[\s\S]*?<\/a>/g)) {
+    const row = m[0];
+    const appid = row.match(/data-ds-appid="(\d+)"/)?.[1];
+    if (!appid || seen.has(appid)) continue;
+    const title = row.match(/<span class="title">([^<]+)<\/span>/)?.[1]?.trim();
+    if (!title) continue;
+    seen.add(appid);
+    const capsule = row.match(/search_capsule"><img src="([^"]+)"/)?.[1] || null;
+    const header = `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${appid}/header.jpg`;
     out.push({
-      title: names[i].trim(),
-      image: (await headOk(header)) ? header : null,
+      title,
+      image: (await headOk(header)) ? header : capsule,
       store: "Steam",
-      link: `https://store.steampowered.com/app/${appids[i]}/?cc=br`,
+      link: `https://store.steampowered.com/app/${appid}/?cc=br`,
     });
+    if (out.length >= 8) break;
   }
   return out;
 }
