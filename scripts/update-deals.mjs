@@ -1,12 +1,17 @@
 // update-deals.mjs — gera deals.js com ofertas reais de games, TUDO EM REAIS (R$).
 // Fontes: Steam Brasil (preços em R$) + Nuuvem (preços nativos em R$) +
 // Instant Gaming (preços em EUR convertidos para R$ pela taxa BRL publicada
-// pela própria loja, buscada a cada rodada — nunca uma taxa inventada ou
-// fixa) + Epic Games Store (jogos grátis, preço original em R$) + Steam
-// grátis para jogar. Nenhum preço é inventado e nada é convertido de dólar:
-// não há seção em US$ nem conversão de câmbio. A Green Man Gaming NÃO
-// entra: o site dela bloqueia robôs com desafio em JavaScript e não tem
-// API pública (só para afiliados) — verificado em 10/12/2026.
+// pela própria loja, buscada a cada rodada) + GOG (preços em USD convertidos
+// para R$ pela taxa pública do dia, buscada a cada rodada — a GOG não vende
+// em reais) + Epic Games Store (jogos grátis, preço original em R$) + Steam
+// grátis para jogar. Nenhuma taxa é fixa ou inventada: toda conversão usa
+// uma taxa buscada na hora, a cada rodada.
+// A Green Man Gaming NÃO entra (site bloqueia robôs com desafio em JS, sem
+// API pública) e os jogos PAGOS da Epic também não (Cloudflare em tudo,
+// sem API pública) — verificados em 10/12/2026.
+// Histórico de preço: o robô mantém price-history.json (menor preço já
+// visto por jogo+loja) e marca em cada oferta o menor preço e se o preço
+// atual é o menor já visto (só depois de 2 rodadas com o jogo na lista).
 // Uso:
 //   node update-deals.mjs            (escreve deals.js no diretório atual)
 //   node update-deals.mjs --out dir  (escreve deals.js em dir)
@@ -347,6 +352,97 @@ function nuuvemFallback(prev) {
   if (Number.isNaN(gen.getTime()) || Date.now() - gen.getTime() > 72 * 3600 * 1000) return [];
   return list;
 }
+// Normaliza o título para agrupar o mesmo jogo entre lojas e para a chave
+// do histórico: sem acento, sem pontuação, sem sufixo entre parênteses
+// (plataforma ou loja). A mesma regra existe no index.html — mudar uma,
+// mudar a outra.
+function normDealTitle(t) {
+  return (t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s*\([^)]*\)\s*$/, "").replace(/[^a-z0-9]+/g, "");
+}
+
+// Taxa USD→BRL do dia (open.er-api.com, grátis, sem key). Se não vier, a
+// GOG é pulada na rodada — nunca usar taxa fixa.
+async function usdBrlRate() {
+  const res = await fetch("https://open.er-api.com/v6/latest/USD", { headers: UA, signal: AbortSignal.timeout(15000) });
+  if (!res.ok) throw new Error("taxa USD HTTP " + res.status);
+  const data = await res.json();
+  const rate = data?.rates?.BRL;
+  if (typeof rate !== "number" || !(rate > 0)) throw new Error("taxa USD/BRL não veio");
+  return rate;
+}
+
+// Ofertas da GOG (API de catálogo do próprio site, sem login).
+// Atenção: passar country=BR ou currency=BRL QUEBRA a API (devolve só
+// "coming soon" sem preço) — não passar esses parâmetros. Os preços vêm
+// em USD e são convertidos pela taxa do dia (ver usdBrlRate).
+async function gogDeals() {
+  const rate = await usdBrlRate();
+  const url = "https://catalog.gog.com/v1/catalog?limit=50&productType=game&sort=discount&order=desc";
+  const res = await fetch(url, { headers: UA, signal: AbortSignal.timeout(20000) });
+  if (!res.ok) throw new Error("GOG catalog HTTP " + res.status);
+  const data = await res.json();
+  const items = [];
+  for (const p of data.products || []) {
+    const price = p.price || {};
+    const finalUsd = parseFloat(price.finalMoney?.amount ?? String(price.final || "").replace(/[^0-9.]/g, ""));
+    const baseUsd = parseFloat(price.baseMoney?.amount ?? String(price.base || "").replace(/[^0-9.]/g, ""));
+    if (!Number.isFinite(finalUsd) || !Number.isFinite(baseUsd) || baseUsd <= finalUsd) continue;
+    const discount = Math.round((1 - finalUsd / baseUsd) * 100);
+    if (discount < 20) continue;
+    if (!p.title || !p.slug) continue;
+    const sale = Math.round(finalUsd * rate * 100) / 100;
+    const normal = Math.round(baseUsd * rate * 100) / 100;
+    items.push({ title: String(p.title).trim(), image: p.coverHorizontal || null, store: "GOG", currency: "BRL", link: `https://www.gog.com/pt/game/${p.slug}`, saleLabel: fmtBRL(sale), normalLabel: fmtBRL(normal), discount });
+  }
+  items.sort((a, b) => b.discount - a.discount);
+  const top = items.slice(0, 20);
+  for (const d of top) {
+    if (d.image && !(await headOk(d.image))) d.image = null;
+  }
+  return top;
+}
+
+// Histórico de preço (price-history.json): { "loja|titulo-normalizado":
+// { lowest, rounds, firstSeen } }. Lê o arquivo da rodada anterior,
+// atualiza com as ofertas desta rodada e grava de volta.
+function readHistory(fs, path, outDir) {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(outDir, "price-history.json"), "utf8"));
+  } catch { return {}; }
+}
+function updateHistory(history, deals, todayLabel) {
+  // Uma chave só conta uma rodada por vez: o mesmo jogo em duas edições
+  // (ex.: IG com versão de Xbox e de PS5) não pode inflar o contador.
+  const seenThisRound = new Set();
+  for (const d of deals) {
+    const sale = parseBRL(d.saleLabel);
+    if (sale == null) continue;
+    const key = `${d.store}|${normDealTitle(d.title)}`;
+    const e = history[key];
+    if (e) {
+      if (sale < e.lowest) { e.lowest = sale; e.newLow = true; }
+      else if (!seenThisRound.has(key)) e.newLow = false;
+      if (!seenThisRound.has(key)) e.rounds = (e.rounds || 1) + 1;
+    } else history[key] = { lowest: sale, rounds: 1, firstSeen: todayLabel, newLow: false };
+    seenThisRound.add(key);
+  }
+  return history;
+}
+// Marca em cada oferta o menor preço já visto e se o preço atual é o
+// menor — só quando o jogo já apareceu em 2+ rodadas. O selo "menor preço"
+// só aparece quando o preço CAIU nesta rodada (novo mínimo); se o preço
+// subiu desde o mínimo, mostra o menor já visto. Preço estável não ganha
+// selo nenhum — senão todo card ficaria com o selo.
+function applyHistory(history, deals) {
+  for (const d of deals) {
+    const sale = parseBRL(d.saleLabel);
+    if (sale == null) continue;
+    const e = history[`${d.store}|${normDealTitle(d.title)}`];
+    if (!e || (e.rounds || 0) < 2) continue;
+    if (e.newLow) d.isLowest = true;
+    else if (e.lowest < sale) d.lowestLabel = fmtBRL(e.lowest);
+  }
+}
 async function main() {
   const outIdx = process.argv.indexOf("--out");
   const outDir = outIdx >= 0 ? process.argv[outIdx + 1] : ".";
@@ -361,6 +457,7 @@ async function main() {
     return fb;
   });
   const ig = await igDeals().catch((e) => { console.error("Instant Gaming falhou:", e.message); return []; });
+  const gog = await gogDeals().catch((e) => { console.error("GOG falhou:", e.message); return []; });
   const epic = await epicFreeGames().catch((e) => { console.error("Epic grátis falhou:", e.message); return { current: [], upcoming: [] }; });
   const f2p = await steamFreeToPlay().catch((e) => { console.error("Steam F2P falhou:", e.message); return []; });
   // Mesmo jogo em duas lojas: o segundo ganha o nome da loja no título,
@@ -368,28 +465,37 @@ async function main() {
   // colidirem (a primeira ocorrência, da Steam, fica como está — os links
   // de compartilhamento antigos continuam valendo).
   const seenTitles = new Set();
-  for (const d of [...steam, ...nuuvem, ...ig]) {
+  for (const d of [...steam, ...nuuvem, ...ig, ...gog]) {
     const key = d.title.toLowerCase();
     if (seenTitles.has(key)) d.title = `${d.title} (${d.store})`;
     else seenTitles.add(key);
   }
   const now = new Date();
   const generated = now.toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo" }) + " (Brasília)";
-  const payload = { generated_at: generated, steam_br: steam, nuuvem_br: nuuvem, ig_br: ig, free_games: { epic_current: epic.current, epic_upcoming: epic.upcoming, steam_f2p: f2p } };
+  const todayLabel = now.toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" });
+  const history = readHistory(fs, path, outDir);
+  const paidDeals = [...steam, ...nuuvem, ...ig, ...gog];
+  updateHistory(history, paidDeals, todayLabel);
+  applyHistory(history, paidDeals);
+  fs.writeFileSync(path.join(outDir, "price-history.json"), JSON.stringify(history, null, 1) + "\n");
+  const payload = { generated_at: generated, steam_br: steam, nuuvem_br: nuuvem, ig_br: ig, gog_br: gog, free_games: { epic_current: epic.current, epic_upcoming: epic.upcoming, steam_f2p: f2p } };
   fs.writeFileSync(path.join(outDir, "deals.js"), "window.VEX_DEALS = " + JSON.stringify(payload, null, 1) + ";\n");
   const allDeals = [
     ...steam,
     ...nuuvem,
     ...ig,
+    ...gog,
     ...epic.current,
     ...epic.upcoming.map((d) => ({ ...d, _soon: true })),
     ...f2p,
   ];
   await writeSharePages(fs, path, outDir, allDeals);
-  console.log(`deals.js (tudo em R$): Steam BRL ${steam.length} | Nuuvem BRL ${nuuvem.length} | IG BRL ${ig.length} | Epic grátis agora ${epic.current.length} | Epic em breve ${epic.upcoming.length} | Steam F2P ${f2p.length} | gerado ${generated}`);
+  console.log(`deals.js (tudo em R$): Steam BRL ${steam.length} | Nuuvem BRL ${nuuvem.length} | IG BRL ${ig.length} | GOG BRL ${gog.length} | Epic grátis agora ${epic.current.length} | Epic em breve ${epic.upcoming.length} | Steam F2P ${f2p.length} | gerado ${generated}`);
   console.log("Epic grátis:", epic.current.map((d) => `${d.title} até ${d.untilLabel}`).join(" | ") || "(nenhum no momento)");
   console.log("Steam:", steam.slice(0, 5).map((d) => `${d.title} -${d.discount}% ${d.saleLabel}`).join(" | "));
   console.log("Nuuvem:", nuuvem.slice(0, 5).map((d) => `${d.title} -${d.discount}% ${d.saleLabel}`).join(" | "));
   console.log("IG:", ig.slice(0, 5).map((d) => `${d.title} -${d.discount}% ${d.saleLabel}`).join(" | "));
+  console.log("GOG:", gog.slice(0, 5).map((d) => `${d.title} -${d.discount}% ${d.saleLabel}`).join(" | "));
+  console.log(`histórico de preço: ${Object.keys(history).length} jogos acompanhados`);
 }
 main();
