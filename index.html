@@ -151,7 +151,7 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
 .destaque .cover{margin:0 0 14px;border-radius:10px}
 .destaque-badge{display:inline-block;background:#f5b301;color:#1a1200;font-size:13px;font-weight:800;letter-spacing:2px;padding:5px 12px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.7)}
 .destaque .kicker{color:#ffe9a8;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.95);margin-top:10px}
-.destaque h2{font-family:Anton,Impact,sans-serif;font-size:28px;line-height:1.12;margin:8px 0;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.7),0 5px 18px rgba(0,0,0,.95)}
+.destaque h2{font-family:Anton,Impact,sans-serif;font-size:28px;line-height:1.12;margin:8px 0;color:#ffd60a;text-shadow:2px 0 0 #000,-2px 0 0 #000,0 2px 0 #000,0 -2px 0 #000,2px 2px 0 #000,-2px -2px 0 #000,2px -2px 0 #000,-2px 2px 0 #000,0 4px 14px rgba(0,0,0,.9)}
 .destaque p{color:#f4f4fa;text-shadow:0 1px 6px rgba(0,0,0,.9)}
 .destaque .why{color:#ffd76a;font-size:13px;font-weight:700;margin-top:10px;text-shadow:0 1px 4px rgba(0,0,0,.9)}
 .destaque .btn{display:inline-block;margin-top:14px}
@@ -443,8 +443,9 @@ footer b{color:var(--text)}
     <div class="deal-grid" id="deal-top5" style="margin-top:12px"></div>
     <h3 class="deal-sec">💰 OFERTAS COM DESCONTO</h3>
     <p class="deal-sec-sub">Preços direto da Steam Brasil, Nuuvem e Instant Gaming, conferidos na data acima. Use o filtro de loja para ver só uma delas.</p>
+    <div class="filters" id="deal-subfilters"></div>
     <div class="deal-grid" id="deal-grid-br"></div>
-    <p class="deal-note">Fontes: Steam Brasil, Nuuvem, Instant Gaming e Epic Games Store — tudo em reais (R$). Preços da Instant Gaming em euro convertidos pela taxa da própria loja, conferida a cada rodada. Ofertas por tempo limitado: o desconto pode acabar a qualquer momento. O VEXGAME NEWS não vende os jogos — o botão leva direto para a loja oficial.</p>
+    <p class="deal-note">Fontes: Steam Brasil, Nuuvem, Instant Gaming, GOG e Epic Games Store — tudo em reais (R$). Preços da Instant Gaming em euro convertidos pela taxa da própria loja e os da GOG em dólar pela taxa do dia, conferidas a cada rodada. O selo de menor preço compara com o histórico do site. Ofertas por tempo limitado: o desconto pode acabar a qualquer momento. O VEXGAME NEWS não vende os jogos — o botão leva direto para a loja oficial.</p>
   </div>
   <div id="rel-view" style="display:none">
     <div class="lanc-head">
@@ -558,6 +559,8 @@ const VEX_VIDEO = {
   videoUrl: 'https://www.tiktok.com/@vexnewsbr/video/7717642844416052486'
 };
 let activeDealStore = 'Todas';
+let activeMinDisc = 0, activeMaxPrice = 0, activeDealSort = 'discount';
+let DEAL_GROUPS = {};
 function showTab(t){
   document.getElementById('news-view').style.display=t==='news'?'block':'none';
   document.getElementById('videos-view').style.display=t==='videos'?'block':'none';
@@ -617,6 +620,25 @@ function toggleDealShare(slug, btn){
   document.querySelectorAll('.share-toggle.open').forEach(el=>el.classList.remove('open'));
   if(willOpen){ box.classList.add('open'); if(btn) btn.classList.add('open'); }
 }
+/* COMPARAÇÃO ENTRE LOJAS + HISTÓRICO DE PREÇO — mesma normalização de
+   título do robô (scripts/update-deals.mjs): sem acento, sem pontuação,
+   sem sufixo entre parênteses no fim. */
+function normTitle(t){ return (t||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/\s*\([^)]*\)\s*$/,'').replace(/[^a-z0-9]+/g,''); }
+function dealSaleNum(d){ const n = parseFloat(String(d.saleLabel||'').replace(/[^\d,]/g,'').replace(',','.')); return Number.isFinite(n)?n:0; }
+function dealSaveNum(d){ const n = parseFloat(String(d.normalLabel||'').replace(/[^\d,]/g,'').replace(',','.')); return (Number.isFinite(n)?n:0) - dealSaleNum(d); }
+function dealExtraLines(d){
+  let out = '';
+  const group = DEAL_GROUPS[normTitle(d.title)] || [];
+  const others = group.filter(x=>x!==d);
+  if(others.length){
+    const cheapest = Math.min(...group.map(dealSaleNum));
+    const mine = dealSaleNum(d) <= cheapest + 0.005;
+    out += `<p style="color:var(--muted);font-size:13px;margin:6px 0 0">${mine?'🏆 Menor preço entre as lojas! ':''}Também: ${others.map(x=>`${esc(x.store)} ${esc(x.saleLabel)}`).join(' • ')}</p>`;
+  }
+  if(d.isLowest) out += `<p style="color:#4ade80;font-size:13px;margin:6px 0 0;font-weight:700">🔥 Menor preço já visto!</p>`;
+  else if(d.lowestLabel) out += `<p style="color:var(--muted);font-size:13px;margin:6px 0 0">📉 Menor já visto: ${esc(d.lowestLabel)}</p>`;
+  return out;
+}
 function dealCard(d){
   const free = d.saleLabel==='GRÁTIS' || d.discount>=100;
   const slug = slugify(d.title);
@@ -626,6 +648,7 @@ function dealCard(d){
       <h3>${esc(d.title)}</h3>
       <div><span class="deal-store">${esc(d.store)} • R$</span></div>
       <div class="deal-prices"><span class="deal-old">${esc(d.normalLabel)}</span><span class="deal-new${free?' free':''}">${esc(d.saleLabel)}</span></div>
+      ${dealExtraLines(d)}
       <a class="deal-link" href="${esc(d.link)}" target="_blank" rel="noopener">Ver oferta na ${esc(d.store)} ↗</a>
       <button class="share-toggle" type="button" onclick="event.stopPropagation();toggleDealShare('${slug}',this)">📤 Compartilhar</button>
       <div class="deal-share" id="deal-share-${slug}">${dealShareRow(d)}</div>
@@ -641,6 +664,7 @@ function topDealCard(d, rank){
       <h3>${esc(d.title)}</h3>
       <div><span class="deal-store">${esc(d.store)} • R$</span></div>
       <div class="deal-prices"><span class="deal-old">${esc(d.normalLabel)}</span><span class="deal-new${free?' free':''}">${esc(d.saleLabel)}</span></div>
+      ${dealExtraLines(d)}
       <a class="deal-link" href="${esc(d.link)}" target="_blank" rel="noopener">Ver oferta na ${esc(d.store)} ↗</a>
       <button class="share-toggle" type="button" onclick="event.stopPropagation();toggleDealShare('${slug}',this)">📤 Compartilhar</button>
       <div class="deal-share" id="deal-share-${slug}">${dealShareRow(d)}</div>
@@ -665,8 +689,10 @@ function freeCard(d, soon){
   </article>`;
 }
 function renderDeals(){
-  const br = [...(DEALS.steam_br || []), ...(DEALS.nuuvem_br || []), ...(DEALS.ig_br || [])];
+  const br = [...(DEALS.steam_br || []), ...(DEALS.nuuvem_br || []), ...(DEALS.ig_br || []), ...(DEALS.gog_br || [])];
   const fg = DEALS.free_games || { epic_current: [], epic_upcoming: [], steam_f2p: [] };
+  DEAL_GROUPS = {};
+  for(const d of br){ const k = normTitle(d.title); (DEAL_GROUPS[k] = DEAL_GROUPS[k] || []).push(d); }
   document.getElementById('deals-date').textContent = DEALS.generated_at || '';
   const stores = ['Todas', ...new Set(br.map(d=>d.store))];
   document.getElementById('deal-filters').innerHTML = stores.map(s=>`<button class="${s===activeDealStore?'active':''}" onclick="activeDealStore='${esc(s)}';renderDeals()">${esc(s)}</button>`).join('');
@@ -675,8 +701,15 @@ function renderDeals(){
   const best = top5[0];
   document.getElementById('deal-hero').innerHTML = best ? `<div class="hero" style="margin-top:0" onclick="window.open('${esc(best.link)}','_blank','noopener')"><div class="kicker">🏆 Melhor desconto • ${esc(best.store)} • -${best.discount}%</div><h2>${esc(best.title)}</h2><p>De <s>${esc(best.normalLabel)}</s> por <b style="color:#4ade80">${esc(best.saleLabel)}</b> — clique para abrir a oferta na loja oficial.</p><button class="share-toggle" type="button" onclick="event.stopPropagation();toggleDealShare('${slugify(best.title)}',this)">📤 Compartilhar</button><div class="deal-share" id="deal-share-${slugify(best.title)}">${dealShareRow(best)}</div></div>` : '';
   document.getElementById('deal-top5').innerHTML = top5.slice(1).map((d,i)=>topDealCard(d,i+2)).join('');
-  const brF = br.filter(d=>activeDealStore==='Todas'||d.store===activeDealStore);
-  document.getElementById('deal-grid-br').innerHTML = [...brF].sort((a,b)=>b.discount-a.discount).map(dealCard).join('') || '<p class="empty">Nenhuma oferta neste filtro.</p>';
+  document.getElementById('deal-subfilters').innerHTML =
+    `<select onchange="activeMinDisc=+this.value;renderDeals()" aria-label="Desconto mínimo"><option value="0"${activeMinDisc===0?' selected':''}>Desconto: todos</option><option value="50"${activeMinDisc===50?' selected':''}>50% OFF ou mais</option><option value="70"${activeMinDisc===70?' selected':''}>70% OFF ou mais</option><option value="90"${activeMinDisc===90?' selected':''}>90% OFF ou mais</option></select>` +
+    `<select onchange="activeMaxPrice=+this.value;renderDeals()" aria-label="Preço máximo"><option value="0"${activeMaxPrice===0?' selected':''}>Preço: todos</option><option value="20"${activeMaxPrice===20?' selected':''}>Até R$ 20</option><option value="50"${activeMaxPrice===50?' selected':''}>Até R$ 50</option><option value="100"${activeMaxPrice===100?' selected':''}>Até R$ 100</option></select>` +
+    `<select onchange="activeDealSort=this.value;renderDeals()" aria-label="Ordenar por"><option value="discount"${activeDealSort==='discount'?' selected':''}>Ordenar: maior desconto</option><option value="price"${activeDealSort==='price'?' selected':''}>Ordenar: menor preço</option><option value="save"${activeDealSort==='save'?' selected':''}>Ordenar: maior economia</option></select>`;
+  let grid = br.filter(d=>(activeDealStore==='Todas'||d.store===activeDealStore) && d.discount>=activeMinDisc && (!activeMaxPrice || dealSaleNum(d)<=activeMaxPrice));
+  if(activeDealSort==='price') grid.sort((a,b)=>dealSaleNum(a)-dealSaleNum(b));
+  else if(activeDealSort==='save') grid.sort((a,b)=>dealSaveNum(b)-dealSaveNum(a));
+  else grid.sort((a,b)=>b.discount-a.discount);
+  document.getElementById('deal-grid-br').innerHTML = grid.map(dealCard).join('') || '<p class="empty">Nenhuma oferta neste filtro.</p>';
   const freeNow = [...(fg.epic_current||[]), ...(fg.epic_upcoming||[]).map(d=>({...d, _soon:true}))];
   document.getElementById('free-grid').innerHTML = freeNow.length
     ? freeNow.map(d=>freeCard(d, d._soon)).join('')
