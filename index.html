@@ -756,11 +756,11 @@ function render(){
   renderPoll();
   renderVexVideo();
   document.getElementById('count').textContent=list.length;
-  // O destaque é a melhor notícia do dia (regra em pickDestaque), calculado
-  // sobre TODAS as matérias — não sobre a lista filtrada — e só aparece na
-  // visão geral (sem busca e sem filtro de categoria), para não confundir.
-  // A matéria em destaque não se repete na grade abaixo.
-  const showDestaque = activeCat==='Todas' && !q;
+  // DESTAQUE DO DIA REMOVIDO a pedido do Wagner em 10/12/2026 (o card estava
+  // grande demais e ocupava quase a tela inteira). O código do carrossel
+  // continua no arquivo — para voltar, basta trocar false por
+  // (activeCat==='Todas' && !q) abaixo.
+  const showDestaque = false;
   const ds = showDestaque ? pickDestaques() : [];
   const heroIds = new Set(ds.map(d=>d.article.id));
   const slides = ds.map((d, n) => { const a = d.article; return `<div class="car-slide${n===0?' active':''}"><div class="destaque" onclick="openArticle(${a.id})"><span class="destaque-badge">⭐ DESTAQUE DO DIA</span>${coverHtml(a.image)}<div class="kicker">${esc(a.source)} • ${relTime(a.published_at)} ${agoraBadge(a.published_at)}${n===0?' • 🆕 Mais recente':''}</div><h2>${esc(a.title)}</h2><p>${esc(a.excerpt)}</p><p class="why">${esc(destaqueWhy(d))}</p><span class="btn">Ler agora →</span><div class="share-row" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div><p class="auto-note">O primeiro destaque é sempre a notícia mais recente — os outros são as maiores do dia e mudam sozinhos quando chega uma notícia maior.</p></div></div>`; }).join('');
@@ -784,7 +784,7 @@ function render(){
   // botão "Carregar mais" soma 40. Trocar busca/categoria/Salvos volta para 40.
   const newsKey = activeCat + '|' + q + '|' + savedOnly;
   if (newsKey !== lastNewsKey) { newsShown = 40; lastNewsKey = newsKey; }
-  const gridList = list.filter(a=>!heroIds.has(a.id) || savedOnly); // no filtro Salvos, a matéria em destaque também aparece na grade, para não sumir da lista de salvas
+  const gridList = list; // sem Destaque do Dia, todas as matérias aparecem na grade
   const shownList = gridList.slice(0, newsShown);
   const moreBtn = document.getElementById('load-more-btn');
   const moreWrap = document.getElementById('load-more-wrap');
