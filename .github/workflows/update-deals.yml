@@ -5,8 +5,9 @@
 #   1. Roda scripts/update-deals.mjs, que busca ofertas reais na hora:
 #      Steam Brasil (preços em R$), jogos grátis da Epic Games Store e
 #      grátis para jogar na Steam.
-#   2. Se houver mudança, commita SÓ deals.js na branch main. O GitHub
-#      Pages reconstrói o site sozinho em 1 a 3 minutos.
+#   2. Se houver mudança, commita deals.js e as páginas de compartilhamento
+#      promocao/<slug>/ na branch main. O GitHub Pages reconstrói o site
+#      sozinho em 1 a 3 minutos.
 #
 # Tudo em reais (R$): não há seção em dólar nem conversão de câmbio.
 # A rodada das 13:30 existe porque a Epic revela o jogo grátis novo toda
@@ -56,7 +57,7 @@ jobs:
         run: |
           git config user.name "vexgame-news-bot"
           git config user.email "vexgame-news-bot@users.noreply.github.com"
-          git add deals.js
+          git add deals.js promocao/
           if git diff --cached --quiet; then
             echo "Nenhuma oferta nova. Nada para publicar."
           else
