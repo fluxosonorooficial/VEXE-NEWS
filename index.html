@@ -65,6 +65,11 @@ header{position:sticky;top:0;z-index:20;background:rgba(11,11,20,.95);backdrop-f
 .top h1{font-family:Anton,Impact,sans-serif;font-size:26px;letter-spacing:1px;line-height:1}
 .top h1 span{color:var(--red)}
 .top small{display:block;font-family:Inter,sans-serif;font-size:12px;color:var(--muted);letter-spacing:0}
+/* Botão "Siga o Vex" no canto superior do cabeçalho (pedido do Wagner em
+   10/12/2026): o link do TikTok fica no topo, em vez de só no final do site. */
+.follow-vex{margin-left:auto;flex:none;display:inline-flex;align-items:center;gap:6px;background:#000;border:2px solid #f5b301;color:#ffd76a;font-weight:800;font-size:13px;text-decoration:none;padding:9px 14px;border-radius:20px;white-space:nowrap}
+.follow-vex:hover{background:#f5b301;color:#1a1200}
+@media(max-width:600px){.follow-vex{font-size:12px;padding:8px 10px}}
 .badge-live{display:inline-block;background:var(--red);color:#fff;font-size:11px;font-weight:800;padding:3px 8px;border-radius:20px;margin-left:8px;vertical-align:middle}
 nav.tabs{display:flex;gap:8px;padding:0 0 12px;flex-wrap:wrap}
 nav.tabs button{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:20px;padding:10px 16px;min-height:44px;font-weight:700;cursor:pointer;font-size:14px}
@@ -331,6 +336,7 @@ footer b{color:var(--text)}
     <img class="avatar" src="vex-avatar.webp" alt="Vex, apresentador do VEXGAME NEWS" onerror="this.style.display='none'">
     <div><h1>VEXGAME <span>NEWS</span><span class="badge-live">● AO VIVO</span></h1>
     <small>Apresentado por Vex — notícias de games em português</small></div>
+    <a class="follow-vex" href="https://www.tiktok.com/@vexnewsbr" target="_blank" rel="noopener">🎵 Siga o Vex</a>
   </div>
   <nav class="tabs">
     <button id="tab-news" class="active" onclick="showTab('news')">📰 Notícias</button>
@@ -410,10 +416,6 @@ footer b{color:var(--text)}
     <h2>ℹ️ SOBRE O VEXGAME NEWS</h2>
     <p>O <b>VEXGAME NEWS</b> é um site de notícias de games em português, apresentado por <b>Vex</b>, apresentador virtual de notícias gamer — no TikTok como <b>@vexnewsbr</b>. As notícias chegam traduzidas das maiores fontes do mundo e do Brasil, são lidas completas dentro do próprio site e o site se atualiza sozinho a cada 15 minutos.</p>
     <button class="btn" type="button" onclick="openAbout()">Ler mais sobre o site →</button>
-  </div>
-  <div class="social-footer">
-    <span style="align-self:center;font-weight:800;color:var(--text)">Siga o Vex:</span>
-    <a href="https://www.tiktok.com/@vexnewsbr" target="_blank" rel="noopener">🎵 TikTok @vexnewsbr</a>
   </div>
 </div></footer>
 
@@ -754,7 +756,9 @@ function render(){
   let list=ARTICLES.filter(a=>(activeCat==='Todas'||a.category===activeCat)&&(!q||(a.title+' '+a.excerpt+' '+a.source).toLowerCase().includes(q))&&(!savedOnly||isSaved(a.id)));
   renderMaisLidas();
   renderPoll();
-  renderVexVideo();
+  // Seção "Último vídeo do Vex" DESATIVADA a pedido do Wagner em 10/12/2026
+  // (sem TikTok no site por enquanto). Para voltar, descomente a linha abaixo.
+  // renderVexVideo();
   document.getElementById('count').textContent=list.length;
   // DESTAQUE DO DIA REMOVIDO a pedido do Wagner em 10/12/2026 (o card estava
   // grande demais e ocupava quase a tela inteira). O código do carrossel
