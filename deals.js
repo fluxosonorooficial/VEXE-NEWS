@@ -1,5 +1,5 @@
 window.VEX_DEALS = {
- "generated_at": "10/12/2026, 15:18:53 (Brasília)",
+ "generated_at": "10/12/2026, 15:38:42 (Brasília)",
  "steam_br": [
   {
    "title": "Dying Light 2: Stay Human Digital Extras Edition",
@@ -64,40 +64,40 @@ window.VEX_DEALS = {
   {
    "title": "Resident Evil 2",
    "discount": 80,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/418370/?cc=br",
+   "link": "https://store.steampowered.com/app/582010/?cc=br",
    "saleLabel": "R$ 33,80",
    "normalLabel": "R$ 169,00"
   },
   {
    "title": "MONSTER HUNTER RISE",
    "discount": 80,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333640/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12200/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/333640/?cc=br",
+   "link": "https://store.steampowered.com/app/12200/?cc=br",
    "saleLabel": "R$ 33,80",
    "normalLabel": "R$ 169,00"
   },
   {
    "title": "Dying Light: Definitive 10th Anniversary Edition",
    "discount": 80,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/2592160/?cc=br",
+   "link": "https://store.steampowered.com/app/2638890/?cc=br",
    "saleLabel": "R$ 24,99",
    "normalLabel": "R$ 124,99"
   },
   {
    "title": "Chained Echoes",
    "discount": 80,
-   "image": null,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1374490/?cc=br",
+   "link": "https://store.steampowered.com/app/1217060/?cc=br",
    "saleLabel": "R$ 16,00",
    "normalLabel": "R$ 80,00"
   },
@@ -134,10 +134,10 @@ window.VEX_DEALS = {
   {
    "title": "Blasphemous 2",
    "discount": 75,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1799840/?cc=br",
+   "link": "https://store.steampowered.com/app/1643320/?cc=br",
    "saleLabel": "R$ 34,99",
    "normalLabel": "R$ 139,99"
   },
@@ -154,10 +154,10 @@ window.VEX_DEALS = {
   {
    "title": "Inscryption",
    "discount": 75,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1623730/?cc=br",
+   "link": "https://store.steampowered.com/app/3065800/?cc=br",
    "saleLabel": "R$ 12,49",
    "normalLabel": "R$ 49,99"
   },
@@ -174,10 +174,10 @@ window.VEX_DEALS = {
   {
    "title": "Wartales",
    "discount": 72,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/292030/?cc=br",
+   "link": "https://store.steampowered.com/app/1304930/?cc=br",
    "saleLabel": "R$ 36,39",
    "normalLabel": "R$ 129,99"
   },
@@ -194,12 +194,22 @@ window.VEX_DEALS = {
   {
    "title": "The Outlast Trials",
    "discount": 70,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1527950/?cc=br",
+   "link": "https://store.steampowered.com/app/292030/?cc=br",
    "saleLabel": "R$ 32,39",
    "normalLabel": "R$ 107,99"
+  },
+  {
+   "title": "Bully: Scholarship Edition",
+   "discount": 65,
+   "image": null,
+   "store": "Steam",
+   "currency": "BRL",
+   "link": "https://store.steampowered.com/app/3124540/?cc=br",
+   "saleLabel": "R$ 13,99",
+   "normalLabel": "R$ 39,99"
   },
   {
    "title": "EA SPORTS FC™ 27",
@@ -244,10 +254,10 @@ window.VEX_DEALS = {
   {
    "title": "Resident Evil 7 Biohazard",
    "discount": 60,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114740/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1196590/?cc=br",
+   "link": "https://store.steampowered.com/app/2114740/?cc=br",
    "saleLabel": "R$ 35,60",
    "normalLabel": "R$ 89,00"
   },
@@ -274,10 +284,10 @@ window.VEX_DEALS = {
   {
    "title": "Dying Light: The Beast",
    "discount": 55,
-   "image": null,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/3764200/?cc=br",
+   "link": "https://store.steampowered.com/app/367520/?cc=br",
    "saleLabel": "R$ 112,05",
    "normalLabel": "R$ 249,00"
   },
@@ -294,10 +304,10 @@ window.VEX_DEALS = {
   {
    "title": "Jurassic World Evolution 3",
    "discount": 50,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1304930/?cc=br",
+   "link": "https://store.steampowered.com/app/1527950/?cc=br",
    "saleLabel": "R$ 113,00",
    "normalLabel": "R$ 226,00"
   },
@@ -310,16 +320,6 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/2054970/?cc=br",
    "saleLabel": "R$ 89,50",
    "normalLabel": "R$ 179,00"
-  },
-  {
-   "title": "GUILTY GEAR -STRIVE-",
-   "discount": 50,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/header.jpg",
-   "store": "Steam",
-   "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1446780/?cc=br",
-   "saleLabel": "R$ 86,99",
-   "normalLabel": "R$ 173,99"
   }
  ],
  "free_games": {
