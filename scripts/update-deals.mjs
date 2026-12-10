@@ -1,7 +1,12 @@
 // update-deals.mjs — gera deals.js com ofertas reais de games, TUDO EM REAIS (R$).
-// Fontes: Steam Brasil (preços em R$) + Epic Games Store (jogos grátis, preço
-// original em R$) + Steam grátis para jogar. Nenhum preço é inventado e nada
-// é convertido de dólar: não há seção em US$ nem conversão de câmbio.
+// Fontes: Steam Brasil (preços em R$) + Nuuvem (preços nativos em R$) +
+// Instant Gaming (preços em EUR convertidos para R$ pela taxa BRL publicada
+// pela própria loja, buscada a cada rodada — nunca uma taxa inventada ou
+// fixa) + Epic Games Store (jogos grátis, preço original em R$) + Steam
+// grátis para jogar. Nenhum preço é inventado e nada é convertido de dólar:
+// não há seção em US$ nem conversão de câmbio. A Green Man Gaming NÃO
+// entra: o site dela bloqueia robôs com desafio em JavaScript e não tem
+// API pública (só para afiliados) — verificado em 10/12/2026.
 // Uso:
 //   node update-deals.mjs            (escreve deals.js no diretório atual)
 //   node update-deals.mjs --out dir  (escreve deals.js em dir)
@@ -203,27 +208,139 @@ async function steamFreeToPlay() {
   }
   return out;
 }
+// Ofertas da Nuuvem (loja brasileira, preços nativos em R$).
+// Raspagem da página de promoções (server-rendered, sem login): lê as
+// páginas 1-4 ordenadas por desconto. O preço atual vem do JSON embutido
+// no botão de wishlist de cada card; o preço antigo vem do span do card
+// (pareados por ordem — verificado: o desconto calculado bate com o span).
+// Filtro de qualidade: só jogos (nada de DLC), preço >= R$ 10 e desconto
+// >= 30% — o topo da lista é dominado por DLCs de centavos.
+async function nuuvemDeals() {
+  const UA_NUV = { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36" };
+  const items = [];
+  for (let p = 1; p <= 4; p++) {
+    const url = `https://www.nuuvem.com/br-pt/catalog/platforms/pc/price/promo/sort/discount/sort-mode/desc/page/${p}`;
+    const res = await fetch(url, { headers: UA_NUV, signal: AbortSignal.timeout(20000) });
+    if (!res.ok) throw new Error("Nuuvem página " + p + " HTTP " + res.status);
+    const html = await res.text();
+    const js = [...html.matchAll(/data-wishlist-button-product-data-value="([^"]*)"/g)].map((m) => {
+      try { return JSON.parse(m[1].replace(/&quot;/g, '"').replace(/&amp;/g, "&")); } catch { return null; }
+    });
+    const olds = [...html.matchAll(/product-price--old">([^<]+)</g)].map((m) => parseBRL(m[1]));
+    for (let i = 0; i < js.length; i++) {
+      const j = js[i];
+      if (!j || !j.name || !j.url) continue;
+      const sale = typeof j.price === "number" ? j.price : null;
+      const normal = olds[i] ?? null;
+      if (sale == null || normal == null || normal <= sale) continue;
+      const discount = Math.round((1 - sale / normal) * 100);
+      if (sale < 10 || discount < 30) continue;
+      if (j.ga4_item?.item_category4 === "DLC") continue;
+      items.push({ title: j.name.trim(), image: j.image_url || null, store: "Nuuvem", currency: "BRL", link: j.url, saleLabel: fmtBRL(sale), normalLabel: fmtBRL(normal), discount });
+    }
+  }
+  items.sort((a, b) => b.discount - a.discount);
+  return items.slice(0, 20);
+}
+
+// Taxa BRL da Instant Gaming, publicada pela própria loja na página de
+// ofertas do dia (window.currencies.BRL.tx). Se não vier, a fonte é
+// pulada na rodada — nunca usar taxa fixa ou inventada.
+async function igBrlRate() {
+  const res = await fetch("https://www.instant-gaming.com/pt/ofertas-do-dia/", { headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36" }, signal: AbortSignal.timeout(20000) });
+  if (!res.ok) throw new Error("IG taxa HTTP " + res.status);
+  const html = await res.text();
+  const m = html.match(/"BRL":\{"id":\d+,"currency":"BRL","tx":"([\d.]+)"/);
+  const tx = m ? parseFloat(m[1]) : NaN;
+  if (!Number.isFinite(tx) || tx <= 0) throw new Error("IG taxa BRL não encontrada");
+  return tx;
+}
+
+// Ofertas da Instant Gaming (API de busca do próprio site, sem login).
+// A lista ordenada por desconto é dominada por jogos obscuros de 1-2
+// euros, então a busca ordena por preço (price:desc) e filtra só jogos
+// com estoque, sem DLC e com desconto >= 25%. A capa é montada do padrão
+// de URL da loja (prod_id + seo_name) e verificada com HEAD.
+async function igDeals() {
+  const tx = await igBrlRate();
+  const items = [];
+  for (let page = 1; page <= 5; page++) {
+    const url = `https://search.instant-gaming.com/search/products?lang=pt&country=BR&per_page=50&page=${page}&sort_by=price%3Adesc`;
+    const res = await fetch(url, { headers: UA, signal: AbortSignal.timeout(20000) });
+    if (!res.ok) throw new Error("IG busca p" + page + " HTTP " + res.status);
+    const data = await res.json();
+    for (const h of data.hits || []) {
+      const d = h.document || {};
+      if (!d.has_stock || d.is_dlc) continue;
+      const priceEur = parseFloat(d.price);
+      const retailEur = parseFloat(d.retail);
+      if (!Number.isFinite(priceEur) || !Number.isFinite(retailEur) || retailEur <= priceEur) continue;
+      const sale = Math.round(priceEur * tx * 100) / 100;
+      const normal = Math.round(retailEur * tx * 100) / 100;
+      const discount = Math.round((1 - sale / normal) * 100);
+      if (discount < 25) continue;
+      if (!d.name || !d.prod_id || !d.seo_name) continue;
+      items.push({ title: String(d.name).trim(), image: `https://gaming-cdn.com/images/products/${d.prod_id}/616x353/${d.seo_name}-cover.jpg`, store: "Instant Gaming", currency: "BRL", link: `https://www.instant-gaming.com/pt/${d.prod_id}-${d.seo_name}/`, saleLabel: fmtBRL(sale), normalLabel: fmtBRL(normal), discount, _platform: d.platform || "" });
+    }
+  }
+  // Mesmo jogo em duas plataformas vira dois cards — diferencia pelo nome
+  // e descarta duplicata exata (mesmo nome e mesma plataforma).
+  const seen = new Map();
+  const deduped = [];
+  for (const d of items) {
+    const key = d.title.toLowerCase();
+    const plats = seen.get(key) || new Set();
+    if (plats.has(d._platform)) continue;
+    if (plats.size > 0) d.title = `${d.title} (${d._platform})`;
+    plats.add(d._platform);
+    seen.set(key, plats);
+    deduped.push(d);
+  }
+  deduped.sort((a, b) => b.discount - a.discount);
+  const top = deduped.slice(0, 20);
+  for (const d of top) {
+    if (!(await headOk(d.image))) d.image = null;
+    delete d._platform;
+  }
+  return top;
+}
 async function main() {
   const outIdx = process.argv.indexOf("--out");
   const outDir = outIdx >= 0 ? process.argv[outIdx + 1] : ".";
   const steam = await steamDeals().catch((e) => { console.error("Steam falhou:", e.message); return []; });
+  const nuuvem = await nuuvemDeals().catch((e) => { console.error("Nuuvem falhou:", e.message); return []; });
+  const ig = await igDeals().catch((e) => { console.error("Instant Gaming falhou:", e.message); return []; });
   const epic = await epicFreeGames().catch((e) => { console.error("Epic grátis falhou:", e.message); return { current: [], upcoming: [] }; });
   const f2p = await steamFreeToPlay().catch((e) => { console.error("Steam F2P falhou:", e.message); return []; });
+  // Mesmo jogo em duas lojas: o segundo ganha o nome da loja no título,
+  // para o slug da página de compartilhamento e o id do botão não
+  // colidirem (a primeira ocorrência, da Steam, fica como está — os links
+  // de compartilhamento antigos continuam valendo).
+  const seenTitles = new Set();
+  for (const d of [...steam, ...nuuvem, ...ig]) {
+    const key = d.title.toLowerCase();
+    if (seenTitles.has(key)) d.title = `${d.title} (${d.store})`;
+    else seenTitles.add(key);
+  }
   const now = new Date();
   const generated = now.toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo" }) + " (Brasília)";
-  const payload = { generated_at: generated, steam_br: steam, free_games: { epic_current: epic.current, epic_upcoming: epic.upcoming, steam_f2p: f2p } };
+  const payload = { generated_at: generated, steam_br: steam, nuuvem_br: nuuvem, ig_br: ig, free_games: { epic_current: epic.current, epic_upcoming: epic.upcoming, steam_f2p: f2p } };
   const fs = await import("node:fs");
   const path = await import("node:path");
   fs.writeFileSync(path.join(outDir, "deals.js"), "window.VEX_DEALS = " + JSON.stringify(payload, null, 1) + ";\n");
   const allDeals = [
     ...steam,
+    ...nuuvem,
+    ...ig,
     ...epic.current,
     ...epic.upcoming.map((d) => ({ ...d, _soon: true })),
     ...f2p,
   ];
   await writeSharePages(fs, path, outDir, allDeals);
-  console.log(`deals.js (tudo em R$): Steam BRL ${steam.length} | Epic grátis agora ${epic.current.length} | Epic em breve ${epic.upcoming.length} | Steam F2P ${f2p.length} | gerado ${generated}`);
+  console.log(`deals.js (tudo em R$): Steam BRL ${steam.length} | Nuuvem BRL ${nuuvem.length} | IG BRL ${ig.length} | Epic grátis agora ${epic.current.length} | Epic em breve ${epic.upcoming.length} | Steam F2P ${f2p.length} | gerado ${generated}`);
   console.log("Epic grátis:", epic.current.map((d) => `${d.title} até ${d.untilLabel}`).join(" | ") || "(nenhum no momento)");
   console.log("Steam:", steam.slice(0, 5).map((d) => `${d.title} -${d.discount}% ${d.saleLabel}`).join(" | "));
+  console.log("Nuuvem:", nuuvem.slice(0, 5).map((d) => `${d.title} -${d.discount}% ${d.saleLabel}`).join(" | "));
+  console.log("IG:", ig.slice(0, 5).map((d) => `${d.title} -${d.discount}% ${d.saleLabel}`).join(" | "));
 }
 main();
