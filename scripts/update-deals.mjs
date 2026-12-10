@@ -228,12 +228,24 @@ async function steamFreeToPlay() {
 // >= 30% — o topo da lista é dominado por DLCs de centavos.
 async function nuuvemDeals() {
   const UA_NUV = { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36" };
+  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const items = [];
   for (let p = 1; p <= 4; p++) {
     const url = `https://www.nuuvem.com/br-pt/catalog/platforms/pc/price/promo/sort/discount/sort-mode/desc/page/${p}`;
-    const res = await fetch(url, { headers: UA_NUV, signal: AbortSignal.timeout(20000) });
-    if (!res.ok) throw new Error("Nuuvem página " + p + " HTTP " + res.status);
-    const html = await res.text();
+    // A Nuuvem às vezes devolve 403 para os IPs do GitHub Actions (em
+    // 10/12/2026 a rodada das 20:11 funcionou e as das 20:19 e 20:23
+    // falharam com 403) — tenta 3 vezes com espera crescente e respira
+    // 2s entre as páginas para não disparar o bloqueio.
+    let html = null;
+    let lastErr = null;
+    for (let attempt = 1; attempt <= 3 && !html; attempt++) {
+      try {
+        const res = await fetch(url, { headers: UA_NUV, signal: AbortSignal.timeout(20000) });
+        if (res.ok) html = await res.text();
+        else { lastErr = new Error("Nuuvem página " + p + " HTTP " + res.status); if (attempt < 3) await sleep(5000 * attempt); }
+      } catch (e) { lastErr = e; if (attempt < 3) await sleep(5000 * attempt); }
+    }
+    if (!html) throw lastErr;
     const js = [...html.matchAll(/data-wishlist-button-product-data-value="([^"]*)"/g)].map((m) => {
       try { return JSON.parse(m[1].replace(/&quot;/g, '"').replace(/&amp;/g, "&")); } catch { return null; }
     });
@@ -249,6 +261,7 @@ async function nuuvemDeals() {
       if (j.ga4_item?.item_category4 === "DLC") continue;
       items.push({ title: j.name.trim(), image: j.image_url || null, store: "Nuuvem", currency: "BRL", link: j.url, saleLabel: fmtBRL(sale), normalLabel: fmtBRL(normal), discount });
     }
+    if (p < 4) await sleep(2000);
   }
   items.sort((a, b) => b.discount - a.discount);
   return items.slice(0, 20);
@@ -315,11 +328,38 @@ async function igDeals() {
   }
   return top;
 }
+// Lê o deals.js da rodada anterior (já está no checkout do Actions), para
+// reaproveitar uma fonte que falhou nesta rodada em vez de esvaziar a seção.
+function readPrevDeals(fs, path, outDir) {
+  try {
+    const raw = fs.readFileSync(path.join(outDir, "deals.js"), "utf8");
+    return JSON.parse(raw.replace(/^window\.VEX_DEALS\s*=\s*/, "").replace(/;\s*$/, ""));
+  } catch { return null; }
+}
+// Reaproveita as ofertas da Nuuvem da rodada anterior, só se forem de até
+// 72h atrás — preço de promoção dura dias, mas dado velho demais sai.
+function nuuvemFallback(prev) {
+  const list = prev?.nuuvem_br;
+  if (!Array.isArray(list) || !list.length) return [];
+  const m = String(prev.generated_at || "").match(/(\d{2})\/(\d{2})\/(\d{4}), (\d{2}):(\d{2})/);
+  if (!m) return list;
+  const gen = new Date(`${m[3]}-${m[2]}-${m[1]}T${m[4]}:${m[5]}:00-03:00`);
+  if (Number.isNaN(gen.getTime()) || Date.now() - gen.getTime() > 72 * 3600 * 1000) return [];
+  return list;
+}
 async function main() {
   const outIdx = process.argv.indexOf("--out");
   const outDir = outIdx >= 0 ? process.argv[outIdx + 1] : ".";
+  const fs = await import("node:fs");
+  const path = await import("node:path");
+  const prev = readPrevDeals(fs, path, outDir);
   const steam = await steamDeals().catch((e) => { console.error("Steam falhou:", e.message); return []; });
-  const nuuvem = await nuuvemDeals().catch((e) => { console.error("Nuuvem falhou:", e.message); return []; });
+  const nuuvem = await nuuvemDeals().catch((e) => {
+    console.error("Nuuvem falhou:", e.message);
+    const fb = nuuvemFallback(prev);
+    if (fb.length) console.log(`Nuuvem: usando ${fb.length} ofertas da rodada anterior (geradas em ${prev.generated_at})`);
+    return fb;
+  });
   const ig = await igDeals().catch((e) => { console.error("Instant Gaming falhou:", e.message); return []; });
   const epic = await epicFreeGames().catch((e) => { console.error("Epic grátis falhou:", e.message); return { current: [], upcoming: [] }; });
   const f2p = await steamFreeToPlay().catch((e) => { console.error("Steam F2P falhou:", e.message); return []; });
@@ -336,8 +376,6 @@ async function main() {
   const now = new Date();
   const generated = now.toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo" }) + " (Brasília)";
   const payload = { generated_at: generated, steam_br: steam, nuuvem_br: nuuvem, ig_br: ig, free_games: { epic_current: epic.current, epic_upcoming: epic.upcoming, steam_f2p: f2p } };
-  const fs = await import("node:fs");
-  const path = await import("node:path");
   fs.writeFileSync(path.join(outDir, "deals.js"), "window.VEX_DEALS = " + JSON.stringify(payload, null, 1) + ";\n");
   const allDeals = [
     ...steam,
