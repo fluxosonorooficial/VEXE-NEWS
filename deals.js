@@ -1,73 +1,93 @@
 window.VEX_DEALS = {
- "generated_at": "09/12/2026, 07:48:01 (Brasília)",
+ "generated_at": "09/12/2026, 22:51:32 (Brasília)",
  "steam_br": [
+  {
+   "title": "Dying Light 2: Stay Human Digital Extras Edition",
+   "discount": 90,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg",
+   "store": "Steam",
+   "currency": "BRL",
+   "link": "https://store.steampowered.com/app/108600/?cc=br",
+   "saleLabel": "R$ 29,00",
+   "normalLabel": "R$ 290,00"
+  },
+  {
+   "title": "Dying Light 2 Stay Human: Reloaded Edition",
+   "discount": 90,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg",
+   "store": "Steam",
+   "currency": "BRL",
+   "link": "https://store.steampowered.com/app/534380/?cc=br",
+   "saleLabel": "R$ 24,90",
+   "normalLabel": "R$ 249,00"
+  },
   {
    "title": "The Walking Dead: The Telltale Definitive Series",
    "discount": 90,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1449690/?cc=br",
+   "link": "https://store.steampowered.com/app/3065800/?cc=br",
    "saleLabel": "R$ 13,49",
    "normalLabel": "R$ 134,99"
   },
   {
    "title": "Blasphemous",
    "discount": 90,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774361/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/774361/?cc=br",
+   "link": "https://store.steampowered.com/app/1446780/?cc=br",
    "saleLabel": "R$ 13,39",
    "normalLabel": "R$ 133,90"
   },
   {
-   "title": "theHunter: Call of the Wild™",
-   "discount": 85,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518790/header.jpg",
+   "title": "Dying Light",
+   "discount": 90,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399420/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/518790/?cc=br",
+   "link": "https://store.steampowered.com/app/2399420/?cc=br",
+   "saleLabel": "R$ 9,90",
+   "normalLabel": "R$ 99,00"
+  },
+  {
+   "title": "theHunter: Call of the Wild™",
+   "discount": 85,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/594650/header.jpg",
+   "store": "Steam",
+   "currency": "BRL",
+   "link": "https://store.steampowered.com/app/594650/?cc=br",
    "saleLabel": "R$ 8,99",
    "normalLabel": "R$ 59,99"
   },
   {
    "title": "Resident Evil 2",
    "discount": 80,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229240/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/883710/?cc=br",
+   "link": "https://store.steampowered.com/app/1229240/?cc=br",
    "saleLabel": "R$ 33,80",
    "normalLabel": "R$ 169,00"
   },
   {
    "title": "MONSTER HUNTER RISE",
    "discount": 80,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114740/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1446780/?cc=br",
+   "link": "https://store.steampowered.com/app/2114740/?cc=br",
    "saleLabel": "R$ 33,80",
    "normalLabel": "R$ 169,00"
   },
   {
-   "title": "Fallout 76",
-   "discount": 80,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg",
-   "store": "Steam",
-   "currency": "BRL",
-   "link": "https://store.steampowered.com/app/526870/?cc=br",
-   "saleLabel": "R$ 31,00",
-   "normalLabel": "R$ 155,00"
-  },
-  {
    "title": "Chained Echoes",
    "discount": 80,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229240/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1229240/?cc=br",
+   "link": "https://store.steampowered.com/app/529340/?cc=br",
    "saleLabel": "R$ 16,00",
    "normalLabel": "R$ 80,00"
   },
@@ -84,82 +104,72 @@ window.VEX_DEALS = {
   {
    "title": "Resident Evil 4",
    "discount": 75,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg",
+   "image": null,
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/2050650/?cc=br",
+   "link": "https://store.steampowered.com/app/4452700/?cc=br",
    "saleLabel": "R$ 42,25",
    "normalLabel": "R$ 169,00"
   },
   {
    "title": "Resident Evil Village",
    "discount": 75,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975950/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/2975950/?cc=br",
+   "link": "https://store.steampowered.com/app/1799840/?cc=br",
    "saleLabel": "R$ 42,25",
    "normalLabel": "R$ 169,00"
   },
   {
    "title": "Warhammer 40,000: Darktide",
    "discount": 75,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138330/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1361210/?cc=br",
+   "link": "https://store.steampowered.com/app/2138330/?cc=br",
    "saleLabel": "R$ 37,48",
    "normalLabel": "R$ 149,95"
   },
   {
    "title": "Warhammer 40,000: Rogue Trader",
    "discount": 75,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518790/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/2186680/?cc=br",
+   "link": "https://store.steampowered.com/app/518790/?cc=br",
    "saleLabel": "R$ 31,24",
    "normalLabel": "R$ 124,99"
   },
   {
-   "title": "Blasphemous 2",
+   "title": "Inscryption",
    "discount": 75,
-   "image": null,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774361/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/3124540/?cc=br",
-   "saleLabel": "R$ 27,25",
-   "normalLabel": "R$ 109,00"
+   "link": "https://store.steampowered.com/app/774361/?cc=br",
+   "saleLabel": "R$ 12,49",
+   "normalLabel": "R$ 49,99"
   },
   {
    "title": "Monster Hunter: World",
    "discount": 74,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/582010/?cc=br",
+   "link": "https://store.steampowered.com/app/418370/?cc=br",
    "saleLabel": "R$ 33,54",
    "normalLabel": "R$ 129,00"
   },
   {
-   "title": "SILENT HILL f",
+   "title": "Wartales",
    "discount": 72,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/header.jpg",
+   "image": null,
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/2947440/?cc=br",
-   "saleLabel": "R$ 97,97",
-   "normalLabel": "R$ 349,90"
-  },
-  {
-   "title": "SILENT HILL 2",
-   "discount": 72,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/header.jpg",
-   "store": "Steam",
-   "currency": "BRL",
-   "link": "https://store.steampowered.com/app/2124490/?cc=br",
-   "saleLabel": "R$ 97,97",
-   "normalLabel": "R$ 349,90"
+   "link": "https://store.steampowered.com/app/3768760/?cc=br",
+   "saleLabel": "R$ 36,39",
+   "normalLabel": "R$ 129,99"
   },
   {
    "title": "Cyberpunk 2077",
@@ -172,24 +182,24 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 199,90"
   },
   {
-   "title": "The Outlast Trials",
+   "title": "Victoria 3",
    "discount": 70,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/header.jpg",
+   "image": null,
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1304930/?cc=br",
-   "saleLabel": "R$ 32,39",
-   "normalLabel": "R$ 107,99"
+   "link": "https://store.steampowered.com/app/5473430/?cc=br",
+   "saleLabel": "R$ 56,69",
+   "normalLabel": "R$ 188,99"
   },
   {
-   "title": "Bully: Scholarship Edition",
-   "discount": 65,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/header.jpg",
+   "title": "The Outlast Trials",
+   "discount": 70,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1151340/?cc=br",
-   "saleLabel": "R$ 13,99",
-   "normalLabel": "R$ 39,99"
+   "link": "https://store.steampowered.com/app/2246340/?cc=br",
+   "saleLabel": "R$ 32,39",
+   "normalLabel": "R$ 107,99"
   },
   {
    "title": "EA SPORTS FC™ 27",
@@ -212,32 +222,42 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 249,50"
   },
   {
-   "title": "The Witcher 3: Wild Hunt — Remastered",
+   "title": "No Man's Sky",
    "discount": 60,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/292030/?cc=br",
+   "link": "https://store.steampowered.com/app/1304930/?cc=br",
+   "saleLabel": "R$ 64,80",
+   "normalLabel": "R$ 162,00"
+  },
+  {
+   "title": "The Witcher 3: Wild Hunt — Remastered",
+   "discount": 60,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg",
+   "store": "Steam",
+   "currency": "BRL",
+   "link": "https://store.steampowered.com/app/1364780/?cc=br",
    "saleLabel": "R$ 63,99",
    "normalLabel": "R$ 159,99"
   },
   {
    "title": "Resident Evil 7 Biohazard",
    "discount": 60,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/418370/?cc=br",
+   "link": "https://store.steampowered.com/app/292030/?cc=br",
    "saleLabel": "R$ 35,60",
    "normalLabel": "R$ 89,00"
   },
   {
    "title": "Hunt: Showdown 1896",
    "discount": 60,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/594650/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058630/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/594650/?cc=br",
+   "link": "https://store.steampowered.com/app/3058630/?cc=br",
    "saleLabel": "R$ 35,19",
    "normalLabel": "R$ 87,99"
   },
@@ -252,74 +272,54 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 69,99"
   },
   {
-   "title": "DayZ",
+   "title": "Dying Light: The Beast",
    "discount": 55,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/221100/?cc=br",
+   "link": "https://store.steampowered.com/app/2186680/?cc=br",
+   "saleLabel": "R$ 112,05",
+   "normalLabel": "R$ 249,00"
+  },
+  {
+   "title": "DayZ",
+   "discount": 55,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/header.jpg",
+   "store": "Steam",
+   "currency": "BRL",
+   "link": "https://store.steampowered.com/app/275850/?cc=br",
    "saleLabel": "R$ 76,05",
    "normalLabel": "R$ 169,00"
   },
   {
-   "title": "Jurassic World Evolution 3",
+   "title": "007 First Light",
    "discount": 50,
-   "image": null,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/2958130/?cc=br",
+   "link": "https://store.steampowered.com/app/239140/?cc=br",
+   "saleLabel": "R$ 169,95",
+   "normalLabel": "R$ 339,90"
+  },
+  {
+   "title": "Jurassic World Evolution 3",
+   "discount": 50,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/header.jpg",
+   "store": "Steam",
+   "currency": "BRL",
+   "link": "https://store.steampowered.com/app/1527950/?cc=br",
    "saleLabel": "R$ 113,00",
    "normalLabel": "R$ 226,00"
   },
   {
-   "title": "Street Fighter™ 6",
-   "discount": 50,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg",
-   "store": "Steam",
-   "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1364780/?cc=br",
-   "saleLabel": "R$ 89,50",
-   "normalLabel": "R$ 179,00"
-  },
-  {
    "title": "Dune: Awakening",
    "discount": 50,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1172710/?cc=br",
+   "link": "https://store.steampowered.com/app/582010/?cc=br",
    "saleLabel": "R$ 89,50",
    "normalLabel": "R$ 179,00"
-  },
-  {
-   "title": "Marathon",
-   "discount": 50,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/header.jpg",
-   "store": "Steam",
-   "currency": "BRL",
-   "link": "https://store.steampowered.com/app/3065800/?cc=br",
-   "saleLabel": "R$ 82,45",
-   "normalLabel": "R$ 164,90"
-  },
-  {
-   "title": "Grand Theft Auto V Enhanced",
-   "discount": 50,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg",
-   "store": "Steam",
-   "currency": "BRL",
-   "link": "https://store.steampowered.com/app/3240220/?cc=br",
-   "saleLabel": "R$ 74,95",
-   "normalLabel": "R$ 149,90"
-  },
-  {
-   "title": "The Planet Crafter",
-   "discount": 50,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284190/header.jpg",
-   "store": "Steam",
-   "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1284190/?cc=br",
-   "saleLabel": "R$ 36,99",
-   "normalLabel": "R$ 73,99"
   }
  ],
  "free_games": {
@@ -361,6 +361,12 @@ window.VEX_DEALS = {
     "link": "https://store.steampowered.com/app/570/?cc=br"
    },
    {
+    "title": "Warframe",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/header.jpg",
+    "store": "Steam",
+    "link": "https://store.steampowered.com/app/230410/?cc=br"
+   },
+   {
     "title": "ROB RUN",
     "image": null,
     "store": "Steam",
@@ -389,12 +395,6 @@ window.VEX_DEALS = {
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/header.jpg",
     "store": "Steam",
     "link": "https://store.steampowered.com/app/359550/?cc=br"
-   },
-   {
-    "title": "Warframe",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/header.jpg",
-    "store": "Steam",
-    "link": "https://store.steampowered.com/app/230410/?cc=br"
    }
   ]
  }
