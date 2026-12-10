@@ -79,6 +79,30 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
 .filters{display:flex;gap:8px;flex-wrap:wrap;padding:12px 0}
 .filters button{background:var(--card2);color:var(--muted);border:1px solid var(--line);border-radius:16px;padding:6px 12px;cursor:pointer;font-size:13px}
 .filters button.active{background:var(--purple);color:#fff;border-color:var(--purple)}
+.filters select{background:var(--card2);color:var(--muted);border:1px solid var(--line);border-radius:16px;padding:6px 12px;cursor:pointer;font-size:13px;font-family:inherit}
+.filters select:focus{outline:2px solid var(--purple)}
+/* 🎮 CONTAGEM DO JOGO GRÁTIS (Epic) na home — lê o jogo grátis atual de
+   deals.js e mostra quanto falta para acabar. */
+.epic-cd{display:flex;gap:14px;align-items:center;background:linear-gradient(135deg,#3a0a12,#2a0a4a);border:2px solid #f5b301;border-radius:16px;padding:14px 18px;margin:16px 0;cursor:pointer}
+.epic-cd img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:10px;flex:0 0 auto}
+.epic-cd-info{min-width:0;flex:1}
+.epic-cd-kicker{font-size:12px;font-weight:800;letter-spacing:1px;color:#ffd76a}
+.epic-cd h3{font-size:20px;margin:4px 0}
+.epic-cd-timer{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums;color:#fff}
+.epic-cd-timer small{font-size:12px;color:var(--muted);font-weight:700}
+.epic-cd .btn{flex:0 0 auto}
+/* 🗓️ PRÓXIMOS LANÇAMENTOS na home — os 3 próximos jogos com data. */
+.next-rel{margin:16px 0}
+.next-rel h2{font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:1px;text-shadow:0 2px 8px rgba(0,0,0,.7);margin-bottom:10px}
+.next-rel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.next-rel-card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer}
+.next-rel-card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.next-rel-card .nr-body{padding:12px;display:block}
+.next-rel-card h4{font-size:15px;margin:0 0 6px}
+.next-rel-card .nr-meta{font-size:13px;color:var(--muted)}
+.next-rel-card .nr-count{display:inline-block;margin-top:8px;font-size:13px;font-weight:800;color:#ffd76a}
+.next-rel-more{margin-top:10px}
+@media(max-width:600px){.epic-cd{flex-wrap:wrap}.epic-cd img{width:100%}.next-rel-grid{grid-template-columns:1fr}}
 .hero{background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,.78)),linear-gradient(135deg,#3a0a12,#2a0a4a);border:1px solid var(--line);border-radius:14px;padding:22px;margin:14px 0;cursor:pointer}
 .hero .kicker{color:#ffc2cd;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.9)}
 .hero h2{font-family:Anton,Impact,sans-serif;font-size:30px;line-height:1.15;margin:8px 0;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.65),0 4px 16px rgba(0,0,0,.9)}
@@ -389,6 +413,8 @@ footer b{color:var(--text)}
   <div id="news-view">
     <div class="filters" id="filters"></div>
     <div id="destaque"></div>
+    <div id="epic-countdown"></div>
+    <div id="next-rel"></div>
     <div id="vex-video"></div>
     <div id="mais-lidas"></div>
     <div class="grid" id="grid"></div>
@@ -498,6 +524,7 @@ const ARTICLES = window.VEX_ARTICLES || [];
 const FULL = window.VEX_FULL || {};
 const VIDEOS = window.VEX_VIDEOS || [];
 let activeCat = 'Todas';
+let activeSource = 'Todas as fontes';
 let newsShown = 40; // notícias visíveis na grade (botão "Carregar mais" soma 40)
 let lastNewsKey = '';
 function loadMoreNews(){ newsShown += 40; render(); }
@@ -506,6 +533,9 @@ function relTime(iso){const d=new Date(iso);const h=Math.floor((Date.now()-d)/10
 /* 🔴 SELO AGORA — matéria publicada há menos de 60 minutos (e não no futuro). */
 function isFresh(iso){const t=new Date(iso).getTime();if(isNaN(t))return false;const age=Date.now()-t;return age>=0&&age<60*60*1000}
 function agoraBadge(iso){return isFresh(iso)?'<span class="badge-agora">🔴 AGORA</span>':''}
+/* 📖 TEMPO DE LEITURA — minutos estimados (200 palavras por minuto) a
+   partir do texto completo; sem texto completo, usa o resumo. */
+function readMins(a){ const t=(FULL[a.id]&&FULL[a.id].body)||a.excerpt||''; const w=t.split(/\s+/).filter(Boolean).length; return Math.max(1,Math.round(w/200)); }
 /* 🎬 ÚLTIMO VÍDEO DO VEX — avatar + título + botão para o TikTok. */
 function renderVexVideo(){
   const el=document.getElementById('vex-video');if(!el)return;
@@ -787,12 +817,52 @@ function destaqueWhy(d){
   return 'Por que é destaque: ' + reasons.join(' • ') + '.';
 }
 function coverHtml(img){return img?`<div class="cover"><img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:`<div class="cover"><span class="fallback-label">VEXGAME NEWS</span></div>`;}
+/* 🎮 CONTAGEM DO JOGO GRÁTIS (Epic) na home — lê o jogo grátis atual de
+   deals.js (DEALS.free_games.epic_current) e mostra quanto falta para
+   acabar, atualizando a cada segundo. Some sozinho quando não há jogo
+   grátis ativo ou o prazo venceu (o robô de promoções atualiza deals.js
+   2x por dia). */
+var epicCdTimer = null;
+function epicCdText(ms){
+  if(ms<=0) return 'encerrado';
+  var s=Math.floor(ms/1000);
+  var d=Math.floor(s/86400); s%=86400;
+  var h=Math.floor(s/3600); s%=3600;
+  var m=Math.floor(s/60); var ss=s%60;
+  return (d>0?d+'d ':'')+String(h).padStart(2,'0')+'h '+String(m).padStart(2,'0')+'m '+String(ss).padStart(2,'0')+'s';
+}
+function renderEpicCountdown(overview){
+  var el=document.getElementById('epic-countdown'); if(!el) return;
+  var fg=(DEALS.free_games||{}).epic_current||[];
+  var g=fg[0];
+  if(!overview || !g || !g.until){ el.innerHTML=''; return; }
+  var end=new Date(g.until).getTime();
+  if(isNaN(end) || end<=Date.now()){ el.innerHTML=''; return; }
+  el.innerHTML=`<div class="epic-cd" onclick="showTab('deals')">
+    ${g.image?`<img src="${esc(g.image)}" alt="" loading="lazy" onerror="this.style.display='none'">`:''}
+    <div class="epic-cd-info"><span class="epic-cd-kicker">🎮 GRÁTIS NA EPIC GAMES</span><h3>${esc(g.title)}</h3><div class="epic-cd-timer"><span id="epic-cd">${epicCdText(end-Date.now())}</span> <small>para acabar • até ${esc(g.untilLabel||'')}</small></div></div>
+    <a class="btn" href="${esc(g.link||'#')}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Resgatar ↗</a>
+  </div>`;
+  if(!epicCdTimer){ epicCdTimer=setInterval(function(){ var t=document.getElementById('epic-cd'); if(!t) return; var fg2=(DEALS.free_games||{}).epic_current||[]; var g2=fg2[0]; if(!g2||!g2.until){ t.textContent='encerrado'; return; } var ms=new Date(g2.until).getTime()-Date.now(); if(ms<=0){ t.textContent='encerrado'; return; } t.textContent=epicCdText(ms); },1000); }
+}
+/* 🗓️ PRÓXIMOS LANÇAMENTOS na home — os 3 próximos jogos com data
+   confirmada, com a contagem de dias (reaproveita relDaysLeft). */
+function renderNextRel(overview){
+  var el=document.getElementById('next-rel'); if(!el) return;
+  if(!overview){ el.innerHTML=''; return; }
+  var upcoming=[...REL].sort((a,b)=>a.sort.localeCompare(b.sort)).filter(function(g){ var l=relDaysLeft(g); return l && l.indexOf('Já lançado')<0; }).slice(0,3);
+  if(!upcoming.length){ el.innerHTML=''; return; }
+  el.innerHTML=`<div class="next-rel"><h2>🗓️ PRÓXIMOS LANÇAMENTOS</h2><div class="next-rel-grid">${upcoming.map(function(g){ return `<article class="next-rel-card" onclick="openRel('${g.id}')">${g.cover?`<img src="${esc(g.cover)}" alt="" loading="lazy" onerror="this.style.display='none'">`:''}<span class="nr-body"><h4>${esc(g.title)}</h4><span class="nr-meta">📅 ${esc(g.date)} • ${esc(g.genre)}</span><br><span class="nr-count">${esc(relDaysLeft(g))}</span></span></article>`; }).join('')}</div><button class="btn ghost next-rel-more" type="button" onclick="showTab('rel')">Ver todos os lançamentos →</button></div>`;
+}
 function render(){
   const q=(document.getElementById('q').value||'').toLowerCase();
   const cats=['Todas',...new Set(ARTICLES.map(a=>a.category))];
-  document.getElementById('filters').innerHTML=cats.map(c=>`<button class="${c===activeCat?'active':''}" onclick="activeCat='${c}';render()">${esc(c)}</button>`).join('')+`<button class="${savedOnly?'active':''}" onclick="savedOnly=!savedOnly;render()">⭐ Salvos (${getSaved().length})</button>`;
-  let list=ARTICLES.filter(a=>(activeCat==='Todas'||a.category===activeCat)&&(!q||(a.title+' '+a.excerpt+' '+a.source).toLowerCase().includes(q))&&(!savedOnly||isSaved(a.id)));
+  document.getElementById('filters').innerHTML=cats.map(c=>`<button class="${c===activeCat?'active':''}" onclick="activeCat='${c}';render()">${esc(c)}</button>`).join('')+`<button class="${savedOnly?'active':''}" onclick="savedOnly=!savedOnly;render()">⭐ Salvos (${getSaved().length})</button>`+`<select id="source-filter" aria-label="Filtrar por portal" onchange="activeSource=this.value;render()">${['Todas as fontes',...new Set(ARTICLES.map(a=>a.source))].map(s=>`<option value="${esc(s)}"${s===activeSource?' selected':''}>${esc(s)}</option>`).join('')}</select>`;
+  let list=ARTICLES.filter(a=>(activeCat==='Todas'||a.category===activeCat)&&(activeSource==='Todas as fontes'||a.source===activeSource)&&(!q||(a.title+' '+a.excerpt+' '+a.source).toLowerCase().includes(q))&&(!savedOnly||isSaved(a.id)));
   renderMaisLidas();
+  var overview = activeCat==='Todas' && !q && activeSource==='Todas as fontes' && !savedOnly;
+  renderEpicCountdown(overview);
+  renderNextRel(overview);
   // Seção "Último vídeo do Vex" DESATIVADA a pedido do Wagner em 10/12/2026
   // (sem TikTok no site por enquanto). Para voltar, descomente a linha abaixo.
   // renderVexVideo();
@@ -802,7 +872,7 @@ function render(){
   // de categoria). Layout horizontal e compacto no desktop (imagem do lado,
   // texto do lado), para o card não ocupar a tela inteira — pedido do
   // Wagner em 10/12/2026 ("era pra melhorar, não remover").
-  const showDestaque = activeCat==='Todas' && !q;
+  const showDestaque = activeCat==='Todas' && !q && activeSource==='Todas as fontes';
   const ds = showDestaque ? pickDestaques() : [];
   const heroIds = new Set(ds.map(d=>d.article.id));
   const slides = ds.map((d, n) => { const a = d.article; return `<div class="car-slide${n===0?' active':''}"><div class="destaque" onclick="openArticle(${a.id})"><div class="destaque-media">${coverHtml(a.image)}</div><div class="destaque-body"><span class="destaque-badge">⭐ DESTAQUE DO DIA</span>${a.category?`<span class="destaque-cat">${esc(a.category)}</span>`:''}<div class="kicker">${esc(a.source)} • ${relTime(a.published_at)} ${agoraBadge(a.published_at)}${n===0?' • 🆕 Mais recente':''}</div><h2>${esc(a.title)}</h2><p>${esc(a.excerpt)}</p><p class="why">${esc(destaqueWhy(d))}</p><span class="btn">Ler agora →</span><div class="share-row" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div><p class="auto-note">O primeiro destaque é sempre a notícia mais recente — os outros são as maiores do dia e mudam sozinhos quando chega uma notícia maior.</p></div></div></div>`; }).join('');
@@ -824,7 +894,7 @@ function render(){
   carStartAuto();
   // Arquivo: com até 200 notícias guardadas, a grade mostra 40 por vez e o
   // botão "Carregar mais" soma 40. Trocar busca/categoria/Salvos volta para 40.
-  const newsKey = activeCat + '|' + q + '|' + savedOnly;
+  const newsKey = activeCat + '|' + q + '|' + savedOnly + '|' + activeSource;
   if (newsKey !== lastNewsKey) { newsShown = 40; lastNewsKey = newsKey; }
   const gridList = list; // sem Destaque do Dia, todas as matérias aparecem na grade
   const shownList = gridList.slice(0, newsShown);
@@ -835,7 +905,7 @@ function render(){
   document.getElementById('grid').innerHTML=shownList.map(a=>`
     <article class="card" onclick="openArticle(${a.id})">
       ${coverHtml(a.image)}
-      <div class="meta"><span class="src">${esc(a.source.toUpperCase())}</span><span>${esc(a.category)}</span><span>${relTime(a.published_at)}</span>${agoraBadge(a.published_at)}</div>
+      <div class="meta"><span class="src">${esc(a.source.toUpperCase())}</span><span>${esc(a.category)}</span><span>${relTime(a.published_at)}</span><span>📖 ${readMins(a)} min</span>${agoraBadge(a.published_at)}</div>
       <h3>${esc(a.title)}</h3><p>${esc(a.excerpt)}</p>
       <p style="margin-top:10px">${FULL[a.id]&&FULL[a.id].body?'<span class="tag-full">✓ Matéria completa em português</span>':'<span class="tag-resumo">Resumo em português</span>'}</p>
       <div class="save-row"><button class="save-btn${isSaved(a.id)?' saved':''}" type="button" onclick="event.stopPropagation();toggleSave(${a.id},event)">${isSaved(a.id)?'★ Salvo':'☆ Salvar'}</button></div>
