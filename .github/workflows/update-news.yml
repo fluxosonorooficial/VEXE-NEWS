@@ -8,6 +8,11 @@
 #      full-articles.js / sitemap.xml e as páginas de compartilhamento
 #      noticia/<id>/index.html na branch main. O GitHub Pages reconstrói o site
 #      sozinho em 1 a 3 minutos.
+#   4. Discord: se alguma matéria NOVA desta rodada estiver entre as 5
+#      maiores do dia pela pontuação do Destaque (com capa, texto
+#      completo e 50+ pontos), posta no canal de notícias — no máximo 3
+#      por rodada, cada matéria 1 vez (discord-posted.json). Sem o
+#      segredo DISCORD_WEBHOOK_NEWS_URL, só registra e segue.
 #
 # Observações honestas:
 #   - O cron do GitHub Actions não é um relógio exato: em horários de pico
@@ -52,6 +57,11 @@ jobs:
       - name: Buscar notícias e traduzir as novas
         env:
           MYMEMORY_EMAIL: ${{ secrets.MYMEMORY_EMAIL }}
+          # Webhook do canal de notícias do Discord (servidor Wagnaoplay).
+          # O robô posta só as maiores notícias novas (nível do Destaque,
+          # no máximo 3 por rodada, sem repetir) — sem o segredo, ele só
+          # registra e segue, sem postar nada.
+          DISCORD_WEBHOOK_NEWS_URL: ${{ secrets.DISCORD_WEBHOOK_NEWS_URL }}
         run: node scripts/update-news.mjs
 
       - name: Publicar mudanças (se houver)
@@ -59,6 +69,10 @@ jobs:
           git config user.name "vexgame-news-bot"
           git config user.email "vexgame-news-bot@users.noreply.github.com"
           git add articles.js articles.json full-articles.js sitemap.xml feed.xml videos.js noticia/
+          # discord-posted.json só existe depois da primeira postagem no
+          # Discord — o git add de um arquivo inexistente falha a rodada
+          # inteira (exit 128 e nada é commitado), por isso o condicional.
+          [ -f discord-posted.json ] && git add discord-posted.json
           if git diff --cached --quiet; then
             echo "Nenhuma matéria nova. Nada para publicar."
           else
