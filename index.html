@@ -306,6 +306,20 @@ footer b{color:var(--text)}
 .tga-more{color:var(--muted);font-size:13px;line-height:1.6;margin:4px 0 0}
 .tga-more b{color:#fff}
 @media(max-width:640px){.tga-sec{padding:14px}.tga-sec h2{font-size:20px}}
+/* Destaque exagerado — aba Gameplay & Trailers */
+.vfeat{position:relative;border-radius:18px;overflow:hidden;cursor:pointer;margin:6px 0 18px;border:3px solid #ffd60a;animation:vfeatGlow 2.2s ease-in-out infinite}
+@keyframes vfeatGlow{0%,100%{box-shadow:0 0 28px #ffd60a55,0 0 60px #ff3b3033}50%{box-shadow:0 0 46px #ffd60acc,0 0 90px #ff3b3066}}
+.vfeat img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.vfeat-grad{position:absolute;inset:0;background:linear-gradient(180deg,#0000 28%,#000c 62%,#000 100%)}
+.vfeat-badge{position:absolute;top:14px;left:14px;background:linear-gradient(90deg,#ffd60a,#ff7a00);color:#000;font-weight:900;font-size:16px;padding:8px 14px;border-radius:999px;letter-spacing:.5px;box-shadow:0 4px 16px #000a;animation:vfeatBadge 1.4s ease-in-out infinite}
+@keyframes vfeatBadge{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+.vfeat-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:#ffd60a;color:#000;font-size:34px;display:flex;align-items:center;justify-content:center;animation:vfeatPulse 1.6s ease-out infinite}
+@keyframes vfeatPulse{0%{box-shadow:0 0 0 0 #ffd60a99}100%{box-shadow:0 0 0 26px #ffd60a00}}
+.vfeat-info{position:absolute;left:0;right:0;bottom:0;padding:18px 20px 16px}
+.vfeat-title{margin:0 0 6px;font-size:clamp(28px,6vw,52px);line-height:1.05;font-weight:900;color:#ffd60a;text-shadow:2px 2px 0 #000,-2px -2px 0 #000,2px -2px 0 #000,-2px 2px 0 #000,0 0 26px #ff7a00}
+.vfeat-desc{margin:0 0 12px;color:#fff;font-size:15px;line-height:1.5;max-width:720px;text-shadow:0 2px 4px #000}
+.vfeat-btn{display:inline-block;background:linear-gradient(90deg,#ffd60a,#ff7a00);color:#000;font-weight:900;font-size:16px;padding:10px 18px;border-radius:999px}
+@media(max-width:640px){.vfeat-play{width:64px;height:64px;font-size:26px}.vfeat-badge{font-size:13px;padding:6px 10px}.vfeat-info{padding:12px 14px}.vfeat-desc{font-size:14px}}
 @keyframes carFadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
 /* Selo de categoria do destaque, ao lado do selo "DESTAQUE DO DIA". */
 .destaque-cat{display:inline-block;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:5px 9px;border-radius:20px;background:rgba(245,179,1,.14);border:1px solid #f5b301;color:#ffd76a;margin-left:8px;vertical-align:middle}
@@ -446,6 +460,7 @@ footer b{color:var(--text)}
     <div id="mais-lidas"></div>
   </div>
   <div id="videos-view" style="display:none">
+    <div id="vfeat"></div>
     <h3 class="deal-sec">🏆 THE GAME AWARDS 2026 — OS TRAILERS DA NOITE</h3>
     <p class="deal-sec-sub">Os 12 maiores anúncios da TGA 2026 com trailer oficial — toque para assistir. O resumo completo está na home, logo abaixo do Destaque do Dia.</p>
     <div class="grid" id="vgrid" style="padding-top:16px"></div>
@@ -1235,7 +1250,24 @@ function openTgaVideo(yt){const t=TGA.find(x=>x.yt===yt);if(!t)return;
     <a class="btn" href="https://www.youtube.com/watch?v=${yt}" target="_blank" rel="noopener">Abrir no YouTube \u2197</a>
     <button class="btn ghost" onclick="closeModal('player')">\u2190 Voltar</button>`;
   document.getElementById('player').classList.add('open');}
+/* Destaque exagerado da aba de trailers: o maior trailer do momento (TGA[0] = GTA VI). */
+function renderFeat(){
+  const t=TGA[0]; if(!t) return;
+  const el=document.getElementById('vfeat'); if(!el) return;
+  el.innerHTML=`<article class="vfeat" onclick="openTgaVideo('${t.yt}')">
+    <img src="https://i.ytimg.com/vi/${t.yt}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${t.yt}/hqdefault.jpg'" alt="Trailer oficial de ${esc(t.title)}">
+    <div class="vfeat-grad"></div>
+    <span class="vfeat-badge">🔥 EM DESTAQUE</span>
+    <span class="vfeat-play">▶</span>
+    <div class="vfeat-info">
+      <h2 class="vfeat-title">${esc(t.title)}</h2>
+      <p class="vfeat-desc">${esc(t.desc)}</p>
+      <span class="vfeat-btn">▶ ASSISTIR AGORA</span>
+    </div>
+  </article>`;
+}
 function renderVideos(){
+  renderFeat();
   document.getElementById('vgrid').innerHTML=TGA.map(tgaCard).join('')+VIDEOS.map(v=>`
     <article class="card" onclick="openVideo('${v.video_id}')">
       <div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg" alt="Capa de ${esc(v.game)}" loading="lazy"><span class="play">▶</span><span class="dur">${fmtDur(v.duration_seconds)}</span></div>
