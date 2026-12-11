@@ -118,6 +118,20 @@ const FETCH_TIMEOUT_MS = 30000;
 const OG_FETCH_TIMEOUT_MS = 8000; // capa: 1 tentativa curta por matéria
 const IMAGE_FETCH_BUDGET_MS = 90000; // teto total de busca de capas por rodada
 
+// ------------------------------------------------------------ Discord
+// Postagem automática das maiores notícias no canal de notícias do
+// Discord (servidor Wagnaoplay). O webhook é o segredo
+// DISCORD_WEBHOOK_NEWS_URL (Actions secrets) — o valor nunca aparece
+// aqui, no log nem em nenhum arquivo; o workflow injeta via env.
+// Sem o segredo, esta seção só registra e segue: a atualização do
+// site nunca depende do Discord.
+const DISCORD_WEBHOOK_URL = process.env.DISCORD_WEBHOOK_NEWS_URL || "";
+const DISCORD_MAX_PER_RUN = 3; // no máximo 3 matérias por rodada
+const DISCORD_MIN_SCORE = 50; // piso de "alto nível" (mesma escala do Destaque)
+const DISCORD_POSTED_FILE = "discord-posted.json"; // estado: ids já postados
+const DISCORD_POSTED_KEEP = 500; // ids guardados no arquivo de estado
+const DISCORD_SITE_URL = "https://vexgamenews.com.br";
+
 const args = new Set(process.argv.slice(2));
 const DRY_RUN = args.has("--dry-run");
 const NO_TRANSLATE = args.has("--no-translate");
@@ -1444,6 +1458,96 @@ function writeSharePages(articles) {
 }
 
 // ------------------------------------------------------------------ main
+// ------------------------------------------------- Discord: postagem
+// Pontuação do Destaque do Dia (mesma regra do index.html, portada para
+// cá): peso da fonte + 25 por texto completo + 10 por capa + até 24 por
+// temas grandes no título/resumo − até 14,4 pela idade.
+const DISCORD_MAJOR = { 'IGN': 30, 'GameSpot': 30, 'Polygon': 30, 'IGN Brasil': 30,
+  'Eurogamer': 20, 'GamesRadar+': 20, 'PC Gamer': 20, 'Kotaku': 20,
+  'Rock Paper Shotgun': 20, 'Adrenaline': 20, 'MeuPS': 20, 'PSX Brasil': 20,
+  'GameVicio': 20, 'Critical Hits': 20 };
+const DISCORD_TOPICS = ['gta','lançamento','lançamentos','trailer','anúncio','anuncia','revela','exclusivo','the game awards','game awards','vaza','vazamento','remake','grátis','gratuito','expansão','dlc','star wars'];
+function discordScore(a, bodyLen){
+  const text = (a.title + ' ' + a.excerpt).toLowerCase();
+  const hits = DISCORD_TOPICS.filter(k => text.includes(k)).length;
+  const ageH = Math.max(0, (Date.now() - new Date(a.published_at).getTime()) / 3600000);
+  return (DISCORD_MAJOR[a.source] || 10) + (bodyLen > 700 ? 25 : 0) + (a.image ? 10 : 0)
+    + Math.min(hits * 8, 24) - Math.min(ageH * 0.3, 14.4);
+}
+// Texto limpo para o Discord: o resumo às vezes traz entidades HTML como
+// texto ("&eacute;") — decodeEntities não cobre as nomeadas com acento,
+// então elas são tratadas aqui. Nada é inventado: só limpeza de exibição.
+const DISCORD_NAMED_ENTITIES = { '&aacute;':'á','&eacute;':'é','&iacute;':'í','&oacute;':'ó','&uacute;':'ú','&agrave;':'à','&egrave;':'è','&igrave;':'ì','&ograve;':'ò','&ugrave;':'ù','&acirc;':'â','&ecirc;':'ê','&icirc;':'î','&ocirc;':'ô','&ucirc;':'û','&atilde;':'ã','&otilde;':'õ','&ccedil;':'ç','&ordm;':'º','&ordf;':'ª','&laquo;':'«','&raquo;':'»','&hellip;':'…','&mdash;':'—','&ndash;':'–' };
+function discordText(s){
+  let out = decodeEntities(String(s || ""));
+  for (const [ent, ch] of Object.entries(DISCORD_NAMED_ENTITIES)) out = out.split(ent).join(ch);
+  return out.replace(/\s+/g, " ").trim();
+}
+async function postToDiscord(article){
+  const url = `${DISCORD_SITE_URL}/noticia/${article.id}/`;
+  const title = discordText(article.title);
+  const desc = discordText(article.excerpt).slice(0, 300);
+  const payload = {
+    content: `📰 **${title}**`,
+    embeds: [{
+      title,
+      description: desc,
+      url,
+      color: 16766730,
+      image: article.image ? { url: article.image } : undefined,
+    }],
+  };
+  const res = await fetch(DISCORD_WEBHOOK_URL, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+    signal: AbortSignal.timeout(15000),
+  });
+  if (!res.ok) throw new Error(`Discord HTTP ${res.status}`);
+}
+// Regra exata de postagem (não posta tudo — senão inunda o canal):
+//   1. só matérias NOVAS desta rodada, com capa e texto completo (>700);
+//   2. só as que estão entre as 5 maiores do dia pela pontuação do Destaque;
+//   3. piso de 50 pontos; no máximo 3 por rodada, maiores primeiro;
+//   4. cada matéria é postada no máximo 1 vez (discord-posted.json).
+// Uma falha de rede/webhook nunca derruba a rodada: registra e segue.
+async function postTopNewsToDiscord(newArticles, merged, full){
+  if (!DISCORD_WEBHOOK_URL) { console.log("  Discord: sem webhook configurado (DISCORD_WEBHOOK_NEWS_URL) — nada postado."); return; }
+  if (!newArticles.length) { console.log("  Discord: nenhuma matéria nova — nada postado."); return; }
+  let posted = [];
+  const postedPath = join(ROOT, DISCORD_POSTED_FILE);
+  if (existsSync(postedPath)) {
+    try { posted = JSON.parse(readFileSync(postedPath, "utf8")).posted || []; } catch { posted = []; }
+  }
+  const postedSet = new Set(posted.map(String));
+  const pool = merged.filter((a) => a.image && full[String(a.id)] && full[String(a.id)].body && full[String(a.id)].body.length > 700);
+  const scored = pool.map((a) => ({ article: a, score: discordScore(a, full[String(a.id)].body.length) }))
+    .sort((x, y) => (y.score - x.score) || (new Date(y.article.published_at) - new Date(x.article.published_at)) || (x.article.id - y.article.id));
+  const top5 = new Set(scored.slice(0, 5).map((d) => d.article.id));
+  const newIds = new Set(newArticles.map((a) => a.id));
+  const candidates = scored
+    .filter((d) => top5.has(d.article.id) && newIds.has(d.article.id) && d.score >= DISCORD_MIN_SCORE && !postedSet.has(String(d.article.id)))
+    .slice(0, DISCORD_MAX_PER_RUN);
+  if (!candidates.length) { console.log("  Discord: nenhuma matéria nova no nível do Destaque — nada postado."); return; }
+  let sent = 0;
+  for (const { article, score } of candidates) {
+    try {
+      await postToDiscord(article);
+      posted.push(article.id);
+      sent++;
+      console.log(`  Discord: postado (${score.toFixed(1)} pts): "${article.title.slice(0, 70)}..."`);
+    } catch (e) {
+      console.log(`  Discord: FALHOU ao postar "${article.title.slice(0, 60)}...": ${e.message} (fica para a próxima rodada)`);
+    }
+    await sleep(500);
+  }
+  if (sent > 0) {
+    const kept = [...new Set(posted.map(String))].slice(-DISCORD_POSTED_KEEP);
+    writeFileSync(postedPath, JSON.stringify({ updated: new Date().toISOString(), posted: kept }, null, 2) + "\n");
+    console.log(`  Discord: ${sent} post(s) enviado(s); estado gravado em ${DISCORD_POSTED_FILE} (${kept.length} ids guardados).`);
+  }
+}
+
 async function main() {
   console.log(`== VEXGAME NEWS — atualização automática (${new Date().toISOString()}) ==`);
 
@@ -1896,6 +2000,12 @@ async function main() {
   const share = writeSharePages(merged);
   console.log("  Arquivos gravados: articles.js, articles.json, full-articles.js, sitemap.xml, feed.xml");
   console.log(`  Páginas de compartilhamento: ${share.created} novas, ${share.updated} atualizadas, ${share.unchanged} sem mudança (lista: ${merged.length})`);
+
+  // 6. Discord — postar as maiores notícias novas no canal de notícias.
+  // Só roda depois que os arquivos do site foram gravados; nunca posta
+  // em --dry-run (o retorno do dry-run fica antes daqui) e nunca falha
+  // a rodada por causa do Discord (erros são registrados e ignorados).
+  await postTopNewsToDiscord(translated, merged, full);
 }
 
 main().catch((e) => { console.error("ERRO FATAL:", e); process.exit(1); });
