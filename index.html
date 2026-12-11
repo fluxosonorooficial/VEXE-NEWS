@@ -177,6 +177,7 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
   .destaque{display:flex;gap:20px;padding:0;overflow:hidden}
   .destaque-media{flex:0 0 600px}
   .destaque-media .cover{height:100%;margin:0;aspect-ratio:auto;border-radius:0}
+  .destaque-media .cover img{object-position:73% center}
   .destaque-body{min-width:0;padding:18px 20px 18px 0}
   .destaque-body h2{font-size:26px}
   .destaque-body p:nth-of-type(1){display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -293,7 +294,7 @@ footer b{color:var(--text)}
 .car-thumb-fb{display:flex;align-items:center;justify-content:center;height:100%;font-size:9px;font-weight:800;color:var(--muted);text-align:center;padding:4px}
 /* Transição animada do slide: zoom lento na imagem + texto entrando com fade. */
 .car-slide.active .destaque-media .cover img{animation:carZoom 6.5s ease-out forwards}
-@keyframes carZoom{from{transform:scale(1)}to{transform:scale(1.07)}}
+@keyframes carZoom{from{transform:scale(1)}to{transform:scale(1.03)}}
 .car-slide.active .destaque-body{animation:carFadeUp .5s ease-out}
 @keyframes carFadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
 /* Selo de categoria do destaque, ao lado do selo "DESTAQUE DO DIA". */
