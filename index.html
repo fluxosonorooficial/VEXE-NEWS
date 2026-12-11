@@ -177,7 +177,8 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
   .destaque{display:flex;gap:20px;padding:0;overflow:hidden}
   .destaque-media{flex:0 0 600px}
   .destaque-media .cover{height:100%;margin:0;aspect-ratio:auto;border-radius:0}
-  .destaque-media .cover img{object-position:73% center}
+  .destaque-media .cover img{position:relative;z-index:1;object-fit:contain}
+  .destaque-media .cover::before{content:"";position:absolute;inset:-16px;background-image:var(--dbg);background-size:cover;background-position:center;filter:blur(16px) brightness(.65) saturate(1.2)}
   .destaque-body{min-width:0;padding:18px 20px 18px 0}
   .destaque-body h2{font-size:26px}
   .destaque-body p:nth-of-type(1){display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -293,8 +294,8 @@ footer b{color:var(--text)}
 .car-thumb.active{border-color:#f5b301}
 .car-thumb-fb{display:flex;align-items:center;justify-content:center;height:100%;font-size:9px;font-weight:800;color:var(--muted);text-align:center;padding:4px}
 /* Transição animada do slide: zoom lento na imagem + texto entrando com fade. */
-.car-slide.active .destaque-media .cover img{animation:carZoom 6.5s ease-out forwards}
-@keyframes carZoom{from{transform:scale(1)}to{transform:scale(1.03)}}
+.car-slide.active .destaque-media .cover::before{animation:carZoom 6.5s ease-out forwards}
+@keyframes carZoom{from{transform:scale(1)}to{transform:scale(1.07)}}
 .car-slide.active .destaque-body{animation:carFadeUp .5s ease-out}
 @keyframes carFadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
 /* Selo de categoria do destaque, ao lado do selo "DESTAQUE DO DIA". */
@@ -916,7 +917,7 @@ function render(){
   const showDestaque = activeCat==='Todas' && !q && activeSource==='Todas as fontes';
   const ds = showDestaque ? pickDestaques() : [];
   const heroIds = new Set(ds.map(d=>d.article.id));
-  const slides = ds.map((d, n) => { const a = d.article; return `<div class="car-slide${n===0?' active':''}"><div class="destaque" onclick="openArticle(${a.id})"><div class="destaque-media">${coverHtml(a.image)}</div><div class="destaque-body"><span class="destaque-badge">⭐ DESTAQUE DO DIA</span>${a.category?`<span class="destaque-cat">${esc(a.category)}</span>`:''}<div class="kicker">${esc(a.source)} • ${relTime(a.published_at)} ${agoraBadge(a.published_at)}${n===0?' • 🆕 Mais recente':''}</div><h2>${esc(a.title)}</h2><p>${esc(a.excerpt)}</p><p class="why">${esc(destaqueWhy(d))}</p><span class="btn">Ler agora →</span><div class="share-row" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div><p class="auto-note">O primeiro destaque é sempre a notícia mais recente — os outros são as maiores do dia e mudam sozinhos quando chega uma notícia maior.</p></div></div></div>`; }).join('');
+  const slides = ds.map((d, n) => { const a = d.article; return `<div class="car-slide${n===0?' active':''}"><div class="destaque" onclick="openArticle(${a.id})"><div class="destaque-media"${a.image?' style=\"--dbg:url(\''+esc(a.image)+'\')\"':''}>${coverHtml(a.image)}</div><div class="destaque-body"><span class="destaque-badge">⭐ DESTAQUE DO DIA</span>${a.category?`<span class="destaque-cat">${esc(a.category)}</span>`:''}<div class="kicker">${esc(a.source)} • ${relTime(a.published_at)} ${agoraBadge(a.published_at)}${n===0?' • 🆕 Mais recente':''}</div><h2>${esc(a.title)}</h2><p>${esc(a.excerpt)}</p><p class="why">${esc(destaqueWhy(d))}</p><span class="btn">Ler agora →</span><div class="share-row" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div><p class="auto-note">O primeiro destaque é sempre a notícia mais recente — os outros são as maiores do dia e mudam sozinhos quando chega uma notícia maior.</p></div></div></div>`; }).join('');
   carSlides = ds.map(d=>d.article.id);
   document.getElementById('destaque').innerHTML = ds.length ? `<div class="carrossel" id="carrossel" onmouseenter="carPause()" onmouseleave="carResumeSoon()"><div class="car-progress"><i id="car-progress"></i></div><div class="car-slides" id="car-slides">${slides}</div><div class="car-dots"><button class="car-arrow prev" type="button" aria-label="Destaque anterior" onclick="carGo(carIdx-1,true)">‹</button>${ds.map((d, n)=>`<button class="car-dot${n===0?' active':''}" type="button" aria-label="Ir para o destaque ${n+1}" onclick="carGo(${n},true)"></button>`).join('')}<span class="car-count" id="car-count">1 / ${ds.length}</span><button class="car-arrow next" type="button" aria-label="Próximo destaque" onclick="carGo(carIdx+1,true)">›</button></div><div class="car-thumbs">${ds.map((d, n)=>`<button class="car-thumb${n===0?' active':''}" type="button" aria-label="Ir para o destaque ${n+1}" onclick="carGo(${n},true)">${d.article.image?`<img src="${esc(d.article.image)}" alt="" loading="lazy">`:'<span class="car-thumb-fb">VEXGAME NEWS</span>'}</button>`).join('')}</div></div>` : '';
   // Lembra o destaque que o visitante estava vendo: ao recarregar a página
