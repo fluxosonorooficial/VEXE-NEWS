@@ -128,7 +128,10 @@ const IMAGE_FETCH_BUDGET_MS = 90000; // teto total de busca de capas por rodada
 const DISCORD_WEBHOOK_URL = process.env.DISCORD_WEBHOOK_NEWS_URL || "";
 const DISCORD_MAX_PER_RUN = 1; // no máximo 1 matéria por rodada (redução forte pedida pelo Wagner em 11/12/2026: não inundar o Discord)
 const DISCORD_MIN_SCORE = 70; // piso de "bombástica" (mesma escala do Destaque; era 50, subiu em 11/12/2026 a pedido do Wagner)
-const DISCORD_POSTED_FILE = "discord-posted.json"; // estado: ids já postados
+const DISCORD_MIN_INTERVAL_MIN = 60; // no máximo 1 notícia por hora no Discord (pedido do Wagner em 11/12/2026)
+const DISCORD_BOMB_SCORE = 80; // bombástica de verdade fura o intervalo de 1 hora e entra na hora
+const DISCORD_MAX_AGE_HOURS = 6; // candidata pode esperar a vez por até 6 h (senão esfria e não posta)
+const DISCORD_POSTED_FILE = "discord-posted.json"; // estado: ids já postados + última postagem
 const DISCORD_POSTED_KEEP = 500; // ids guardados no arquivo de estado
 const DISCORD_SITE_URL = "https://vexgamenews.com.br";
 
@@ -1506,29 +1509,47 @@ async function postToDiscord(article){
   if (!res.ok) throw new Error(`Discord HTTP ${res.status}`);
 }
 // Regra exata de postagem (não posta tudo — senão inunda o canal):
-//   1. só matérias NOVAS desta rodada, com capa e texto completo (>700);
+//   1. só matérias com capa e texto completo (>700), publicadas há no
+//      máximo 6 h (pode esperar a vez sem esfriar);
 //   2. só as que estão entre as 5 maiores do dia pela pontuação do Destaque;
-//   3. piso de 50 pontos; no máximo 3 por rodada, maiores primeiro;
-//   4. cada matéria é postada no máximo 1 vez (discord-posted.json).
+//   3. piso de 70 pontos (só as bombásticas); no máximo 1 por rodada;
+//   4. no máximo 1 por hora — mas bombástica de verdade (80+ pts) fura
+//      o intervalo e entra na hora;
+//   5. cada matéria é postada no máximo 1 vez (discord-posted.json).
 // Uma falha de rede/webhook nunca derruba a rodada: registra e segue.
 async function postTopNewsToDiscord(newArticles, merged, full){
   if (!DISCORD_WEBHOOK_URL) { console.log("  Discord: sem webhook configurado (DISCORD_WEBHOOK_NEWS_URL) — nada postado."); return; }
-  if (!newArticles.length) { console.log("  Discord: nenhuma matéria nova — nada postado."); return; }
   let posted = [];
+  let lastPostedAt = 0;
   const postedPath = join(ROOT, DISCORD_POSTED_FILE);
   if (existsSync(postedPath)) {
-    try { posted = JSON.parse(readFileSync(postedPath, "utf8")).posted || []; } catch { posted = []; }
+    try {
+      const state = JSON.parse(readFileSync(postedPath, "utf8"));
+      posted = state.posted || [];
+      // last_posted_at é o campo novo; "updated" é o reserva (o arquivo só
+      // era gravado quando algo era postado, então vale como última postagem).
+      lastPostedAt = new Date(state.last_posted_at || state.updated || 0).getTime() || 0;
+    } catch { posted = []; }
   }
   const postedSet = new Set(posted.map(String));
-  const pool = merged.filter((a) => a.image && full[String(a.id)] && full[String(a.id)].body && full[String(a.id)].body.length > 700);
+  const maxAgeMs = DISCORD_MAX_AGE_HOURS * 3600000;
+  const pool = merged.filter((a) => a.image && full[String(a.id)] && full[String(a.id)].body && full[String(a.id)].body.length > 700
+    && (Date.now() - new Date(a.published_at).getTime()) <= maxAgeMs);
   const scored = pool.map((a) => ({ article: a, score: discordScore(a, full[String(a.id)].body.length) }))
     .sort((x, y) => (y.score - x.score) || (new Date(y.article.published_at) - new Date(x.article.published_at)) || (x.article.id - y.article.id));
   const top5 = new Set(scored.slice(0, 5).map((d) => d.article.id));
-  const newIds = new Set(newArticles.map((a) => a.id));
+  // Trava de cadência: 1 por hora; bombástica (80+ pts) fura a trava.
+  const minsSinceLast = lastPostedAt ? (Date.now() - lastPostedAt) / 60000 : Infinity;
+  const minScoreNow = minsSinceLast < DISCORD_MIN_INTERVAL_MIN ? DISCORD_BOMB_SCORE : DISCORD_MIN_SCORE;
   const candidates = scored
-    .filter((d) => top5.has(d.article.id) && newIds.has(d.article.id) && d.score >= DISCORD_MIN_SCORE && !postedSet.has(String(d.article.id)))
+    .filter((d) => top5.has(d.article.id) && d.score >= minScoreNow && !postedSet.has(String(d.article.id)))
     .slice(0, DISCORD_MAX_PER_RUN);
-  if (!candidates.length) { console.log("  Discord: nenhuma matéria nova no nível do Destaque — nada postado."); return; }
+  if (!candidates.length) {
+    console.log(minsSinceLast < DISCORD_MIN_INTERVAL_MIN
+      ? `  Discord: cadência de 1/hora (última há ${minsSinceLast.toFixed(0)} min) e nenhuma bombástica — nada postado.`
+      : "  Discord: nenhuma matéria no nível do Destaque — nada postado.");
+    return;
+  }
   let sent = 0;
   for (const { article, score } of candidates) {
     try {
@@ -1543,7 +1564,7 @@ async function postTopNewsToDiscord(newArticles, merged, full){
   }
   if (sent > 0) {
     const kept = [...new Set(posted.map(String))].slice(-DISCORD_POSTED_KEEP);
-    writeFileSync(postedPath, JSON.stringify({ updated: new Date().toISOString(), posted: kept }, null, 2) + "\n");
+    writeFileSync(postedPath, JSON.stringify({ updated: new Date().toISOString(), last_posted_at: new Date().toISOString(), posted: kept }, null, 2) + "\n");
     console.log(`  Discord: ${sent} post(s) enviado(s); estado gravado em ${DISCORD_POSTED_FILE} (${kept.length} ids guardados).`);
   }
 }
