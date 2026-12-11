@@ -1,0 +1,83 @@
+# .github/workflows/discord-trailers.yml
+# Postagem automática dos trailers no Discord (canal de mídia, servidor
+# Wagnaoplay) — separado do canal de notícias, nunca misturados.
+#
+# O que acontece em cada rodada (a cada 15 minutos):
+#   1. Lê o videos.js do repositório (alimentado pelo robô de notícias a
+#      cada 5 min a partir dos 9 canais BR no YouTube).
+#   2. Se houver trailer NOVO de destaque — kind "Trailer", publicado nas
+#      últimas 48 h, ainda não postado — manda para o Discord com imagem,
+#      título e link do YouTube. No máximo 2 por rodada, mais recentes
+#      primeiro; cada trailer é postado no máximo 1 vez
+#      (discord-posted-videos.json). Na dúvida, posta menos.
+#   3. Sem o segredo DISCORD_WEBHOOK_TRAILERS_URL, o script só registra e
+#      segue, sem postar nada. Uma falha no Discord nunca derruba a rodada.
+#
+# Observações honestas:
+#   - Este workflow NÃO mexe em videos.js nem no robô de notícias: só lê
+#     o videos.js e commita o arquivo de estado discord-posted-videos.json.
+#   - O robô de notícias commita a cada 5 min; por isso o push aqui faz
+#     pull --rebase antes e tenta até 3 vezes — se o push falhar, a
+#     próxima rodada tenta de novo (o estado só é dado como salvo quando
+#     o push funciona; sem o push, os mesmos trailers seriam repostados).
+#   - Se o repositório ficar 60 dias sem nenhum commit manual, o GitHub
+#     pode pausar os agendamentos; basta abrir a aba Actions e reativar.
+
+name: Postar trailers no Discord
+
+on:
+  schedule:
+    # A cada 15 minutos — os trailers chegam pelo robô de notícias (5 min),
+    # então 15 min é suficiente para não postar em duplicata nem atrasar.
+    - cron: "*/15 * * * *"
+  workflow_dispatch: # permite rodar manualmente em Actions > Run workflow
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vexgame-news-discord-trailers
+  cancel-in-progress: false
+
+jobs:
+  post-trailers:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Instalar o Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Postar trailers destacados no Discord
+        env:
+          # Webhook do canal de mídia do Discord (servidor Wagnaoplay).
+          # O script posta só os trailers novos de destaque (kind
+          # "Trailer", últimas 48 h, no máximo 2 por rodada, sem repetir)
+          # — sem o segredo, ele só registra e segue, sem postar nada.
+          DISCORD_WEBHOOK_TRAILERS_URL: ${{ secrets.DISCORD_WEBHOOK_TRAILERS_URL }}
+        run: node scripts/post-trailers-discord.mjs
+
+      - name: Publicar estado (se houver)
+        run: |
+          git config user.name "vexgame-news-bot"
+          git config user.email "vexgame-news-bot@users.noreply.github.com"
+          # discord-posted-videos.json só existe depois da primeira rodada
+          # (ou da primeira postagem) — o git add de um arquivo inexistente
+          # falha a rodada inteira, por isso o condicional.
+          [ -f discord-posted-videos.json ] && git add discord-posted-videos.json
+          if git diff --cached --quiet; then
+            echo "Nenhuma mudança no estado. Nada para publicar."
+            exit 0
+          fi
+          git commit -m "Discord: estado dos trailers postados — $(date -u +'%Y-%m-%d %H:%M UTC')"
+          # O robô de notícias commita a cada 5 min: rebase antes do push
+          # e até 3 tentativas, para não perder o estado por conflito.
+          for tentativa in 1 2 3; do
+            git pull --rebase origin main && git push && break
+            echo "Push falhou (tentativa $tentativa/3) — tentando de novo..."
+            sleep 10
+          done
+          git status --short --branch
