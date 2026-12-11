@@ -297,6 +297,15 @@ footer b{color:var(--text)}
 .car-slide.active .destaque-media .cover::before{animation:carZoom 6.5s ease-out forwards}
 @keyframes carZoom{from{transform:scale(1)}to{transform:scale(1.07)}}
 .car-slide.active .destaque-body{animation:carFadeUp .5s ease-out}
+/* Secao THE GAME AWARDS 2026 */
+.tga-sec{margin:18px 0 6px;background:linear-gradient(135deg,#1a0b2e,#0d0d1a 60%,#1a0b2e);border:1px solid #ffd60a55;border-radius:16px;padding:18px;box-shadow:0 0 24px #ffd60a22}
+.tga-sec h2{color:#ffd60a;font-size:24px;margin:0 0 4px;text-shadow:0 2px 0 #000}
+.tga-sec .tga-sub{color:#fff;font-size:15px;line-height:1.5;margin:0 0 12px}
+.tga-win{background:#0006;border:1px solid #ffffff22;border-radius:12px;padding:12px 14px;margin:0 0 14px;font-size:14px;line-height:1.6;color:#e5e5e5}
+.tga-win b{color:#ffd60a}
+.tga-more{color:var(--muted);font-size:13px;line-height:1.6;margin:4px 0 0}
+.tga-more b{color:#fff}
+@media(max-width:640px){.tga-sec{padding:14px}.tga-sec h2{font-size:20px}}
 @keyframes carFadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
 /* Selo de categoria do destaque, ao lado do selo "DESTAQUE DO DIA". */
 .destaque-cat{display:inline-block;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:5px 9px;border-radius:20px;background:rgba(245,179,1,.14);border:1px solid #f5b301;color:#ffd76a;margin-left:8px;vertical-align:middle}
@@ -422,6 +431,13 @@ footer b{color:var(--text)}
   <div id="news-view">
     <div class="filters" id="filters"></div>
     <div id="destaque"></div>
+    <section class="tga-sec" id="tga2026">
+      <h2>🏆 THE GAME AWARDS 2026</h2>
+      <p class="tga-sub"><b>GTA 6 é o Jogo do Ano!</b> A cerimônia terminou na madrugada desta sexta (11/12) e estes são os 12 maiores momentos da noite — todos com trailer oficial para assistir aqui mesmo, é só tocar na capa.</p>
+      <div class="tga-win">🏆 <b>PRINCIPAIS VENCEDORES:</b> Jogo do Ano, Direção, Narrativa, Trilha Sonora, Áudio, Atuação (Manni L. Perez, como Lucia) e Ação/Aventura: <b>GTA 6</b> (8 prêmios) • Direção de Arte: <b>Zelda: Ocarina of Time</b> • Ação: <b>Phantom Blade Zero</b> • RPG: <b>The Blood of Dawnwalker</b> • Indie: <b>Mina the Hollower</b> • Multiplayer e Impacto: <b>Big Walk</b> • Luta: <b>Marvel Tōkon: Fighting Souls</b> • Esporte/Corrida: <b>Star Wars: Galactic Racer</b> • Simulação/Estratégia: <b>Pokémon Pokopia</b> • Jogo Mais Aguardado: <b>The Witcher 4</b></div>
+      <div class="grid" id="tga-grid"></div>
+      <p class="tga-more"><b>E mais:</b> Final Fantasy VII Revelation, Spyro: A Realm Beyond, Metro 2039, Tomb Raider: Legacy of Atlantis, The Simpsons: Hit &amp; Run (remaster), Dead Rising: Wreckoning (2028), It Takes Another Two, EXODUS (com demo), Until Dawn 2, The Lord of the Rings: Legolas, Cyberpunk: Night City Stories e a DLC Echoes of Spencer de Resident Evil Requiem. A cobertura completa da TGA continua chegando na grade de notícias abaixo. 👇</p>
+    </section>
     <div id="epic-countdown"></div>
     <div id="next-rel"></div>
     <div id="vex-video"></div>
@@ -431,6 +447,8 @@ footer b{color:var(--text)}
     <div id="mais-lidas"></div>
   </div>
   <div id="videos-view" style="display:none">
+    <h3 class="deal-sec">🏆 THE GAME AWARDS 2026 — OS TRAILERS DA NOITE</h3>
+    <p class="deal-sec-sub">Os 12 maiores anúncios da TGA 2026 com trailer oficial — toque para assistir. O resumo completo está na home, logo abaixo do Destaque do Dia.</p>
     <div class="grid" id="vgrid" style="padding-top:16px"></div>
   </div>
   <div id="deals-view" style="display:none">
@@ -1189,8 +1207,37 @@ function openRelVideo(id){
     <button class="btn ghost" onclick="closeModal('player')">← Voltar</button>`;
   document.getElementById('player').classList.add('open');
 }
+const TGA=[
+ {yt:"rz1B4B2yBZY",title:"Grand Theft Auto VI \u2014 Jogo do Ano",tag:"🏆 GOTY",desc:"O favoritismo se confirmou: GTA 6 levou o Jogo do Ano e dominou a noite com 8 pr\u00eamios, incluindo dire\u00e7\u00e3o, narrativa, trilha sonora e a atua\u00e7\u00e3o de Manni L. Perez como Lucia. O retorno a Vice City com Jason e Lucia, lan\u00e7ado em 19 de novembro para PS5 e Xbox Series X|S, foi o grande nome da noite."},
+ {yt:"MY6Kkd5XR3Q",title:"BioShock: Memento Mori",tag:"🆕 AN\u00daNCIO",desc:"Depois de 13 anos, BioShock voltou \u2014 em dose dupla. A 2K revelou Memento Mori, o novo cap\u00edtulo principal, com um farol preso no gelo e um protagonista que parece n\u00e3o conseguir morrer. E antes dele chega o remake do primeiro BioShock, no in\u00edcio de 2028. O jogo \u00e9 do est\u00fadio Lightkeeper, sob dire\u00e7\u00e3o de Rod Fergusson."},
+ {yt:"gkBKupFHmWc",title:"Injustice 3",tag:"🆕 AN\u00daNCIO",desc:"A luta entre her\u00f3is e vil\u00f5es da DC est\u00e1 de volta: Injustice 3 foi anunciado com Batman e Superman se enfrentando no trailer, e o lan\u00e7amento \u00e9 em abril. \u00c9 a sequ\u00eancia da s\u00e9rie de luta da NetherRealm com os maiores nomes da DC."},
+ {yt:"9m71sMCwWFU",title:"The Witcher 4",tag:"🎬 TRAILER",desc:"Ciri segue como protagonista no novo trailer, que confirmou o retorno de Geralt e apresentou o elenco: Travis Fimmel como o bruxo Zayin e Matthew Lewis como o rei Tankred. A bomba ficou para o final \u2014 Lady Gaga vive Aurelia Vanderhoff, governadora de Cintra que esconde um segredo monstruoso. Lan\u00e7amento em 2028, e o jogo ainda levou o pr\u00eamio de mais aguardado da noite."},
+ {yt:"imHr2syRYNY",title:"Star Wars: Knights of the Old Republic Remake",tag:"🆕 AN\u00daNCIO",desc:"Um dos RPGs mais amados de Star Wars voltou aos holofotes: o remake de Knights of the Old Republic ganhou uma nova revela\u00e7\u00e3o no palco da TGA. O cl\u00e1ssico de 2003, que apresentou Revan e uma das hist\u00f3rias mais famosas dos games, est\u00e1 sendo refeito."},
+ {yt:"mjnP7ZsvyFI",title:"Judas",tag:"🎬 TRAILER",desc:"O novo jogo de Ken Levine, criador de BioShock, finalmente mostrou gameplay e ganhou janela de lan\u00e7amento: chega em 2027. Judas \u00e9 um FPS de fic\u00e7\u00e3o cient\u00edfica em que suas escolhas mudam o rumo da hist\u00f3ria \u2014 e o trailer mostrou que a ambi\u00e7\u00e3o continua enorme."},
+ {yt:"Y9Fw6ZhqndA",title:"Resident Evil Veronica",tag:"🎬 TRAILER",desc:"A Capcom atendeu um pedido antigo dos f\u00e3s: Resident Evil Veronica ganhou um trailer grande, com cutscenes e gameplay, e ainda concorreu a jogo mais aguardado da noite. O cap\u00edtulo estrelado por Claire e Chris Redfield, um dos mais sombrios da s\u00e9rie, est\u00e1 de volta."},
+ {yt:"wtjGNj3tBtg",title:"God of War: Laufey",tag:"🆕 AN\u00daNCIO",desc:"A saga n\u00f3rdica continua por outro \u00e2ngulo: God of War: Laufey foi anunciado com um trailer apote\u00f3tico e chega ao PS5 em 2027. O jogo \u00e9 centrado em Laufey, a Faye, esposa de Kratos e m\u00e3e de Atreus, e tamb\u00e9m concorreu a jogo mais aguardado da noite."},
+ {yt:"mqvsf7MhJZ8",title:"Tales of the Abyss Reprise",tag:"🆕 AN\u00daNCIO",desc:"Um dos JRPGs mais queridos do PS2 est\u00e1 de volta em um remake completo: Tales of the Abyss Reprise chega em 2027 para PS5, Xbox Series X|S, Switch 2 e PC. O cl\u00e1ssico de 2005 ganha visuais refeitos, combate novo e at\u00e9 o roteiro reescrito pelo autor original, com a m\u00fasica Karma regravada."},
+ {yt:"F2yrbkEypxU",title:"Kingdom Hearts 4",tag:"🎬 TRAILER",desc:"Sora est\u00e1 de volta no novo trailer de Kingdom Hearts 4, que mostrou um mundo in\u00e9dito \u2014 Zootopia \u2014 e a apari\u00e7\u00e3o de Vincent Valentine, de Final Fantasy 7. A Square Enix n\u00e3o deu data, mas o trailer empolgou os f\u00e3s."},
+ {yt:"F5d_0lerlL8",title:"Armored Core: Prisoner's Vigil",tag:"🆕 AN\u00daNCIO",desc:"A FromSoftware anunciou um novo Armored Core: Prisoner's Vigil, com o primeiro trailer exibido na premia\u00e7\u00e3o. A s\u00e9rie de combate entre mechas gigantes volta depois do sucesso de Fires of Rubicon."},
+ {yt:"y1LmAyZke7s",title:"Back 4 Blood 2",tag:"🆕 AN\u00daNCIO",desc:"Os zumbis est\u00e3o de volta: Back 4 Blood 2 foi anunciado oficialmente, com trailer na premia\u00e7\u00e3o. A sequ\u00eancia do shooter cooperativo de zumbis da Turtle Rock \u00e9 um dos retornos mais pedidos pelos f\u00e3s de co-op."}
+];
+function tgaCard(t){return `<article class="card" onclick="openTgaVideo('${t.yt}')">
+      <div class="vthumb"><img src="https://i.ytimg.com/vi/${t.yt}/hqdefault.jpg" alt="Trailer oficial de ${esc(t.title)}" loading="lazy"><span class="play">\u25b6</span></div>
+      <div class="meta"><span class="src">THE GAME AWARDS 2026</span><span>${esc(t.tag)}</span><span>Trailer oficial</span></div>
+      <h3>${esc(t.title)}</h3><p>${esc(t.desc)}</p>
+    </article>`;}
+function renderTga(){const el=document.getElementById('tga-grid');if(el)el.innerHTML=TGA.map(tgaCard).join('');}
+function openTgaVideo(yt){const t=TGA.find(x=>x.yt===yt);if(!t)return;
+  document.getElementById('player-content').innerHTML=`
+    <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/${yt}?autoplay=1&rel=0" title="Trailer oficial de ${esc(t.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <h2 style="margin-top:14px">${esc(t.title)}</h2>
+    <div class="meta"><span class="src">THE GAME AWARDS 2026</span><span>${esc(t.tag)}</span><span>Trailer oficial</span></div>
+    <p>${esc(t.desc)}</p>
+    <a class="btn" href="https://www.youtube.com/watch?v=${yt}" target="_blank" rel="noopener">Abrir no YouTube \u2197</a>
+    <button class="btn ghost" onclick="closeModal('player')">\u2190 Voltar</button>`;
+  document.getElementById('player').classList.add('open');}
 function renderVideos(){
-  document.getElementById('vgrid').innerHTML=VIDEOS.map(v=>`
+  document.getElementById('vgrid').innerHTML=TGA.map(tgaCard).join('')+VIDEOS.map(v=>`
     <article class="card" onclick="openVideo('${v.video_id}')">
       <div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg" alt="Capa de ${esc(v.game)}" loading="lazy"><span class="play">▶</span><span class="dur">${fmtDur(v.duration_seconds)}</span></div>
       <div class="meta"><span class="src">${esc(v.channel.toUpperCase())}</span><span>${esc(v.kind)}</span>${v.week_launch?'<span>🔥 Lançamento da semana</span>':''}</div>
@@ -1217,6 +1264,7 @@ document.getElementById('reader').addEventListener('click',e=>{if(e.target.id===
 document.getElementById('player').addEventListener('click',e=>{if(e.target.id==='player')closeModal('player')});
 document.getElementById('about').addEventListener('click',e=>{if(e.target.id==='about')closeModal('about')});
 render();
+renderTga();
 // Link direto para uma matéria: https://vexgamenews.com.br/?noticia=<id>
 // (é o link que os botões de compartilhar usam). Abre a matéria na hora.
 (function(){ try{ const q = new URLSearchParams(location.search); const id = parseInt(q.get('noticia') || '', 10); if(id && ARTICLES.some(a=>a.id===id)) openArticle(id); const rid = q.get('lancamento') || ''; if(rid && REL.some(g=>g.id===rid)){ showTab('rel'); openRel(rid); } const pid = q.get('promocao') || ''; if(pid){ showTab('deals'); setTimeout(function(){ const el = document.querySelector('[data-deal="'+pid+'"]'); if(el){ el.scrollIntoView({behavior:'smooth', block:'center'}); el.classList.add('flash'); setTimeout(function(){ el.classList.remove('flash'); }, 3000); } }, 300); } }catch(e){} })();
