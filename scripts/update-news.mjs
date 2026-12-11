@@ -126,8 +126,8 @@ const IMAGE_FETCH_BUDGET_MS = 90000; // teto total de busca de capas por rodada
 // Sem o segredo, esta seção só registra e segue: a atualização do
 // site nunca depende do Discord.
 const DISCORD_WEBHOOK_URL = process.env.DISCORD_WEBHOOK_NEWS_URL || "";
-const DISCORD_MAX_PER_RUN = 3; // no máximo 3 matérias por rodada
-const DISCORD_MIN_SCORE = 50; // piso de "alto nível" (mesma escala do Destaque)
+const DISCORD_MAX_PER_RUN = 1; // no máximo 1 matéria por rodada (redução forte pedida pelo Wagner em 11/12/2026: não inundar o Discord)
+const DISCORD_MIN_SCORE = 70; // piso de "bombástica" (mesma escala do Destaque; era 50, subiu em 11/12/2026 a pedido do Wagner)
 const DISCORD_POSTED_FILE = "discord-posted.json"; // estado: ids já postados
 const DISCORD_POSTED_KEEP = 500; // ids guardados no arquivo de estado
 const DISCORD_SITE_URL = "https://vexgamenews.com.br";
