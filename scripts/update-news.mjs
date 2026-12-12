@@ -504,14 +504,46 @@ async function fetchOgImage(link) {
   }
 }
 
-function categorize(title) {
-  const t = title.toLowerCase();
-  if (/\breview\b|\banálise\b|reviewed/.test(t)) return "Reviews";
+// Categorias do site (12/12/2026, pedido do Wagner): Games / Filmes /
+// Séries / Animes + formatos (Ofertas/Trailers/Lançamentos/Reviews).
+// Antes quase tudo caía em "Notícias" (177/200). Regras em PT-BR usando
+// título, resumo e a seção do link (Critical Hits entrega a editoria na
+// URL: /anime/, /cinema-e-tv/, /games/). Fora da editoria de tela, filme/
+// série só entra com sinal no TÍTULO — matéria de jogo que cita filme ou
+// série de passagem fica em Games; adaptação anunciada no título é sobre
+// o filme/série, então entra na categoria certa. Temporada/episódio de
+// jogo (passe de temporada, bastidores) não vira Séries.
+function categorize(title, excerpt = "", source = "", link = "") {
+  const t = (title || "").toLowerCase();
+  const x = (excerpt || "").toLowerCase();
+  const l = (link || "").toLowerCase();
+  const all = t + " " + x;
+  const secAnime = /\/(animes?|quadrinhos|manga)\//.test(l);
+  const secTela = /\/(cinema-e-tv|filmes?|series?|tv|cinema)\//.test(l);
+  const secGames = /\/(games?|dicas|card-games)\//.test(l);
+  const animeTitle = /\banimes?\b|mangá|\bmanga\b|crunchyroll|one piece|naruto|dragon ball|demon slayer|jujutsu|attack on titan|shingeki|my hero academia|boku no hero|chainsaw man|spy x family|frieren|solo leveling/.test(t);
+  const filmeTxt = /\bfilmes?\b|bilheteria|estreia nos cinemas|longa-metragem|live-action|live action/.test(all);
+  const serieTxt = /\bséries?\b|showrunner|\bpiloto\b|renovação|renovada/.test(all);
+  const temporadaTxt = /\btemporada\b|\bepisódios?\b/.test(all);
+  const gameSeason = secGames || /\b(jogo|gameplay|atualização|patch|dlc|passe de batalha|bastidores)\b/.test(t);
+  if (secAnime || animeTitle || /crunchyroll/.test(all)) return "Animes";
+  if (secTela) {
+    if (serieTxt || (temporadaTxt && !filmeTxt)) return "Séries";
+    return "Filmes";
+  }
+  const filmeTitle = /\bfilmes?\b|bilheteria|estreia nos cinemas|longa-metragem|live-action|live action/.test(t);
+  const serieTitle = /\bséries?\b|showrunner/.test(t) ||
+    (/\btemporada\b|\bepisódios?\b/.test(t) && !gameSeason &&
+     /\b(netflix|hbo|disney|prime video|streaming|filmagens|elenco|ator|atriz)\b/.test(all));
+  if (filmeTitle && !serieTitle) return "Filmes";
+  if (serieTitle && !filmeTitle) return "Séries";
+  if (filmeTitle && serieTitle)
+    return t.search(/\bfilmes?\b|bilheteria/) < t.search(/\bséries?\b|\btemporada\b/) ? "Filmes" : "Séries";
+  if (/\/reviews?\//.test(l) || /\breview\b|\banálise\b|reviewed/.test(t)) return "Reviews";
+  if (/\/ofertas?\//.test(l) || /\bdeal\b|\bdiscount\b|\bsale\b|\boferta\b|\bdesconto\b|free\b.*\bgame\b|\bgrátis\b|\bgratuito\b/.test(t)) return "Ofertas";
   if (/\btrailer\b/.test(t)) return "Trailers";
-  if (/\bdeal\b|\bdiscount\b|\bsale\b|\boferta\b|\bdesconto\b|free\b.*\bgame\b/.test(t)) return "Ofertas";
-  if (/\besports?\b|tournament|championship/.test(t)) return "Esports";
   if (/\blaunch\b|launches\b|released\b|release date\b|coming out|lançamento/.test(t)) return "Lançamentos";
-  return "Notícias";
+  return "Games";
 }
 
 function parseFeed(xml, source, opts = {}) {
@@ -1799,7 +1831,7 @@ async function main() {
       excerpt: item.excerpt || GENERIC_SUMMARY,
       source: item.source,
       source_br: true,
-      category: categorize(titleFinal),
+      category: categorize(titleFinal, item.excerpt, item.source, item.link),
       published_at: item.published_at,
       link: item.link,
       image: coverImg || null,
@@ -1978,6 +2010,15 @@ async function main() {
   const merged = [...translated, ...manualArticles, ...existing.filter((a) => !manualById.has(String(a.id)))]
     .sort((a, b) => new Date(b.published_at) - new Date(a.published_at))
     .slice(0, MAX_ARTICLES);
+  // Categorias recalculadas para a lista inteira (novas, próprias e as
+  // que já estavam no site com "Notícias"/"Xbox" antigos) — assim a
+  // organização Games/Filmes/Séries/Animes vale retroativamente.
+  const catCount = {};
+  for (const a of merged) {
+    a.category = categorize(a.title, a.excerpt, a.source, a.link);
+    catCount[a.category] = (catCount[a.category] || 0) + 1;
+  }
+  console.log("  Categorias: " + Object.entries(catCount).sort((x, y) => y[1] - x[1]).map(([c, n]) => `${c} ${n}`).join(" | "));
   const keptIds = new Set(merged.map((a) => String(a.id)));
   const full = {};
   for (const a of merged) {
