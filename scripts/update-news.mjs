@@ -101,7 +101,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = process.cwd(); // no Actions, o job roda na raiz do repositório
-const MAX_ARTICLES = 200;
+const MAX_ARTICLES = 200; // retenção das matérias de outras fontes; as próprias (VEXGAME NEWS/manual) ficam sempre, além das 200
 const MAX_NEW_PER_RUN = 12; // protege as cotas gratuitas de tradução (só as gringas contam)
 const MAX_BR_NEW_PER_RUN = 12; // matérias BR novas por rodada (já em PT-BR, sem tradução — o limite aqui é só para não virar o site de uma vez)
 const MAX_FULL_NEW_PER_RUN = 12; // v5: texto completo — 12 matérias novas por rodada (era 8). Quando o agendamento falha e entram ~19 novas de uma vez, 2 por rodada não davam conta e o total com texto caía rodada após rodada.
@@ -2185,10 +2185,25 @@ async function main() {
   for (const a of backfillCandidates) await tryFullBody(a, false);
   console.log(`  Texto completo: novos ok ${bodyStats.newOk} | novos bloqueados ${bodyStats.newBlocked} | novos sem texto ${bodyStats.newNoText} | novos sem tradução ${bodyStats.newTransFail} | backfill ok ${bodyStats.backfillOk} | backfill bloqueados ${bodyStats.backfillBlocked} | backfill sem texto ${bodyStats.backfillNoText} | backfill sem tradução ${bodyStats.backfillTransFail} | adiados (aguardando retry) ${bodyStats.skippedRetry}`);
 
-  // 5. Montar a lista final: novas BR + antigas, máx. 200 (MAX_ARTICLES).
-  const merged = [...translated, ...manualArticles, ...existing.filter((a) => !manualById.has(String(a.id)))]
+  // 5. Montar a lista final: novas BR + antigas. A retenção de 200
+  // (MAX_ARTICLES) vale só para as outras fontes: matéria própria
+  // (manual-articles.json / source "VEXGAME NEWS") NUNCA sai da lista
+  // (aprovado pelo Wagner em 12/12/2026) — entra além das 200, ordenada
+  // pela data normalmente. Total = 200 + próprias. As próprias antigas
+  // que já tinham sido empurradas para fora voltam do manual-articles.json.
+  const isOwnArticle = (a) => manualById.has(String(a.id)) || a.source === "VEXGAME NEWS";
+  const byIdFinal = new Map();
+  for (const a of [...translated, ...manualArticles, ...existing.filter((x) => !manualById.has(String(x.id)))]) {
+    if (!byIdFinal.has(String(a.id))) byIdFinal.set(String(a.id), a); // sem duplicar id
+  }
+  const allFinal = [...byIdFinal.values()];
+  const ownFinal = allFinal.filter(isOwnArticle);
+  const othersFinal = allFinal.filter((a) => !isOwnArticle(a))
     .sort((a, b) => new Date(b.published_at) - new Date(a.published_at))
     .slice(0, MAX_ARTICLES);
+  const merged = [...othersFinal, ...ownFinal]
+    .sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
+  console.log(`  Retenção: ${othersFinal.length} de outras fontes (teto ${MAX_ARTICLES}) + ${ownFinal.length} próprias fixas = ${merged.length} no total`);
   // Categorias recalculadas para a lista inteira (novas, próprias e as
   // que já estavam no site com "Notícias"/"Xbox" antigos) — assim a
   // organização Games/Filmes/Séries/Animes vale retroativamente.
