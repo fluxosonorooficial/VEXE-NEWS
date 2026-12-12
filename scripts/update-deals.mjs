@@ -4,7 +4,9 @@
 // pela própria loja, buscada a cada rodada) + GOG (preços em USD convertidos
 // para R$ pela taxa pública do dia, buscada a cada rodada — a GOG não vende
 // em reais) + Epic Games Store (jogos grátis, preço original em R$) + Steam
-// grátis para jogar. Nenhuma taxa é fixa ou inventada: toda conversão usa
+// grátis para jogar + CONSOLES: Xbox, PlayStation e Nintendo, preços em
+// R$ direto das lojas brasileiras oficiais (sem conversão nenhuma).
+// Nenhuma taxa é fixa ou inventada: toda conversão usa
 // uma taxa buscada na hora, a cada rodada.
 // A Green Man Gaming NÃO entra (site bloqueia robôs com desafio em JS, sem
 // API pública) e os jogos PAGOS da Epic também não (Cloudflare em tudo,
@@ -443,6 +445,180 @@ function applyHistory(history, deals) {
     else if (e.lowest < sale) d.lowestLabel = fmtBRL(e.lowest);
   }
 }
+// ===== PROMOÇÕES DE CONSOLE (Xbox, PlayStation, Nintendo) =====
+// Pedido do Wagner em 12/12/2026: promoção de console na aba, sempre
+// atualizada. Preços SEMPRE em reais, direto da loja brasileira oficial
+// de cada plataforma — nenhuma conversão de moeda aqui.
+// Resiliência igual à Nuuvem: se uma loja falhar numa rodada, reaproveita
+// as ofertas dela da rodada anterior (até 72h) sem quebrar as outras.
+const UA_BROWSER = { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36" };
+function prevFallback(prev, key) {
+  const list = prev?.[key];
+  if (!Array.isArray(list) || !list.length) return [];
+  const m = String(prev.generated_at || "").match(/(\d{2})\/(\d{2})\/(\d{4}), (\d{2}):(\d{2})/);
+  if (!m) return list;
+  const gen = new Date(`${m[3]}-${m[2]}-${m[1]}T${m[4]}:${m[5]}:00-03:00`);
+  if (Number.isNaN(gen.getTime()) || Date.now() - gen.getTime() > 72 * 3600 * 1000) return [];
+  return list;
+}
+
+// Xbox: a página oficial de ofertas (sales-and-specials) traz os IDs dos
+// jogos em promoção no estado embutido; o preço em R$ vem do catálogo
+// oficial da Microsoft com market=BR. Preço público = disponibilidade com
+// ação "Gift" (a de "Purchase" sozinha pode ser preço de assinante Game
+// Pass, mais baixo — não é o preço para todo mundo).
+async function xboxDeals() {
+  const res = await fetch("https://www.xbox.com/pt-BR/promotions/sales/sales-and-specials", { headers: UA_BROWSER, signal: AbortSignal.timeout(30000) });
+  if (!res.ok) throw new Error("Xbox página de ofertas HTTP " + res.status);
+  const html = await res.text();
+  const ids = [];
+  const marker = "__PRELOADED_STATE__ = ";
+  const start = html.indexOf(marker);
+  if (start < 0) throw new Error("Xbox: estado embutido não encontrado");
+  // Recorta o objeto JSON do estado contando chaves (respeitando strings)
+  // e parseia de verdade — regex em JSON aninhado desalinharia os IDs.
+  let i = start + marker.length, depth = 0, inStr = false, esc = false, end = -1;
+  for (; i < html.length; i++) {
+    const c = html[i];
+    if (inStr) { if (esc) esc = false; else if (c === "\\") esc = true; else if (c === '"') inStr = false; continue; }
+    if (c === '"') inStr = true;
+    else if (c === "{") depth++;
+    else if (c === "}") { depth--; if (depth === 0) { end = i + 1; break; } }
+  }
+  if (end < 0) throw new Error("Xbox: JSON do estado incompleto");
+  const state = JSON.parse(html.slice(start + marker.length, end));
+  const walk = (o) => {
+    if (!o || typeof o !== "object") return;
+    if (o.productSummaries && typeof o.productSummaries === "object") {
+      for (const k of Object.keys(o.productSummaries)) if (!ids.includes(k)) ids.push(k);
+    }
+    for (const v of Object.values(o)) walk(v);
+  };
+  walk(state);
+  if (!ids.length) throw new Error("Xbox: nenhum ID de produto na página de ofertas");
+  const items = [];
+  for (let i = 0; i < ids.length; i += 40) {
+    const chunk = ids.slice(i, i + 40);
+    const url = `https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=${chunk.join(",")}&market=BR&languages=pt-br`;
+    const r = await fetch(url, { headers: UA_BROWSER, signal: AbortSignal.timeout(30000) });
+    if (!r.ok) throw new Error("Xbox catálogo HTTP " + r.status);
+    const data = await r.json();
+    for (const p of data.Products || []) {
+      const lp = (p.LocalizedProperties || [])[0] || {};
+      const title = (lp.ProductTitle || "").trim();
+      if (!title) continue;
+      let gift = null, purchase = null;
+      for (const s of p.DisplaySkuAvailabilities || []) {
+        for (const a of s.Availabilities || []) {
+          const pr = a.OrderManagementData?.Price || {};
+          if (pr.CurrencyCode !== "BRL" || !(pr.MSRP > 0) || !(pr.ListPrice > 0)) continue;
+          const cand = { sale: pr.ListPrice, normal: pr.MSRP };
+          if ((a.Actions || []).includes("Gift")) { if (!gift || cand.sale < gift.sale) gift = cand; }
+          else if (!purchase || cand.sale < purchase.sale) purchase = cand;
+        }
+      }
+      const best = gift || purchase;
+      if (!best || best.normal <= best.sale) continue;
+      const discount = Math.round((1 - best.sale / best.normal) * 100);
+      if (discount < 20) continue;
+      const imgs = lp.Images || [];
+      const pick = ["SuperHeroArt", "TitledHeroArt", "BrandedKeyArt", "Poster", "BoxArt"]
+        .map((purpose) => imgs.find((im) => im.ImagePurpose === purpose))
+        .find(Boolean) || imgs[0];
+      let image = pick?.Uri || null;
+      if (image && image.startsWith("//")) image = "https:" + image;
+      if (image) image += (image.includes("?") ? "&" : "?") + "w=616&h=353";
+      items.push({ title, image, store: "Xbox", platform: "Xbox", currency: "BRL", link: `https://www.xbox.com/pt-BR/games/store/${slugify(title)}/${p.ProductId}`, saleLabel: fmtBRL(best.sale), normalLabel: fmtBRL(best.normal), discount });
+    }
+  }
+  items.sort((a, b) => b.discount - a.discount || parseBRL(b.normalLabel) - parseBRL(a.normalLabel));
+  return items.slice(0, 16);
+}
+
+// PlayStation: API GraphQL pública da PS Store (a mesma do site, sem
+// login), locale pt-BR = preços em R$. As categorias "deals" vêm vazias
+// no Brasil, então varremos os mais vendidos de PS5 e PS4 (2 páginas de
+// 100 em cada) e filtramos quem está com desconto de verdade, fora preço
+// exclusivo de assinante PS Plus (isTiedToSubscription).
+async function playstationDeals() {
+  const HASH = "9845afc0dbaab4965f6563fffc703f588c8e76792000e8610843b8d3ee9c4c09";
+  const cats = ["4cbf39e2-5749-4970-ba81-93a489e4570c", "44d8bb20-653e-431e-8ad0-c0a365f68d2f"]; // PS5, PS4
+  const byId = new Map();
+  for (const cid of cats) {
+    for (const offset of [0, 100]) {
+      const vars = { id: cid, pageArgs: { size: 100, offset }, sortBy: { name: "sales30", isAscending: false }, filterBy: [], facetOptions: [] };
+      const ext = { persistedQuery: { version: 1, sha256Hash: HASH } };
+      const url = "https://web.np.playstation.com/api/graphql/v1/op?operationName=categoryGridRetrieve&variables=" + encodeURIComponent(JSON.stringify(vars)) + "&extensions=" + encodeURIComponent(JSON.stringify(ext));
+      const res = await fetch(url, { headers: { ...UA_BROWSER, "x-psn-store-locale-override": "pt-BR", "x-apollo-operation-name": "categoryGridRetrieve", "apollo-require-preflight": "true" }, signal: AbortSignal.timeout(30000) });
+      if (!res.ok) throw new Error("PS Store HTTP " + res.status);
+      const data = await res.json();
+      const grid = data?.data?.categoryGridRetrieve;
+      if (!grid) throw new Error("PS Store: resposta sem categoryGridRetrieve");
+      for (const p of grid.products || []) {
+        const pr = p.price || {};
+        if (pr.isTiedToSubscription || pr.isFree) continue;
+        const normal = parseBRL(pr.basePrice);
+        const sale = parseBRL(pr.discountedPrice);
+        if (normal == null || sale == null || normal <= sale) continue;
+        const discount = Math.round((1 - sale / normal) * 100);
+        if (discount < 20 || !p.name || !p.id) continue;
+        const media = p.media || [];
+        const img = media.find((m) => m.role === "GAMEHUB_COVER_ART" && m.type === "IMAGE")
+          || media.find((m) => m.role === "MASTER" && m.type === "IMAGE")
+          || media.find((m) => m.type === "IMAGE");
+        const platforms = (p.platforms || []).join(" / ");
+        byId.set(p.id, { title: p.name.trim(), image: img?.url || null, store: "PlayStation", platform: platforms || "PlayStation", currency: "BRL", link: `https://store.playstation.com/pt-br/product/${p.id}`, saleLabel: fmtBRL(sale), normalLabel: fmtBRL(normal), discount });
+      }
+    }
+  }
+  const items = [...byId.values()];
+  items.sort((a, b) => b.discount - a.discount || parseBRL(b.normalLabel) - parseBRL(a.normalLabel));
+  return items.slice(0, 16);
+}
+
+// Nintendo: índice público de busca da eShop BR (Algolia, chave de leitura
+// do próprio site) com o filtro "Deals" dá os candidatos; o preço oficial
+// em R$ é confirmado um a um na API de preços da Nintendo (api.ec), então
+// só entra quem está com desconto AGORA. Limitação conhecida: o índice é
+// da era Switch (sem exclusivos de Switch 2) — preço e desconto, porém,
+// são sempre os atuais da loja brasileira.
+async function nintendoDeals() {
+  const headers = { "X-Algolia-API-Key": "c4da8be7fd29f0f5bfa42920b0a99dc7", "X-Algolia-Application-Id": "U3B6GR4UA3", "Content-Type": "application/json" };
+  const hits = [];
+  for (let page = 0; page < 6; page++) {
+    const params = `query=&hitsPerPage=100&page=${page}&filters=${encodeURIComponent('generalFilters:"Deals"')}&attributesToRetrieve=${encodeURIComponent('["title","nsuid","slug","horizontalHeaderImage"]')}`;
+    const res = await fetch("https://U3B6GR4UA3-dsn.algolia.net/1/indexes/ncom_game_pt_br/query", { method: "POST", headers, body: JSON.stringify({ params }), signal: AbortSignal.timeout(30000) });
+    if (!res.ok) throw new Error("Nintendo busca HTTP " + res.status);
+    const data = await res.json();
+    hits.push(...(data.hits || []));
+    if (hits.length >= (data.nbHits || 0)) break;
+  }
+  const byNsuid = new Map();
+  for (const h of hits) if (h.nsuid && h.title && h.slug) byNsuid.set(String(h.nsuid), h);
+  const ids = [...byNsuid.keys()];
+  if (!ids.length) throw new Error("Nintendo: nenhum candidato no índice");
+  const items = [];
+  for (let i = 0; i < ids.length; i += 50) {
+    const chunk = ids.slice(i, i + 50);
+    const res = await fetch(`https://api.ec.nintendo.com/v1/price?country=BR&lang=pt&ids=${chunk.join(",")}`, { headers: UA_BROWSER, signal: AbortSignal.timeout(30000) });
+    if (!res.ok) throw new Error("Nintendo preços HTTP " + res.status);
+    const data = await res.json();
+    for (const p of data.prices || []) {
+      const reg = p.regular_price, dis = p.discount_price;
+      if (!reg || !dis || reg.currency !== "BRL") continue;
+      const normal = parseFloat(reg.raw_value), sale = parseFloat(dis.raw_value);
+      if (!Number.isFinite(normal) || !Number.isFinite(sale) || normal <= sale) continue;
+      const discount = Math.round((1 - sale / normal) * 100);
+      if (discount < 20) continue;
+      const h = byNsuid.get(String(p.title_id));
+      if (!h) continue;
+      items.push({ title: h.title.trim(), image: h.horizontalHeaderImage || null, store: "Nintendo", platform: "Nintendo Switch", currency: "BRL", link: `https://www.nintendo.com/pt-br/store/products/${h.slug}/`, saleLabel: fmtBRL(sale), normalLabel: fmtBRL(normal), discount });
+    }
+  }
+  items.sort((a, b) => b.discount - a.discount || parseBRL(b.normalLabel) - parseBRL(a.normalLabel));
+  return items.slice(0, 16);
+}
+
 async function main() {
   const outIdx = process.argv.indexOf("--out");
   const outDir = outIdx >= 0 ? process.argv[outIdx + 1] : ".";
@@ -460,12 +636,21 @@ async function main() {
   const gog = await gogDeals().catch((e) => { console.error("GOG falhou:", e.message); return []; });
   const epic = await epicFreeGames().catch((e) => { console.error("Epic grátis falhou:", e.message); return { current: [], upcoming: [] }; });
   const f2p = await steamFreeToPlay().catch((e) => { console.error("Steam F2P falhou:", e.message); return []; });
+  const consoleFallback = (key, label) => (e) => {
+    console.error(label + " falhou:", e.message);
+    const fb = prevFallback(prev, key);
+    if (fb.length) console.log(`${label}: usando ${fb.length} ofertas da rodada anterior (geradas em ${prev.generated_at})`);
+    return fb;
+  };
+  const xbox = await xboxDeals().catch(consoleFallback("xbox_br", "Xbox"));
+  const playstation = await playstationDeals().catch(consoleFallback("playstation_br", "PlayStation"));
+  const nintendo = await nintendoDeals().catch(consoleFallback("nintendo_br", "Nintendo"));
   // Mesmo jogo em duas lojas: o segundo ganha o nome da loja no título,
   // para o slug da página de compartilhamento e o id do botão não
   // colidirem (a primeira ocorrência, da Steam, fica como está — os links
   // de compartilhamento antigos continuam valendo).
   const seenTitles = new Set();
-  for (const d of [...steam, ...nuuvem, ...ig, ...gog]) {
+  for (const d of [...steam, ...nuuvem, ...ig, ...gog, ...xbox, ...playstation, ...nintendo]) {
     const key = d.title.toLowerCase();
     if (seenTitles.has(key)) d.title = `${d.title} (${d.store})`;
     else seenTitles.add(key);
@@ -474,28 +659,34 @@ async function main() {
   const generated = now.toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo" }) + " (Brasília)";
   const todayLabel = now.toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" });
   const history = readHistory(fs, path, outDir);
-  const paidDeals = [...steam, ...nuuvem, ...ig, ...gog];
+  const paidDeals = [...steam, ...nuuvem, ...ig, ...gog, ...xbox, ...playstation, ...nintendo];
   updateHistory(history, paidDeals, todayLabel);
   applyHistory(history, paidDeals);
   fs.writeFileSync(path.join(outDir, "price-history.json"), JSON.stringify(history, null, 1) + "\n");
-  const payload = { generated_at: generated, steam_br: steam, nuuvem_br: nuuvem, ig_br: ig, gog_br: gog, free_games: { epic_current: epic.current, epic_upcoming: epic.upcoming, steam_f2p: f2p } };
+  const payload = { generated_at: generated, steam_br: steam, nuuvem_br: nuuvem, ig_br: ig, gog_br: gog, xbox_br: xbox, playstation_br: playstation, nintendo_br: nintendo, free_games: { epic_current: epic.current, epic_upcoming: epic.upcoming, steam_f2p: f2p } };
   fs.writeFileSync(path.join(outDir, "deals.js"), "window.VEX_DEALS = " + JSON.stringify(payload, null, 1) + ";\n");
   const allDeals = [
     ...steam,
     ...nuuvem,
     ...ig,
     ...gog,
+    ...xbox,
+    ...playstation,
+    ...nintendo,
     ...epic.current,
     ...epic.upcoming.map((d) => ({ ...d, _soon: true })),
     ...f2p,
   ];
   await writeSharePages(fs, path, outDir, allDeals);
-  console.log(`deals.js (tudo em R$): Steam BRL ${steam.length} | Nuuvem BRL ${nuuvem.length} | IG BRL ${ig.length} | GOG BRL ${gog.length} | Epic grátis agora ${epic.current.length} | Epic em breve ${epic.upcoming.length} | Steam F2P ${f2p.length} | gerado ${generated}`);
+  console.log(`deals.js (tudo em R$): Steam BRL ${steam.length} | Nuuvem BRL ${nuuvem.length} | IG BRL ${ig.length} | GOG BRL ${gog.length} | Xbox BRL ${xbox.length} | PlayStation BRL ${playstation.length} | Nintendo BRL ${nintendo.length} | Epic grátis agora ${epic.current.length} | Epic em breve ${epic.upcoming.length} | Steam F2P ${f2p.length} | gerado ${generated}`);
   console.log("Epic grátis:", epic.current.map((d) => `${d.title} até ${d.untilLabel}`).join(" | ") || "(nenhum no momento)");
   console.log("Steam:", steam.slice(0, 5).map((d) => `${d.title} -${d.discount}% ${d.saleLabel}`).join(" | "));
   console.log("Nuuvem:", nuuvem.slice(0, 5).map((d) => `${d.title} -${d.discount}% ${d.saleLabel}`).join(" | "));
   console.log("IG:", ig.slice(0, 5).map((d) => `${d.title} -${d.discount}% ${d.saleLabel}`).join(" | "));
   console.log("GOG:", gog.slice(0, 5).map((d) => `${d.title} -${d.discount}% ${d.saleLabel}`).join(" | "));
+  console.log("Xbox:", xbox.slice(0, 5).map((d) => `${d.title} -${d.discount}% ${d.saleLabel}`).join(" | "));
+  console.log("PlayStation:", playstation.slice(0, 5).map((d) => `${d.title} -${d.discount}% ${d.saleLabel}`).join(" | "));
+  console.log("Nintendo:", nintendo.slice(0, 5).map((d) => `${d.title} -${d.discount}% ${d.saleLabel}`).join(" | "));
   console.log(`histórico de preço: ${Object.keys(history).length} jogos acompanhados`);
 }
 main();
