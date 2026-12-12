@@ -1,5 +1,5 @@
 window.VEX_DEALS = {
- "generated_at": "11/12/2026, 01:54:15 (Brasília)",
+ "generated_at": "12/12/2026, 01:40:10 (Brasília)",
  "steam_br": [
   {
    "title": "Dying Light 2 Stay Human: Reloaded Edition",
@@ -42,16 +42,6 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 199,99"
   },
   {
-   "title": "The Walking Dead: The Telltale Definitive Series",
-   "discount": 90,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/header.jpg",
-   "store": "Steam",
-   "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1449690/?cc=br",
-   "saleLabel": "R$ 13,49",
-   "normalLabel": "R$ 134,99"
-  },
-  {
    "title": "Dying Light",
    "discount": 90,
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/header.jpg",
@@ -92,14 +82,14 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 179,99"
   },
   {
-   "title": "theHunter: Call of the Wild™",
-   "discount": 85,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518790/header.jpg",
+   "title": "DRAGON BALL FighterZ",
+   "discount": 84,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/518790/?cc=br",
-   "saleLabel": "R$ 8,99",
-   "normalLabel": "R$ 59,99"
+   "link": "https://store.steampowered.com/app/678950/?cc=br",
+   "saleLabel": "R$ 37,20",
+   "normalLabel": "R$ 232,50"
   },
   {
    "title": "Assassin's Creed® Odyssey",
@@ -112,6 +102,16 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 179,99"
   },
   {
+   "title": "Resident Evil 2",
+   "discount": 80,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/header.jpg",
+   "store": "Steam",
+   "currency": "BRL",
+   "link": "https://store.steampowered.com/app/883710/?cc=br",
+   "saleLabel": "R$ 33,80",
+   "normalLabel": "R$ 169,00"
+  },
+  {
    "title": "BioShock™ (2007)",
    "discount": 80,
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/header.jpg",
@@ -122,14 +122,14 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 29,99"
   },
   {
-   "title": "BLEACH Rebirth of Souls",
+   "title": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS",
    "discount": 75,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1689620/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1020790/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1689620/?cc=br",
-   "saleLabel": "R$ 65,47",
-   "normalLabel": "R$ 261,90"
+   "link": "https://store.steampowered.com/app/1020790/?cc=br",
+   "saleLabel": "R$ 57,47",
+   "normalLabel": "R$ 229,90"
   },
   {
    "title": "ARK: Survival Ascended",
@@ -152,6 +152,26 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 169,00"
   },
   {
+   "title": "Resident Evil Village",
+   "discount": 75,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/header.jpg",
+   "store": "Steam",
+   "currency": "BRL",
+   "link": "https://store.steampowered.com/app/1196590/?cc=br",
+   "saleLabel": "R$ 42,25",
+   "normalLabel": "R$ 169,00"
+  },
+  {
+   "title": "Phoenix Wright: Ace Attorney Trilogy",
+   "discount": 75,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/header.jpg",
+   "store": "Steam",
+   "currency": "BRL",
+   "link": "https://store.steampowered.com/app/787480/?cc=br",
+   "saleLabel": "R$ 32,25",
+   "normalLabel": "R$ 129,00"
+  },
+  {
    "title": "Warhammer 40,000: Rogue Trader",
    "discount": 75,
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/header.jpg",
@@ -160,6 +180,16 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/2186680/?cc=br",
    "saleLabel": "R$ 31,24",
    "normalLabel": "R$ 124,99"
+  },
+  {
+   "title": "DRAGON BALL XENOVERSE 2",
+   "discount": 75,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/header.jpg",
+   "store": "Steam",
+   "currency": "BRL",
+   "link": "https://store.steampowered.com/app/454650/?cc=br",
+   "saleLabel": "R$ 19,37",
+   "normalLabel": "R$ 77,50"
   },
   {
    "title": "Monster Hunter: World",
@@ -252,16 +282,6 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 162,00"
   },
   {
-   "title": "Hunt: Showdown 1896",
-   "discount": 60,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/594650/header.jpg",
-   "store": "Steam",
-   "currency": "BRL",
-   "link": "https://store.steampowered.com/app/594650/?cc=br",
-   "saleLabel": "R$ 35,19",
-   "normalLabel": "R$ 87,99"
-  },
-  {
    "title": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4",
    "discount": 60,
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/349040/header.jpg",
@@ -300,26 +320,6 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/3768760/?cc=br",
    "saleLabel": "R$ 169,95",
    "normalLabel": "R$ 339,90"
-  },
-  {
-   "title": "Digimon Story Time Stranger",
-   "discount": 50,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1984270/header.jpg",
-   "store": "Steam",
-   "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1984270/?cc=br",
-   "saleLabel": "R$ 159,95",
-   "normalLabel": "R$ 319,90"
-  },
-  {
-   "title": "ARMORED CORE™ VI FIRES OF RUBICON™",
-   "discount": 50,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg",
-   "store": "Steam",
-   "currency": "BRL",
-   "link": "https://store.steampowered.com/app/1888160/?cc=br",
-   "saleLabel": "R$ 128,95",
-   "normalLabel": "R$ 257,90"
   }
  ],
  "nuuvem_br": [
@@ -526,24 +526,13 @@ window.VEX_DEALS = {
  ],
  "ig_br": [
   {
-   "title": "Conan Exiles Enhanced - Complete Edition",
-   "image": "https://gaming-cdn.com/images/products/4852/616x353/conan-exiles-enhanced-complete-edition-pc-steam-cover.jpg",
-   "store": "Instant Gaming",
-   "currency": "BRL",
-   "link": "https://www.instant-gaming.com/pt/4852-conan-exiles-enhanced-complete-edition-pc-steam/",
-   "saleLabel": "R$ 356,25",
-   "normalLabel": "R$ 932,25",
-   "discount": 62,
-   "lowestLabel": "R$ 355,55"
-  },
-  {
    "title": "Borderlands 4 Super Deluxe Edition (XBOX Series X|S)",
    "image": "https://gaming-cdn.com/images/products/20235/616x353/borderlands-4-super-deluxe-edition-xbox-series-x-s-microsoft-store-cover.jpg",
    "store": "Instant Gaming",
    "currency": "BRL",
    "link": "https://www.instant-gaming.com/pt/20235-borderlands-4-super-deluxe-edition-xbox-series-x-s-microsoft-store/",
-   "saleLabel": "R$ 345,08",
-   "normalLabel": "R$ 806,92",
+   "saleLabel": "R$ 345,39",
+   "normalLabel": "R$ 807,65",
    "discount": 57,
    "lowestLabel": "R$ 344,40"
   },
@@ -553,8 +542,8 @@ window.VEX_DEALS = {
    "store": "Instant Gaming",
    "currency": "BRL",
    "link": "https://www.instant-gaming.com/pt/20163-sid-meier-s-civilization-vii-settler-s-edition-pc-steam/",
-   "saleLabel": "R$ 363,70",
-   "normalLabel": "R$ 744,85",
+   "saleLabel": "R$ 364,03",
+   "normalLabel": "R$ 745,52",
    "discount": 51,
    "lowestLabel": "R$ 362,98"
   },
@@ -564,8 +553,8 @@ window.VEX_DEALS = {
    "store": "Instant Gaming",
    "currency": "BRL",
    "link": "https://www.instant-gaming.com/pt/17979-fairy-tail-2-ultimate-edition-ultimate-edition-pc-jogo-steam-brasil/",
-   "saleLabel": "R$ 400,95",
-   "normalLabel": "R$ 806,92",
+   "saleLabel": "R$ 401,31",
+   "normalLabel": "R$ 807,65",
    "discount": 50,
    "lowestLabel": "R$ 400,15"
   },
@@ -575,8 +564,8 @@ window.VEX_DEALS = {
    "store": "Instant Gaming",
    "currency": "BRL",
    "link": "https://www.instant-gaming.com/pt/22986-ea-sports-college-football-27-deluxe-edition-xbox-series-x-s-microsoft-store/",
-   "saleLabel": "R$ 345,70",
-   "normalLabel": "R$ 682,77",
+   "saleLabel": "R$ 346,01",
+   "normalLabel": "R$ 683,39",
    "discount": 49,
    "lowestLabel": "R$ 345,02"
   },
@@ -586,8 +575,8 @@ window.VEX_DEALS = {
    "store": "Instant Gaming",
    "currency": "BRL",
    "link": "https://www.instant-gaming.com/pt/14091-street-fighter-6-ultimate-edition-ultimate-edition-xbox-series-x-s-jogo-microsoft-store/",
-   "saleLabel": "R$ 371,15",
-   "normalLabel": "R$ 713,81",
+   "saleLabel": "R$ 371,49",
+   "normalLabel": "R$ 714,45",
    "discount": 48,
    "lowestLabel": "R$ 370,42"
   },
@@ -597,20 +586,21 @@ window.VEX_DEALS = {
    "store": "Instant Gaming",
    "currency": "BRL",
    "link": "https://www.instant-gaming.com/pt/14362-starfield-digital-premium-edition-digital-premium-edition-xbox-series-x-s-jogo-microsoft-store/",
-   "saleLabel": "R$ 358,12",
-   "normalLabel": "R$ 682,77",
+   "saleLabel": "R$ 358,44",
+   "normalLabel": "R$ 683,39",
    "discount": 48,
    "lowestLabel": "R$ 357,41"
   },
   {
-   "title": "EA Sports FC 27 Ultimate Edition (EA App)",
-   "image": "https://gaming-cdn.com/images/products/23262/616x353/ea-sports-fc-27-ultimate-edition-pc-ea-app-cover.jpg",
+   "title": "Microsoft Flight Simulator 2024 - Premium Deluxe Edition (Microsoft Store)",
+   "image": "https://gaming-cdn.com/images/products/17685/616x353/microsoft-flight-simulator-2024-premium-deluxe-edition-premium-deluxe-edition-xbox-series-x-s-pc-jogo-microsoft-store-cover.jpg",
    "store": "Instant Gaming",
    "currency": "BRL",
-   "link": "https://www.instant-gaming.com/pt/23262-ea-sports-fc-27-ultimate-edition-pc-ea-app/",
-   "saleLabel": "R$ 344,46",
-   "normalLabel": "R$ 620,70",
-   "discount": 45
+   "link": "https://www.instant-gaming.com/pt/17685-microsoft-flight-simulator-2024-premium-deluxe-edition-premium-deluxe-edition-xbox-series-x-s-pc-jogo-microsoft-store/",
+   "saleLabel": "R$ 475,25",
+   "normalLabel": "R$ 870,41",
+   "discount": 45,
+   "isLowest": true
   },
   {
    "title": "Microsoft Flight Simulator 2024 - Aviator Edition (Steam)",
@@ -618,8 +608,8 @@ window.VEX_DEALS = {
    "store": "Instant Gaming",
    "currency": "BRL",
    "link": "https://www.instant-gaming.com/pt/22227-microsoft-flight-simulator-2024-aviator-edition-pc-microsoft-store/",
-   "saleLabel": "R$ 772,78",
-   "normalLabel": "R$ 1365,61",
+   "saleLabel": "R$ 773,48",
+   "normalLabel": "R$ 1366,84",
    "discount": 43,
    "lowestLabel": "R$ 771,25"
   },
@@ -629,8 +619,8 @@ window.VEX_DEALS = {
    "store": "Instant Gaming",
    "currency": "BRL",
    "link": "https://www.instant-gaming.com/pt/15488-suicide-squad-kill-the-justice-league-digital-deluxe-edition-digital-deluxe-edition-pc-jogo-steam-brasil/",
-   "saleLabel": "R$ 353,77",
-   "normalLabel": "R$ 620,70",
+   "saleLabel": "R$ 354,09",
+   "normalLabel": "R$ 621,26",
    "discount": 43,
    "lowestLabel": "R$ 353,07"
   },
@@ -640,8 +630,8 @@ window.VEX_DEALS = {
    "store": "Instant Gaming",
    "currency": "BRL",
    "link": "https://www.instant-gaming.com/pt/13762-skull-and-bones-premium-edition-premium-edition-xbox-series-x-s-jogo-microsoft-store/",
-   "saleLabel": "R$ 398,46",
-   "normalLabel": "R$ 682,77",
+   "saleLabel": "R$ 398,82",
+   "normalLabel": "R$ 683,39",
    "discount": 42,
    "lowestLabel": "R$ 397,68"
   },
@@ -651,21 +641,10 @@ window.VEX_DEALS = {
    "store": "Instant Gaming",
    "currency": "BRL",
    "link": "https://www.instant-gaming.com/pt/17686-microsoft-flight-simulator-2024-aviator-edition-aviator-edition-pc-xbox-series-x-s-jogo-microsoft-store/",
-   "saleLabel": "R$ 806,92",
-   "normalLabel": "R$ 1365,61",
+   "saleLabel": "R$ 807,65",
+   "normalLabel": "R$ 1366,84",
    "discount": 41,
    "lowestLabel": "R$ 771,25"
-  },
-  {
-   "title": "Microsoft Flight Simulator 2024 - Premium Deluxe Edition (Microsoft Store)",
-   "image": "https://gaming-cdn.com/images/products/17685/616x353/microsoft-flight-simulator-2024-premium-deluxe-edition-premium-deluxe-edition-xbox-series-x-s-pc-jogo-microsoft-store-cover.jpg",
-   "store": "Instant Gaming",
-   "currency": "BRL",
-   "link": "https://www.instant-gaming.com/pt/17685-microsoft-flight-simulator-2024-premium-deluxe-edition-premium-deluxe-edition-xbox-series-x-s-pc-jogo-microsoft-store/",
-   "saleLabel": "R$ 513,93",
-   "normalLabel": "R$ 869,62",
-   "discount": 41,
-   "lowestLabel": "R$ 512,91"
   },
   {
    "title": "Nioh 3 Digital Deluxe Edition",
@@ -673,8 +652,8 @@ window.VEX_DEALS = {
    "store": "Instant Gaming",
    "currency": "BRL",
    "link": "https://www.instant-gaming.com/pt/21244-nioh-3-digital-deluxe-edition-pc-steam/",
-   "saleLabel": "R$ 456,20",
-   "normalLabel": "R$ 744,85",
+   "saleLabel": "R$ 456,61",
+   "normalLabel": "R$ 745,52",
    "discount": 39,
    "lowestLabel": "R$ 455,29"
   },
@@ -684,8 +663,8 @@ window.VEX_DEALS = {
    "store": "Instant Gaming",
    "currency": "BRL",
    "link": "https://www.instant-gaming.com/pt/20635-battlefield-6-phantom-edition-pc-ea-app/",
-   "saleLabel": "R$ 381,08",
-   "normalLabel": "R$ 620,70",
+   "saleLabel": "R$ 381,43",
+   "normalLabel": "R$ 621,26",
    "discount": 39,
    "lowestLabel": "R$ 380,33"
   },
@@ -695,8 +674,8 @@ window.VEX_DEALS = {
    "store": "Instant Gaming",
    "currency": "BRL",
    "link": "https://www.instant-gaming.com/pt/13407-diablo-iv-digital-deluxe-edition-digital-deluxe-edition-xbox-one-xbox-series-x-s-jogo-microsoft-store/",
-   "saleLabel": "R$ 381,08",
-   "normalLabel": "R$ 620,70",
+   "saleLabel": "R$ 381,43",
+   "normalLabel": "R$ 621,26",
    "discount": 39,
    "lowestLabel": "R$ 380,33"
   },
@@ -706,9 +685,10 @@ window.VEX_DEALS = {
    "store": "Instant Gaming",
    "currency": "BRL",
    "link": "https://www.instant-gaming.com/pt/21623-forza-horizon-6-deluxe-edition-pc-xbox-series-x-s-microsoft-store/",
-   "saleLabel": "R$ 384,81",
-   "normalLabel": "R$ 620,70",
-   "discount": 38
+   "saleLabel": "R$ 385,16",
+   "normalLabel": "R$ 621,26",
+   "discount": 38,
+   "lowestLabel": "R$ 384,81"
   },
   {
    "title": "Mortal Kombat 1 Khaos Reign Kollection",
@@ -716,21 +696,10 @@ window.VEX_DEALS = {
    "store": "Instant Gaming",
    "currency": "BRL",
    "link": "https://www.instant-gaming.com/pt/17677-mortal-kombat-1-khaos-reign-kollection-khaos-reigns-kollection-pc-jogo-steam-latin-america/",
-   "saleLabel": "R$ 348,80",
-   "normalLabel": "R$ 558,62",
+   "saleLabel": "R$ 349,12",
+   "normalLabel": "R$ 559,12",
    "discount": 38,
    "lowestLabel": "R$ 348,11"
-  },
-  {
-   "title": "Indiana Jones and the Great Circle Premium Edition",
-   "image": "https://gaming-cdn.com/images/products/17633/616x353/indiana-jones-and-the-great-circle-premium-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg",
-   "store": "Instant Gaming",
-   "currency": "BRL",
-   "link": "https://www.instant-gaming.com/pt/17633-indiana-jones-and-the-great-circle-premium-edition-xbox-series-x-s-pc-microsoft-store/",
-   "saleLabel": "R$ 427,02",
-   "normalLabel": "R$ 682,77",
-   "discount": 37,
-   "lowestLabel": "R$ 426,17"
   },
   {
    "title": "Antstream Arcade - Lifetime Pass Edition",
@@ -738,147 +707,64 @@ window.VEX_DEALS = {
    "store": "Instant Gaming",
    "currency": "BRL",
    "link": "https://www.instant-gaming.com/pt/14711-antstream-arcade-lifetime-pass-edition-lifetime-pass-edition-xbox-series-x-s-xbox-one-jogo-microsoft-store/",
-   "saleLabel": "R$ 390,39",
-   "normalLabel": "R$ 620,70",
+   "saleLabel": "R$ 390,75",
+   "normalLabel": "R$ 621,26",
    "discount": 37,
    "lowestLabel": "R$ 389,62"
+  },
+  {
+   "title": "MARVEL Tōkon: Fighting Souls Deluxe Edition",
+   "image": "https://gaming-cdn.com/images/products/22629/616x353/marvel-tokon-fighting-souls-deluxe-edition-pc-steam-cover.jpg",
+   "store": "Instant Gaming",
+   "currency": "BRL",
+   "link": "https://www.instant-gaming.com/pt/22629-marvel-tokon-fighting-souls-deluxe-edition-pc-steam/",
+   "saleLabel": "R$ 372,11",
+   "normalLabel": "R$ 590,19",
+   "discount": 37,
+   "lowestLabel": "R$ 371,04"
+  },
+  {
+   "title": "MARVEL Tōkon: Fighting Souls Ultimate Edition",
+   "image": "https://gaming-cdn.com/images/products/22628/616x353/marvel-tokon-fighting-souls-ultimate-edition-pc-steam-cover.jpg",
+   "store": "Instant Gaming",
+   "currency": "BRL",
+   "link": "https://www.instant-gaming.com/pt/22628-marvel-tokon-fighting-souls-ultimate-edition-pc-steam/",
+   "saleLabel": "R$ 434,86",
+   "normalLabel": "R$ 683,39",
+   "discount": 36,
+   "lowestLabel": "R$ 433,61"
+  },
+  {
+   "title": "Battlefield 6 Game of the Year Edition",
+   "image": "https://gaming-cdn.com/images/products/24342/616x353/battlefield-6-game-of-the-year-edition-pc-ea-app-cover.jpg",
+   "store": "Instant Gaming",
+   "currency": "BRL",
+   "link": "https://www.instant-gaming.com/pt/24342-battlefield-6-game-of-the-year-edition-pc-ea-app/",
+   "saleLabel": "R$ 400,69",
+   "normalLabel": "R$ 621,26",
+   "discount": 36
   }
  ],
  "gog_br": [
-  {
-   "title": "Outward Definitive Edition",
-   "image": "https://images.gog-statics.com/7c4cd2e23abe549391b2a009eba3bc45c6096cb7c46a9d297c1054da64f2acb1.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/outward_definitive_edition",
-   "saleLabel": "R$ 11,36",
-   "normalLabel": "R$ 228,36",
-   "discount": 95,
-   "lowestLabel": "R$ 11,32"
-  },
-  {
-   "title": "Hitman: Codename 47",
-   "image": "https://images.gog-statics.com/e2f458e5d9f469a604aeb9438df998f74f78bc39c38b77b4c6f05e463ce800d8.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/hitman_codename_47",
-   "saleLabel": "R$ 4,51",
-   "normalLabel": "R$ 45,63",
-   "discount": 90
-  },
-  {
-   "title": "Alan Wake",
-   "image": "https://images.gog-statics.com/668c29a416dba4a030547179927b8d8abf3bc473fa642c743f05020480598180.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/alan_wake",
-   "saleLabel": "R$ 8,51",
-   "normalLabel": "R$ 85,60",
-   "discount": 90,
-   "lowestLabel": "R$ 8,48"
-  },
-  {
-   "title": "Hitman 2: Silent Assassin",
-   "image": "https://images.gog-statics.com/a2b90a3c1e0ebc0d294d862ee9992fd9b48f74e3adde6453b76145c7ca413776.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/hitman_2_silent_assassin",
-   "saleLabel": "R$ 5,08",
-   "normalLabel": "R$ 51,34",
-   "discount": 90
-  },
   {
    "title": "Hitman: Absolution",
    "image": "https://images.gog-statics.com/6f11f7a9ddfa5aca0cdbdeaaa4200e691f2560432d6e9ab555007d0125ac8e77.png",
    "store": "GOG",
    "currency": "BRL",
    "link": "https://www.gog.com/pt/game/hitman_absolution",
-   "saleLabel": "R$ 11,36",
-   "normalLabel": "R$ 114,15",
+   "saleLabel": "R$ 11,46",
+   "normalLabel": "R$ 115,09",
    "discount": 90,
    "lowestLabel": "R$ 11,32"
   },
   {
-   "title": "Hitman 3: Contracts",
-   "image": "https://images.gog-statics.com/f4bd6ebdf1b3f3a6a298d0ef3cd12b476eb1a5961c4b54e57f988ecdbc7fbdf9.png",
+   "title": "Just Cause 2 - Complete Edition",
+   "image": "https://images.gog-statics.com/96e6f2caf36956248deb6bab6bd096b8a971b663fb817fc9ea60a78a2fd45fd9.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/hitman_contracts",
-   "saleLabel": "R$ 5,08",
-   "normalLabel": "R$ 51,34",
-   "discount": 90
-  },
-  {
-   "title": "Hitman: Blood Money",
-   "image": "https://images.gog-statics.com/cec1348b3067dec876242af1a972eedc6e7dad695b724a130914ec85a68ec8b7.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/hitman_blood_money",
-   "saleLabel": "R$ 5,65",
-   "normalLabel": "R$ 57,05",
-   "discount": 90,
-   "lowestLabel": "R$ 5,63"
-  },
-  {
-   "title": "The Saboteur™",
-   "image": "https://images.gog-statics.com/9a75d59eaa74cc18c107944890a824fdac9decc652c126b1de6a0f427b311bb0.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/saboteur",
-   "saleLabel": "R$ 11,36",
-   "normalLabel": "R$ 114,15",
-   "discount": 90,
-   "lowestLabel": "R$ 11,32"
-  },
-  {
-   "title": "Blasphemous",
-   "image": "https://images.gog-statics.com/9a314d0f1080d67b2171ddace631337f0a31af8601ef8dc63cb4184f6f9e81b7.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/blasphemous",
-   "saleLabel": "R$ 14,22",
-   "normalLabel": "R$ 142,70",
-   "discount": 90
-  },
-  {
-   "title": "Alan Wake's American Nightmare",
-   "image": "https://images.gog-statics.com/c66af77d0cbbd17a1c2d3bc94229ee155ae9d5bbf68b1f1f381597f181ef2509.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/alan_wakes_american_nightmare",
-   "saleLabel": "R$ 5,08",
-   "normalLabel": "R$ 51,34",
-   "discount": 90
-  },
-  {
-   "title": "Tomb Raider I-III Remastered Starring Lara Croft",
-   "image": "https://images.gog-statics.com/b9cd9d9552ef18b5f3ee87a9dd0617fc596204e693225b0bbf6dee8dc5a2c593.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/tomb_raider_i_to_iii_remastered",
-   "saleLabel": "R$ 17,07",
-   "normalLabel": "R$ 171,25",
-   "discount": 90,
-   "lowestLabel": "R$ 17,01"
-  },
-  {
-   "title": "Chorus",
-   "image": "https://images.gog-statics.com/613e93809a2d43e5f6602c696cc14bf4478e9b05bc0b2b63e9feba9c277b14ab.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/chorus",
-   "saleLabel": "R$ 14,22",
-   "normalLabel": "R$ 142,70",
-   "discount": 90
-  },
-  {
-   "title": "Sniper: Ghost Warrior 2",
-   "image": "https://images.gog-statics.com/851201c2f1f43135eaee2e51b45be42af4b55958b0f2a2145ebdfb99b1d7f665.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/sniper_ghost_warrior_2",
-   "saleLabel": "R$ 5,65",
-   "normalLabel": "R$ 57,05",
+   "link": "https://www.gog.com/pt/game/just_cause_2_complete_edition",
+   "saleLabel": "R$ 11,46",
+   "normalLabel": "R$ 115,09",
    "discount": 90
   },
   {
@@ -887,8 +773,8 @@ window.VEX_DEALS = {
    "store": "GOG",
    "currency": "BRL",
    "link": "https://www.gog.com/pt/game/tomb_raider_underworld",
-   "saleLabel": "R$ 5,65",
-   "normalLabel": "R$ 51,34",
+   "saleLabel": "R$ 5,70",
+   "normalLabel": "R$ 51,76",
    "discount": 89,
    "lowestLabel": "R$ 5,63"
   },
@@ -898,8 +784,8 @@ window.VEX_DEALS = {
    "store": "GOG",
    "currency": "BRL",
    "link": "https://www.gog.com/pt/game/tomb_raider_anniversary",
-   "saleLabel": "R$ 5,65",
-   "normalLabel": "R$ 51,34",
+   "saleLabel": "R$ 5,70",
+   "normalLabel": "R$ 51,76",
    "discount": 89,
    "lowestLabel": "R$ 5,63"
   },
@@ -909,8 +795,8 @@ window.VEX_DEALS = {
    "store": "GOG",
    "currency": "BRL",
    "link": "https://www.gog.com/pt/game/tomb_raider_legend",
-   "saleLabel": "R$ 5,65",
-   "normalLabel": "R$ 39,92",
+   "saleLabel": "R$ 5,70",
+   "normalLabel": "R$ 40,24",
    "discount": 86,
    "lowestLabel": "R$ 5,63"
   },
@@ -920,8 +806,8 @@ window.VEX_DEALS = {
    "store": "GOG",
    "currency": "BRL",
    "link": "https://www.gog.com/pt/game/the_witcher_2",
-   "saleLabel": "R$ 17,07",
-   "normalLabel": "R$ 114,15",
+   "saleLabel": "R$ 17,21",
+   "normalLabel": "R$ 115,09",
    "discount": 85,
    "lowestLabel": "R$ 17,01"
   },
@@ -931,32 +817,141 @@ window.VEX_DEALS = {
    "store": "GOG",
    "currency": "BRL",
    "link": "https://www.gog.com/pt/game/the_witcher",
-   "saleLabel": "R$ 8,51",
-   "normalLabel": "R$ 57,05",
+   "saleLabel": "R$ 8,58",
+   "normalLabel": "R$ 57,52",
    "discount": 85,
    "lowestLabel": "R$ 8,48"
   },
   {
-   "title": "Saints Row 2",
-   "image": "https://images.gog-statics.com/e5054aacbe4d66cc91783dfe5d2eb996e49d08523f8ed6f2cb07bd9cc747aed2.png",
+   "title": "Sleeping Dogs: Definitive Edition",
+   "image": "https://images.gog-statics.com/809c14faae9bdd30d35f5a8e75b8abc7227b33aebdd06517f56fe400cb5a24e7.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/saints_row_2",
-   "saleLabel": "R$ 8,51",
-   "normalLabel": "R$ 57,05",
-   "discount": 85,
-   "lowestLabel": "R$ 8,48"
+   "link": "https://www.gog.com/pt/game/sleeping_dogs_definitive_edition",
+   "saleLabel": "R$ 17,21",
+   "normalLabel": "R$ 115,09",
+   "discount": 85
   },
   {
-   "title": "Tomb Raider GOTY",
-   "image": "https://images.gog-statics.com/74ef44a280dd89f7764b2e31a3356cb7fa90f89a0227038191e2714ccfd3cbdb.png",
+   "title": "Mad Max",
+   "image": "https://images.gog-statics.com/0c95b9a655f85c2d73032cc90854dd5a88fabcd5cd313d3f64eae157f14f77c9.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/tomb_raider_goty",
-   "saleLabel": "R$ 17,07",
-   "normalLabel": "R$ 114,15",
-   "discount": 85,
-   "lowestLabel": "R$ 17,01"
+   "link": "https://www.gog.com/pt/game/mad_max",
+   "saleLabel": "R$ 17,21",
+   "normalLabel": "R$ 115,09",
+   "discount": 85
+  },
+  {
+   "title": "Dungeon Keeper™ 2",
+   "image": "https://images.gog-statics.com/3f85f1590f99c8d3ff5c70321fd15e7f7b9e3db71d409bcf7549ae53934374d1.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/dungeon_keeper_2",
+   "saleLabel": "R$ 5,70",
+   "normalLabel": "R$ 34,49",
+   "discount": 83
+  },
+  {
+   "title": "Dungeon Keeper Gold™",
+   "image": "https://images.gog-statics.com/59d47094960f0ba6b8712a046a2022ba23c8047bc4c75fda94d6c8b2304e4794.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/dungeon_keeper",
+   "saleLabel": "R$ 5,70",
+   "normalLabel": "R$ 34,49",
+   "discount": 83
+  },
+  {
+   "title": "Romancing SaGa 3™",
+   "image": "https://images.gog-statics.com/e098e9eb2a451336427bfc8c14d9c9c040b3ef1e83f8145a8a0d7ece1897debb.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/romancing_saga_3",
+   "saleLabel": "R$ 29,88",
+   "normalLabel": "R$ 166,90",
+   "discount": 82
+  },
+  {
+   "title": "The Elder Scrolls V: Skyrim Special Edition",
+   "image": "https://images.gog-statics.com/7a75d49946cb5ff732f0a889f44dd49fb3bede3ad7212c84b7c34a6d29aeff77.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/the_elder_scrolls_v_skyrim_special_edition",
+   "saleLabel": "R$ 46,00",
+   "normalLabel": "R$ 230,23",
+   "discount": 80
+  },
+  {
+   "title": "DOOM (2016)",
+   "image": "https://images.gog-statics.com/82a7cd303997644e10450fad1be3a3666f5cb0cfbc1fa44b38b429e607e64426.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/doom_2016",
+   "saleLabel": "R$ 22,97",
+   "normalLabel": "R$ 115,09",
+   "discount": 80
+  },
+  {
+   "title": "Romancing SaGa 2™",
+   "image": "https://images.gog-statics.com/520155baa8c21078199dc4a4fd3d527ccb1ab6abacad9002bc4a471541e46c78.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/romancing_saga_2",
+   "saleLabel": "R$ 28,73",
+   "normalLabel": "R$ 143,88",
+   "discount": 80
+  },
+  {
+   "title": "LOOM™",
+   "image": "https://images.gog-statics.com/b2f038a55cb9c35a28bee435c471c44c04972311d0aa7eedf534db5e39fa5635.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/loom",
+   "saleLabel": "R$ 6,85",
+   "normalLabel": "R$ 34,49",
+   "discount": 80
+  },
+  {
+   "title": "SimCity™ 3000 Unlimited",
+   "image": "https://images.gog-statics.com/d0f66a396223fd25a9f8799d216c93c5b00d9c0b83618cbe2011069a641d461b.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/simcity_3000",
+   "saleLabel": "R$ 11,46",
+   "normalLabel": "R$ 57,52",
+   "discount": 80
+  },
+  {
+   "title": "Chained Echoes",
+   "image": "https://images.gog-statics.com/bae509451b3d59798b99d09271a9e244420bfb69abbf68ee81118fca3b012cf4.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/chained_echoes",
+   "saleLabel": "R$ 28,73",
+   "normalLabel": "R$ 143,88",
+   "discount": 80,
+   "lowestLabel": "R$ 28,39"
+  },
+  {
+   "title": "Icewind Dale: Enhanced Edition",
+   "image": "https://images.gog-statics.com/07b99d39695f0b08d82487a86cfb784fe880da91dd53c0dc9269017a069c22f9.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/icewind_dale_enhanced_edition",
+   "saleLabel": "R$ 22,97",
+   "normalLabel": "R$ 115,09",
+   "discount": 80
+  },
+  {
+   "title": "Alpha Protocol",
+   "image": "https://images.gog-statics.com/cb36244ce87f2f7039cff892b54c54a733f2cdbd6404b73ecd8211e067d968d4.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/alpha_protocol",
+   "saleLabel": "R$ 28,73",
+   "normalLabel": "R$ 115,09",
+   "discount": 75
   }
  ],
  "free_games": {
@@ -998,10 +993,10 @@ window.VEX_DEALS = {
     "link": "https://store.steampowered.com/app/570/?cc=br"
    },
    {
-    "title": "Warframe",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/header.jpg",
+    "title": "Path of Exile 2",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/header.jpg",
     "store": "Steam",
-    "link": "https://store.steampowered.com/app/230410/?cc=br"
+    "link": "https://store.steampowered.com/app/2694490/?cc=br"
    },
    {
     "title": "ROB RUN",
@@ -1010,8 +1005,20 @@ window.VEX_DEALS = {
     "link": "https://store.steampowered.com/app/4262460/?cc=br"
    },
    {
+    "title": "Warframe",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/header.jpg",
+    "store": "Steam",
+    "link": "https://store.steampowered.com/app/230410/?cc=br"
+   },
+   {
+    "title": "Marvel Rivals",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/header.jpg",
+    "store": "Steam",
+    "link": "https://store.steampowered.com/app/2767030/?cc=br"
+   },
+   {
     "title": "AION 2",
-    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3393110/a5a6447c5d72174e8e9eb7dfc68d37a9597bf619/capsule_231x87.jpg?t=1796236569",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3393110/50275f9ab2067b40475999a7274274a1c98532fb/capsule_231x87.jpg?t=1797007685",
     "store": "Steam",
     "link": "https://store.steampowered.com/app/3393110/?cc=br"
    },
@@ -1020,18 +1027,6 @@ window.VEX_DEALS = {
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/header.jpg",
     "store": "Steam",
     "link": "https://store.steampowered.com/app/578080/?cc=br"
-   },
-   {
-    "title": "Aniimo",
-    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4126040/980f28e5edf08dda3c80dfe65aaa6ec074e2c138/capsule_231x87.jpg?t=1796866956",
-    "store": "Steam",
-    "link": "https://store.steampowered.com/app/4126040/?cc=br"
-   },
-   {
-    "title": "Marvel Rivals",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/header.jpg",
-    "store": "Steam",
-    "link": "https://store.steampowered.com/app/2767030/?cc=br"
    }
   ]
  }
