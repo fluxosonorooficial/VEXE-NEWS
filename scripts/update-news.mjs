@@ -112,7 +112,7 @@ const BODY_CHUNK_CHARS = 1200; // tradução do corpo: em pedaços de até 1.200
 const BODY_BUDGET_MS = 120000; // teto total do trabalho de texto completo por rodada (busca + tradução)
 const BODY_RETRY_BLOCKED_HOURS = 24; // fonte bloqueou (403/tempo esgotado/sem texto): só tenta de novo depois de 24h
 const BODY_RETRY_TRANSLATE_HOURS = 6; // tradução do corpo falhou: tenta de novo depois de 6h
-const MAX_IMAGE_BACKFILL_PER_RUN = 10; // matérias antigas sem capa corrigidas por rodada
+const MAX_IMAGE_BACKFILL_PER_RUN = 15; // matérias antigas sem capa corrigidas por rodada
 const DELAY_MS = 400; // pausa entre chamadas de tradução
 const FETCH_TIMEOUT_MS = 30000;
 const OG_FETCH_TIMEOUT_MS = 8000; // capa: 1 tentativa curta por matéria
@@ -448,7 +448,11 @@ function normalizeImageUrl(raw, link) {
   // para o fluxo tentar a og:image da matéria.
   try {
     const path = new URL(url).pathname;
-    if (!IMAGE_EXT_RE.test(path)) return null;
+    // Exceção: uploads do WordPress e CDNs de imagem às vezes servem a
+    // capa sem extensão no caminho (ex.: GameVicio .../gta-vi-...-e1797).
+    // og:image dessas pastas é imagem de verdade, não página HTML.
+    const looksLikeImagePath = /\/wp-content\/uploads\/|\/images\//i.test(path);
+    if (!IMAGE_EXT_RE.test(path) && !looksLikeImagePath) return null;
   } catch {
     return null;
   }
@@ -481,7 +485,20 @@ async function fetchOgImage(link) {
       html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["']/i) ||
       html.match(/<meta[^>]+name=["']twitter:image["'][^>]+content=["']([^"']+)["']/i) ||
       html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+name=["']twitter:image["']/i);
-    return m ? normalizeImageUrl(m[1], link) : null;
+    if (m) {
+      const og = normalizeImageUrl(m[1], link);
+      if (og) return og;
+    }
+    // Sem og:image usável: primeira imagem grande do corpo do artigo
+    // (ignora logo/avatar/ícone). Só a da própria matéria, nunca outra.
+    const imgs = [...html.matchAll(/<img[^>]+src=["']([^"']+)["'][^>]*>/gi)]
+      .map((x) => x[1])
+      .filter((u) => !/logo|avatar|icon|emoji|gravatar|placeholder|sprite/i.test(u));
+    for (const u of imgs) {
+      const n = normalizeImageUrl(u, link);
+      if (n) return n;
+    }
+    return null;
   } catch {
     return null;
   }
@@ -534,7 +551,15 @@ function parseFeed(xml, source, opts = {}) {
       attr(b, "media:thumbnail", "url") ||
       attr(b, "enclosure", "url") ||
       null;
-    const descImg = (rawDesc.match(/<img[^>]+src="([^"]+)"/i) || [])[1] || null;
+    // Capa na descrição OU no corpo do feed (content:encoded): o MeuPS,
+    // por exemplo, não traz media:content nem imagem na descrição — a
+    // capa é a primeira imagem do corpo. Sem isso ele entrava sem capa
+    // e a página original bloqueia robô (403), então nunca recuperava.
+    const bodyImgs = [...String(rawBodyHtml || "").matchAll(/<img[^>]+src=["']([^"']+)["']/gi)].map((m) => m[1]);
+    const descImg =
+      (rawDesc.match(/<img[^>]+src="([^"]+)"/i) || [])[1] ||
+      bodyImgs.find((u) => !/logo|avatar|icon|emoji|gravatar|placeholder/i.test(u)) ||
+      null;
     const image = source === "GameSpot" ? descImg || mediaImg : mediaImg || descImg;
     items.push({
       title,
