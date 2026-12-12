@@ -1382,7 +1382,9 @@ function buildJsonLd(a, image, pageUrl) {
     image: image,
     datePublished: a.published_at,
     dateModified: a.published_at,
-    author: { "@type": "Organization", name: "VEXGAME NEWS" },
+    author: a.source === "VEXGAME NEWS"
+      ? { "@type": "Organization", name: "Redação VEXGAME NEWS", url: `${SITE_URL}/sobre/` }
+      : { "@type": "Organization", name: a.source || "VEXGAME NEWS" },
     publisher: {
       "@type": "Organization",
       name: "VEXGAME NEWS",
