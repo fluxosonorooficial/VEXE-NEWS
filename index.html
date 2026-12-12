@@ -91,7 +91,7 @@ nav.tabs button{background:var(--card);color:var(--text);border:1px solid var(--
 nav.tabs button.active{background:var(--red);border-color:var(--red)}
 .search{padding:14px 0 4px}
 .search input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:16px}
-.filters{display:flex;gap:8px;flex-wrap:wrap;padding:12px 0}
+.filters{display:flex;gap:8px;flex-wrap:wrap;padding:12px 0;position:sticky;top:var(--header-h,120px);z-index:15;background:rgba(11,11,20,.92);backdrop-filter:blur(8px)}
 .filters button{background:var(--card2);color:var(--muted);border:1px solid var(--line);border-radius:16px;padding:6px 12px;cursor:pointer;font-size:13px}
 .filters button.active{background:var(--purple);color:#fff;border-color:var(--purple)}
 .filters select{background:var(--card2);color:var(--muted);border:1px solid var(--line);border-radius:16px;padding:6px 12px;cursor:pointer;font-size:13px;font-family:inherit}
@@ -1238,7 +1238,10 @@ function renderNextRel(overview){
   if(!upcoming.length){ el.innerHTML=''; return; }
   el.innerHTML=`<div class="next-rel"><h2>🗓️ PRÓXIMOS LANÇAMENTOS</h2><div class="next-rel-grid">${upcoming.map(function(g){ return `<article class="next-rel-card soon" onclick="openRel('${g.id}')">${g.cover?`<img src="${esc(g.cover)}" alt="" loading="lazy" onerror="this.style.display='none'">`:''}<span class="nr-body"><h4>${esc(g.title)}</h4><span class="nr-meta">📅 ${esc(g.date)} • ${esc(g.genre)}</span><br><span class="count-badge">🔥 ${esc(relDaysLeft(g))}</span></span></article>`; }).join('')}</div><button class="btn ghost next-rel-more" type="button" onclick="showTab('rel')">Ver todos os lançamentos →</button></div>`;
 }
+function syncHeaderH(){var hd=document.querySelector('header');if(hd)document.documentElement.style.setProperty('--header-h',hd.offsetHeight+'px');}
+window.addEventListener('resize',syncHeaderH);
 function render(){
+  syncHeaderH();
   const q=(document.getElementById('q').value||'').toLowerCase();
   const CAT_LABEL={'Games':'🎮 Games','Filmes':'🎬 Filmes','Séries':'📺 Séries','Animes':'🌸 Animes'};
   const present=new Set(ARTICLES.map(a=>a.category));
