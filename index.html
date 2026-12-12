@@ -643,6 +643,55 @@ nav.tabs button{padding:7px 15px;min-height:36px;font-size:13px}
   .ticker-label{font-size:12px;padding:4px 9px}
   .ticker-item{font-size:12px;padding:4px 5px}
 }
+
+/* ===== PACOTE MOBILE (aprovado pelo Wagner em 12/12/2026) =====
+   Só celular (max-width:720px): barra inferior fixa tipo app, cabeçalho
+   enxuto com ícones redondos, filtros em uma fileira rolável, Destaque
+   compacto e alvos de toque confortáveis. Desktop inalterado. */
+.bottom-nav{display:none}
+@media(max-width:720px){
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+  footer{padding-bottom:calc(28px + env(safe-area-inset-bottom))}
+  .bottom-nav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;
+    background:rgba(13,13,26,.96);backdrop-filter:blur(10px);
+    border-top:1px solid rgba(255,214,10,.35);
+    padding:6px 8px calc(6px + env(safe-area-inset-bottom));gap:4px}
+  .bottom-nav button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+    min-height:52px;border:0;border-radius:14px;background:transparent;color:#b9b9d6;
+    font-family:inherit;font-size:11px;font-weight:800;cursor:pointer;padding:4px 2px}
+  .bottom-nav button .bn-ico{font-size:20px;line-height:1}
+  .bottom-nav button.active{background:linear-gradient(135deg,#7b2ff7,#e91e63);color:#fff;
+    box-shadow:0 4px 16px rgba(233,30,99,.45)}
+  /* cabeçalho enxuto: ações viram ícones redondos alinhados */
+  .top{flex-wrap:wrap}
+  .brand{flex:1;min-width:0}
+  .top-actions{width:100%;margin-left:0;display:flex;align-items:center;gap:8px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:2px 0}
+  .top-actions::-webkit-scrollbar{display:none}
+  .top-actions>a,.top-actions .bell-btn{flex:none;width:44px;height:44px;min-height:44px;border-radius:50%;
+    display:inline-flex;align-items:center;justify-content:center;padding:0}
+  .top-actions>a .follow-label{display:none}
+  .follow-yt{font-size:0}
+  .lang-group{flex:none;display:inline-flex}
+  .lang-btn{min-height:44px;padding:8px 9px}
+  .install-wrap{flex:none}
+  .install-btn{min-height:44px}
+  .head-search{order:3;flex-basis:100%}
+  /* filtros: UMA fileira rolável horizontal */
+  .filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:10px 2px}
+  .filters::-webkit-scrollbar{display:none}
+  .filters button,.filters select{flex:none;min-height:44px;padding:10px 16px;font-size:13px;white-space:nowrap}
+  /* Destaque compacto */
+  .destaque{padding:14px}
+  .destaque h2{font-size:22px;line-height:1.15;overflow-wrap:anywhere}
+  .destaque .cover img,.car-slide .cover img{aspect-ratio:16/9;object-fit:cover;width:100%}
+  .car-arrow{width:44px;height:44px}
+  .car-dots .car-arrow{width:44px;height:44px}
+  /* toque confortável + respiro */
+  nav.tabs button{min-height:44px;padding:10px 16px}
+  .card{padding:14px}
+  .card h3{overflow-wrap:anywhere}
+  .share-ico{width:40px;height:40px}
+}
 </style>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV07VTCQ5S"></script>
@@ -2156,6 +2205,49 @@ renderTga();
         .catch(function (err) { console.warn('[VEXGAME] Falha ao registrar Service Worker:', err); });
     });
   }
+
+/* Barra inferior mobile: usa os mesmos mecanismos (showTab + filtro Salvos). */
+function syncBottomNav(){
+  var map={news:'bn-news',deals:'bn-deals',videos:'bn-videos'};
+  ['bn-news','bn-deals','bn-videos','bn-saved'].forEach(function(id){
+    var el=document.getElementById(id); if(el) el.classList.remove('active');
+  });
+  var newsVisible=document.getElementById('news-view').style.display!=='none';
+  var activeId=null;
+  if(newsVisible && typeof savedOnly!=='undefined' && savedOnly) activeId='bn-saved';
+  else{
+    for(var k in map){
+      var tab=document.getElementById('tab-'+k);
+      if(tab && tab.classList.contains('active')) activeId=map[k];
+    }
+  }
+  if(activeId){ var a=document.getElementById(activeId); if(a) a.classList.add('active'); }
+}
+function bottomNav(dest){
+  if(dest==='saved'){
+    showTab('news');
+    if(typeof savedOnly!=='undefined' && !savedOnly){ savedOnly=true; render(); }
+    if(typeof scrollToGridTop==='function') scrollToGridTop();
+  }else{
+    if(dest==='news' && typeof savedOnly!=='undefined' && savedOnly){ savedOnly=false; }
+    showTab(dest);
+    if(dest==='news'){ render(); window.scrollTo({top:0,behavior:'smooth'}); }
+  }
+  syncBottomNav();
+}
+(function(){
+  var origShowTab=showTab;
+  showTab=function(t){ origShowTab(t); syncBottomNav(); };
+  document.addEventListener('click',function(){ setTimeout(syncBottomNav,60); });
+  syncBottomNav();
+})();
 </script>
+
+<nav class="bottom-nav" aria-label="Navegação principal">
+  <button type="button" id="bn-news" class="active" onclick="bottomNav('news')"><span class="bn-ico" aria-hidden="true">📰</span>Início</button>
+  <button type="button" id="bn-deals" onclick="bottomNav('deals')"><span class="bn-ico" aria-hidden="true">🏷️</span>Promoções</button>
+  <button type="button" id="bn-videos" onclick="bottomNav('videos')"><span class="bn-ico" aria-hidden="true">🎬</span>Trailers</button>
+  <button type="button" id="bn-saved" onclick="bottomNav('saved')"><span class="bn-ico" aria-hidden="true">⭐</span>Salvos</button>
+</nav>
 </body>
 </html>
