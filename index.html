@@ -1230,6 +1230,13 @@ function render(){
   const cats=['Todas',...new Set(ARTICLES.map(a=>a.category))];
   document.getElementById('filters').innerHTML=cats.map(c=>`<button class="${c===activeCat?'active':''}" onclick="activeCat='${c}';render()">${esc(c)}</button>`).join('')+`<button class="${savedOnly?'active':''}" onclick="savedOnly=!savedOnly;render()">⭐ Salvos (${getSaved().length})</button>`+`<select id="source-filter" aria-label="Filtrar por portal" onchange="activeSource=this.value;render()">${['Todas as fontes',...new Set(ARTICLES.map(a=>a.source))].map(s=>`<option value="${esc(s)}"${s===activeSource?' selected':''}>${esc(s)}</option>`).join('')}</select>`;
   let list=ARTICLES.filter(a=>(activeCat==='Todas'||a.category===activeCat)&&(activeSource==='Todas as fontes'||a.source===activeSource)&&(!q||(a.title+' '+a.excerpt+' '+a.source).toLowerCase().includes(q))&&(!savedOnly||isSaved(a.id)));
+  // Exclusivas da redação com menos de 48h ficam nos primeiros cards da
+  // grade (máx. 2), só na visão geral — busca/filtro mantêm ordem normal.
+  if(activeCat==='Todas'&&activeSource==='Todas as fontes'&&!q&&!savedOnly){
+    const pin=list.filter(a=>a.source==='VEXGAME NEWS'&&(Date.now()-new Date(a.published_at).getTime())<48*3600*1000)
+      .sort((a,b)=>new Date(b.published_at)-new Date(a.published_at)).slice(0,2);
+    if(pin.length) list=[...pin,...list.filter(a=>!pin.some(p=>p.id===a.id))];
+  }
   renderMaisLidas();
   var overview = activeCat==='Todas' && !q && activeSource==='Todas as fontes' && !savedOnly;
   renderEpicCountdown(overview);
