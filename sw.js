@@ -1,4 +1,4 @@
-/* VEXGAME NEWS — Service Worker v3
+/* VEXGAME NEWS — Service Worker v4
  * Estratégia:
  *  - App shell (estático): cache-first — carrega rápido e funciona offline.
  *  - Dados de notícias (articles.js, articles.json, full-articles.js,
@@ -8,25 +8,25 @@
  *    entra se a rede falhar. Toda vez que o site abre, o SW novo apaga
  *    os caches velhos (activate) e busca os dados frescos.
  *  - Qualquer outro recurso: rede com fallback para o cache.
- * Para atualizar o cache do shell, mude CACHE_NAME (ex.: vexgame-v3)
+ * Para atualizar o cache do shell, mude CACHE_NAME (ex.: vexgame-v4)
  * e publique o sw.js novo junto com os arquivos alterados.
  */
 
-const CACHE_NAME = 'vexgame-v3';
+const CACHE_NAME = 'vexgame-v4';
 
 // Shell do app: arquivos estáticos que mudam raramente.
 const SHELL_FILES = [
   '/',
   '/index.html',
   '/vex-avatar.webp',
-  '/capa-site.jpg',
-  '/manifest.json'
+  '/capa-site.jpg'
 ];
 
 // Dados e HTML que mudam com frequência: sempre tentar a rede primeiro.
 // O index.html entrou aqui em 09/12/2026: com cache-first ele ficava velho
 // no celular do visitante depois de cada atualização do site.
 const NETWORK_FIRST = [
+  'manifest.json',
   'articles.js',
   'articles.json',
   'full-articles.js',
@@ -38,6 +38,10 @@ const NETWORK_FIRST = [
 function isNetworkFirst(url) {
   // A home (/) é o index.html — também network-first.
   if (url.pathname === '/' || url.pathname === '/index.html') return true;
+  // Ícones do app/splash: network-first (12/12/2026). Com cache-first o
+  // celular guardava o ícone antigo e a splash velha voltava mesmo
+  // reinstalando o app, porque o manifest/ícone vinham do cache do SW.
+  if (/\/(icon-[^/]+|apple-touch-icon[^/]*)\.png$/.test(url.pathname)) return true;
   return NETWORK_FIRST.some(function (name) {
     return url.pathname.endsWith('/' + name);
   });
@@ -49,7 +53,7 @@ self.addEventListener('install', function (event) {
   self.skipWaiting();
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then(function (cache) { return cache.addAll(SHELL_FILES); })
+      .then(function (cache) { return cache.addAll(SHELL_FILES.map(function (u) { return new Request(u, { cache: 'reload' }); })); })
       .catch(function (err) {
         // Se algum arquivo do shell falhar, o SW ainda instala;
         // o cache-first completa o cache sob demanda depois.
