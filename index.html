@@ -612,6 +612,35 @@ nav.tabs button.active{background:linear-gradient(90deg,#ff2d50,#e63946);border-
   .ticker-track{animation:none}
   .live-dot{animation:none}
 }
+/* ===== CABEÇALHO COMPACTO (aprovado pelo Wagner em 12/12/2026) =====
+   Barra fina única + abas em linha fina + letreiro fino: nada removido,
+   só menos altura (~22% da tela) pra sobrar exposição pro conteúdo. */
+.topbar{padding:3px 0;font-size:10px}
+.top{gap:10px;padding:7px 0 5px}
+.top img.avatar{width:38px;height:38px;border-width:2px}
+.top h1{font-size:24px}
+.top small{font-size:11px;margin-top:1px}
+.head-search input{padding:8px 16px;font-size:14px}
+.follow-yt,.follow-vex{font-size:12px;padding:7px 13px}
+.install-btn{font-size:12px;padding:7px 12px}
+.lang-btn{padding:5px 7px}
+.bell-btn{width:34px;height:34px;font-size:15px}
+nav.tabs{gap:8px;padding:2px 0 8px}
+nav.tabs button{padding:7px 15px;min-height:36px;font-size:13px}
+.ticker-label{font-size:13px;padding:4px 11px}
+.ticker-item{font-size:12px;padding:4px 6px}
+@media(max-width:600px){
+  .topbar{font-size:9px;padding:3px 0}
+  .top{gap:8px;padding:6px 0 4px}
+  .top img.avatar{width:32px;height:32px}
+  .top h1{font-size:18px}
+  .head-search input{padding:7px 14px;font-size:16px}
+  .top-actions a{padding:6px 10px;font-size:11px}
+  nav.tabs{padding:2px 0 7px}
+  nav.tabs button{font-size:12px;padding:7px 12px;min-height:34px}
+  .ticker-label{font-size:12px;padding:4px 9px}
+  .ticker-item{font-size:12px;padding:4px 5px}
+}
 </style>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV07VTCQ5S"></script>
@@ -1240,13 +1269,21 @@ function renderNextRel(overview){
 }
 function syncHeaderH(){var hd=document.querySelector('header');if(hd)document.documentElement.style.setProperty('--header-h',hd.offsetHeight+'px');}
 window.addEventListener('resize',syncHeaderH);
+
+function scrollToGridTop(){
+  var grid=document.getElementById('grid'); if(!grid) return;
+  var hd=document.querySelector('header');
+  var fl=document.getElementById('filters');
+  var y=grid.getBoundingClientRect().top+window.scrollY-(hd?hd.offsetHeight:0)-(fl?fl.offsetHeight:0)-10;
+  window.scrollTo({top:Math.max(0,y),behavior:'smooth'});
+}
 function render(){
   syncHeaderH();
   const q=(document.getElementById('q').value||'').toLowerCase();
   const CAT_LABEL={'Games':'🎮 Games','Filmes':'🎬 Filmes','Séries':'📺 Séries','Animes':'🌸 Animes'};
   const present=new Set(ARTICLES.map(a=>a.category));
   const cats=['Todas',...['Games','Filmes','Séries','Animes'].filter(c=>present.has(c)),...['Ofertas','Trailers','Lançamentos','Reviews'].filter(c=>present.has(c))];
-  document.getElementById('filters').innerHTML=cats.map(c=>`<button class="${c===activeCat?'active':''}" onclick="activeCat='${c}';render()">${esc(CAT_LABEL[c]||c)}</button>`).join('')+`<button class="${savedOnly?'active':''}" onclick="savedOnly=!savedOnly;render()">⭐ Salvos (${getSaved().length})</button>`+`<select id="source-filter" aria-label="Filtrar por portal" onchange="activeSource=this.value;render()">${['Todas as fontes',...new Set(ARTICLES.map(a=>a.source))].map(s=>`<option value="${esc(s)}"${s===activeSource?' selected':''}>${esc(s)}</option>`).join('')}</select>`;
+  document.getElementById('filters').innerHTML=cats.map(c=>`<button class="${c===activeCat?'active':''}" onclick="activeCat='${c}';render();scrollToGridTop()">${esc(CAT_LABEL[c]||c)}</button>`).join('')+`<button class="${savedOnly?'active':''}" onclick="savedOnly=!savedOnly;render();scrollToGridTop()">⭐ Salvos (${getSaved().length})</button>`+`<select id="source-filter" aria-label="Filtrar por portal" onchange="activeSource=this.value;render();scrollToGridTop()">${['Todas as fontes',...new Set(ARTICLES.map(a=>a.source))].map(s=>`<option value="${esc(s)}"${s===activeSource?' selected':''}>${esc(s)}</option>`).join('')}</select>`;
   let list=ARTICLES.filter(a=>(activeCat==='Todas'||a.category===activeCat)&&(activeSource==='Todas as fontes'||a.source===activeSource)&&(!q||(a.title+' '+a.excerpt+' '+a.source).toLowerCase().includes(q))&&(!savedOnly||isSaved(a.id)));
   // Exclusivas da redação com menos de 48h ficam nos primeiros cards da
   // grade (máx. 2), só na visão geral — busca/filtro mantêm ordem normal.
