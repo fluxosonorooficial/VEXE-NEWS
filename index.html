@@ -793,6 +793,84 @@ nav.tabs button{padding:7px 15px;min-height:36px;font-size:13px}
   .abertura-barra i{width:100%}
 }
 </style>
+
+<style id="tema-natal-css">
+/* ===== TEMA NATALINO TEMPORARIO (Wagner aprovou 12/12/2026) =====
+   Neve leve, gorrinho no Vex e fio dourado, sem poluir e sem trocar
+   a identidade roxa/vermelha. Desliga sozinho apos 26/12/2026. */
+#natal-neve{position:fixed;inset:0;z-index:3;pointer-events:none;opacity:.6}
+html.natal header{border-bottom:2px solid #d4a017;box-shadow:0 6px 24px rgba(0,0,0,.45),0 1px 0 rgba(255,215,106,.35)}
+html.natal .ticker{border-top:2px solid #d4a017}
+html.natal .top img.avatar{border-color:#d4a017;box-shadow:0 0 0 2px rgba(212,160,23,.28),0 4px 16px rgba(0,0,0,.5)}
+.natal-avatar-wrap{position:relative;display:inline-flex;flex:none;line-height:0}
+.natal-gorro{position:absolute;top:-34%;right:-38%;width:78%;height:auto;transform:rotate(14deg);pointer-events:none;filter:drop-shadow(0 2px 3px rgba(0,0,0,.55));z-index:2}
+.abertura-anel .natal-gorro{top:-16%;right:-14%;width:52%}
+.natal-selo{display:inline-flex;align-items:center;gap:6px;margin:14px 0 2px;padding:6px 14px;border-radius:999px;background:linear-gradient(90deg,#7a0d16,#b3121f);border:1px solid #d4a017;color:#ffe9a8;font-size:13px;font-weight:800;letter-spacing:.4px;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+@media(prefers-reduced-motion:reduce){#natal-neve{display:none}}
+</style>
+<script id="tema-natal-js">
+(function(){
+  /* ===== TEMA NATALINO: para desligar antes, mude para false ===== */
+  var TEMA_NATAL_ATIVO = true;
+  var FIM_DO_NATAL = new Date('2026-12-26T23:59:59-03:00').getTime();
+  if(!TEMA_NATAL_ATIVO || Date.now() > FIM_DO_NATAL) return;
+  document.documentElement.classList.add('natal');
+  var GORRO = '<svg class="natal-gorro" viewBox="0 0 100 80" aria-hidden="true"><path d="M14 62 C20 30 44 8 72 6 C60 18 58 30 66 44 C74 58 70 66 62 68 L22 70 C15 70 13 67 14 62 Z" fill="#c8102e"/><path d="M14 62 C20 30 44 8 72 6 C66 12 62 19 61 27 C46 24 30 38 24 64 Z" fill="#e0233c"/><rect x="10" y="60" width="58" height="14" rx="7" fill="#fff"/><circle cx="74" cy="8" r="10" fill="#fff"/></svg>';
+  function porGorro(){
+    var av=document.querySelector('.top img.avatar');
+    if(av && !av.parentNode.classList.contains('natal-avatar-wrap')){
+      var w=document.createElement('span'); w.className='natal-avatar-wrap';
+      av.parentNode.insertBefore(w,av); w.appendChild(av);
+      w.insertAdjacentHTML('beforeend',GORRO);
+    }
+    var anel=document.querySelector('.abertura-anel');
+    if(anel && !anel.querySelector('.natal-gorro')) anel.insertAdjacentHTML('beforeend',GORRO);
+    var rot=document.querySelector('.ticker-label');
+    if(rot && rot.textContent.indexOf('🎄')<0) rot.textContent='🎄 '+rot.textContent;
+    var deals=document.getElementById('deals-view');
+    if(deals && !deals.querySelector('.natal-selo')){
+      var selo=document.createElement('span'); selo.className='natal-selo';
+      selo.textContent='🎄 Especial de Natal — promoções pra presentear';
+      deals.insertBefore(selo,deals.firstChild);
+    }
+  }
+  function neve(){
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var c=document.createElement('canvas'); c.id='natal-neve'; c.setAttribute('aria-hidden','true');
+    document.body.appendChild(c);
+    var ctx=c.getContext('2d'), W=0, H=0, flocos=[], rodando=true, raf=0;
+    function dimensionar(){
+      var dpr=Math.min(window.devicePixelRatio||1,1.5);
+      W=window.innerWidth; H=window.innerHeight;
+      c.width=W*dpr; c.height=H*dpr; c.style.width=W+'px'; c.style.height=H+'px';
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+      var n=W<=720?26:44;
+      flocos=[];
+      for(var i=0;i<n;i++) flocos.push({x:Math.random()*W,y:Math.random()*H,r:.9+Math.random()*2.1,v:.35+Math.random()*.75,balanco:Math.random()*6.28,amp:.25+Math.random()*.6});
+    }
+    function quadro(t){
+      if(!rodando) return;
+      ctx.clearRect(0,0,W,H); ctx.fillStyle='rgba(255,255,255,.9)';
+      for(var i=0;i<flocos.length;i++){var f=flocos[i];
+        f.y+=f.v; f.x+=Math.sin(t/1400+f.balanco)*f.amp*.35;
+        if(f.y>H+4){f.y=-4;f.x=Math.random()*W;}
+        if(f.x>W+4)f.x=-4; if(f.x<-4)f.x=W+4;
+        ctx.beginPath(); ctx.arc(f.x,f.y,f.r,0,6.283); ctx.fill();
+      }
+      raf=requestAnimationFrame(quadro);
+    }
+    dimensionar(); raf=requestAnimationFrame(quadro);
+    var espera; window.addEventListener('resize',function(){clearTimeout(espera);espera=setTimeout(dimensionar,180);});
+    document.addEventListener('visibilitychange',function(){
+      if(document.hidden){rodando=false;cancelAnimationFrame(raf);}
+      else if(!rodando){rodando=true;raf=requestAnimationFrame(quadro);}
+    });
+  }
+  function iniciar(){ porGorro(); neve(); }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',iniciar);
+  else iniciar();
+})();
+</script>
 </head>
 <body>
 <div id="abertura" aria-hidden="true">
