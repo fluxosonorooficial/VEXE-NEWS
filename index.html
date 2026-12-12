@@ -529,6 +529,7 @@ footer b{color:var(--text)}
   <div class="about-block">
     <h2>ℹ️ SOBRE O VEXGAME NEWS</h2>
     <p>O <b>VEXGAME NEWS</b> é um site de notícias de games em português, apresentado por <b>Vex</b>, apresentador virtual de notícias gamer — no TikTok como <b>@vexnewsbr</b> e no YouTube como <b>@VEXGAMENEWS</b>. As notícias chegam traduzidas das maiores fontes do mundo e do Brasil, são lidas completas dentro do próprio site e o site se atualiza sozinho a cada 15 minutos.</p>
+    <p style="margin-top:8px">Editor responsável: <b>Wagner</b> • <a href="/sobre/" style="color:#ff8fa3">Sobre e Expediente</a></p>
     <button class="btn" type="button" onclick="openAbout()">Ler mais sobre o site →</button>
   </div>
 </div></footer>
@@ -563,6 +564,8 @@ footer b{color:var(--text)}
     <li><b>Vídeos e trailers:</b> gameplay e trailers oficiais, que tocam dentro do próprio site.</li>
     <li><b>Lançamentos:</b> calendário com as datas confirmadas dos próximos jogos, mês a mês, na aba Lançamentos.</li>
   </ul>
+  <h3 class="about-sec">✍️ EXPEDIENTE</h3>
+  <p><b>Editor responsável:</b> Wagner.<br><b>Redação:</b> equipe VEXGAME NEWS — as matérias assinadas como VEXGAME NEWS são apuradas e escritas pela nossa redação, com a fonte de origem creditada no fim de cada texto.<br><b>Correções:</b> errou, a gente corrige — fale com a gente pelos canais oficiais abaixo.<br><a href="/sobre/" style="color:#ff8fa3">Página completa: Sobre e Expediente →</a></p>
   <h3 class="about-sec">📱 SIGA O VEX</h3>
   <p>TikTok: <b>@vexnewsbr</b> • YouTube: <b>@VEXGAMENEWS</b></p>
   <div class="share-row">
@@ -791,7 +794,7 @@ function renderDeals(){
      DLC, Star Wars — no máximo +24); −0,3 ponto por hora de idade (teto 14,4).
    - desempate: mais recente primeiro, depois texto maior, depois menor id.
    Se nenhuma matéria tiver capa + texto completo, usa a mais recente com capa. */
-const DESTAQUE_MAJOR = { 'IGN': 30, 'GameSpot': 30, 'Polygon': 30, 'IGN Brasil': 30,
+const DESTAQUE_MAJOR = { 'VEXGAME NEWS': 35, 'IGN': 30, 'GameSpot': 30, 'Polygon': 30, 'IGN Brasil': 30,
   'Eurogamer': 20, 'GamesRadar+': 20, 'PC Gamer': 20, 'Kotaku': 20,
   'Rock Paper Shotgun': 20, 'Adrenaline': 20, 'MeuPS': 20, 'PSX Brasil': 20,
   'GameVicio': 20, 'Critical Hits': 20 };
@@ -1007,7 +1010,7 @@ function openArticle(id){
   const kps=f&&f.key_points&&f.key_points.length?`<div class="kp"><b>Pontos principais</b><ul>${f.key_points.map(k=>`<li>${esc(k)}</li>`).join('')}</ul></div>`:'';
   const summary=f&&f.summary?`<p><b>Resumo em português:</b> ${esc(f.summary)}</p>`:`<p><b>Resumo em português:</b> ${esc(a.excerpt)}</p>`;
   document.getElementById('reader-content').innerHTML=`
-    <div class="meta"><span class="src">${esc(a.source.toUpperCase())}</span><span>${esc(a.category)}</span><span>${relTime(a.published_at)}</span></div>
+    <div class="meta"><span class="src">${esc(a.source.toUpperCase())}</span><span>${esc(a.category)}</span><span>${relTime(a.published_at)}</span>${a.source==='VEXGAME NEWS'?'<span>Por <b>Redação VEXGAME NEWS</b></span>':''}</div>
     <h2>${esc(a.title)}</h2>
     <button class="save-btn big${isSaved(a.id)?' saved':''}" id="reader-save-btn" type="button" onclick="toggleSave(${a.id})">${isSaved(a.id)?'★ Salvo':'☆ Salvar'}</button>
     ${a.image?`<div class="cover reader-cover"><img src="${esc(a.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:''}
