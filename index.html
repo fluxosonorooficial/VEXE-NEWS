@@ -6,7 +6,7 @@
 <!-- PWA: VEXGAME NEWS -->
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#0b0b14">
-<link rel="apple-touch-icon" href="/apple-touch-icon-v2.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon-v3.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="VEXGAME NEWS">
@@ -766,13 +766,16 @@ nav.tabs button{padding:7px 15px;min-height:36px;font-size:13px}
 
 <style id="abertura-animada-css">
 /* ===== TELA DE ABERTURA ANIMADA (pedido do Wagner em 12/12/2026) =====
+   Circulo centrado na tela (padding-top 50dvh-66px) e icones v3 em
+   circulo sobre #0b0b14: a splash do sistema ja nasce igual ao
+   primeiro quadro desta abertura, emendando sem troca brusca.
    A splash nativa do Android nao anima; esta e a abertura propria do site.
    So aparece no app instalado (standalone) e no celular (<=720px);
    no computador pelo navegador nao mostra, pra nao irritar.
    O conteudo carrega atras do overlay: nada e atrasado. */
 #abertura{display:none}
 @media (max-width:720px),(display-mode:standalone){
-  #abertura{position:fixed;inset:0;z-index:9999;background:#0b0b14;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;padding:24px;opacity:1;transition:opacity .4s ease}
+  #abertura{position:fixed;inset:0;z-index:9999;background:#0b0b14;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:18px;text-align:center;box-sizing:border-box;padding:24px;padding-top:calc(50vh - 66px);padding-top:calc(50dvh - 66px);opacity:1;transition:opacity .4s ease}
   #abertura.saindo{opacity:0;pointer-events:none}
   .abertura-anel{position:relative;width:132px;height:132px;border-radius:50%;padding:4px;background:conic-gradient(from 0deg,#ff2d2d,#b537f2,#7b2ff7,#ff2d2d);animation:aberturaPulso 1.4s ease-in-out infinite;box-shadow:0 0 34px rgba(181,55,242,.55),0 0 14px rgba(255,45,45,.45)}
   .abertura-anel img{width:100%;height:100%;display:block;border-radius:50%;object-fit:cover;background:#171724}
@@ -793,7 +796,7 @@ nav.tabs button{padding:7px 15px;min-height:36px;font-size:13px}
 </head>
 <body>
 <div id="abertura" aria-hidden="true">
-  <div class="abertura-anel"><img src="vex-avatar.webp" alt="" onerror="this.onerror=null;this.src='icon-192-v2.png'"></div>
+  <div class="abertura-anel"><img src="vex-avatar.webp" alt="" onerror="this.onerror=null;this.src='icon-192-v3.png'"></div>
   <div class="abertura-nome">VEXGAME NEWS</div>
   <div class="abertura-slogan">NOTÍCIAS GAMER</div>
   <div class="abertura-barra"><i></i></div>
