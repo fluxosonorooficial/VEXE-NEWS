@@ -1593,8 +1593,26 @@ async function main() {
     const m = readFileSync(videosPath, "utf8").match(/window\.VEX_VIDEOS\s*=\s*(\[[\s\S]*\]);?\s*$/);
     if (m) { try { existingVideos = JSON.parse(m[1]); } catch { existingVideos = []; } }
   }
+  // Matérias próprias do VEXGAME NEWS (manual-articles.json na raiz):
+  // escritas pela Muse em PT-BR a partir de portais gringos, com resumo
+  // próprio e fonte de origem creditada no texto e no link. Entram na
+  // lista final com texto completo e nunca são retraduzidas.
+  let manualArticles = [];
+  const manualPath = join(ROOT, "manual-articles.json");
+  if (existsSync(manualPath)) {
+    try {
+      const parsed = JSON.parse(readFileSync(manualPath, "utf8"));
+      if (Array.isArray(parsed)) manualArticles = parsed.filter((a) => a && a.id && a.title);
+    } catch { manualArticles = []; }
+  }
+  const manualById = new Map(manualArticles.map((a) => [String(a.id), a]));
+  // Na lista de artigos vão só os campos do card; corpo/resumo/pontos
+  // vivem no full-articles.js (montado a partir do manualById).
+  manualArticles = manualArticles.map(({ body, summary, key_points, ...card }) => card);
   const seenLinks = new Set(existing.map((a) => normalizeLink(a.link)));
+  for (const a of manualArticles) seenLinks.add(normalizeLink(a.link));
   let maxId = existing.reduce((m, a) => Math.max(m, a.id || 0), 0);
+  maxId = manualArticles.reduce((m, a) => Math.max(m, a.id || 0), maxId);
   // Foto do conteúdo ANTES do reparo/backfill: sem ela, a comparação de
   // "sem mudanças" no final compararia a lista já alterada com ela mesma
   // e as capas corrigidas nunca seriam gravadas.
@@ -1922,7 +1940,7 @@ async function main() {
   console.log(`  Texto completo: novos ok ${bodyStats.newOk} | novos bloqueados ${bodyStats.newBlocked} | novos sem texto ${bodyStats.newNoText} | novos sem tradução ${bodyStats.newTransFail} | backfill ok ${bodyStats.backfillOk} | backfill bloqueados ${bodyStats.backfillBlocked} | backfill sem texto ${bodyStats.backfillNoText} | backfill sem tradução ${bodyStats.backfillTransFail} | adiados (aguardando retry) ${bodyStats.skippedRetry}`);
 
   // 5. Montar a lista final: novas BR + antigas, máx. 200 (MAX_ARTICLES).
-  const merged = [...translated, ...existing]
+  const merged = [...translated, ...manualArticles, ...existing.filter((a) => !manualById.has(String(a.id)))]
     .sort((a, b) => new Date(b.published_at) - new Date(a.published_at))
     .slice(0, MAX_ARTICLES);
   const keptIds = new Set(merged.map((a) => String(a.id)));
@@ -1931,7 +1949,10 @@ async function main() {
     const id = String(a.id);
     const br = bodyResults.get(a.id);
     const prev = existingFull[id];
-    if (br && br.body) {
+    const manual = manualById.get(id);
+    if (manual && manual.body) {
+      full[id] = { body: manual.body, summary: manual.summary || a.excerpt, key_points: manual.key_points || [] };
+    } else if (br && br.body) {
       // Texto completo conseguido nesta rodada (novo ou backfill).
       full[id] = { body: br.body, summary: (prev && prev.summary) || a.excerpt, key_points: br.key_points };
     } else if (prev) {
