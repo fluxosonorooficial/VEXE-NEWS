@@ -796,15 +796,12 @@ nav.tabs button{padding:7px 15px;min-height:36px;font-size:13px}
 
 <style id="tema-natal-css">
 /* ===== TEMA NATALINO TEMPORARIO (Wagner aprovou 12/12/2026) =====
-   Neve leve, gorrinho no Vex e fio dourado, sem poluir e sem trocar
+   Neve leve, Vex de gorro de Papai Noel (foto) e fio dourado, sem poluir e sem trocar
    a identidade roxa/vermelha. Desliga sozinho apos 26/12/2026. */
 #natal-neve{position:fixed;inset:0;z-index:3;pointer-events:none;opacity:.6}
 html.natal header{border-bottom:2px solid #d4a017;box-shadow:0 6px 24px rgba(0,0,0,.45),0 1px 0 rgba(255,215,106,.35)}
 html.natal .ticker{border-top:2px solid #d4a017}
 html.natal .top img.avatar{border-color:#d4a017;box-shadow:0 0 0 2px rgba(212,160,23,.28),0 4px 16px rgba(0,0,0,.5)}
-.natal-avatar-wrap{position:relative;display:inline-flex;flex:none;line-height:0}
-.natal-gorro{position:absolute;top:-34%;right:-38%;width:78%;height:auto;transform:rotate(14deg);pointer-events:none;filter:drop-shadow(0 2px 3px rgba(0,0,0,.55));z-index:2}
-.abertura-anel .natal-gorro{top:-16%;right:-14%;width:52%}
 .natal-selo{display:inline-flex;align-items:center;gap:6px;margin:14px 0 2px;padding:6px 14px;border-radius:999px;background:linear-gradient(90deg,#7a0d16,#b3121f);border:1px solid #d4a017;color:#ffe9a8;font-size:13px;font-weight:800;letter-spacing:.4px;box-shadow:0 4px 14px rgba(0,0,0,.4)}
 @media(prefers-reduced-motion:reduce){#natal-neve{display:none}}
 </style>
@@ -813,18 +810,18 @@ html.natal .top img.avatar{border-color:#d4a017;box-shadow:0 0 0 2px rgba(212,16
   /* ===== TEMA NATALINO: para desligar antes, mude para false ===== */
   var TEMA_NATAL_ATIVO = true;
   var FIM_DO_NATAL = new Date('2026-12-26T23:59:59-03:00').getTime();
-  if(!TEMA_NATAL_ATIVO || Date.now() > FIM_DO_NATAL) return;
+  window.__TEMA_NATAL__ = !!(TEMA_NATAL_ATIVO && Date.now() <= FIM_DO_NATAL);
+  if(!window.__TEMA_NATAL__) return;
+  var pre=document.createElement('link'); pre.rel='preload'; pre.as='image'; pre.href='avatar-natal.png';
+  document.head.appendChild(pre);
   document.documentElement.classList.add('natal');
-  var GORRO = '<svg class="natal-gorro" viewBox="0 0 100 80" aria-hidden="true"><path d="M14 62 C20 30 44 8 72 6 C60 18 58 30 66 44 C74 58 70 66 62 68 L22 70 C15 70 13 67 14 62 Z" fill="#c8102e"/><path d="M14 62 C20 30 44 8 72 6 C66 12 62 19 61 27 C46 24 30 38 24 64 Z" fill="#e0233c"/><rect x="10" y="60" width="58" height="14" rx="7" fill="#fff"/><circle cx="74" cy="8" r="10" fill="#fff"/></svg>';
   function porGorro(){
-    var av=document.querySelector('.top img.avatar');
-    if(av && !av.parentNode.classList.contains('natal-avatar-wrap')){
-      var w=document.createElement('span'); w.className='natal-avatar-wrap';
-      av.parentNode.insertBefore(w,av); w.appendChild(av);
-      w.insertAdjacentHTML('beforeend',GORRO);
+    /* Foto do Vex ja com gorro realista; fora do tema volta a normal */
+    var fotos=document.querySelectorAll('.top img.avatar, .abertura-anel img');
+    for(var i=0;i<fotos.length;i++){
+      fotos[i].onerror=function(){ this.onerror=null; this.src='vex-avatar.webp'; };
+      if(fotos[i].getAttribute('src')!=='avatar-natal.png') fotos[i].src='avatar-natal.png';
     }
-    var anel=document.querySelector('.abertura-anel');
-    if(anel && !anel.querySelector('.natal-gorro')) anel.insertAdjacentHTML('beforeend',GORRO);
     var rot=document.querySelector('.ticker-label');
     if(rot && rot.textContent.indexOf('🎄')<0) rot.textContent='🎄 '+rot.textContent;
     var deals=document.getElementById('deals-view');
@@ -874,7 +871,7 @@ html.natal .top img.avatar{border-color:#d4a017;box-shadow:0 0 0 2px rgba(212,16
 </head>
 <body>
 <div id="abertura" aria-hidden="true">
-  <div class="abertura-anel"><img src="vex-avatar.webp" alt="" onerror="this.onerror=null;this.src='icon-192-v3.png'"></div>
+  <div class="abertura-anel"><img src="avatar-natal.png" alt="" onerror="this.onerror=null;this.src='vex-avatar.webp'"></div>
   <div class="abertura-nome">VEXGAME NEWS</div>
   <div class="abertura-slogan">NOTÍCIAS GAMER</div>
   <div class="abertura-barra"><i></i></div>
@@ -883,6 +880,7 @@ html.natal .top img.avatar{border-color:#d4a017;box-shadow:0 0 0 2px rgba(212,16
 (function(){
   var el=document.getElementById('abertura');
   if(!el)return;
+  if(!window.__TEMA_NATAL__){ var im=el.querySelector('.abertura-anel img'); if(im) im.src='vex-avatar.webp'; }
   var mostrar=window.matchMedia('(max-width:720px)').matches||window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone===true;
   if(!mostrar){el.remove();return;}
   var calmo=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
