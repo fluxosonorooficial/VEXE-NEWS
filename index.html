@@ -271,6 +271,56 @@ footer b{color:var(--text)}
   nav.tabs{gap:6px}
   nav.tabs button{font-size:12px;padding:10px 12px}
 }
+
+/* ===== 6 MELHORIAS (12/12/2026): alerta de preço, busca nas promoções,
+   contagem regressiva, instalar app, página do jogo e idioma ===== */
+.alert-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:44px;padding:10px 12px;border-radius:20px;border:1px solid #f5b301;background:rgba(245,179,1,.08);color:#ffd76a;font-weight:800;font-size:13px;cursor:pointer;font-family:inherit}
+.alert-btn:hover{background:rgba(245,179,1,.2)}
+.alert-btn.on{background:#f5b301;color:#1a1200}
+.alert-btn:focus-visible,.lang-btn:focus-visible,.install-btn:focus-visible,.game-link:focus-visible{outline:2px solid #ffd60a;outline-offset:2px}
+.deal-alert-banner{background:linear-gradient(135deg,#3a2a00,#2a0a4a);border:2px solid #f5b301;border-radius:14px;padding:14px 16px;margin:14px 0}
+.deal-alert-banner h3{color:#ffd76a;font-size:17px;margin-bottom:8px}
+.deal-alert-item{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;background:rgba(0,0,0,.35);border:1px solid rgba(245,179,1,.4);border-radius:10px;padding:10px 12px;margin-top:8px}
+.deal-alert-item .acts{display:flex;gap:8px;flex-wrap:wrap}
+.deal-alert-item a{background:#16a34a;color:#fff;font-weight:800;text-decoration:none;padding:8px 14px;border-radius:20px;font-size:13px}
+.deal-alert-item button{background:transparent;border:1px solid var(--line);color:var(--muted);font-weight:700;padding:8px 12px;border-radius:20px;font-size:13px;cursor:pointer;font-family:inherit}
+.my-alerts{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0}
+.my-alerts h3{font-size:16px;margin-bottom:4px}
+.my-alerts .note{color:var(--muted);font-size:13px}
+.my-alert-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding:10px 0}
+.my-alert-row .price{color:#4ade80;font-weight:800}
+.my-alert-row button{background:transparent;border:1px solid var(--line);color:var(--muted);font-weight:700;padding:7px 12px;border-radius:20px;font-size:13px;cursor:pointer;font-family:inherit}
+.deal-search-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 0 2px}
+.deal-search-row .search{flex:1 1 260px;padding:0}
+.deal-count-label{color:var(--muted);font-size:13px;font-weight:700}
+.count-badge{display:inline-block;background:linear-gradient(90deg,#7b2ff7,#e63946);color:#fff;font-size:12px;font-weight:800;padding:3px 10px;border-radius:20px;margin-top:8px}
+.count-badge.today{background:#16a34a}
+.next-rel-card.soon,.rel-card.soon{border:2px solid #f5b301;box-shadow:0 0 0 1px #f5b301,0 8px 24px rgba(0,0,0,.5)}
+.card.soon{border:2px solid #f5b301}
+.install-btn{display:none;align-items:center;gap:6px;background:linear-gradient(90deg,#7b2ff7,#e63946);border:2px solid #a855f7;color:#fff;font-weight:800;font-size:13px;padding:9px 14px;border-radius:20px;white-space:nowrap;cursor:pointer;font-family:inherit}
+.install-btn.show{display:inline-flex}
+.install-wrap{display:none;align-items:center;gap:2px}
+.install-wrap.show{display:inline-flex}
+.install-x{background:transparent;border:none;color:var(--muted);font-size:16px;cursor:pointer;padding:6px;line-height:1}
+.lang-group{display:inline-flex;align-items:center;gap:2px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:3px}
+.lang-btn{background:transparent;border:none;color:var(--muted);font-weight:800;font-size:12px;padding:7px 9px;border-radius:16px;cursor:pointer;font-family:inherit;white-space:nowrap}
+.lang-btn.active{background:var(--purple);color:#fff}
+.game-link{cursor:pointer}
+.game-link:hover{text-decoration:underline;text-decoration-color:#ffd60a}
+.deal-cover.game-link:hover img{filter:brightness(1.12)}
+.game-hero img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block}
+.game-price-box{background:linear-gradient(135deg,#0a2a16,#2a0a4a);border:2px solid #16a34a;border-radius:14px;padding:14px 16px;margin:14px 0}
+.game-price-box .best{font-size:24px;font-weight:800;color:#4ade80}
+.game-news-item{display:flex;gap:12px;align-items:center;background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:10px;cursor:pointer;width:100%;text-align:left;color:var(--text);font-family:inherit}
+.game-news-item img{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none}
+.game-news-item b{font-size:14px;line-height:1.35}
+.game-news-item small{color:var(--muted);display:block;margin-top:2px}
+/* Tradutor do Google discreto: esconde a barra padrão e o deslocamento */
+.goog-te-banner-frame,.goog-te-gadget-icon{display:none!important}
+body{top:0!important}
+#google_translate_element{position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden}
+.goog-text-highlight{background:none!important;box-shadow:none!important}
+@media(max-width:600px){.install-btn{font-size:12px;padding:8px 10px}.lang-btn{padding:7px 7px}.game-news-item img{width:72px}}
 @media(prefers-reduced-motion:reduce){
   .car-slide.active{animation:none}
   *{transition:none!important;animation-duration:.01ms!important}
@@ -525,6 +575,8 @@ nav.tabs button.active{background:linear-gradient(90deg,#ff2d50,#e63946);border-
     <small>Apresentado por Vex — notícias de games em português</small></div>
     <div class="search head-search" id="search-bar"><input id="q" type="search" placeholder="Buscar notícia, jogo..." aria-label="Buscar notícia ou jogo" oninput="headerSearch()"></div>
     <div class="top-actions">
+      <span class="install-wrap" id="install-wrap"><button class="install-btn" id="install-btn" type="button" onclick="installApp()" aria-label="Instalar o app do VEXGAME NEWS">📱 Instalar o app</button><button class="install-x" type="button" onclick="dismissInstall()" aria-label="Dispensar sugestão de instalar o app">✕</button></span>
+      <span class="lang-group" role="group" aria-label="Idioma do site / Site language / Idioma del sitio"><button class="lang-btn" id="lang-pt" type="button" onclick="setLang('pt')" aria-label="Português">🇧🇷 PT</button><button class="lang-btn" id="lang-en" type="button" onclick="setLang('en')" aria-label="English">🇺🇸 EN</button><button class="lang-btn" id="lang-es" type="button" onclick="setLang('es')" aria-label="Español">🇪🇸 ES</button></span><span id="google_translate_element" aria-hidden="true"></span>
       <a class="follow-yt" href="https://www.youtube.com/@VEXGAMENEWS" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path fill="#fff" d="M8 5.14v13.72c0 .8.87 1.3 1.56.88l10.5-6.86a1.04 1.04 0 0 0 0-1.76L9.56 4.26A1.03 1.03 0 0 0 8 5.14z"/></svg>YouTube</a>
       <a class="follow-vex" href="https://www.tiktok.com/@vexnewsbr" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path fill="#25F4EE" transform="translate(-.8,.5)" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/><path fill="#FE2C55" transform="translate(.8,-.5)" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/><path fill="#fff" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg><span class="follow-label">Siga o Vex</span></a>
     </div>
@@ -571,7 +623,10 @@ nav.tabs button.active{background:linear-gradient(90deg,#ff2d50,#e63946);border-
       <h2>PROMOÇÕES DE GAMES</h2>
       <p>Os melhores descontos do momento — tudo em reais (R$). O preço é o da loja na hora da conferência e pode mudar.</p>
     </div>
+    <div id="deal-alerts"></div>
     <div class="plat-row" id="deal-platforms" role="tablist" aria-label="Promoções por plataforma"></div>
+    <div class="deal-search-row"><div class="search"><input id="deal-q" type="search" placeholder="🔎 Buscar jogo nas promoções... (ex.: Hogwarts, FIFA, Elden Ring)" aria-label="Buscar jogo nas promoções" oninput="activeDealQuery=this.value;renderDeals()"></div><span class="deal-count-label" id="deal-count-label" aria-live="polite"></span></div>
+    <div id="my-alerts"></div>
     <div class="filters" id="deal-filters"></div>
     <div id="free-sec">
     <h3 class="deal-sec">🎮 JOGOS GRÁTIS AGORA</h3>
@@ -631,6 +686,11 @@ nav.tabs button.active{background:linear-gradient(90deg,#ff2d50,#e63946);border-
 <div class="modal" id="reader"><div class="box">
   <button class="close" onclick="closeModal('reader')">✕ Fechar</button>
   <div id="reader-content"></div>
+</div></div>
+
+<div class="modal" id="game"><div class="box">
+  <button class="close" onclick="closeGame()">✕ Fechar</button>
+  <div id="game-content"></div>
 </div></div>
 
 <div class="modal" id="player"><div class="box">
@@ -722,6 +782,7 @@ const DEAL_PLATFORMS = [
 ];
 function setDealPlatform(p){ activeDealPlatform = p; activeDealStore = 'Todas'; renderDeals(); }
 let activeMinDisc = 0, activeMaxPrice = 0, activeDealSort = 'discount';
+let activeDealQuery = '';
 let DEAL_GROUPS = {};
 function showTab(t){
   document.getElementById('news-view').style.display=t==='news'?'block':'none';
@@ -804,13 +865,14 @@ function dealCard(d){
   const free = d.saleLabel==='GRÁTIS' || d.discount>=100;
   const slug = slugify(d.title);
   return `<article class="deal-card" data-deal="${slug}">
-    <div class="deal-cover">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge${free?' free':''}">${free?'GRÁTIS':'-'+d.discount+'%'}</span></div>
+    <div class="deal-cover game-link" role="button" tabindex="0" aria-label="Ver página de ${esc(d.title)}" onclick="openGame('${slug}')" onkeydown="if(event.key==='Enter')openGame('${slug}')">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge${free?' free':''}">${free?'GRÁTIS':'-'+d.discount+'%'}</span></div>
     <div class="deal-body">
-      <h3>${esc(d.title)}</h3>
+      <h3 class="game-link" onclick="openGame('${slug}')" title="Ver página do jogo">${esc(d.title)}</h3>
       <div><span class="deal-store">${esc(d.store)}${d.platform && d.platform!==d.store ? ' • '+esc(d.platform) : '' } • R$</span></div>
       <div class="deal-prices"><span class="deal-old">${esc(d.normalLabel)}</span><span class="deal-new${free?' free':''}">${esc(d.saleLabel)}</span></div>
       ${dealExtraLines(d)}
       <a class="deal-link" href="${esc(d.link)}" target="_blank" rel="noopener">Ver oferta na ${esc(d.store)} ↗</a>
+      ${alertBtnHtml(d)}
       <button class="share-toggle" type="button" onclick="event.stopPropagation();toggleDealShare('${slug}',this)">📤 Compartilhar</button>
       <div class="deal-share" id="deal-share-${slug}">${dealShareRow(d)}</div>
     </div>
@@ -820,13 +882,14 @@ function topDealCard(d, rank){
   const free = d.saleLabel==='GRÁTIS' || d.discount>=100;
   const slug = slugify(d.title);
   return `<article class="deal-card top" data-deal="${slug}">
-    <div class="deal-cover">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge${free?' free':''}">${free?'GRÁTIS':'-'+d.discount+'%'}</span><span class="deal-rank">#${rank}</span></div>
+    <div class="deal-cover game-link" role="button" tabindex="0" aria-label="Ver página de ${esc(d.title)}" onclick="openGame('${slug}')" onkeydown="if(event.key==='Enter')openGame('${slug}')">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge${free?' free':''}">${free?'GRÁTIS':'-'+d.discount+'%'}</span><span class="deal-rank">#${rank}</span></div>
     <div class="deal-body">
-      <h3>${esc(d.title)}</h3>
+      <h3 class="game-link" onclick="openGame('${slug}')" title="Ver página do jogo">${esc(d.title)}</h3>
       <div><span class="deal-store">${esc(d.store)}${d.platform && d.platform!==d.store ? ' • '+esc(d.platform) : '' } • R$</span></div>
       <div class="deal-prices"><span class="deal-old">${esc(d.normalLabel)}</span><span class="deal-new${free?' free':''}">${esc(d.saleLabel)}</span></div>
       ${dealExtraLines(d)}
       <a class="deal-link" href="${esc(d.link)}" target="_blank" rel="noopener">Ver oferta na ${esc(d.store)} ↗</a>
+      ${alertBtnHtml(d)}
       <button class="share-toggle" type="button" onclick="event.stopPropagation();toggleDealShare('${slug}',this)">📤 Compartilhar</button>
       <div class="deal-share" id="deal-share-${slug}">${dealShareRow(d)}</div>
     </div>
@@ -835,15 +898,16 @@ function topDealCard(d, rank){
 function freeCard(d, soon){
   const slug = slugify(d.title);
   return `<article class="deal-card" data-deal="${slug}">
-    <div class="deal-cover">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge free">${soon?'EM BREVE':'GRÁTIS'}</span></div>
+    <div class="deal-cover game-link" role="button" tabindex="0" aria-label="Ver página de ${esc(d.title)}" onclick="openGame('${slug}')" onkeydown="if(event.key==='Enter')openGame('${slug}')">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge free">${soon?'EM BREVE':'GRÁTIS'}</span></div>
     <div class="deal-body">
-      <h3>${esc(d.title)}</h3>
+      <h3 class="game-link" onclick="openGame('${slug}')" title="Ver página do jogo">${esc(d.title)}</h3>
       <div><span class="deal-store">${esc(d.store)}</span></div>
       ${soon
         ? `<p class="free-until soon">🕐 Grátis de ${esc(d.fromLabel)} até ${esc(d.untilLabel)}</p>`
         : d.untilLabel ? `<p class="free-until">⏰ Grátis até ${esc(d.untilLabel)}</p>` : `<p class="free-until">Grátis para resgatar</p>`}
       ${d.originalLabel?`<p style="color:var(--muted);font-size:13px">De <s>${esc(d.originalLabel)}</s> por <b style="color:#4ade80">R$ 0,00</b></p>`:''}
       <a class="deal-link" href="${esc(d.link)}" target="_blank" rel="noopener">${soon?'Ver na Epic Games ↗':'Resgatar grátis ↗'}</a>
+      ${alertBtnHtml(d)}
       <button class="share-toggle" type="button" onclick="event.stopPropagation();toggleDealShare('${slug}',this)">📤 Compartilhar</button>
       <div class="deal-share" id="deal-share-${slug}">${dealShareRow(d)}</div>
     </div>
@@ -869,7 +933,7 @@ function renderDeals(){
   const stores = ['Todas', ...new Set(platItems.map(d=>d.store))];
   if(!stores.includes(activeDealStore)) activeDealStore = 'Todas';
   document.getElementById('deal-filters').innerHTML = stores.length>2 ? stores.map(s=>`<button class="${s===activeDealStore?'active':''}" onclick="activeDealStore='${esc(s)}';renderDeals()">${esc(s)}</button>`).join('') : '';
-  const showFree = (activeDealPlatform==='Todas' || activeDealPlatform==='PC') && activeDealStore==='Todas';
+  const showFree = (activeDealPlatform==='Todas' || activeDealPlatform==='PC') && activeDealStore==='Todas' && !(activeDealQuery||'').trim();
   document.getElementById('free-sec').style.display = showFree ? '' : 'none';
   document.getElementById('f2p-sec').style.display = showFree ? '' : 'none';
   document.getElementById('deal-top-sub').textContent = activeDealPlatform==='Todas'
@@ -880,7 +944,10 @@ function renderDeals(){
     : activeDealPlatform==='PC'
       ? 'Ofertas de PC direto da Steam Brasil, Nuuvem, Instant Gaming e GOG, conferidas na data acima. Use o filtro de loja para ver só uma delas.'
       : `Ofertas direto da loja oficial ${activeDealPlatform} no Brasil, em reais, conferidas na data acima.`;
-  const all = [...platItems].filter(d=>activeDealStore==='Todas'||d.store===activeDealStore);
+  const qn = normTitle(activeDealQuery||'');
+  const matchQ = d => !qn || normTitle(d.title).includes(qn);
+  const all = [...platItems].filter(d=>(activeDealStore==='Todas'||d.store===activeDealStore) && matchQ(d));
+  renderPriceAlerts(br);
   const top5 = [...all].sort((a,b)=>b.discount-a.discount).slice(0,5);
   const best = top5[0];
   document.getElementById('deal-hero').innerHTML = best ? `<div class="hero" style="margin-top:0" onclick="window.open('${esc(best.link)}','_blank','noopener')"><div class="kicker">🏆 Melhor desconto • ${esc(best.store)} • -${best.discount}%</div><h2>${esc(best.title)}</h2><p>De <s>${esc(best.normalLabel)}</s> por <b style="color:#4ade80">${esc(best.saleLabel)}</b> — clique para abrir a oferta na loja oficial.</p><button class="share-toggle" type="button" onclick="event.stopPropagation();toggleDealShare('${slugify(best.title)}',this)">📤 Compartilhar</button><div class="deal-share" id="deal-share-${slugify(best.title)}">${dealShareRow(best)}</div></div>` : '';
@@ -889,11 +956,13 @@ function renderDeals(){
     `<select onchange="activeMinDisc=+this.value;renderDeals()" aria-label="Desconto mínimo"><option value="0"${activeMinDisc===0?' selected':''}>Desconto: todos</option><option value="50"${activeMinDisc===50?' selected':''}>50% OFF ou mais</option><option value="70"${activeMinDisc===70?' selected':''}>70% OFF ou mais</option><option value="90"${activeMinDisc===90?' selected':''}>90% OFF ou mais</option></select>` +
     `<select onchange="activeMaxPrice=+this.value;renderDeals()" aria-label="Preço máximo"><option value="0"${activeMaxPrice===0?' selected':''}>Preço: todos</option><option value="20"${activeMaxPrice===20?' selected':''}>Até R$ 20</option><option value="50"${activeMaxPrice===50?' selected':''}>Até R$ 50</option><option value="100"${activeMaxPrice===100?' selected':''}>Até R$ 100</option></select>` +
     `<select onchange="activeDealSort=this.value;renderDeals()" aria-label="Ordenar por"><option value="discount"${activeDealSort==='discount'?' selected':''}>Ordenar: maior desconto</option><option value="price"${activeDealSort==='price'?' selected':''}>Ordenar: menor preço</option><option value="save"${activeDealSort==='save'?' selected':''}>Ordenar: maior economia</option></select>`;
-  let grid = platItems.filter(d=>(activeDealStore==='Todas'||d.store===activeDealStore) && d.discount>=activeMinDisc && (!activeMaxPrice || dealSaleNum(d)<=activeMaxPrice));
+  let grid = platItems.filter(d=>(activeDealStore==='Todas'||d.store===activeDealStore) && matchQ(d) && d.discount>=activeMinDisc && (!activeMaxPrice || dealSaleNum(d)<=activeMaxPrice));
   if(activeDealSort==='price') grid.sort((a,b)=>dealSaleNum(a)-dealSaleNum(b));
   else if(activeDealSort==='save') grid.sort((a,b)=>dealSaveNum(b)-dealSaveNum(a));
   else grid.sort((a,b)=>b.discount-a.discount);
-  document.getElementById('deal-grid-br').innerHTML = grid.map(dealCard).join('') || '<p class="empty">Nenhuma oferta neste filtro.</p>';
+  const countEl = document.getElementById('deal-count-label');
+  if(countEl) countEl.textContent = qn ? (grid.length + (grid.length===1?' oferta encontrada':' ofertas encontradas')) : '';
+  document.getElementById('deal-grid-br').innerHTML = grid.map(dealCard).join('') || ('<p class="empty">' + (qn ? '😕 Nenhuma oferta de "'+esc(activeDealQuery)+'" neste filtro. Tente outro nome ou limpe a busca. <button class="btn ghost" type="button" onclick="clearDealSearch()">Limpar busca</button>' : 'Nenhuma oferta neste filtro.') + '</p>');
   const freeNow = [...(fg.epic_current||[]), ...(fg.epic_upcoming||[]).map(d=>({...d, _soon:true}))];
   document.getElementById('free-grid').innerHTML = freeNow.length
     ? freeNow.map(d=>freeCard(d, d._soon)).join('')
@@ -1067,9 +1136,9 @@ function renderEpicCountdown(overview){
 function renderNextRel(overview){
   var el=document.getElementById('next-rel'); if(!el) return;
   if(!overview){ el.innerHTML=''; return; }
-  var upcoming=[...REL].sort((a,b)=>a.sort.localeCompare(b.sort)).filter(function(g){ var l=relDaysLeft(g); return l && l.indexOf('Já lançado')<0; }).slice(0,3);
+  var upcoming=[...REL].sort((a,b)=>a.sort.localeCompare(b.sort)).filter(function(g){ var l=relDaysLeft(g); return l && l.indexOf('lançou')<0; }).slice(0,3);
   if(!upcoming.length){ el.innerHTML=''; return; }
-  el.innerHTML=`<div class="next-rel"><h2>🗓️ PRÓXIMOS LANÇAMENTOS</h2><div class="next-rel-grid">${upcoming.map(function(g){ return `<article class="next-rel-card" onclick="openRel('${g.id}')">${g.cover?`<img src="${esc(g.cover)}" alt="" loading="lazy" onerror="this.style.display='none'">`:''}<span class="nr-body"><h4>${esc(g.title)}</h4><span class="nr-meta">📅 ${esc(g.date)} • ${esc(g.genre)}</span><br><span class="nr-count">${esc(relDaysLeft(g))}</span></span></article>`; }).join('')}</div><button class="btn ghost next-rel-more" type="button" onclick="showTab('rel')">Ver todos os lançamentos →</button></div>`;
+  el.innerHTML=`<div class="next-rel"><h2>🗓️ PRÓXIMOS LANÇAMENTOS</h2><div class="next-rel-grid">${upcoming.map(function(g){ return `<article class="next-rel-card soon" onclick="openRel('${g.id}')">${g.cover?`<img src="${esc(g.cover)}" alt="" loading="lazy" onerror="this.style.display='none'">`:''}<span class="nr-body"><h4>${esc(g.title)}</h4><span class="nr-meta">📅 ${esc(g.date)} • ${esc(g.genre)}</span><br><span class="count-badge">🔥 ${esc(relDaysLeft(g))}</span></span></article>`; }).join('')}</div><button class="btn ghost next-rel-more" type="button" onclick="showTab('rel')">Ver todos os lançamentos →</button></div>`;
 }
 function render(){
   const q=(document.getElementById('q').value||'').toLowerCase();
@@ -1217,7 +1286,7 @@ function renderReviews(){
     <article class="review-card" onclick="openReview(${REVIEWS.indexOf(r)})" style="cursor:pointer">
       ${r.cover?`<div class="rel-cover${r.yt?' click':''}" ${r.yt?`onclick="event.stopPropagation();openReviewVideo(${REVIEWS.indexOf(r)})"`:""}><img src="${esc(r.cover)}" alt="Capa de ${esc(r.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.rel-cover').style.display='none'">${r.yt?`<span class="rel-play">▶</span>`:''}</div>`:''}
       <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px">
-        <div><h3>${esc(r.title)}</h3><div class="review-meta">${esc(r.platform)} • Lançado em ${esc(r.date)}</div></div>
+        <div><h3 class="game-link" onclick="event.stopPropagation();openGame('${slugify(r.title)}')" title="Ver página do jogo">${esc(r.title)}</h3><div class="review-meta">${esc(r.platform)} • Lançado em ${esc(r.date)}</div></div>
         <div style="text-align:right;flex:none"><div class="review-score">${r.score}<small>/100</small></div><span class="review-seal${r.score>=90?'':' otimo'}">${reviewSeal(r.score)}</span></div>
       </div>
       <p>${esc(r.summary)}</p>
@@ -1290,19 +1359,19 @@ function relDaysLeft(g){
   if(!/^\d{4}-\d{2}-\d{2}$/.test(g.sort)) return '';
   const d = new Date(g.sort + 'T12:00:00');
   const n = Math.ceil((d - Date.now()) / 86400000);
-  if(n > 1) return '⏳ Faltam ' + n + ' dias';
-  if(n === 1) return '⏳ Falta 1 dia';
-  if(n === 0) return '🎮 Chega hoje!';
-  return '🎮 Já lançado';
+  if(n > 1) return '⏳ faltam ' + n + ' dias';
+  if(n === 1) return '⏳ é amanhã!';
+  if(n === 0) return '🎮 lançou hoje!';
+  return '🎮 lançou!';
 }
-function relCard(g){
+function relCard(g, soon){
   const left = relDaysLeft(g);
   return `
-    <article class="card" onclick="openRel('${g.id}')">
+    <article class="card${soon?' soon':''}" onclick="openRel('${g.id}')">
       ${g.cover?`<div class="rel-cover${g.yt?' click':''}" ${g.yt?`onclick="event.stopPropagation();openRelVideo('${g.id}')"`:""}><img src="${esc(g.cover)}" alt="Capa de ${esc(g.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.rel-cover').style.display='none'">${g.yt?`<span class="rel-play">▶</span>`:''}</div>`:''}
-      <div class="rel-when">${g.day?`<span class="rel-day">${esc(g.day)}</span>`:''}<span class="rel-month">📅 ${esc(g.mon)}</span>${left?`<span class="rel-count">${left}</span>`:''}</div>
+      <div class="rel-when">${g.day?`<span class="rel-day">${esc(g.day)}</span>`:''}<span class="rel-month">📅 ${esc(g.mon)}</span>${left?`<span class="count-badge${left.indexOf('lançou')>=0?' today':''}">${soon?'🔥 ':''}${left}</span>`:''}</div>
       <div class="meta"><span class="src">${esc(g.genre.toUpperCase())}</span><span>${esc(g.date)}</span></div>
-      <h3>${esc(g.title)}</h3><p>${esc(g.summary)}</p>
+      <h3 class="game-link" onclick="event.stopPropagation();openGame('${slugify(g.title)}')" title="Ver página do jogo">${esc(g.title)}</h3><p>${esc(g.summary)}</p>
       <p style="margin-top:8px;color:var(--muted);font-size:13px">${esc(g.platforms)}</p>
       ${g.yt?`<button class="rel-trailer" type="button" onclick="event.stopPropagation();openRelVideo('${g.id}')">▶ Assistir trailer</button>`:''}
     </article>`;
@@ -1311,10 +1380,11 @@ function renderRel(){
   const q=(document.getElementById('rq').value||'').toLowerCase();
   document.getElementById('rel-filters').innerHTML=REL_MONTHS.map(c=>`<button class="${c===activeRelMonth?'active':''}" onclick="activeRelMonth='${c}';renderRel()">${esc(c)}</button>`).join('');
   const sorted=[...REL].sort((a,b)=>a.sort.localeCompare(b.sort));
-  document.getElementById('rel-strip').innerHTML=sorted.slice(0,8).map(r=>`<button class="rel-card" type="button" onclick="openRel('${r.id}')">${r.cover?`<img src="${esc(r.cover)}" alt="" loading="lazy" style="width:100%;border-radius:8px;display:block;margin-bottom:8px;aspect-ratio:16/9;object-fit:cover" onerror="this.style.display='none'">`:''}<span class="rel-date">📅 ${esc(r.date)}</span><h4>${esc(r.title)}</h4><span>${esc(r.genre)} • toque para ver a ficha</span></button>`).join('');
+  const soonIds = new Set(sorted.filter(g=>{const l=relDaysLeft(g);return l&&l.indexOf('lançou')<0;}).slice(0,3).map(g=>g.id));
+  document.getElementById('rel-strip').innerHTML=sorted.slice(0,8).map(r=>`<button class="rel-card${soonIds.has(r.id)?' soon':''}" type="button" onclick="openRel('${r.id}')">${r.cover?`<img src="${esc(r.cover)}" alt="" loading="lazy" style="width:100%;border-radius:8px;display:block;margin-bottom:8px;aspect-ratio:16/9;object-fit:cover" onerror="this.style.display='none'">`:''}<span class="rel-date">📅 ${esc(r.date)}</span><h4>${esc(r.title)}</h4><span>${esc(r.genre)} • toque para ver a ficha</span>${relDaysLeft(r)?`<br><span class="count-badge${relDaysLeft(r).indexOf('lançou')>=0?' today':''}">${soonIds.has(r.id)?'🔥 ':''}${esc(relDaysLeft(r))}</span>`:''}</button>`).join('');
   const list=sorted.filter(g=>(activeRelMonth==='Todas'||g.month===activeRelMonth)&&(!q||(g.title+' '+g.summary+' '+g.platforms+' '+g.genre).toLowerCase().includes(q)));
   document.getElementById('rcount').textContent=list.length;
-  document.getElementById('rgrid').innerHTML=list.map(relCard).join('') || '<p class="empty">Nenhum lançamento encontrado para essa busca.</p>';
+  document.getElementById('rgrid').innerHTML=list.map(g=>relCard(g, soonIds.has(g.id))).join('') || '<p class="empty">Nenhum lançamento encontrado para essa busca.</p>';
 }
 function relUrl(id){ return SITE_URL + '/?lancamento=' + id; }
 function shareRowRel(id){
@@ -1440,10 +1510,11 @@ function openVideo(vid){
 }
 function openAbout(){ document.getElementById('about').classList.add('open'); }
 function closeModal(id){document.getElementById(id).classList.remove('open');if(id==='player')document.getElementById('player-content').innerHTML='';if(id==='reader'){ try{ history.replaceState(null, '', SITE_URL + '/'); }catch(e){} }}
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal('reader');closeModal('player');closeModal('about');}else if(!document.getElementById('reader').classList.contains('open') && !document.getElementById('player').classList.contains('open') && !document.getElementById('about').classList.contains('open')){if(e.key==='ArrowLeft')carGo(carIdx-1,true);if(e.key==='ArrowRight')carGo(carIdx+1,true);}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal('reader');closeModal('player');closeModal('about');closeGame();}else if(!document.getElementById('reader').classList.contains('open') && !document.getElementById('player').classList.contains('open') && !document.getElementById('about').classList.contains('open')){if(e.key==='ArrowLeft')carGo(carIdx-1,true);if(e.key==='ArrowRight')carGo(carIdx+1,true);}});
 document.getElementById('reader').addEventListener('click',e=>{if(e.target.id==='reader')closeModal('reader')});
 document.getElementById('player').addEventListener('click',e=>{if(e.target.id==='player')closeModal('player')});
 document.getElementById('about').addEventListener('click',e=>{if(e.target.id==='about')closeModal('about')});
+document.getElementById('game').addEventListener('click',e=>{if(e.target.id==='game')closeGame()});
 
 /* ===== NOVO CABEÇALHO: data, busca e letreiro de manchetes ===== */
 function headerSearch(){
@@ -1484,6 +1555,287 @@ function renderTicker(){
   }).join('');
   track.innerHTML=one+one; /* duplicado p/ rolagem contínua sem salto */
 }
+
+/* ===== 6 MELHORIAS aprovadas pelo Wagner em 12/12/2026 =====
+   1) Alerta de preço (localStorage, sem servidor/e-mail)
+   2) Busca nas promoções  3) Contagem regressiva (relDaysLeft)
+   4) Instalar o app (PWA) 5) Página de cada jogo (#jogo=<slug>)
+   6) Idioma PT/EN/ES (tradutor do Google, barra padrão escondida) */
+
+/* ---- 1) ALERTA DE PREÇO ---- */
+const ALERT_KEY = 'vex_price_alerts';
+function getAlerts(){ try{ return JSON.parse(localStorage.getItem(ALERT_KEY)||'{}'); }catch(e){ return {}; } }
+function saveAlerts(a){ try{ localStorage.setItem(ALERT_KEY, JSON.stringify(a)); }catch(e){} }
+function allDealsList(){
+  const pools = ['steam_br','nuuvem_br','ig_br','gog_br','xbox_br','playstation_br','nintendo_br'];
+  let out = [];
+  pools.forEach(k=>{ out = out.concat(DEALS[k]||[]); });
+  const fg = DEALS.free_games || {};
+  out = out.concat(fg.epic_current||[], fg.steam_f2p||[]);
+  return out;
+}
+function bestDealFor(title){
+  const key = normTitle(title);
+  const group = allDealsList().filter(d=>normTitle(d.title)===key);
+  if(!group.length) return null;
+  return group.slice().sort((a,b)=>dealSaleNum(a)-dealSaleNum(b))[0];
+}
+function fmtBRL(n){ return 'R$ ' + Number(n||0).toFixed(2).replace('.', ','); }
+function alertBtnHtml(d){
+  const slug = slugify(d.title);
+  const on = !!getAlerts()[slug];
+  return `<button class="alert-btn${on?' on':''}" type="button" aria-pressed="${on}" aria-label="${on?'Remover alerta de preço de':'Avisar quando o preço baixar:'} ${esc(d.title)}" onclick="event.stopPropagation();togglePriceAlert('${slug}')">${on?'🔔 Alerta ativo — tocar para remover':'🔔 Avisar quando baixar'}</button>`;
+}
+function togglePriceAlert(slug){
+  const alerts = getAlerts();
+  if(alerts[slug]){ delete alerts[slug]; }
+  else{
+    const d = allDealsList().find(x=>slugify(x.title)===slug);
+    if(!d) return;
+    alerts[slug] = { title:d.title, price:dealSaleNum(d), label:d.saleLabel||fmtBRL(dealSaleNum(d)), store:d.store||'', ts:Date.now(), wasGone:false };
+  }
+  saveAlerts(alerts);
+  renderDeals();
+  const gm=document.getElementById('game');
+  if(gm && gm.classList.contains('open')) renderGamePage(slug);
+}
+function removePriceAlert(slug){
+  const alerts = getAlerts();
+  delete alerts[slug];
+  saveAlerts(alerts);
+  renderDeals();
+}
+function renderPriceAlerts(br){
+  const banner = document.getElementById('deal-alerts');
+  const mine = document.getElementById('my-alerts');
+  if(!banner || !mine) return;
+  const alerts = getAlerts();
+  const slugs = Object.keys(alerts);
+  if(!slugs.length){ banner.innerHTML=''; mine.innerHTML=''; return; }
+  let changed = false;
+  const drops = [];
+  const rows = slugs.map(slug=>{
+    const a = alerts[slug];
+    const best = bestDealFor(a.title);
+    if(!best){
+      if(!a.wasGone){ a.wasGone = true; changed = true; }
+      return { slug, a, best:null };
+    }
+    const now = dealSaleNum(best);
+    if(now < a.price - 0.005) drops.push({ slug, a, best, now, back:false });
+    else if(a.wasGone) drops.push({ slug, a, best, now, back:true });
+    if(a.wasGone){ a.wasGone = false; changed = true; }
+    return { slug, a, best, now };
+  });
+  if(changed) saveAlerts(alerts);
+  banner.innerHTML = drops.length
+    ? `<div class="deal-alert-banner" role="alert"><h3>🔔 ${drops.length===1?'Um jogo do seu alerta baixou!':'Jogos do seu alerta baixaram!'}</h3>` +
+      drops.map(x=>`<div class="deal-alert-item"><span><b>${x.back?'Voltou em oferta':'Baixou'}! ${esc(x.a.title)}</b>: de ${esc(x.a.label)} por <b style="color:#4ade80">${esc(x.best.saleLabel||fmtBRL(x.now))}</b> na ${esc(x.best.store)}</span><span class="acts"><a href="${esc(x.best.link)}" target="_blank" rel="noopener">Ir à oferta ↗</a><button type="button" onclick="removePriceAlert('${x.slug}')" aria-label="Remover alerta de ${esc(x.a.title)}">Remover alerta</button></span></div>`).join('') +
+      `</div>`
+    : '';
+  mine.innerHTML = `<section class="my-alerts" aria-label="Meus alertas de preço"><h3>🔔 Meus alertas (${slugs.length})</h3>
+    <p class="note">Guardados só neste aparelho, sem e-mail e sem cadastro — o aviso aparece aqui quando você abrir o site e o preço tiver baixado.</p>` +
+    rows.map(r=>`<div class="my-alert-row"><span><b class="game-link" onclick="openGame('${r.slug}')" title="Ver página do jogo">${esc(r.a.title)}</b><br><small style="color:var(--muted)">Você marcou em ${esc(r.a.label)}${r.a.store?' na '+esc(r.a.store):''}</small></span>
+      <span>${r.best?`Agora: <span class="price">${esc(r.best.saleLabel||fmtBRL(r.now))}</span> <small style="color:var(--muted)">na ${esc(r.best.store)}</small>`:'<small style="color:var(--muted)">Sem oferta agora — avisamos quando voltar</small>'}
+      <button type="button" onclick="removePriceAlert('${r.slug}')" aria-label="Remover alerta de ${esc(r.a.title)}">Remover</button></span></div>`).join('') +
+    `</section>`;
+}
+
+/* ---- 2) BUSCA NAS PROMOÇÕES ---- */
+function clearDealSearch(){
+  activeDealQuery = '';
+  const el = document.getElementById('deal-q');
+  if(el){ el.value=''; el.focus(); }
+  renderDeals();
+}
+
+/* ---- 4) INSTALAR O APP ---- */
+let deferredInstall = null;
+function installDismissed(){ try{ return localStorage.getItem('vex_install_dismissed')==='1'; }catch(e){ return false; } }
+function isStandalone(){ return window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true; }
+function isIOS(){ return /iphone|ipad|ipod/i.test(navigator.userAgent||''); }
+function showInstallBtn(){
+  const w = document.getElementById('install-wrap');
+  const b = document.getElementById('install-btn');
+  if(!w || !b) return;
+  const show = !isStandalone() && !installDismissed() && (!!deferredInstall || isIOS());
+  w.classList.toggle('show', show);
+  b.classList.toggle('show', show);
+}
+window.addEventListener('beforeinstallprompt', e=>{
+  e.preventDefault();
+  deferredInstall = e;
+  showInstallBtn();
+});
+window.addEventListener('appinstalled', ()=>{
+  deferredInstall = null;
+  try{ localStorage.setItem('vex_install_dismissed','1'); }catch(e){}
+  showInstallBtn();
+});
+function dismissInstall(){
+  try{ localStorage.setItem('vex_install_dismissed','1'); }catch(e){}
+  showInstallBtn();
+}
+function installApp(){
+  if(deferredInstall){
+    deferredInstall.prompt();
+    if(deferredInstall.userChoice) deferredInstall.userChoice.then(()=>{ deferredInstall=null; showInstallBtn(); }).catch(()=>{});
+  } else if(isIOS()){
+    alert('Para instalar no iPhone/iPad:\n1) Toque em Compartilhar (o quadradinho com a seta)\n2) Toque em "Adicionar à Tela de Início"\nPronto — o VEXGAME NEWS vira um app na sua tela! 📱');
+  }
+}
+
+/* ---- 5) PÁGINA DE CADA JOGO (#jogo=<slug>) ---- */
+function gameTitleFromSlug(slug){
+  const d = allDealsList().find(x=>slugify(x.title)===slug);
+  if(d) return d.title;
+  const g = REL.find(x=>slugify(x.title)===slug);
+  if(g) return g.title;
+  const r = REVIEWS.find(x=>slugify(x.title)===slug);
+  if(r) return r.title;
+  return slug.replace(/-/g,' ');
+}
+function openGame(slug){
+  if(!slug) return;
+  if(location.hash !== '#jogo=' + slug){
+    try{ history.pushState(null,'','#jogo='+slug); }catch(e){ location.hash = 'jogo='+slug; }
+  }
+  renderGamePage(slug);
+}
+function closeGame(){
+  const m = document.getElementById('game');
+  if(m) m.classList.remove('open');
+  if(location.hash.indexOf('#jogo=')===0){
+    try{ history.pushState(null,'',location.pathname+location.search); }catch(e){}
+  }
+}
+function renderGamePage(slug){
+  const title = gameTitleFromSlug(slug);
+  const key = normTitle(title);
+  const deals = allDealsList().filter(d=>normTitle(d.title)===key)
+    .sort((a,b)=>dealSaleNum(a)-dealSaleNum(b));
+  const best = deals[0] || null;
+  const rel = REL.find(g=>normTitle(g.title)===key) || null;
+  const rev = REVIEWS.find(r=>normTitle(r.title)===key) || null;
+  const cover = (best&&best.image) || (rel&&rel.cover) || (rev&&rev.cover) || '';
+  const yt = (rel&&rel.yt) || (rev&&rev.yt) || '';
+  const words = title.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()
+    .replace(/[^a-z0-9 ]+/g,' ').split(/\s+/).filter(w=>w.length>2);
+  const news = ARTICLES.filter(a=>{
+    const t = (a.title||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+    return words.length && words.every(w=>t.includes(w));
+  }).slice(0,5);
+  const shareUrl = SITE_URL + '/#jogo=' + slug;
+  document.getElementById('game-content').innerHTML = `
+    <div class="meta"><span class="src">🎮 PÁGINA DO JOGO</span>${rel?`<span>📅 Lançamento: ${esc(rel.date)}</span>`:''}${rev?`<span>⭐ Nota ${rev.score}/100</span>`:''}</div>
+    <h2>${esc(title)}</h2>
+    ${cover?`<div class="game-hero"><img src="${esc(cover)}" alt="Capa de ${esc(title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:''}
+    ${rel?`<p><span class="count-badge${relDaysLeft(rel).indexOf('lançou')>=0?' today':''}">${esc(relDaysLeft(rel)||rel.date)}</span></p>
+    <p><b>Plataformas:</b> ${esc(rel.platforms)} • <b>Gênero:</b> ${esc(rel.genre)}</p><p>${esc(rel.summary)}</p>`:''}
+    ${best?`<div class="game-price-box"><div style="font-weight:800">💰 Melhor preço agora</div>
+      <div class="best">${esc(best.saleLabel||fmtBRL(dealSaleNum(best)))}</div>
+      <p style="margin:4px 0">na <b>${esc(best.store)}</b>${best.discount?' • -'+best.discount+'% OFF':''}${best.normalLabel?' • de <s>'+esc(best.normalLabel)+'</s>':''}</p>
+      ${deals.length>1?`<p style="color:var(--muted);font-size:13px;margin:4px 0">Também: ${deals.slice(1).map(x=>esc(x.store)+' '+esc(x.saleLabel||fmtBRL(dealSaleNum(x)))).join(' • ')}</p>`:''}
+      <a class="deal-link" href="${esc(best.link)}" target="_blank" rel="noopener">Ver oferta na ${esc(best.store)} ↗</a>
+      <div style="margin-top:8px">${alertBtnHtml(best)}</div></div>`
+    : `<p style="color:var(--muted)">Sem promoção deste jogo no momento — toque em 🔔 numa oferta futura ou confira a aba Promoções.</p>`}
+    ${rev?`<h3 style="margin-top:16px">⭐ Review da crítica</h3>
+      <div style="display:flex;align-items:center;gap:12px;margin:6px 0"><div class="review-score">${rev.score}<small>/100</small></div><span class="review-seal${rev.score>=90?'':' otimo'}">${reviewSeal(rev.score)}</span></div>
+      <p>${esc(rev.summary)}</p>
+      <p>Fonte da nota: <a href="${esc(rev.link)}" target="_blank" rel="noopener">Metacritic ↗</a></p>`:''}
+    ${yt?`<h3 style="margin-top:16px">🎬 Trailer oficial</h3>
+      <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/${yt}?rel=0" title="Trailer oficial de ${esc(title)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`:''}
+    <h3 style="margin-top:16px">📰 Notícias relacionadas</h3>
+    ${news.length ? news.map(a=>`<button class="game-news-item" type="button" onclick="closeGame();openArticle(${a.id})">${a.image?`<img src="${esc(a.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span><b>${esc(a.title)}</b><small>${esc(a.source||'')} • ${esc(relTime(a.published_at))}</small></span></button>`).join('')
+      : '<p style="color:var(--muted)">Nenhuma notícia recente deste jogo por aqui ainda.</p>'}
+    <div class="share-block"><b>📣 Compartilhar esta página:</b><div class="share-row">
+      <a class="share-btn wa" href="https://wa.me/?text=${encodeURIComponent(title+' no VEXGAME NEWS: '+shareUrl)}" target="_blank" rel="noopener">💬 WhatsApp</a>
+      <button class="share-btn cp" type="button" onclick="copyGameLink(this)">🔗 Copiar link</button>
+    </div></div>
+    <button class="btn ghost" onclick="closeGame()">← Voltar</button>`;
+  document.getElementById('game').classList.add('open');
+  document.getElementById('game').scrollTop = 0;
+}
+function copyGameLink(btn){
+  const url = location.href;
+  const done = ()=>{ if(btn){ const o=btn.textContent; btn.textContent='✓ Link copiado!'; setTimeout(()=>btn.textContent=o,2500); } };
+  if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done).catch(()=>window.prompt('Copie o link:',url));
+  else window.prompt('Copie o link:',url);
+}
+window.addEventListener('hashchange', ()=>{
+  const m = location.hash.match(/^#jogo=([a-z0-9-]+)$/);
+  if(m) renderGamePage(m[1]);
+  else { const g=document.getElementById('game'); if(g) g.classList.remove('open'); }
+});
+
+/* ---- 6) IDIOMA PT / EN / ES (tradutor do Google) ---- */
+let currentLang = 'pt';
+try{ currentLang = localStorage.getItem('vex_lang') || 'pt'; }catch(e){}
+function markLangButtons(){
+  ['pt','en','es'].forEach(l=>{
+    const b = document.getElementById('lang-'+l);
+    if(b){ b.classList.toggle('active', l===currentLang); b.setAttribute('aria-pressed', l===currentLang?'true':'false'); }
+  });
+  document.documentElement.lang = currentLang==='pt' ? 'pt-BR' : currentLang;
+}
+function setGoogCookie(lang){
+  const val = lang==='pt' ? '/pt/pt' : '/pt/' + lang;
+  const host = location.hostname;
+  document.cookie = 'googtrans=' + val + ';path=/';
+  if(host) document.cookie = 'googtrans=' + val + ';path=/;domain=.' + host.replace(/^www\./,'');
+}
+function applyLang(lang){
+  const sel = document.querySelector('#google_translate_element select.goog-te-combo');
+  if(sel){
+    sel.value = lang;
+    sel.dispatchEvent(new Event('change'));
+    return true;
+  }
+  return false;
+}
+function setLang(lang){
+  currentLang = lang;
+  try{ localStorage.setItem('vex_lang', lang); }catch(e){}
+  markLangButtons();
+  setGoogCookie(lang);
+  if(lang==='pt'){
+    /* Volta ao original: limpa o cookie e recarrega limpo. */
+    document.cookie = 'googtrans=;path=/;expires=Thu, 01 Jan 1970 00:00:00 GMT';
+    const host = location.hostname;
+    if(host) document.cookie = 'googtrans=;path=/;domain=.' + host.replace(/^www\./,'') + ';expires=Thu, 01 Jan 1970 00:00:00 GMT';
+    location.reload();
+    return;
+  }
+  if(!applyLang(lang)) loadTranslateWidget();
+}
+let translateLoaded = false;
+function loadTranslateWidget(){
+  if(translateLoaded) return;
+  translateLoaded = true;
+  window.googleTranslateElementInit = function(){
+    try{
+      new google.translate.TranslateElement(
+        { pageLanguage:'pt', includedLanguages:'pt,en,es', autoDisplay:false },
+        'google_translate_element'
+      );
+    }catch(e){}
+    let tries = 0;
+    const iv = setInterval(()=>{
+      tries++;
+      if(currentLang!=='pt' && applyLang(currentLang)) clearInterval(iv);
+      if(tries>40) clearInterval(iv);
+    }, 250);
+  };
+  const s = document.createElement('script');
+  s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+  s.async = true;
+  document.head.appendChild(s);
+}
+markLangButtons();
+if(currentLang!=='pt'){ setGoogCookie(currentLang); loadTranslateWidget(); }
+showInstallBtn();
+(function(){ const m = location.hash.match(/^#jogo=([a-z0-9-]+)$/); if(m) renderGamePage(m[1]); })();
+
 
 renderTopbarDate();
 renderTicker();
