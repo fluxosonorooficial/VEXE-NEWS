@@ -1,5 +1,5 @@
 window.VEX_DEALS = {
- "generated_at": "12/12/2026, 01:40:10 (Brasília)",
+ "generated_at": "12/12/2026, 05:23:54 (Brasília)",
  "steam_br": [
   {
    "title": "Dying Light 2 Stay Human: Reloaded Edition",
@@ -100,16 +100,6 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/812140/?cc=br",
    "saleLabel": "R$ 35,99",
    "normalLabel": "R$ 179,99"
-  },
-  {
-   "title": "Resident Evil 2",
-   "discount": 80,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/header.jpg",
-   "store": "Steam",
-   "currency": "BRL",
-   "link": "https://store.steampowered.com/app/883710/?cc=br",
-   "saleLabel": "R$ 33,80",
-   "normalLabel": "R$ 169,00"
   },
   {
    "title": "BioShock™ (2007)",
@@ -320,6 +310,16 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/3768760/?cc=br",
    "saleLabel": "R$ 169,95",
    "normalLabel": "R$ 339,90"
+  },
+  {
+   "title": "Digimon Story Time Stranger",
+   "discount": 50,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1984270/header.jpg",
+   "store": "Steam",
+   "currency": "BRL",
+   "link": "https://store.steampowered.com/app/1984270/?cc=br",
+   "saleLabel": "R$ 159,95",
+   "normalLabel": "R$ 319,90"
   }
  ],
  "nuuvem_br": [
@@ -434,21 +434,21 @@ window.VEX_DEALS = {
    "discount": 90
   },
   {
-   "title": "Digimon Story Cyber Sleuth: Complete Edition",
-   "image": "https://assets.nuuvem.com/image/upload/v1/products/5da8eb87e8d4f27b58c8011f/banners/ovfnceohr8kblbvqgomw.jpg",
-   "store": "Nuuvem",
-   "currency": "BRL",
-   "link": "https://www.nuuvem.com/br-pt/item/digimon-story-cyber-sleuth-complete-edition",
-   "saleLabel": "R$ 12,99",
-   "normalLabel": "R$ 129,99",
-   "discount": 90
-  },
-  {
    "title": "One Piece: Burning Blood",
    "image": "https://assets.nuuvem.com/image/upload/v1/products/57c72ba0d27734529f000226/banners/dogkikbl99h2tunyy6zp.jpg",
    "store": "Nuuvem",
    "currency": "BRL",
    "link": "https://www.nuuvem.com/br-pt/item/one-piece-burning-blood",
+   "saleLabel": "R$ 12,99",
+   "normalLabel": "R$ 129,99",
+   "discount": 90
+  },
+  {
+   "title": "Digimon Story Cyber Sleuth: Complete Edition",
+   "image": "https://assets.nuuvem.com/image/upload/v1/products/5da8eb87e8d4f27b58c8011f/banners/ovfnceohr8kblbvqgomw.jpg",
+   "store": "Nuuvem",
+   "currency": "BRL",
+   "link": "https://www.nuuvem.com/br-pt/item/digimon-story-cyber-sleuth-complete-edition",
    "saleLabel": "R$ 12,99",
    "normalLabel": "R$ 129,99",
    "discount": 90
@@ -599,8 +599,7 @@ window.VEX_DEALS = {
    "link": "https://www.instant-gaming.com/pt/17685-microsoft-flight-simulator-2024-premium-deluxe-edition-premium-deluxe-edition-xbox-series-x-s-pc-jogo-microsoft-store/",
    "saleLabel": "R$ 475,25",
    "normalLabel": "R$ 870,41",
-   "discount": 45,
-   "isLowest": true
+   "discount": 45
   },
   {
    "title": "Microsoft Flight Simulator 2024 - Aviator Edition (Steam)",
@@ -747,6 +746,26 @@ window.VEX_DEALS = {
  ],
  "gog_br": [
   {
+   "title": "New Super Lucky's Tale",
+   "image": "https://images.gog-statics.com/e697b1255b414c20db8ec9905805a9855aedfef3de76b67c473abd05bfc42cf0.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/new_super_luckys_tale",
+   "saleLabel": "R$ 17,21",
+   "normalLabel": "R$ 172,66",
+   "discount": 90
+  },
+  {
+   "title": "Just Cause 2 - Complete Edition",
+   "image": "https://images.gog-statics.com/96e6f2caf36956248deb6bab6bd096b8a971b663fb817fc9ea60a78a2fd45fd9.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/just_cause_2_complete_edition",
+   "saleLabel": "R$ 11,46",
+   "normalLabel": "R$ 115,09",
+   "discount": 90
+  },
+  {
    "title": "Hitman: Absolution",
    "image": "https://images.gog-statics.com/6f11f7a9ddfa5aca0cdbdeaaa4200e691f2560432d6e9ab555007d0125ac8e77.png",
    "store": "GOG",
@@ -758,14 +777,15 @@ window.VEX_DEALS = {
    "lowestLabel": "R$ 11,32"
   },
   {
-   "title": "Just Cause 2 - Complete Edition",
-   "image": "https://images.gog-statics.com/96e6f2caf36956248deb6bab6bd096b8a971b663fb817fc9ea60a78a2fd45fd9.png",
+   "title": "Hitman: Blood Money",
+   "image": "https://images.gog-statics.com/cec1348b3067dec876242af1a972eedc6e7dad695b724a130914ec85a68ec8b7.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/just_cause_2_complete_edition",
-   "saleLabel": "R$ 11,46",
-   "normalLabel": "R$ 115,09",
-   "discount": 90
+   "link": "https://www.gog.com/pt/game/hitman_blood_money",
+   "saleLabel": "R$ 5,70",
+   "normalLabel": "R$ 57,52",
+   "discount": 90,
+   "lowestLabel": "R$ 5,63"
   },
   {
    "title": "Tomb Raider: Underworld",
@@ -833,31 +853,11 @@ window.VEX_DEALS = {
    "discount": 85
   },
   {
-   "title": "Mad Max",
-   "image": "https://images.gog-statics.com/0c95b9a655f85c2d73032cc90854dd5a88fabcd5cd313d3f64eae157f14f77c9.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/mad_max",
-   "saleLabel": "R$ 17,21",
-   "normalLabel": "R$ 115,09",
-   "discount": 85
-  },
-  {
    "title": "Dungeon Keeper™ 2",
    "image": "https://images.gog-statics.com/3f85f1590f99c8d3ff5c70321fd15e7f7b9e3db71d409bcf7549ae53934374d1.png",
    "store": "GOG",
    "currency": "BRL",
    "link": "https://www.gog.com/pt/game/dungeon_keeper_2",
-   "saleLabel": "R$ 5,70",
-   "normalLabel": "R$ 34,49",
-   "discount": 83
-  },
-  {
-   "title": "Dungeon Keeper Gold™",
-   "image": "https://images.gog-statics.com/59d47094960f0ba6b8712a046a2022ba23c8047bc4c75fda94d6c8b2304e4794.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/dungeon_keeper",
    "saleLabel": "R$ 5,70",
    "normalLabel": "R$ 34,49",
    "discount": 83
@@ -883,16 +883,6 @@ window.VEX_DEALS = {
    "discount": 80
   },
   {
-   "title": "DOOM (2016)",
-   "image": "https://images.gog-statics.com/82a7cd303997644e10450fad1be3a3666f5cb0cfbc1fa44b38b429e607e64426.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/doom_2016",
-   "saleLabel": "R$ 22,97",
-   "normalLabel": "R$ 115,09",
-   "discount": 80
-  },
-  {
    "title": "Romancing SaGa 2™",
    "image": "https://images.gog-statics.com/520155baa8c21078199dc4a4fd3d527ccb1ab6abacad9002bc4a471541e46c78.png",
    "store": "GOG",
@@ -903,6 +893,26 @@ window.VEX_DEALS = {
    "discount": 80
   },
   {
+   "title": "DOOM (2016)",
+   "image": "https://images.gog-statics.com/82a7cd303997644e10450fad1be3a3666f5cb0cfbc1fa44b38b429e607e64426.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/doom_2016",
+   "saleLabel": "R$ 22,97",
+   "normalLabel": "R$ 115,09",
+   "discount": 80
+  },
+  {
+   "title": "Kane and Lynch: Dead Men™",
+   "image": "https://images.gog-statics.com/6b2fe11ee80352fcdcfbff89568c6886b447a6b34729426a8c7b0cc3d737b387.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/kane_and_lynch_dead_men",
+   "saleLabel": "R$ 8,00",
+   "normalLabel": "R$ 40,24",
+   "discount": 80
+  },
+  {
    "title": "LOOM™",
    "image": "https://images.gog-statics.com/b2f038a55cb9c35a28bee435c471c44c04972311d0aa7eedf534db5e39fa5635.png",
    "store": "GOG",
@@ -910,16 +920,6 @@ window.VEX_DEALS = {
    "link": "https://www.gog.com/pt/game/loom",
    "saleLabel": "R$ 6,85",
    "normalLabel": "R$ 34,49",
-   "discount": 80
-  },
-  {
-   "title": "SimCity™ 3000 Unlimited",
-   "image": "https://images.gog-statics.com/d0f66a396223fd25a9f8799d216c93c5b00d9c0b83618cbe2011069a641d461b.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/simcity_3000",
-   "saleLabel": "R$ 11,46",
-   "normalLabel": "R$ 57,52",
    "discount": 80
   },
   {
