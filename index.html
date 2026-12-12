@@ -869,7 +869,7 @@ function renderDeals(){
   const stores = ['Todas', ...new Set(platItems.map(d=>d.store))];
   if(!stores.includes(activeDealStore)) activeDealStore = 'Todas';
   document.getElementById('deal-filters').innerHTML = stores.length>2 ? stores.map(s=>`<button class="${s===activeDealStore?'active':''}" onclick="activeDealStore='${esc(s)}';renderDeals()">${esc(s)}</button>`).join('') : '';
-  const showFree = activeDealPlatform==='Todas' || activeDealPlatform==='PC';
+  const showFree = (activeDealPlatform==='Todas' || activeDealPlatform==='PC') && activeDealStore==='Todas';
   document.getElementById('free-sec').style.display = showFree ? '' : 'none';
   document.getElementById('f2p-sec').style.display = showFree ? '' : 'none';
   document.getElementById('deal-top-sub').textContent = activeDealPlatform==='Todas'
