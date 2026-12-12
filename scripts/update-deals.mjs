@@ -114,7 +114,7 @@ async function headOk(url) {
 }
 
 async function steamDeals() {
-  const url = "https://store.steampowered.com/search/results/?query&start=0&count=60&dynamic_data=&sort_by=_ASC&specials=1&infinite=1&cc=BR&l=portuguese";
+  const url = "https://store.steampowered.com/search/results/?query&start=0&count=100&dynamic_data=&sort_by=_ASC&specials=1&infinite=1&cc=BR&l=portuguese";
   const res = await fetch(url, { headers: UA, signal: AbortSignal.timeout(20000) });
   if (!res.ok) throw new Error("Steam search HTTP " + res.status);
   const data = await res.json();
@@ -143,7 +143,7 @@ async function steamDeals() {
     out.push({ appid, title, sale, normal, discount, capsule });
   }
   out.sort((a, b) => b.discount - a.discount || b.normal - a.normal);
-  const top = out.slice(0, 32);
+  const top = out.slice(0, 40);
   // Verifica a capa de cada jogo (header.jpg, fallback a capa da linha).
   for (const d of top) {
     const header = `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${d.appid}/header.jpg`;
@@ -228,7 +228,7 @@ async function steamFreeToPlay() {
 }
 // Ofertas da Nuuvem (loja brasileira, preços nativos em R$).
 // Raspagem da página de promoções (server-rendered, sem login): lê as
-// páginas 1-4 ordenadas por desconto. O preço atual vem do JSON embutido
+// páginas 1-6 ordenadas por desconto. O preço atual vem do JSON embutido
 // no botão de wishlist de cada card; o preço antigo vem do span do card
 // (pareados por ordem — verificado: o desconto calculado bate com o span).
 // Filtro de qualidade: só jogos (nada de DLC), preço >= R$ 10 e desconto
@@ -237,7 +237,7 @@ async function nuuvemDeals() {
   const UA_NUV = { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36" };
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const items = [];
-  for (let p = 1; p <= 4; p++) {
+  for (let p = 1; p <= 6; p++) {
     const url = `https://www.nuuvem.com/br-pt/catalog/platforms/pc/price/promo/sort/discount/sort-mode/desc/page/${p}`;
     // A Nuuvem às vezes devolve 403 para os IPs do GitHub Actions (em
     // 10/12/2026 a rodada das 20:11 funcionou e as das 20:19 e 20:23
@@ -268,10 +268,10 @@ async function nuuvemDeals() {
       if (j.ga4_item?.item_category4 === "DLC") continue;
       items.push({ title: j.name.trim(), image: j.image_url || null, store: "Nuuvem", currency: "BRL", link: j.url, saleLabel: fmtBRL(sale), normalLabel: fmtBRL(normal), discount });
     }
-    if (p < 4) await sleep(2000);
+    if (p < 6) await sleep(2000);
   }
   items.sort((a, b) => b.discount - a.discount);
-  return items.slice(0, 20);
+  return items.slice(0, 30);
 }
 
 // Taxa BRL da Instant Gaming, publicada pela própria loja na página de
@@ -328,7 +328,7 @@ async function igDeals() {
     deduped.push(d);
   }
   deduped.sort((a, b) => b.discount - a.discount);
-  const top = deduped.slice(0, 20);
+  const top = deduped.slice(0, 30);
   for (const d of top) {
     if (!(await headOk(d.image))) d.image = null;
     delete d._platform;
@@ -379,7 +379,7 @@ async function usdBrlRate() {
 // em USD e são convertidos pela taxa do dia (ver usdBrlRate).
 async function gogDeals() {
   const rate = await usdBrlRate();
-  const url = "https://catalog.gog.com/v1/catalog?limit=50&productType=game&sort=discount&order=desc";
+  const url = "https://catalog.gog.com/v1/catalog?limit=80&productType=game&sort=discount&order=desc";
   const res = await fetch(url, { headers: UA, signal: AbortSignal.timeout(20000) });
   if (!res.ok) throw new Error("GOG catalog HTTP " + res.status);
   const data = await res.json();
@@ -397,7 +397,7 @@ async function gogDeals() {
     items.push({ title: String(p.title).trim(), image: p.coverHorizontal || null, store: "GOG", currency: "BRL", link: `https://www.gog.com/pt/game/${p.slug}`, saleLabel: fmtBRL(sale), normalLabel: fmtBRL(normal), discount });
   }
   items.sort((a, b) => b.discount - a.discount);
-  const top = items.slice(0, 20);
+  const top = items.slice(0, 30);
   for (const d of top) {
     if (d.image && !(await headOk(d.image))) d.image = null;
   }
@@ -532,12 +532,12 @@ async function xboxDeals() {
     }
   }
   items.sort((a, b) => b.discount - a.discount || parseBRL(b.normalLabel) - parseBRL(a.normalLabel));
-  return items.slice(0, 16);
+  return items.slice(0, 30);
 }
 
 // PlayStation: API GraphQL pública da PS Store (a mesma do site, sem
 // login), locale pt-BR = preços em R$. As categorias "deals" vêm vazias
-// no Brasil, então varremos os mais vendidos de PS5 e PS4 (2 páginas de
+// no Brasil, então varremos os mais vendidos de PS5 e PS4 (3 páginas de
 // 100 em cada) e filtramos quem está com desconto de verdade, fora preço
 // exclusivo de assinante PS Plus (isTiedToSubscription).
 async function playstationDeals() {
@@ -545,7 +545,7 @@ async function playstationDeals() {
   const cats = ["4cbf39e2-5749-4970-ba81-93a489e4570c", "44d8bb20-653e-431e-8ad0-c0a365f68d2f"]; // PS5, PS4
   const byId = new Map();
   for (const cid of cats) {
-    for (const offset of [0, 100]) {
+    for (const offset of [0, 100, 200]) {
       const vars = { id: cid, pageArgs: { size: 100, offset }, sortBy: { name: "sales30", isAscending: false }, filterBy: [], facetOptions: [] };
       const ext = { persistedQuery: { version: 1, sha256Hash: HASH } };
       const url = "https://web.np.playstation.com/api/graphql/v1/op?operationName=categoryGridRetrieve&variables=" + encodeURIComponent(JSON.stringify(vars)) + "&extensions=" + encodeURIComponent(JSON.stringify(ext));
@@ -573,7 +573,7 @@ async function playstationDeals() {
   }
   const items = [...byId.values()];
   items.sort((a, b) => b.discount - a.discount || parseBRL(b.normalLabel) - parseBRL(a.normalLabel));
-  return items.slice(0, 16);
+  return items.slice(0, 30);
 }
 
 // Nintendo: índice público de busca da eShop BR (Algolia, chave de leitura
@@ -616,7 +616,7 @@ async function nintendoDeals() {
     }
   }
   items.sort((a, b) => b.discount - a.discount || parseBRL(b.normalLabel) - parseBRL(a.normalLabel));
-  return items.slice(0, 16);
+  return items.slice(0, 30);
 }
 
 async function main() {
