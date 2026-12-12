@@ -692,6 +692,46 @@ nav.tabs button{padding:7px 15px;min-height:36px;font-size:13px}
   .card h3{overflow-wrap:anywhere}
   .share-ico{width:40px;height:40px}
 }
+
+/* ===== MOBILE 2 (aprovado pelo Wagner em 12/12/2026) =====
+   Só celular (max-width:720px): puxar pra atualizar, leitura em tela
+   cheia e compartilhar nativo do aparelho. Desktop inalterado. */
+.ptr{display:none}
+.share-native,.share-ico.native-share{display:none}
+@media(max-width:720px){
+  /* 1) indicador do puxar pra atualizar */
+  .ptr{display:flex;align-items:center;gap:9px;position:fixed;top:0;left:50%;z-index:90;
+    transform:translate(-50%,-140%);transition:transform .25s ease;
+    background:rgba(19,19,34,.97);border:1px solid rgba(255,214,10,.45);color:#fff;
+    border-radius:999px;padding:10px 18px;font-size:13px;font-weight:800;
+    box-shadow:0 10px 30px rgba(0,0,0,.55);pointer-events:none;white-space:nowrap}
+  .ptr.show{transform:translate(-50%,calc(10px + env(safe-area-inset-top)))}
+  .ptr .ptr-arrow{display:inline-block;transition:transform .2s ease;color:#ffd60a;font-size:16px;line-height:1}
+  .ptr.ready .ptr-arrow{transform:rotate(180deg)}
+  .ptr .ptr-spin{display:none;width:16px;height:16px;flex:none;border-radius:50%;
+    border:3px solid rgba(255,255,255,.25);border-top-color:#ffd60a}
+  .ptr.loading .ptr-arrow{display:none}
+  .ptr.loading .ptr-spin{display:block;animation:ptrSpin .7s linear infinite}
+  @keyframes ptrSpin{to{transform:rotate(360deg)}}
+  /* 2) leitura em tela cheia */
+  #reader{background:var(--card);overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scroll-behavior:smooth}
+  #reader .box{width:100%;max-width:none;min-height:100dvh;margin:0;border:0;border-radius:0;
+    padding:calc(18px + env(safe-area-inset-top)) 18px calc(34px + env(safe-area-inset-bottom))}
+  #reader h2{font-size:27px;line-height:1.18;overflow-wrap:anywhere;padding-right:104px}
+  #reader p{font-size:17.5px;line-height:1.78;margin:15px 0}
+  #reader .kp{font-size:16px;line-height:1.65}
+  #reader .meta{padding-right:104px}
+  #reader .close{position:fixed;top:calc(10px + env(safe-area-inset-top));right:12px;z-index:95;float:none;
+    min-height:52px;padding:13px 20px;border-radius:999px;font-size:15px;
+    box-shadow:0 8px 24px rgba(0,0,0,.55)}
+  /* 3) compartilhar nativo (só quando o aparelho suporta) */
+  html.has-native-share .share-native{display:inline-flex;width:100%;min-height:52px;
+    align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;cursor:pointer;
+    background:linear-gradient(135deg,#7b2ff7,#e91e63);color:#fff;font-family:inherit;
+    font-size:15px;font-weight:800;padding:13px 18px;box-shadow:0 8px 22px rgba(233,30,99,.35)}
+  html.has-native-share .share-ico.native-share{display:inline-flex;background:linear-gradient(135deg,#7b2ff7,#e91e63);color:#fff}
+}
+@media(prefers-reduced-motion:reduce){.ptr{transition:none}.ptr.loading .ptr-spin{animation-duration:1.6s}#reader{scroll-behavior:auto}}
 </style>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV07VTCQ5S"></script>
@@ -984,7 +1024,8 @@ function dealShareRow(d){
   const dc = `<button class="share-btn dc" type="button" onclick="event.stopPropagation();copyDealLink('${slug}',this,'✓ Link copiado! Cola no Discord 💬')"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path fill="#fff" d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg> Discord (copiar link)</button>`;
   const cp = `<button class="share-btn cp" type="button" onclick="event.stopPropagation();copyDealLink('${slug}',this)"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" style="flex:none" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M10 14a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 10a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg> Copiar link</button>`;
   const th = `<a class="share-btn th" href="https://www.threads.net/intent/post?text=${et}%20${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path fill="#fff" d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg> Threads</a>`;
-  return wa + fb + x + th + tg + dc + cp;
+  const nativeBtn = `<button class="share-native" type="button" onclick="event.stopPropagation();shareDealNative('${slug}')">📤 Compartilhar</button>`;
+  return nativeBtn + wa + fb + x + th + tg + dc + cp;
 }
 function copyDealLink(slug, btn, doneMsg){
   const url = dealUrl(slug);
@@ -1189,10 +1230,12 @@ function shareRow(id, compact){
   const cp = `<button class="share-btn cp" type="button" onclick="event.stopPropagation();copyLink(${id},this)"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" style="flex:none" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M10 14a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 10a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg> Copiar link</button>`;
   const ig = `<button class="share-btn ig" type="button" onclick="event.stopPropagation();copyLink(${id},this,'Link copiado! Cole nos stories ou na bio 📸')"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path fill="#fff" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg> Compartilhar no Instagram (copiar link)</button>`;
   const th = `<a class="share-btn th" href="https://www.threads.net/intent/post?text=${et}%20${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path fill="#fff" d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg> Compartilhar no Threads</a>`;
+  const nativeBtn = `<button class="share-native" type="button" onclick="event.stopPropagation();shareArticleNative(${id})">📤 Compartilhar</button>`;
+  const nativeIco = `<button class="share-ico native-share" type="button" aria-label="Compartilhar" title="Compartilhar" onclick="event.stopPropagation();shareArticleNative(${id})"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></button>`;
   if(compact){
     const ico=s=>{const m=s.match(/<svg[\s\S]*?<\/svg>/);return m?m[0]:'';};
     const btn=(cls,href,label,src)=>`<a class="share-ico ${cls}" href="${href}" target="_blank" rel="noopener" aria-label="Compartilhar no ${label}" title="${label}" onclick="event.stopPropagation()">${ico(src)}</a>`;
-    return btn('wa',`https://wa.me/?text=${et}%20${eu}`,'WhatsApp',wa)
+    return nativeIco + btn('wa',`https://wa.me/?text=${et}%20${eu}`,'WhatsApp',wa)
       + btn('fb',`https://www.facebook.com/sharer/sharer.php?u=${eu}`,'Facebook',fb)
       + btn('x',`https://twitter.com/intent/tweet?text=${et}&amp;url=${eu}`,'X',x)
       + btn('th',`https://www.threads.net/intent/post?text=${et}%20${eu}`,'Threads',th)
@@ -1200,7 +1243,7 @@ function shareRow(id, compact){
       + `<button class="share-ico ig" type="button" aria-label="Compartilhar no Instagram (copiar link)" title="Instagram" onclick="event.stopPropagation();copyLink(${id},this,'Link copiado! Cole nos stories ou na bio 📸')">${ico(ig)}</button>`
       + `<button class="share-ico cp" type="button" aria-label="Copiar link" title="Copiar link" onclick="event.stopPropagation();copyLink(${id},this)">${ico(cp)}</button>`;
   }
-  return wa + fb + x + th + tg + ig + cp;
+  return nativeBtn + wa + fb + x + th + tg + ig + cp;
 }
 function copyLink(id, btn, doneMsg){
   const url = articleUrl(id);
@@ -1610,7 +1653,8 @@ function shareRowRel(id){
   const url = relUrl(id);
   const text = g.title + ' — lançamento ' + g.date + ' — VEXGAME NEWS';
   const eu = encodeURIComponent(url), et = encodeURIComponent(text);
-  return `<a class="share-btn wa" href="https://wa.me/?text=${et}%20${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path fill="#06281a" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Compartilhar no WhatsApp</a>`
+  const nativeBtn = `<button class="share-native" type="button" onclick="event.stopPropagation();shareRelNative('${id}')">📤 Compartilhar</button>`;
+  return nativeBtn + `<a class="share-btn wa" href="https://wa.me/?text=${et}%20${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path fill="#06281a" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Compartilhar no WhatsApp</a>`
     + `<a class="share-btn fb" href="https://www.facebook.com/sharer/sharer.php?u=${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path fill="#fff" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg> Compartilhar no Facebook</a>`
     + `<a class="share-btn x" href="https://twitter.com/intent/tweet?text=${et}&amp;url=${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path fill="#fff" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg> Compartilhar no X</a>`
     + `<a class="share-btn tg" href="https://t.me/share/url?url=${eu}&amp;text=${et}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path fill="#fff" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg> Compartilhar no Telegram</a>`
@@ -2249,5 +2293,132 @@ function bottomNav(dest){
   <button type="button" id="bn-videos" onclick="bottomNav('videos')"><span class="bn-ico" aria-hidden="true">🎬</span>Trailers</button>
   <button type="button" id="bn-saved" onclick="bottomNav('saved')"><span class="bn-ico" aria-hidden="true">⭐</span>Salvos</button>
 </nav>
+
+<script>
+/* ===== MOBILE 2: compartilhar nativo + puxar pra atualizar =====
+   Só celular (<=720px). Desktop não muda: os botões nativos ficam
+   escondidos e o gesto nem é registrado em tela grande. */
+function isMobileView(){ return window.matchMedia('(max-width:720px)').matches; }
+function canNativeShare(){ return isMobileView() && !!navigator.share; }
+if(navigator.share) document.documentElement.classList.add('has-native-share');
+function nativeShare(title, text, url){
+  if(!canNativeShare()) return false;
+  navigator.share({title:title, text:text, url:url}).catch(function(){ /* cancelou: silêncio */ });
+  return true;
+}
+function shareArticleNative(id){
+  var a = ARTICLES.find(function(x){ return x.id===id; }); if(!a) return;
+  nativeShare(a.title, a.title + ' — VEXGAME NEWS', articleUrl(id));
+}
+function shareDealNative(slug){
+  var pools = ['steam_br','nuuvem_br','ig_br','gog_br','xbox_br','playstation_br','nintendo_br'];
+  var d = null;
+  pools.forEach(function(k){ (DEALS[k]||[]).forEach(function(x){ if(!d && slugify(x.title)===slug) d = x; }); });
+  if(!d && DEALS.free_games){
+    ['epic_current','epic_upcoming','steam_f2p'].forEach(function(k){
+      (DEALS.free_games[k]||[]).forEach(function(x){ if(!d && slugify(x.title)===slug) d = x; });
+    });
+  }
+  if(!d) return;
+  nativeShare(d.title, dealShareLine(d) + ' — VEXGAME NEWS', dealUrl(slug));
+}
+function shareRelNative(id){
+  var g = REL.find(function(x){ return x.id===id; }); if(!g) return;
+  nativeShare(g.title, g.title + ' — lançamento ' + g.date + ' — VEXGAME NEWS', relUrl(id));
+}
+
+/* Puxar pra atualizar: gesto no topo da página, indicador discreto e
+   recarga só dos dados (articles/full/videos/deals), sem recarregar a
+   página. Se algo falhar, volta pro reload completo. */
+(function(){
+  if(!('ontouchstart' in window)) return;
+  var ptr = document.createElement('div');
+  ptr.className = 'ptr'; ptr.id = 'ptr'; ptr.setAttribute('aria-live','polite');
+  ptr.innerHTML = '<span class="ptr-spin" aria-hidden="true"></span><span class="ptr-arrow" aria-hidden="true">↓</span><span class="ptr-text">Puxe para atualizar</span>';
+  document.body.appendChild(ptr);
+  var textEl = ptr.querySelector('.ptr-text');
+  var startY = null, pulling = false, refreshing = false;
+  var THRESHOLD = 72;
+  function modalOpen(){
+    return !!document.querySelector('.modal.open');
+  }
+  function setPtr(state, msg){
+    ptr.classList.toggle('show', state !== 'hidden');
+    ptr.classList.toggle('ready', state === 'ready');
+    ptr.classList.toggle('loading', state === 'loading');
+    if(msg) textEl.textContent = msg;
+  }
+  function parseDataFile(txt){
+    var i = txt.indexOf('=');
+    if(i < 0) throw new Error('formato');
+    var json = txt.slice(i+1).trim().replace(/;\s*$/,'');
+    return JSON.parse(json);
+  }
+  function fetchData(name){
+    return fetch(name + '?v=' + Date.now(), {cache:'no-store'})
+      .then(function(r){ if(!r.ok) throw new Error(name); return r.text(); })
+      .then(parseDataFile);
+  }
+  function refreshData(){
+    return Promise.all([
+      fetchData('articles.js'), fetchData('full-articles.js'),
+      fetchData('videos.js'), fetchData('deals.js')
+    ]).then(function(res){
+      var arts = res[0], full = res[1], vids = res[2], deals = res[3];
+      if(!Array.isArray(arts) || !arts.length) throw new Error('vazio');
+      ARTICLES.length = 0; Array.prototype.push.apply(ARTICLES, arts);
+      Object.keys(FULL).forEach(function(k){ delete FULL[k]; });
+      Object.assign(FULL, full || {});
+      VIDEOS.length = 0; Array.prototype.push.apply(VIDEOS, vids || []);
+      Object.keys(DEALS).forEach(function(k){ delete DEALS[k]; });
+      Object.assign(DEALS, deals || {});
+      lastNewsKey = '';
+      render();
+      if(typeof renderDeals === 'function') renderDeals();
+      if(typeof renderVideos === 'function') renderVideos();
+      if(typeof renderTgaNews === 'function') renderTgaNews();
+      if(typeof renderMaisLidas === 'function') renderMaisLidas();
+      if(typeof renderTicker === 'function') renderTicker();
+      if(typeof updateBell === 'function') updateBell();
+    });
+  }
+  function doRefresh(){
+    if(refreshing) return;
+    refreshing = true;
+    setPtr('loading', 'Atualizando…');
+    refreshData().then(function(){
+      setPtr('show', '✓ Atualizado');
+      setTimeout(function(){ setPtr('hidden'); refreshing = false; }, 900);
+    }).catch(function(){
+      /* sem conseguir recarregar só os dados: reload completo */
+      location.reload();
+    });
+  }
+  document.addEventListener('touchstart', function(e){
+    if(refreshing || !isMobileView() || modalOpen()){ startY = null; return; }
+    if(window.scrollY > 0){ startY = null; return; }
+    startY = e.touches[0].clientY; pulling = false;
+  }, {passive:true});
+  document.addEventListener('touchmove', function(e){
+    if(startY === null || refreshing) return;
+    var dy = e.touches[0].clientY - startY;
+    if(dy <= 0){ if(pulling){ pulling = false; setPtr('hidden'); } return; }
+    if(window.scrollY > 0){ startY = null; pulling = false; setPtr('hidden'); return; }
+    pulling = true;
+    if(dy >= THRESHOLD) setPtr('ready', 'Solte para atualizar');
+    else if(dy > 24) setPtr('show', 'Puxe para atualizar');
+  }, {passive:true});
+  function endTouch(e){
+    if(startY === null) return;
+    var dy = 0;
+    if(e.changedTouches && e.changedTouches[0]) dy = e.changedTouches[0].clientY - startY;
+    startY = null;
+    if(pulling && dy >= THRESHOLD){ pulling = false; doRefresh(); }
+    else { pulling = false; if(!refreshing) setPtr('hidden'); }
+  }
+  document.addEventListener('touchend', endTouch, {passive:true});
+  document.addEventListener('touchcancel', endTouch, {passive:true});
+})();
+</script>
 </body>
 </html>
