@@ -116,7 +116,7 @@ const MAX_IMAGE_BACKFILL_PER_RUN = 15; // matérias antigas sem capa corrigidas 
 const DELAY_MS = 400; // pausa entre chamadas de tradução
 const FETCH_TIMEOUT_MS = 30000;
 const OG_FETCH_TIMEOUT_MS = 8000; // capa: 1 tentativa curta por matéria
-const IMAGE_FETCH_BUDGET_MS = 90000; // teto total de busca de capas por rodada
+const IMAGE_FETCH_BUDGET_MS = 150000; // teto total de busca de capas por rodada (camadas extras: WP + Microlink)
 
 // ------------------------------------------------------------ Discord
 // Postagem automática das maiores notícias no canal de notícias do
@@ -465,43 +465,210 @@ function normalizeImageUrl(raw, link) {
   return url;
 }
 
-// Busca a og:image (ou twitter:image) da página da matéria. Só 1 tentativa
-// curta: Kotaku e GameSpot devolvem 403 para robôs, então para eles o
-// caminho confiável é a imagem do RSS, não esta função.
-async function fetchOgImage(link) {
-  try {
-    const res = await fetch(link, {
-      headers: {
-        "User-Agent":
-          "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
-        Accept: "text/html,application/xhtml+xml",
-      },
-      signal: AbortSignal.timeout(OG_FETCH_TIMEOUT_MS),
-    });
-    if (!res.ok) return null;
-    const html = await res.text();
-    const m =
-      html.match(/<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i) ||
-      html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["']/i) ||
-      html.match(/<meta[^>]+name=["']twitter:image["'][^>]+content=["']([^"']+)["']/i) ||
-      html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+name=["']twitter:image["']/i);
-    if (m) {
-      const og = normalizeImageUrl(m[1], link);
-      if (og) return og;
-    }
-    // Sem og:image usável: primeira imagem grande do corpo do artigo
-    // (ignora logo/avatar/ícone). Só a da própria matéria, nunca outra.
-    const imgs = [...html.matchAll(/<img[^>]+src=["']([^"']+)["'][^>]*>/gi)]
-      .map((x) => x[1])
-      .filter((u) => !/logo|avatar|icon|emoji|gravatar|placeholder|sprite/i.test(u));
-    for (const u of imgs) {
-      const n = normalizeImageUrl(u, link);
-      if (n) return n;
-    }
-    return null;
-  } catch {
-    return null;
+// ------------------------------------------------- capas de vez (12/12/2026)
+// Causa das capas faltantes (medido em 12/12/2026 nas 10 sem capa):
+//   - MeuPS e PSX Brasil: o feed NÃO traz media:content/enclosure e a
+//     imagem destacada não entra no content:encoded quando a matéria não
+//     tem imagem no corpo; a página e a API WordPress respondem 403 do
+//     Cloudflare ("Just a moment...") para robô — só o feed passa.
+//   - GameVicio: feed também sem imagem no corpo; a página responde 200
+//     com og:image daqui, mas no GitHub Actions a busca falhava/expirava
+//     e não havia segunda camada.
+// Camadas até achar a capa REAL da matéria (nunca de outro tema):
+//   1. RSS: media:content/thumbnail/enclosure, img (src/data-src/srcset)
+//      da descrição/corpo e miniatura de embed do YouTube no corpo;
+//   2. página: og:image/twitter:image/JSON-LD/image_src/img/poster/YouTube;
+//   3. API WordPress do próprio site (slug -> featured_media/yoast og);
+//   4. Microlink (metadados públicos da URL, com retry) — fura o 403 do
+//      Cloudflare do MeuPS/PSX e devolve a og:image real da matéria;
+//   5. capa gerada da marca (SVG neon + título + categoria) como ÚLTIMO
+//      recurso: nenhuma matéria entra sem capa, e o backfill continua
+//      tentando trocar a capa da marca pela real nas rodadas seguintes.
+const PAGE_BLOCKED_HOSTS = ["meups.com.br", "psxbrasil.com.br"]; // 403 Cloudflare p/ robô: pula página/WP, vai direto ao Microlink
+const BROWSER_HEADERS = {
+  "User-Agent":
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+  Accept: "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8",
+  "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.7",
+};
+function hostOf(link) {
+  try { return new URL(link).hostname.toLowerCase().replace(/^www\./, ""); } catch { return ""; }
+}
+function isBrandCover(img) {
+  return typeof img === "string" && img.startsWith("data:image/svg+xml") && img.includes("vexgame-news-brand");
+}
+function xmlEsc(t) {
+  return String(t || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+// Capa da marca determinística (mesmo título/categoria = mesmo SVG, sem
+// commit à toa): fundo neon escuro, selo da categoria, título e fonte.
+function brandCoverUrl(title, category, source) {
+  const words = String(title || "VEXGAME NEWS").replace(/\s+/g, " ").trim().split(" ");
+  const lines = [];
+  let cur = "";
+  for (const w of words) {
+    if ((cur + " " + w).trim().length > 30 && cur) { lines.push(cur); cur = w; } else cur = (cur + " " + w).trim();
+    if (lines.length === 4) break;
   }
+  if (cur && lines.length < 4) lines.push(cur);
+  if (lines.length === 4 && words.join(" ").length > lines.join(" ").length) lines[3] = lines[3].replace(/\s*\S*$/, "") + "…";
+  const fs = lines.length <= 2 ? 64 : lines.length === 3 ? 56 : 48;
+  const y0 = 340 - ((lines.length - 1) * (fs + 14)) / 2;
+  const tspans = lines.map((l, i) => `<tspan x="80" dy="${i === 0 ? 0 : fs + 14}">${xmlEsc(l)}</tspan>`).join("");
+  const cat = xmlEsc(String(category || "Games").toUpperCase());
+  const src = xmlEsc(source || "");
+  const svg = `<svg data-brand="vexgame-news-brand" xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">`
+    + `<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b0f2e"/><stop offset=".55" stop-color="#0b0b14"/><stop offset="1" stop-color="#2b0a1e"/></linearGradient>`
+    + `<linearGradient id="n" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff2e63"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>`
+    + `<rect width="1200" height="675" fill="url(#g)"/><circle cx="1050" cy="90" r="260" fill="#8b5cf6" opacity=".18"/><circle cx="90" cy="620" r="220" fill="#ff2e63" opacity=".15"/>`
+    + `<rect x="0" y="0" width="1200" height="10" fill="url(#n)"/>`
+    + `<rect x="80" y="70" width="${Math.max(150, cat.length * 17 + 44)}" height="46" rx="23" fill="url(#n)"/>`
+    + `<text x="102" y="101" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="bold" fill="#ffffff" letter-spacing="2">${cat}</text>`
+    + `<text x="80" y="${y0}" font-family="Arial,Helvetica,sans-serif" font-size="${fs}" font-weight="bold" fill="#ffffff">${tspans}</text>`
+    + `<text x="80" y="605" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="bold" fill="#ffffff">VEXGAME <tspan fill="#ff2e63">NEWS</tspan></text>`
+    + (src ? `<text x="1120" y="605" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#b8b8cc">${src}</text>` : "")
+    + `</svg>`;
+  return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+}
+function srcsetBest(srcset) {
+  const parts = String(srcset || "").split(",").map((x) => x.trim()).filter(Boolean);
+  let best = null, bestW = -1;
+  for (const part of parts) {
+    const [url, desc] = part.split(/\s+/);
+    const w = desc && /^\d+w$/.test(desc) ? parseInt(desc, 10) : 0;
+    if (url && w >= bestW) { best = url; bestW = w; }
+  }
+  return best;
+}
+// Candidatas <img> de um HTML (página ou corpo do feed): src, lazy-load
+// (data-src/data-lazy-src/data-original) e srcset; fora logo/avatar/ícone.
+function imgCandidatesFromHtml(html) {
+  const out = [];
+  for (const m of String(html || "").matchAll(/<img\b[^>]*>/gi)) {
+    const tagHtml = m[0];
+    const get = (name) => (tagHtml.match(new RegExp(`\\b${name}=["']([^"']+)["']`, "i")) || [])[1];
+    const w = parseInt(get("width") || "0", 10);
+    if (w && w < 300) continue;
+    const url = get("data-src") || get("data-lazy-src") || get("data-original") || get("data-image")
+      || srcsetBest(get("data-srcset") || get("srcset")) || get("src");
+    if (url && !/logo|avatar|icon|emoji|gravatar|placeholder|sprite|blank\.|1x1/i.test(url)) out.push(decodeEntities(url));
+  }
+  return out;
+}
+function metaImageCandidates(html) {
+  const out = [];
+  for (const m of String(html || "").matchAll(/<meta\b[^>]*>/gi)) {
+    const t = m[0];
+    const key = ((t.match(/\b(?:property|name)=["']([^"']+)["']/i) || [])[1] || "").toLowerCase();
+    if (!["og:image", "og:image:url", "og:image:secure_url", "twitter:image", "twitter:image:src"].includes(key)) continue;
+    const content = (t.match(/\bcontent=["']([^"']+)["']/i) || [])[1];
+    if (content) out.push(decodeEntities(content));
+  }
+  const linkImg = String(html || "").match(/<link[^>]+rel=["']image_src["'][^>]+href=["']([^"']+)["']/i)
+    || String(html || "").match(/<link[^>]+href=["']([^"']+)["'][^>]+rel=["']image_src["']/i);
+  if (linkImg) out.push(decodeEntities(linkImg[1]));
+  return out;
+}
+function jsonLdImageCandidates(html) {
+  const out = [];
+  const walk = (v) => {
+    if (!v || typeof v !== "object") return;
+    if (Array.isArray(v)) { v.forEach(walk); return; }
+    for (const [k, val] of Object.entries(v)) {
+      if (k === "image") {
+        if (typeof val === "string") out.push(val);
+        else if (Array.isArray(val)) val.forEach((x) => { if (typeof x === "string") out.push(x); else if (x && x.url) out.push(x.url); });
+        else if (val && typeof val === "object" && val.url) out.push(val.url);
+      } else walk(val);
+    }
+  };
+  for (const m of String(html || "").matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)) {
+    try { walk(JSON.parse(m[1].trim())); } catch { /* JSON-LD quebrado: ignora */ }
+  }
+  return out.filter((u) => !/gravatar|avatar|logo/i.test(u));
+}
+// Camada 2: página da matéria (pula hosts com 403 conhecido p/ robô).
+async function fetchPageImageCandidates(link) {
+  if (PAGE_BLOCKED_HOSTS.includes(hostOf(link))) return [];
+  try {
+    const res = await fetch(link, { headers: BROWSER_HEADERS, signal: AbortSignal.timeout(OG_FETCH_TIMEOUT_MS) });
+    if (!res.ok) return [];
+    const html = await res.text();
+    const posters = [...html.matchAll(/<video[^>]+poster=["']([^"']+)["']/gi)].map((m) => m[1]);
+    const yt = youtubeVideoId(html) ? [youtubeThumbUrl(youtubeVideoId(html))] : [];
+    return [...metaImageCandidates(html), ...jsonLdImageCandidates(html), ...posters, ...imgCandidatesFromHtml(html), ...yt];
+  } catch { return []; }
+}
+// Camada 3: API WordPress do próprio site (featured_media / yoast og).
+async function fetchWpImageCandidates(link) {
+  if (PAGE_BLOCKED_HOSTS.includes(hostOf(link))) return [];
+  try {
+    const u = new URL(link);
+    const slug = decodeURIComponent(u.pathname.replace(/\/$/, "").split("/").pop() || "");
+    if (!slug) return [];
+    const res = await fetch(`${u.origin}/wp-json/wp/v2/posts?slug=${encodeURIComponent(slug)}&_fields=featured_media,yoast_head_json`,
+      { headers: BROWSER_HEADERS, signal: AbortSignal.timeout(8000) });
+    if (!res.ok) return [];
+    const posts = await res.json();
+    const post = Array.isArray(posts) ? posts[0] : null;
+    if (!post) return [];
+    const out = [];
+    const yoast = post.yoast_head_json && post.yoast_head_json.og_image;
+    if (Array.isArray(yoast)) yoast.forEach((x) => { if (x && x.url) out.push(x.url); });
+    if (post.featured_media) {
+      const mr = await fetch(`${u.origin}/wp-json/wp/v2/media/${post.featured_media}?_fields=source_url,media_details`,
+        { headers: BROWSER_HEADERS, signal: AbortSignal.timeout(8000) });
+      if (mr.ok) {
+        const media = await mr.json();
+        const sizes = media.media_details && media.media_details.sizes;
+        if (sizes) for (const k of ["large", "medium_large", "full"]) if (sizes[k] && sizes[k].source_url) out.push(sizes[k].source_url);
+        if (media.source_url) out.push(media.source_url);
+      }
+    }
+    return out;
+  } catch { return []; }
+}
+// Camada 4: Microlink — metadados públicos da URL; a og:image real mesmo
+// quando a fonte bloqueia robô (MeuPS/PSX). Retry porque a 1ª chamada
+// às vezes volta "fail" transitório (medido: 8/10 na 1ª, 10/10 no retry).
+async function fetchMicrolinkImageCandidates(link) {
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const res = await fetch(`https://api.microlink.io?url=${encodeURIComponent(link)}`,
+        { headers: { Accept: "application/json" }, signal: AbortSignal.timeout(15000) });
+      if (res.ok) {
+        const data = (await res.json()).data || {};
+        const img = data.image && data.image.url;
+        const logo = data.logo && data.logo.url;
+        if (img && img !== logo && !/\/logo[-_.]/i.test(img)) return [img];
+      }
+    } catch { /* tenta de novo */ }
+    if (attempt === 0) await sleep(1500);
+  }
+  return [];
+}
+// Confere se a candidata existe de verdade (404/HTML = não serve; 403 de
+// hotlink mantém — o navegador pode carregar onde o HEAD não passa).
+async function verifyCoverCandidate(url) {
+  if (!url || url.includes("images.weserv.nl")) return url;
+  const yt = await verifyYoutubeThumb(url);
+  if (yt !== url) return yt;
+  try {
+    const res = await fetch(url, { method: "HEAD", headers: { ...BROWSER_HEADERS, Referer: "https://vexgamenews.com.br/" }, signal: AbortSignal.timeout(5000) });
+    if (res.status === 404 || res.status === 410) return null;
+    const ct = res.headers.get("content-type") || "";
+    if (res.ok && ct && !ct.startsWith("image/")) return null;
+    return url;
+  } catch { return url; }
+}
+async function pickCoverCandidate(candidates, link) {
+  for (const raw of candidates || []) {
+    const n = normalizeImageUrl(raw, link);
+    if (!n) continue;
+    const v = await verifyCoverCandidate(n);
+    if (v) return v;
+  }
+  return null;
 }
 
 // Categorias do site (12/12/2026, pedido do Wagner): Games / Filmes /
@@ -582,16 +749,18 @@ function parseFeed(xml, source, opts = {}) {
       attr(b, "media:content", "url") ||
       attr(b, "media:thumbnail", "url") ||
       attr(b, "enclosure", "url") ||
+      (b.match(/<(?:media:content|media:thumbnail|enclosure)[^>]*url=['"]([^'"]+)['"]/i) || [])[1] ||
       null;
     // Capa na descrição OU no corpo do feed (content:encoded): o MeuPS,
     // por exemplo, não traz media:content nem imagem na descrição — a
     // capa é a primeira imagem do corpo. Sem isso ele entrava sem capa
     // e a página original bloqueia robô (403), então nunca recuperava.
-    const bodyImgs = [...String(rawBodyHtml || "").matchAll(/<img[^>]+src=["']([^"']+)["']/gi)].map((m) => m[1]);
-    const descImg =
-      (rawDesc.match(/<img[^>]+src="([^"]+)"/i) || [])[1] ||
-      bodyImgs.find((u) => !/logo|avatar|icon|emoji|gravatar|placeholder/i.test(u)) ||
-      null;
+    const bodyImgs = imgCandidatesFromHtml(rawBodyHtml);
+    const descImgs = imgCandidatesFromHtml(rawDesc);
+    // Embed/link do YouTube no corpo vira miniatura (trailer da matéria):
+    // MeuPS/PSX/GameVicio sem imagem no feed costumam ter o trailer.
+    const ytId = youtubeVideoId(rawBodyHtml) || youtubeVideoId(rawDesc);
+    const descImg = descImgs[0] || bodyImgs[0] || (ytId ? youtubeThumbUrl(ytId) : null);
     const image = source === "GameSpot" ? descImg || mediaImg : mediaImg || descImg;
     items.push({
       title,
@@ -1416,7 +1585,7 @@ const SHARE_IMAGE_FIX = {
 function shareOgImage(a) {
   if (SHARE_IMAGE_FIX[a.id]) return SHARE_IMAGE_FIX[a.id];
   const raw = String(a.image || "").trim();
-  if (!raw) return `${SITE_URL}/vex-og.jpg`;
+  if (!raw || isBrandCover(raw)) return `${SITE_URL}/vex-og.jpg`;
   if (/\/embed\//.test(raw) || /\.mp4(\?|$)/i.test(raw)) {
     const emb = raw.match(/\/embed\/([A-Za-z0-9_-]{6,})/);
     if (emb) return `https://i.ytimg.com/vi/${emb[1]}/hqdefault.jpg`;
@@ -1541,7 +1710,7 @@ function discordScore(a, bodyLen){
   const text = (a.title + ' ' + a.excerpt).toLowerCase();
   const hits = DISCORD_TOPICS.filter(k => text.includes(k)).length;
   const ageH = Math.max(0, (Date.now() - new Date(a.published_at).getTime()) / 3600000);
-  return (DISCORD_MAJOR[a.source] || 10) + (bodyLen > 700 ? 25 : 0) + (a.image ? 10 : 0)
+  return (DISCORD_MAJOR[a.source] || 10) + (bodyLen > 700 ? 25 : 0) + (a.image && !isBrandCover(a.image) ? 10 : 0)
     + Math.min(hits * 8, 24) - Math.min(ageH * 0.3, 14.4);
 }
 // Texto limpo para o Discord: o resumo às vezes traz entidades HTML como
@@ -1564,7 +1733,7 @@ async function postToDiscord(article){
       description: desc,
       url,
       color: 16766730,
-      image: article.image ? { url: article.image } : undefined,
+      image: article.image && !isBrandCover(article.image) ? { url: article.image } : undefined,
     }],
   };
   const res = await fetch(DISCORD_WEBHOOK_URL, {
@@ -1600,7 +1769,7 @@ async function postTopNewsToDiscord(newArticles, merged, full){
   }
   const postedSet = new Set(posted.map(String));
   const maxAgeMs = DISCORD_MAX_AGE_HOURS * 3600000;
-  const pool = merged.filter((a) => a.image && full[String(a.id)] && full[String(a.id)].body && full[String(a.id)].body.length > 700
+  const pool = merged.filter((a) => a.image && !isBrandCover(a.image) && full[String(a.id)] && full[String(a.id)].body && full[String(a.id)].body.length > 700
     && (Date.now() - new Date(a.published_at).getTime()) <= maxAgeMs);
   const scored = pool.map((a) => ({ article: a, score: discordScore(a, full[String(a.id)].body.length) }))
     .sort((x, y) => (y.score - x.score) || (new Date(y.article.published_at) - new Date(x.article.published_at)) || (x.article.id - y.article.id));
@@ -1777,25 +1946,34 @@ async function main() {
   function imageBudgetLeft() {
     return Date.now() - imageBudget.startedAt < IMAGE_FETCH_BUDGET_MS;
   }
-  const imgStats = { newDirect: 0, newWeserv: 0, newOg: 0, newMissing: 0, backfilled: 0, backfillWeserv: 0, backfillFailed: 0, repaired: 0 };
+  const imgStats = { newDirect: 0, newWeserv: 0, newOg: 0, newMissing: 0, newBrand: 0, backfilled: 0, backfillWeserv: 0, backfillFailed: 0, repaired: 0 };
   async function resolveImage(item) {
-    // O link salvo no articles.json pode ter "/" no final e o do RSS não
-    // (ou vice-versa) — normalizar antes de procurar no mapa, senão
-    // a capa do RSS nunca casa com a matéria antiga.
     const key = normalizeLink(item.link);
-    // 1º: imagem do RSS (a mais confiável — Kotaku/GameSpot não deixam
-    // buscar a página da matéria, que dá 403 para robôs).
+    const brand = () => brandCoverUrl(item.title, categorize(item.title, item.excerpt || "", item.source, item.link), item.source);
+    // 1º: imagem do RSS (media/enclosure/img do corpo/miniatura YouTube).
     const rssImg = rssImageByLink.get(key) || normalizeImageUrl(item.image, item.link);
-    // Capa de vídeo do YouTube: confere se a maxresdefault existe; se
-    // for 404, cai para hqdefault (verifyYoutubeThumb só mexe nisso).
-    if (rssImg) return { img: await verifyYoutubeThumb(rssImg), viaOg: false };
-    // 2º: og:image da página (só se ainda houver orçamento de tempo).
-    if (!imageBudgetLeft()) return { img: null, viaOg: false };
-    const og = await fetchOgImage(item.link);
-    return { img: og ? await verifyYoutubeThumb(og) : null, viaOg: Boolean(og) };
+    if (rssImg) {
+      const v = await verifyCoverCandidate(rssImg);
+      if (v) return { img: v, viaOg: false, via: "rss" };
+    }
+    // 2º–4º: página, API WordPress e Microlink (nesta ordem, com orçamento).
+    const layers = [
+      ["pagina", () => fetchPageImageCandidates(item.link)],
+      ["wordpress", () => fetchWpImageCandidates(item.link)],
+      ["microlink", () => fetchMicrolinkImageCandidates(item.link)],
+    ];
+    for (const [via, fn] of layers) {
+      if (!imageBudgetLeft()) break;
+      const img = await pickCoverCandidate(await fn(), item.link);
+      if (img) return { img, viaOg: via === "pagina", via };
+    }
+    // 5º: capa da marca — nenhuma matéria entra sem capa; o backfill
+    // continua tentando a capa real nas próximas rodadas.
+    return { img: brand(), viaOg: false, via: "marca" };
   }
   function tallyNewImage(img, viaOg) {
     if (!img) { imgStats.newMissing++; return; }
+    if (isBrandCover(img)) { imgStats.newBrand++; return; }
     if (viaOg) imgStats.newOg++;
     if (img.includes("images.weserv.nl")) imgStats.newWeserv++;
     else imgStats.newDirect++;
@@ -1820,7 +1998,7 @@ async function main() {
     const titleFinal = item.rumor ? `Rumor: ${item.title}` : item.title;
     const origin = item.google_news ? "Google Notícias" : item.source && item.source.startsWith("Reddit") ? "Reddit BR" : "BR";
     console.log(`  BR (sem tradução, ${origin}): "${titleFinal.slice(0, 70)}..."`);
-    const { img: coverImg, viaOg } = await resolveImage(item);
+    const { img: coverImg, viaOg, via: coverVia } = await resolveImage(item);
     tallyNewImage(coverImg, viaOg);
     brCount++;
     if (item.google_news) gnCount++;
@@ -1838,7 +2016,7 @@ async function main() {
       has_body: false,
       has_summary: true,
     });
-    console.log(`    -> OK (BR): "${titleFinal.slice(0, 70)}..."${coverImg ? ` | capa: ${coverImg.includes("weserv") ? "weserv" : "direta"}` : " | sem capa (gradiente)"}`);
+    console.log(`    -> OK (BR): "${titleFinal.slice(0, 70)}..." | capa: ${coverVia}`);
   }
   if (brNews.length > MAX_BR_NEW_PER_RUN) {
     console.log(`  (${brNews.length - MAX_BR_NEW_PER_RUN} matérias BR novas ficaram para a próxima rodada — limite de ${MAX_BR_NEW_PER_RUN}/rodada)`);
@@ -1862,7 +2040,7 @@ async function main() {
   // URL de página HTML) é limpa para o backfill tentar RSS/og:image
   // nesta mesma rodada — nunca fica URL quebrada guardada.
   for (const a of existing) {
-    if (!a.image) continue;
+    if (!a.image || isBrandCover(a.image)) continue;
     const fixed = normalizeImageUrl(a.image, a.link);
     if (!fixed) {
       console.log(`  Capa inválida removida: "${a.title.slice(0, 60)}..." (${a.source}) — era ${String(a.image).slice(0, 70)}`);
@@ -1876,26 +2054,27 @@ async function main() {
   // Backfill (até MAX_IMAGE_BACKFILL_PER_RUN por rodada): matérias antigas
   // sem capa tentam primeiro a imagem do RSS desta rodada e, se não houver,
   // a og:image da página. Sem capa encontrada, fica o gradiente.
-  const imageless = existing.filter((a) => !a.image);
+  const imageless = existing.filter((a) => !a.image || isBrandCover(a.image));
   const toBackfill = imageless.slice(0, MAX_IMAGE_BACKFILL_PER_RUN);
   for (const a of toBackfill) {
-    const { img, viaOg } = await resolveImage(a);
-    if (img) {
+    const { img, viaOg, via } = await resolveImage(a);
+    if (img && !isBrandCover(img)) {
       a.image = img;
       imgStats.backfilled++;
       if (viaOg) imgStats.newOg++;
       if (img.includes("images.weserv.nl")) imgStats.backfillWeserv++;
-      console.log(`  Backfill capa: "${a.title.slice(0, 60)}..." -> ${img.includes("weserv") ? "weserv" : "direta"}`);
+      console.log(`  Backfill capa: "${a.title.slice(0, 60)}..." -> ${via}`);
     } else {
+      a.image = img; // capa da marca até a real aparecer numa próxima rodada
       imgStats.backfillFailed++;
-      console.log(`  Backfill capa: "${a.title.slice(0, 60)}..." -> sem capa encontrada`);
+      console.log(`  Backfill capa: "${a.title.slice(0, 60)}..." -> capa da marca (segue tentando)`);
     }
     await sleep(200);
   }
   if (imageless.length > toBackfill.length) {
     console.log(`  (${imageless.length - toBackfill.length} matérias antigas sem capa ficaram para a próxima rodada — limite de ${MAX_IMAGE_BACKFILL_PER_RUN}/rodada)`);
   }
-  console.log(`  Capas: novas diretas ${imgStats.newDirect} | novas via weserv ${imgStats.newWeserv} | via og:image ${imgStats.newOg} | novas sem capa ${imgStats.newMissing} | backfill ok ${imgStats.backfilled} (weserv ${imgStats.backfillWeserv}) | backfill sem capa ${imgStats.backfillFailed} | reparadas ${imgStats.repaired}`);
+  console.log(`  Capas: novas diretas ${imgStats.newDirect} | novas via weserv ${imgStats.newWeserv} | via og:image ${imgStats.newOg} | novas capa da marca ${imgStats.newBrand} | backfill ok ${imgStats.backfilled} (weserv ${imgStats.backfillWeserv}) | backfill capa da marca ${imgStats.backfillFailed} | reparadas ${imgStats.repaired}`);
 
   // 4c. Texto completo em PT-BR — matérias novas e backfill gradual.
   // Limite duro v5: 12 novas + 6 antigas por rodada (era 8+4). O corpo é
@@ -2019,6 +2198,9 @@ async function main() {
     catCount[a.category] = (catCount[a.category] || 0) + 1;
   }
   console.log("  Categorias: " + Object.entries(catCount).sort((x, y) => y[1] - x[1]).map(([c, n]) => `${c} ${n}`).join(" | "));
+  // Garantia final: NENHUMA matéria da lista fica sem capa (manual, legada
+  // ou além do limite de backfill ganha a capa da marca nesta rodada).
+  for (const a of merged) if (!a.image) a.image = brandCoverUrl(a.title, a.category, a.source);
   const keptIds = new Set(merged.map((a) => String(a.id)));
   const full = {};
   for (const a of merged) {
@@ -2064,14 +2246,14 @@ async function main() {
   console.log(`  feeds ok: BR diretos ${directOk}/${BR_FEEDS.length} | Google Notícias ${gnOk}/${GOOGLE_NEWS_SEARCHES.length} | Reddit BR ${redditOk}/${REDDIT_BR_FEEDS.length} | YouTube BR ${ytOk}/${YT_BR_FEEDS.length}`);
   console.log(`  novas encontradas: ${news.length} (BR diretos ${directBrNews.length} | Google ${gnNews.length} | Reddit ${redditNews.length}) | BR adicionadas: ${brCount} (Google ${gnCount} | Reddit ${redditCount})`);
   console.log(`  vídeos novos: ${newVideos.length} (YouTube BR, teto ${MAX_YT_NEW_PER_RUN}/rodada)`);
-  console.log(`  capas: novas com capa ${imgStats.newDirect + imgStats.newWeserv} (diretas ${imgStats.newDirect}, weserv ${imgStats.newWeserv}, via og:image ${imgStats.newOg}) | novas sem capa ${imgStats.newMissing} | backfill ${imgStats.backfilled} | reparadas ${imgStats.repaired}`);
+  console.log(`  capas: novas com capa real ${imgStats.newDirect + imgStats.newWeserv} (diretas ${imgStats.newDirect}, weserv ${imgStats.newWeserv}, via página ${imgStats.newOg}) | novas com capa da marca ${imgStats.newBrand} | backfill ${imgStats.backfilled} | reparadas ${imgStats.repaired}`);
   console.log(`  texto completo: novos ${bodyStats.newOk} | backfill ${bodyStats.backfillOk} | bloqueados/sem texto ${bodyStats.newBlocked + bodyStats.backfillBlocked + bodyStats.newNoText + bodyStats.backfillNoText} | sem tradução ${bodyStats.newTransFail + bodyStats.backfillTransFail} | adiados ${bodyStats.skippedRetry}`);
   console.log(`  total no site após esta rodada: ${merged.length} (BR ${brTotal} | legado gringo ${merged.length - brTotal}, sem fonte nova) (com texto completo: ${merged.filter((a) => a.has_body).length})`);
   // Matérias que ficaram sem capa (ficam com o gradiente no card, nunca
   // com URL quebrada): lista explícita no log para acompanhar.
   const noCover = merged.filter((a) => !a.image);
-  if (noCover.length) console.log(`  sem capa no site: ${noCover.length} — ${noCover.map((a) => `${a.id} (${a.source})`).join(", ")}`);
-  else console.log("  sem capa no site: 0 — todas as matérias têm imagem.");
+  const brandCover = merged.filter((a) => isBrandCover(a.image));
+  console.log(`  sem capa no site: ${noCover.length} | com capa da marca (tentando a real): ${brandCover.length}${brandCover.length ? " — " + brandCover.map((a) => `${a.id} (${a.source})`).join(", ") : ""}`);
   console.log(`  exemplo: ${translated[0] ? `"${translated[0].title}"` : "(nenhuma matéria nova traduzida)"}`);
 
   // Vídeos (YouTube BR, Opção A): o videos.js só é reescrito quando há
