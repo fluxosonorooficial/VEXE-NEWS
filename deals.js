@@ -1,5 +1,5 @@
 window.VEX_DEALS = {
- "generated_at": "12/12/2026, 05:23:54 (Brasília)",
+ "generated_at": "12/12/2026, 08:34:06 (Brasília)",
  "steam_br": [
   {
    "title": "Dying Light 2 Stay Human: Reloaded Edition",
@@ -592,16 +592,6 @@ window.VEX_DEALS = {
    "lowestLabel": "R$ 357,41"
   },
   {
-   "title": "Microsoft Flight Simulator 2024 - Premium Deluxe Edition (Microsoft Store)",
-   "image": "https://gaming-cdn.com/images/products/17685/616x353/microsoft-flight-simulator-2024-premium-deluxe-edition-premium-deluxe-edition-xbox-series-x-s-pc-jogo-microsoft-store-cover.jpg",
-   "store": "Instant Gaming",
-   "currency": "BRL",
-   "link": "https://www.instant-gaming.com/pt/17685-microsoft-flight-simulator-2024-premium-deluxe-edition-premium-deluxe-edition-xbox-series-x-s-pc-jogo-microsoft-store/",
-   "saleLabel": "R$ 475,25",
-   "normalLabel": "R$ 870,41",
-   "discount": 45
-  },
-  {
    "title": "Microsoft Flight Simulator 2024 - Aviator Edition (Steam)",
    "image": "https://gaming-cdn.com/images/products/22227/616x353/microsoft-flight-simulator-2024-aviator-edition-pc-microsoft-store-cover.jpg",
    "store": "Instant Gaming",
@@ -644,6 +634,17 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 1366,84",
    "discount": 41,
    "lowestLabel": "R$ 771,25"
+  },
+  {
+   "title": "Microsoft Flight Simulator 2024 - Premium Deluxe Edition (Microsoft Store)",
+   "image": "https://gaming-cdn.com/images/products/17685/616x353/microsoft-flight-simulator-2024-premium-deluxe-edition-premium-deluxe-edition-xbox-series-x-s-pc-jogo-microsoft-store-cover.jpg",
+   "store": "Instant Gaming",
+   "currency": "BRL",
+   "link": "https://www.instant-gaming.com/pt/17685-microsoft-flight-simulator-2024-premium-deluxe-edition-premium-deluxe-edition-xbox-series-x-s-pc-jogo-microsoft-store/",
+   "saleLabel": "R$ 514,39",
+   "normalLabel": "R$ 870,41",
+   "discount": 41,
+   "lowestLabel": "R$ 475,25"
   },
   {
    "title": "Nioh 3 Digital Deluxe Edition",
@@ -746,26 +747,6 @@ window.VEX_DEALS = {
  ],
  "gog_br": [
   {
-   "title": "New Super Lucky's Tale",
-   "image": "https://images.gog-statics.com/e697b1255b414c20db8ec9905805a9855aedfef3de76b67c473abd05bfc42cf0.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/new_super_luckys_tale",
-   "saleLabel": "R$ 17,21",
-   "normalLabel": "R$ 172,66",
-   "discount": 90
-  },
-  {
-   "title": "Just Cause 2 - Complete Edition",
-   "image": "https://images.gog-statics.com/96e6f2caf36956248deb6bab6bd096b8a971b663fb817fc9ea60a78a2fd45fd9.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/just_cause_2_complete_edition",
-   "saleLabel": "R$ 11,46",
-   "normalLabel": "R$ 115,09",
-   "discount": 90
-  },
-  {
    "title": "Hitman: Absolution",
    "image": "https://images.gog-statics.com/6f11f7a9ddfa5aca0cdbdeaaa4200e691f2560432d6e9ab555007d0125ac8e77.png",
    "store": "GOG",
@@ -777,26 +758,14 @@ window.VEX_DEALS = {
    "lowestLabel": "R$ 11,32"
   },
   {
-   "title": "Hitman: Blood Money",
-   "image": "https://images.gog-statics.com/cec1348b3067dec876242af1a972eedc6e7dad695b724a130914ec85a68ec8b7.png",
+   "title": "Just Cause 2 - Complete Edition",
+   "image": "https://images.gog-statics.com/96e6f2caf36956248deb6bab6bd096b8a971b663fb817fc9ea60a78a2fd45fd9.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/hitman_blood_money",
-   "saleLabel": "R$ 5,70",
-   "normalLabel": "R$ 57,52",
-   "discount": 90,
-   "lowestLabel": "R$ 5,63"
-  },
-  {
-   "title": "Tomb Raider: Underworld",
-   "image": "https://images.gog-statics.com/93ed2f65c201ee3bb0323de19946175bb0c4e4abda5b637574064c89c0cd12af.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/tomb_raider_underworld",
-   "saleLabel": "R$ 5,70",
-   "normalLabel": "R$ 51,76",
-   "discount": 89,
-   "lowestLabel": "R$ 5,63"
+   "link": "https://www.gog.com/pt/game/just_cause_2_complete_edition",
+   "saleLabel": "R$ 11,46",
+   "normalLabel": "R$ 115,09",
+   "discount": 90
   },
   {
    "title": "Tomb Raider: Anniversary",
@@ -810,14 +779,14 @@ window.VEX_DEALS = {
    "lowestLabel": "R$ 5,63"
   },
   {
-   "title": "Tomb Raider: Legend",
-   "image": "https://images.gog-statics.com/098594caa6f1353366914f80006c997b7e3ffb0ef99c00824adcd5ccc559cec9.png",
+   "title": "Tomb Raider: Underworld",
+   "image": "https://images.gog-statics.com/93ed2f65c201ee3bb0323de19946175bb0c4e4abda5b637574064c89c0cd12af.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/tomb_raider_legend",
+   "link": "https://www.gog.com/pt/game/tomb_raider_underworld",
    "saleLabel": "R$ 5,70",
-   "normalLabel": "R$ 40,24",
-   "discount": 86,
+   "normalLabel": "R$ 51,76",
+   "discount": 89,
    "lowestLabel": "R$ 5,63"
   },
   {
@@ -853,6 +822,16 @@ window.VEX_DEALS = {
    "discount": 85
   },
   {
+   "title": "Mad Max",
+   "image": "https://images.gog-statics.com/0c95b9a655f85c2d73032cc90854dd5a88fabcd5cd313d3f64eae157f14f77c9.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/mad_max",
+   "saleLabel": "R$ 17,21",
+   "normalLabel": "R$ 115,09",
+   "discount": 85
+  },
+  {
    "title": "Dungeon Keeper™ 2",
    "image": "https://images.gog-statics.com/3f85f1590f99c8d3ff5c70321fd15e7f7b9e3db71d409bcf7549ae53934374d1.png",
    "store": "GOG",
@@ -883,26 +862,6 @@ window.VEX_DEALS = {
    "discount": 80
   },
   {
-   "title": "Romancing SaGa 2™",
-   "image": "https://images.gog-statics.com/520155baa8c21078199dc4a4fd3d527ccb1ab6abacad9002bc4a471541e46c78.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/romancing_saga_2",
-   "saleLabel": "R$ 28,73",
-   "normalLabel": "R$ 143,88",
-   "discount": 80
-  },
-  {
-   "title": "DOOM (2016)",
-   "image": "https://images.gog-statics.com/82a7cd303997644e10450fad1be3a3666f5cb0cfbc1fa44b38b429e607e64426.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/doom_2016",
-   "saleLabel": "R$ 22,97",
-   "normalLabel": "R$ 115,09",
-   "discount": 80
-  },
-  {
    "title": "Kane and Lynch: Dead Men™",
    "image": "https://images.gog-statics.com/6b2fe11ee80352fcdcfbff89568c6886b447a6b34729426a8c7b0cc3d737b387.png",
    "store": "GOG",
@@ -914,7 +873,7 @@ window.VEX_DEALS = {
   },
   {
    "title": "LOOM™",
-   "image": "https://images.gog-statics.com/b2f038a55cb9c35a28bee435c471c44c04972311d0aa7eedf534db5e39fa5635.png",
+   "image": null,
    "store": "GOG",
    "currency": "BRL",
    "link": "https://www.gog.com/pt/game/loom",
@@ -934,14 +893,34 @@ window.VEX_DEALS = {
    "lowestLabel": "R$ 28,39"
   },
   {
-   "title": "Icewind Dale: Enhanced Edition",
-   "image": "https://images.gog-statics.com/07b99d39695f0b08d82487a86cfb784fe880da91dd53c0dc9269017a069c22f9.png",
+   "title": "Romancing SaGa 2™",
+   "image": "https://images.gog-statics.com/520155baa8c21078199dc4a4fd3d527ccb1ab6abacad9002bc4a471541e46c78.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/icewind_dale_enhanced_edition",
+   "link": "https://www.gog.com/pt/game/romancing_saga_2",
+   "saleLabel": "R$ 28,73",
+   "normalLabel": "R$ 143,88",
+   "discount": 80
+  },
+  {
+   "title": "Baldur's Gate II: Enhanced Edition",
+   "image": "https://images.gog-statics.com/865e412024677b4594a91ea7cc3da75077ce8114adc26d5b92cb82c7f9b4509f.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/baldurs_gate_2_enhanced_edition",
    "saleLabel": "R$ 22,97",
    "normalLabel": "R$ 115,09",
    "discount": 80
+  },
+  {
+   "title": "Rayman 3: Hoodlum Havoc",
+   "image": "https://images.gog-statics.com/7776ac03bba9015d3141eb5cb0f07ef3acd0abd4c04f3d70d82de074784e77f3.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/rayman_3_hoodlum_havoc",
+   "saleLabel": "R$ 8,00",
+   "normalLabel": "R$ 34,49",
+   "discount": 77
   },
   {
    "title": "Alpha Protocol",
@@ -952,6 +931,560 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 28,73",
    "normalLabel": "R$ 115,09",
    "discount": 75
+  },
+  {
+   "title": "Fallout 4: Game of the Year Edition",
+   "image": "https://images.gog-statics.com/8b074a51347f0377d0a60ac241e8c5535d829540fe9c2e7ddf9277e4cc6d53d1.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/fallout_4_game_of_the_year_edition",
+   "saleLabel": "R$ 57,52",
+   "normalLabel": "R$ 230,23",
+   "discount": 75
+  },
+  {
+   "title": "Dungeons & Dragons Neverwinter Nights 2: Enhanced Edition",
+   "image": "https://images.gog-statics.com/8427fe05ff030b02c326f0345448c2138218b210aeee794b6e445b0d721e538c.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/dungeons_dragons_neverwinter_nights_2_enhanced_edition",
+   "saleLabel": "R$ 43,12",
+   "normalLabel": "R$ 172,66",
+   "discount": 75
+  }
+ ],
+ "xbox_br": [
+  {
+   "title": "Pacote Mortal Kombat 11 Ultimate + Injustice 2 Ed. Lendária",
+   "image": "https://store-images.s-microsoft.com/image/apps.25684.13792213938743512.bd91b2c1-db40-4d72-8440-88232c27c7cc.cbfb176d-2c33-442c-a9a8-c8bfb466dea6?w=616&h=353",
+   "store": "Xbox",
+   "platform": "Xbox",
+   "currency": "BRL",
+   "link": "https://www.xbox.com/pt-BR/games/store/pacote-mortal-kombat-11-ultimate-injustice-2-ed-lendaria/9NPKFN7M233T",
+   "saleLabel": "R$ 44,90",
+   "normalLabel": "R$ 449,00",
+   "discount": 90
+  },
+  {
+   "title": "LEGO® Star Wars™: A Saga Skywalker Edição Galáctica",
+   "image": "https://store-images.s-microsoft.com/image/apps.1927.13701110362522514.83a450e3-15f7-4f27-9789-b3ba2e64144a.e69063f1-d3d7-4190-bf49-0f7f71c7f211?w=616&h=353",
+   "store": "Xbox",
+   "platform": "Xbox",
+   "currency": "BRL",
+   "link": "https://www.xbox.com/pt-BR/games/store/lego-star-wars-a-saga-skywalker-edicao-galactica/9NLSQ26HM4X5",
+   "saleLabel": "R$ 29,99",
+   "normalLabel": "R$ 299,99",
+   "discount": 90
+  },
+  {
+   "title": "Borderlands 3 - Next Level Edition",
+   "image": "https://store-images.s-microsoft.com/image/apps.3835.14379060370374720.47801139-64e6-4cf6-a197-13396a8111de.466f67b9-d7d5-4396-874b-d76e40a7e1fe?w=616&h=353",
+   "store": "Xbox",
+   "platform": "Xbox",
+   "currency": "BRL",
+   "link": "https://www.xbox.com/pt-BR/games/store/borderlands-3-next-level-edition/9NRPQ7Z4Q2D7",
+   "saleLabel": "R$ 29,20",
+   "normalLabel": "R$ 292,00",
+   "discount": 90
+  },
+  {
+   "title": "Tomb Raider: Definitive Survivor Trilogy",
+   "image": "https://store-images.s-microsoft.com/image/apps.33378.14185716926418376.cff6ec1e-426b-4a67-9866-45d4aa31958e.b2b63039-aed2-4263-86cc-ec2be9fd26bc?w=616&h=353",
+   "store": "Xbox",
+   "platform": "Xbox",
+   "currency": "BRL",
+   "link": "https://www.xbox.com/pt-BR/games/store/tomb-raider-definitive-survivor-trilogy/9PG7MTR0MVP9",
+   "saleLabel": "R$ 26,28",
+   "normalLabel": "R$ 262,86",
+   "discount": 90
+  },
+  {
+   "title": "METRO Last Light Redux",
+   "image": "https://store-images.s-microsoft.com/image/apps.9781.13698525972908774.1668f9c1-55ce-4592-9005-02b9afbee8b8.5c8995ea-d417-4a4b-bd09-9a8527b5022d?w=616&h=353",
+   "store": "Xbox",
+   "platform": "Xbox",
+   "currency": "BRL",
+   "link": "https://www.xbox.com/pt-BR/games/store/metro-last-light-redux/9NM5W1TDNQZ3",
+   "saleLabel": "R$ 10,99",
+   "normalLabel": "R$ 109,95",
+   "discount": 90
+  },
+  {
+   "title": "METRO Exodus Gold Edition",
+   "image": "https://store-images.s-microsoft.com/image/apps.20021.65947022139350472.152efdf1-19be-49a8-a386-bbb716d9a6df.1dd61966-a96b-407b-a981-7a9006bcb792?w=616&h=353",
+   "store": "Xbox",
+   "platform": "Xbox",
+   "currency": "BRL",
+   "link": "https://www.xbox.com/pt-BR/games/store/metro-exodus-gold-edition/C3BVG9LGGV75",
+   "saleLabel": "R$ 7,60",
+   "normalLabel": "R$ 76,00",
+   "discount": 90
+  },
+  {
+   "title": "METRO Exodus",
+   "image": "https://store-images.s-microsoft.com/image/apps.857.65642028844779555.c518e652-fc85-4d6e-99a2-3e9ae1656a91.cf450892-9317-48fe-8d3b-f6083c6c5d9a?w=616&h=353",
+   "store": "Xbox",
+   "platform": "Xbox",
+   "currency": "BRL",
+   "link": "https://www.xbox.com/pt-BR/games/store/metro-exodus/C1TBTQBVJMFL",
+   "saleLabel": "R$ 5,60",
+   "normalLabel": "R$ 56,00",
+   "discount": 90
+  },
+  {
+   "title": "FINAL FANTASY VII REBIRTH Digital Deluxe Edition",
+   "image": "https://store-images.s-microsoft.com/image/apps.65427.14138155740799712.5555e66a-7f61-4888-8d94-42691494ab24.423a883c-2c58-4736-ac8c-60ee0162f38f?w=616&h=353",
+   "store": "Xbox",
+   "platform": "Xbox",
+   "currency": "BRL",
+   "link": "https://www.xbox.com/pt-BR/games/store/final-fantasy-vii-rebirth-digital-deluxe-edition/9P83GXG3SMZM",
+   "saleLabel": "R$ 59,98",
+   "normalLabel": "R$ 399,90",
+   "discount": 85
+  },
+  {
+   "title": "Guardiões da Galáxia da Marvel",
+   "image": "https://store-images.s-microsoft.com/image/apps.18029.14183003051629257.3b865ad2-052d-4fc0-ad6a-2a83af20ce2d.6f965e82-c1c8-46bb-affe-f95f37d83625?w=616&h=353",
+   "store": "Xbox",
+   "platform": "Xbox",
+   "currency": "BRL",
+   "link": "https://www.xbox.com/pt-BR/games/store/guardioes-da-galaxia-da-marvel/9PGLL77C201J",
+   "saleLabel": "R$ 44,99",
+   "normalLabel": "R$ 299,95",
+   "discount": 85
+  },
+  {
+   "title": "FINAL FANTASY VII REBIRTH",
+   "image": "https://store-images.s-microsoft.com/image/apps.65427.13722499700478908.eac1e9c1-255b-4f29-94dc-03b6ed8ad558.d816e3f2-34b1-42dd-b85d-aa4ed98ec027?w=616&h=353",
+   "store": "Xbox",
+   "platform": "Xbox",
+   "currency": "BRL",
+   "link": "https://www.xbox.com/pt-BR/games/store/final-fantasy-vii-rebirth/9NP9F7WWKRP1",
+   "saleLabel": "R$ 42,73",
+   "normalLabel": "R$ 284,90",
+   "discount": 85
+  },
+  {
+   "title": "Batman: Arkham Collection",
+   "image": "https://store-images.s-microsoft.com/image/apps.48167.66605680773719506.5b3e4fed-0747-483d-b407-2d6f4da8c3ba.fee54f3f-3547-4f11-9d52-70aa2f8f87a5?w=616&h=353",
+   "store": "Xbox",
+   "platform": "Xbox",
+   "currency": "BRL",
+   "link": "https://www.xbox.com/pt-BR/games/store/batman-arkham-collection/C4H36B87SVL1",
+   "saleLabel": "R$ 37,50",
+   "normalLabel": "R$ 250,00",
+   "discount": 85
+  },
+  {
+   "title": "BioShock: Legacy Collection",
+   "image": "https://store-images.s-microsoft.com/image/apps.61353.65463610408817762.79858987-3454-4699-81bd-ab83e93fba47.ee365f93-d7f5-4716-b66d-2eeb86f30a0c?w=616&h=353",
+   "store": "Xbox",
+   "platform": "Xbox",
+   "currency": "BRL",
+   "link": "https://www.xbox.com/pt-BR/games/store/bioshock-legacy-collection/C2HCDG7L1469",
+   "saleLabel": "R$ 31,18",
+   "normalLabel": "R$ 207,90",
+   "discount": 85
+  },
+  {
+   "title": "Saints Row The Third Remastered",
+   "image": "https://store-images.s-microsoft.com/image/apps.58446.63105582142293522.f8e07bcc-7e77-4db9-b827-8cf68907585f.fd7a598b-c62a-491f-9930-b3798a04ade1?w=616&h=353",
+   "store": "Xbox",
+   "platform": "Xbox",
+   "currency": "BRL",
+   "link": "https://www.xbox.com/pt-BR/games/store/saints-row-the-third-remastered/BXHMPV1JT9WH",
+   "saleLabel": "R$ 22,49",
+   "normalLabel": "R$ 149,95",
+   "discount": 85
+  },
+  {
+   "title": "LEGO® Harry Potter™ Collection",
+   "image": "https://store-images.s-microsoft.com/image/apps.47194.66768493368914470.81783812-32a4-48b4-845c-3c23ce47b7d6.ef12f788-7b7b-46d2-a59e-61b13e54b815?w=616&h=353",
+   "store": "Xbox",
+   "platform": "Xbox",
+   "currency": "BRL",
+   "link": "https://www.xbox.com/pt-BR/games/store/lego-harry-potter-collection/C3QJ2Z8Q7HFR",
+   "saleLabel": "R$ 14,99",
+   "normalLabel": "R$ 99,99",
+   "discount": 85
+  },
+  {
+   "title": "Borderlands 3 - Ultimate Edition",
+   "image": "https://store-images.s-microsoft.com/image/apps.9809.13662065475218063.34063d08-8b45-4ed3-bab5-137253b2b61a.42f6c2d5-c6af-4576-a7ed-bee0db514059?w=616&h=353",
+   "store": "Xbox",
+   "platform": "Xbox",
+   "currency": "BRL",
+   "link": "https://www.xbox.com/pt-BR/games/store/borderlands-3-ultimate-edition/9NK6X8JHTQSS",
+   "saleLabel": "R$ 83,20",
+   "normalLabel": "R$ 416,00",
+   "discount": 80
+  },
+  {
+   "title": "FINAL FANTASY VII REMAKE INTERGRADE",
+   "image": "https://store-images.s-microsoft.com/image/apps.11887.14378305291947412.bd502b16-8ce7-4985-8334-40c582006123.57e0265f-f2e1-4b58-96f2-0568ad06a12a?w=616&h=353",
+   "store": "Xbox",
+   "platform": "Xbox",
+   "currency": "BRL",
+   "link": "https://www.xbox.com/pt-BR/games/store/final-fantasy-vii-remake-intergrade/9NRQVQ7ZRM7Z",
+   "saleLabel": "R$ 39,90",
+   "normalLabel": "R$ 199,50",
+   "discount": 80
+  }
+ ],
+ "playstation_br": [
+  {
+   "title": "Pacote Edição Deluxe Hogwarts Legacy + Harry Potter: Campeões do Quadribol",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202410/0221/64ee5bd86c8028d74a2773263fd3cfe27f002bdf120ec7cd.png",
+   "store": "PlayStation",
+   "platform": "PS4 / PS5",
+   "currency": "BRL",
+   "link": "https://store.playstation.com/pt-br/product/UP1018-PPSA01593_00-HGLEGACYQUIDDELX",
+   "saleLabel": "R$ 39,99",
+   "normalLabel": "R$ 399,90",
+   "discount": 90
+  },
+  {
+   "title": "Dead Space Edição Digital Deluxe",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202209/1918/z0mHHoGCoBBYdrCXVVMg2OD3.png",
+   "store": "PlayStation",
+   "platform": "PS5",
+   "currency": "BRL",
+   "link": "https://store.playstation.com/pt-br/product/UP0006-PPSA03845_00-DSBDLXEDITION000",
+   "saleLabel": "R$ 39,89",
+   "normalLabel": "R$ 398,90",
+   "discount": 90
+  },
+  {
+   "title": "Hogwarts Legacy: Edição Digital Deluxe",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2716/4ddb6640a270d7a6e022a044102253fa9bbe48233e1ad577.png",
+   "store": "PlayStation",
+   "platform": "PS4 / PS5",
+   "currency": "BRL",
+   "link": "https://store.playstation.com/pt-br/product/UP1018-PPSA01593_00-HOGWARTSLGCYDELX",
+   "saleLabel": "R$ 34,99",
+   "normalLabel": "R$ 349,90",
+   "discount": 90
+  },
+  {
+   "title": "LEGO® Os Incríveis",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2900/FLVtTp7o5Em9Z0LTBiaf9h7B.png",
+   "store": "PlayStation",
+   "platform": "PS4",
+   "currency": "BRL",
+   "link": "https://store.playstation.com/pt-br/product/UP1018-CUSA09878_00-SHOWTIME00000000",
+   "saleLabel": "R$ 33,99",
+   "normalLabel": "R$ 339,90",
+   "discount": 90
+  },
+  {
+   "title": "Sniper Elite 4",
+   "image": "https://image.api.playstation.com/vulcan/img/rnd/202009/3017/ow9NXdaiHDiKA1Zd9VbBh3Wr.jpg",
+   "store": "PlayStation",
+   "platform": "PS4",
+   "currency": "BRL",
+   "link": "https://store.playstation.com/pt-br/product/UP4363-CUSA04220_00-SNIPERELITE40000",
+   "saleLabel": "R$ 31,99",
+   "normalLabel": "R$ 319,90",
+   "discount": 90
+  },
+  {
+   "title": "Need for Speed™ Heat",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202210/3121/KWPE2EWFVWqpyWpO33wgi20f.png",
+   "store": "PlayStation",
+   "platform": "PS4",
+   "currency": "BRL",
+   "link": "https://store.playstation.com/pt-br/product/UP0006-CUSA15081_00-NEEDFORSPEED2020",
+   "saleLabel": "R$ 29,99",
+   "normalLabel": "R$ 299,90",
+   "discount": 90
+  },
+  {
+   "title": "ONE PUNCH MAN: A HERO NOBODY KNOWS (PlayStation)",
+   "image": "https://image.api.playstation.com/vulcan/img/cfn/11307Xv0hRtrEfI1d3U5sooTOMfEP7ZN3xCekypTL0vWCL3wW4yfYLnqXhguZioi5NJoSvcFWO1NMfY_1nA5GtdTlXcCSpfI.png",
+   "store": "PlayStation",
+   "platform": "PS4",
+   "currency": "BRL",
+   "link": "https://store.playstation.com/pt-br/product/UP0700-CUSA16186_00-ONEPUNCHMAN000NA",
+   "saleLabel": "R$ 29,99",
+   "normalLabel": "R$ 299,90",
+   "discount": 90
+  },
+  {
+   "title": "LEGO® Star Wars™: A Saga Skywalker Edição Deluxe PS4 & PS5",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202112/2223/EjYKZE7SnyLYyb44HESZlxWS.png",
+   "store": "PlayStation",
+   "platform": "PS4 / PS5",
+   "currency": "BRL",
+   "link": "https://store.playstation.com/pt-br/product/UP1018-PPSA01864_00-LSWTSSBNDLEDELUX",
+   "saleLabel": "R$ 27,99",
+   "normalLabel": "R$ 279,99",
+   "discount": 90
+  },
+  {
+   "title": "ONE PIECE World Seeker (PlayStation)",
+   "image": "https://image.api.playstation.com/cdn/UP0700/CUSA11205_00/OVmpHItn36Y4pIaNqjterpD2gbXAm7zh.png",
+   "store": "PlayStation",
+   "platform": "PS4",
+   "currency": "BRL",
+   "link": "https://store.playstation.com/pt-br/product/UP0700-CUSA11205_00-OPWSK00APPLI0000",
+   "saleLabel": "R$ 24,99",
+   "normalLabel": "R$ 249,90",
+   "discount": 90
+  },
+  {
+   "title": "Dead Island 2",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1012/IEo9RDMLk0ZBQWhbZMN5lV2p.jpg",
+   "store": "PlayStation",
+   "platform": "PS4 / PS5",
+   "currency": "BRL",
+   "link": "https://store.playstation.com/pt-br/product/UP2047-PPSA03098_00-DI2MAINSIEAPS500",
+   "saleLabel": "R$ 24,95",
+   "normalLabel": "R$ 249,50",
+   "discount": 90
+  },
+  {
+   "title": "Avatar The Last Airbender: Quest for Balance",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2718/802aece37ac11795d94f10efbaf81bc680d8e1e2ab3648be.jpg",
+   "store": "PlayStation",
+   "platform": "PS4 / PS5",
+   "currency": "BRL",
+   "link": "https://store.playstation.com/pt-br/product/UP0283-PPSA04340_00-6295996030780486",
+   "saleLabel": "R$ 24,95",
+   "normalLabel": "R$ 249,50",
+   "discount": 90
+  },
+  {
+   "title": "LEGO® DC Super-Vilões",
+   "image": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/zHu3tLsbAVgM7fRURgPpVHVs.jpg",
+   "store": "PlayStation",
+   "platform": "PS4",
+   "currency": "BRL",
+   "link": "https://store.playstation.com/pt-br/product/UP1018-CUSA11542_00-LEGODCVILLAINS00",
+   "saleLabel": "R$ 22,99",
+   "normalLabel": "R$ 229,99",
+   "discount": 90
+  },
+  {
+   "title": "LEGO® NINJAGO® O Filme: Video Game",
+   "image": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/Ca4Ktnlx0l3iWZWEg9jHFyWJ.png",
+   "store": "PlayStation",
+   "platform": "PS4",
+   "currency": "BRL",
+   "link": "https://store.playstation.com/pt-br/product/UP1018-CUSA07739_00-LEGONINJAGOMOVIE",
+   "saleLabel": "R$ 19,99",
+   "normalLabel": "R$ 199,90",
+   "discount": 90
+  },
+  {
+   "title": "RIDE 3",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2512/EagByp9mYbkoYwS7IdpKgCuz.jpg",
+   "store": "PlayStation",
+   "platform": "PS4",
+   "currency": "BRL",
+   "link": "https://store.playstation.com/pt-br/product/UP1981-CUSA10074_00-RIDE3FULLGAME000",
+   "saleLabel": "R$ 16,99",
+   "normalLabel": "R$ 169,90",
+   "discount": 90
+  },
+  {
+   "title": "Saints Row: The Third Remastered",
+   "image": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/ImZCU4uGLhlKjzNWbRVH5TDg.png",
+   "store": "PlayStation",
+   "platform": "PS4",
+   "currency": "BRL",
+   "link": "https://store.playstation.com/pt-br/product/UP2047-CUSA16343_00-SRTTRDRDXGAME001",
+   "saleLabel": "R$ 16,99",
+   "normalLabel": "R$ 169,90",
+   "discount": 90
+  },
+  {
+   "title": "MXGP 2020 - The Official Motocross Videogame",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2816/rPSbdAa1HF5EdWxfHGHhPaEh.jpg",
+   "store": "PlayStation",
+   "platform": "PS4",
+   "currency": "BRL",
+   "link": "https://store.playstation.com/pt-br/product/UP1981-CUSA23823_00-MXGP2020FULLGAME",
+   "saleLabel": "R$ 16,99",
+   "normalLabel": "R$ 169,90",
+   "discount": 90
+  }
+ ],
+ "nintendo_br": [
+  {
+   "title": "Scribblenauts Mega Pack",
+   "image": "https://assets.nintendo.com/image/upload/ncom/pt_BR/games/switch/s/scribblenauts-mega-pack-switch/hero",
+   "store": "Nintendo",
+   "platform": "Nintendo Switch",
+   "currency": "BRL",
+   "link": "https://www.nintendo.com/pt-br/store/products/scribblenauts-mega-pack-switch/",
+   "saleLabel": "R$ 19,99",
+   "normalLabel": "R$ 199,99",
+   "discount": 90
+  },
+  {
+   "title": "The LEGO Movie 2 Videogame",
+   "image": "https://assets.nintendo.com/image/upload/ncom/pt_BR/games/switch/t/the-lego-movie-2-videogame-switch/hero",
+   "store": "Nintendo",
+   "platform": "Nintendo Switch",
+   "currency": "BRL",
+   "link": "https://www.nintendo.com/pt-br/store/products/the-lego-movie-2-videogame-switch/",
+   "saleLabel": "R$ 19,99",
+   "normalLabel": "R$ 199,99",
+   "discount": 90
+  },
+  {
+   "title": "LEGO® Jurassic World",
+   "image": "https://assets.nintendo.com/image/upload/ncom/pt_BR/games/switch/l/lego-jurassic-world-switch/hero",
+   "store": "Nintendo",
+   "platform": "Nintendo Switch",
+   "currency": "BRL",
+   "link": "https://www.nintendo.com/pt-br/store/products/lego-jurassic-world-switch/",
+   "saleLabel": "R$ 19,99",
+   "normalLabel": "R$ 199,90",
+   "discount": 90
+  },
+  {
+   "title": "The Serpent Rogue",
+   "image": "https://assets.nintendo.com/image/upload/ncom/pt_BR/games/switch/t/the-serpent-rogue-switch/hero",
+   "store": "Nintendo",
+   "platform": "Nintendo Switch",
+   "currency": "BRL",
+   "link": "https://www.nintendo.com/pt-br/store/products/the-serpent-rogue-switch/",
+   "saleLabel": "R$ 11,99",
+   "normalLabel": "R$ 104,90",
+   "discount": 89
+  },
+  {
+   "title": "Syndrome",
+   "image": "https://assets.nintendo.com/image/upload/ncom/pt_BR/games/switch/s/syndrome-switch/hero",
+   "store": "Nintendo",
+   "platform": "Nintendo Switch",
+   "currency": "BRL",
+   "link": "https://www.nintendo.com/pt-br/store/products/syndrome-switch/",
+   "saleLabel": "R$ 11,99",
+   "normalLabel": "R$ 99,99",
+   "discount": 88
+  },
+  {
+   "title": "Figment",
+   "image": "https://assets.nintendo.com/image/upload/ncom/pt_BR/games/switch/f/figment-switch/hero",
+   "store": "Nintendo",
+   "platform": "Nintendo Switch",
+   "currency": "BRL",
+   "link": "https://www.nintendo.com/pt-br/store/products/figment-switch/",
+   "saleLabel": "R$ 11,99",
+   "normalLabel": "R$ 99,99",
+   "discount": 88
+  },
+  {
+   "title": "The Suicide of Rachel Foster",
+   "image": "https://assets.nintendo.com/image/upload/ncom/pt_BR/games/switch/t/the-suicide-of-rachel-foster-switch/hero",
+   "store": "Nintendo",
+   "platform": "Nintendo Switch",
+   "currency": "BRL",
+   "link": "https://www.nintendo.com/pt-br/store/products/the-suicide-of-rachel-foster-switch/",
+   "saleLabel": "R$ 11,99",
+   "normalLabel": "R$ 99,00",
+   "discount": 88
+  },
+  {
+   "title": "Farm Tycoon",
+   "image": "https://assets.nintendo.com/image/upload/ncom/pt_BR/games/switch/f/farm-tycoon-switch/hero",
+   "store": "Nintendo",
+   "platform": "Nintendo Switch",
+   "currency": "BRL",
+   "link": "https://www.nintendo.com/pt-br/store/products/farm-tycoon-switch/",
+   "saleLabel": "R$ 11,99",
+   "normalLabel": "R$ 89,99",
+   "discount": 87
+  },
+  {
+   "title": "The Dark Eye: Memoria",
+   "image": "https://assets.nintendo.com/image/upload/ncom/pt_BR/games/switch/t/the-dark-eye-memoria-switch/hero",
+   "store": "Nintendo",
+   "platform": "Nintendo Switch",
+   "currency": "BRL",
+   "link": "https://www.nintendo.com/pt-br/store/products/the-dark-eye-memoria-switch/",
+   "saleLabel": "R$ 11,99",
+   "normalLabel": "R$ 89,00",
+   "discount": 87
+  },
+  {
+   "title": "The Dark Eye: Chains of Satinav",
+   "image": "https://assets.nintendo.com/image/upload/ncom/pt_BR/games/switch/t/the-dark-eye-chains-of-satinav-switch/hero",
+   "store": "Nintendo",
+   "platform": "Nintendo Switch",
+   "currency": "BRL",
+   "link": "https://www.nintendo.com/pt-br/store/products/the-dark-eye-chains-of-satinav-switch/",
+   "saleLabel": "R$ 11,99",
+   "normalLabel": "R$ 89,00",
+   "discount": 87
+  },
+  {
+   "title": "Edna & Harvey: Harvey's New Eyes",
+   "image": "https://assets.nintendo.com/image/upload/ncom/pt_BR/games/switch/e/edna-and-harvey-harveys-new-eyes-switch/hero",
+   "store": "Nintendo",
+   "platform": "Nintendo Switch",
+   "currency": "BRL",
+   "link": "https://www.nintendo.com/pt-br/store/products/edna-and-harvey-harveys-new-eyes-switch/",
+   "saleLabel": "R$ 11,99",
+   "normalLabel": "R$ 89,00",
+   "discount": 87
+  },
+  {
+   "title": "Edna & Harvey: The Breakout – Anniversary Edition",
+   "image": "https://assets.nintendo.com/image/upload/ncom/pt_BR/games/switch/e/edna-and-harvey-the-breakout-anniversary-edition-switch/hero",
+   "store": "Nintendo",
+   "platform": "Nintendo Switch",
+   "currency": "BRL",
+   "link": "https://www.nintendo.com/pt-br/store/products/edna-and-harvey-the-breakout-anniversary-edition-switch/",
+   "saleLabel": "R$ 11,99",
+   "normalLabel": "R$ 89,00",
+   "discount": 87
+  },
+  {
+   "title": "LEGO® Marvel™ Super Heroes",
+   "image": "https://assets.nintendo.com/image/upload/ncom/pt_BR/games/switch/l/lego-marvel-super-heroes-switch/hero",
+   "store": "Nintendo",
+   "platform": "Nintendo Switch",
+   "currency": "BRL",
+   "link": "https://www.nintendo.com/pt-br/store/products/lego-marvel-super-heroes-switch/",
+   "saleLabel": "R$ 29,99",
+   "normalLabel": "R$ 199,99",
+   "discount": 85
+  },
+  {
+   "title": "LEGO® CITY Undercover",
+   "image": "https://assets.nintendo.com/image/upload/ncom/pt_BR/games/switch/l/lego-city-undercover-switch/hero",
+   "store": "Nintendo",
+   "platform": "Nintendo Switch",
+   "currency": "BRL",
+   "link": "https://www.nintendo.com/pt-br/store/products/lego-city-undercover-switch/",
+   "saleLabel": "R$ 22,49",
+   "normalLabel": "R$ 149,99",
+   "discount": 85
+  },
+  {
+   "title": "Sherlock Holmes: Crimes and Punishments",
+   "image": "https://assets.nintendo.com/image/upload/ncom/pt_BR/games/switch/s/sherlock-holmes-crimes-and-punishments-switch/hero",
+   "store": "Nintendo",
+   "platform": "Nintendo Switch",
+   "currency": "BRL",
+   "link": "https://www.nintendo.com/pt-br/store/products/sherlock-holmes-crimes-and-punishments-switch/",
+   "saleLabel": "R$ 20,85",
+   "normalLabel": "R$ 139,00",
+   "discount": 85
+  },
+  {
+   "title": "Metamorphosis",
+   "image": "https://assets.nintendo.com/image/upload/ncom/pt_BR/games/switch/m/metamorphosis-switch/hero",
+   "store": "Nintendo",
+   "platform": "Nintendo Switch",
+   "currency": "BRL",
+   "link": "https://www.nintendo.com/pt-br/store/products/metamorphosis-switch/",
+   "saleLabel": "R$ 19,97",
+   "normalLabel": "R$ 124,83",
+   "discount": 84
   }
  ],
  "free_games": {
