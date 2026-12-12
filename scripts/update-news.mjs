@@ -1359,12 +1359,16 @@ const SHARE_IMAGE_FIX = {
 function shareOgImage(a) {
   if (SHARE_IMAGE_FIX[a.id]) return SHARE_IMAGE_FIX[a.id];
   const raw = String(a.image || "").trim();
-  if (!raw) return `${SITE_URL}/vex-avatar.webp`;
+  if (!raw) return `${SITE_URL}/vex-og.jpg`;
   if (/\/embed\//.test(raw) || /\.mp4(\?|$)/i.test(raw)) {
     const emb = raw.match(/\/embed\/([A-Za-z0-9_-]{6,})/);
     if (emb) return `https://i.ytimg.com/vi/${emb[1]}/hqdefault.jpg`;
-    return `${SITE_URL}/vex-avatar.webp`;
+    return `${SITE_URL}/vex-og.jpg`;
   }
+  // WhatsApp só mostra preview com imagem leve (<~300 KB): screenshot da
+  // Steam em 1920x1080 pesa 800 KB+ e some do preview. A variante
+  // 600x338 da mesma imagem resolve.
+  if (/steamstatic\.com/.test(raw)) return raw.replace(/\.1920x1080\.jpg/, ".600x338.jpg");
   return raw;
 }
 
@@ -1388,7 +1392,7 @@ function buildJsonLd(a, image, pageUrl) {
     publisher: {
       "@type": "Organization",
       name: "VEXGAME NEWS",
-      logo: { "@type": "ImageObject", url: `${SITE_URL}/vex-avatar.webp` },
+      logo: { "@type": "ImageObject", url: `${SITE_URL}/vex-og.jpg` },
     },
     articleSection: a.category || "Notícias",
     inLanguage: "pt-BR",
@@ -1424,11 +1428,15 @@ function buildSharePage(a) {
 <meta property="og:title" content="${t}">
 <meta property="og:description" content="${d}">
 <meta property="og:image" content="${img}">
+<meta property="og:image:alt" content="${t}">
+<meta property="article:published_time" content="${esc(a.published_at || "")}">
+<meta property="article:section" content="${esc(a.category || "Notícias")}">
 <meta property="og:url" content="${pageUrl}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${t}">
 <meta name="twitter:description" content="${d}">
 <meta name="twitter:image" content="${img}">
+<meta name="twitter:image:alt" content="${t}">
 <script type="application/ld+json">${buildJsonLd(a, image, pageUrl)}</script>
 <meta http-equiv="refresh" content="0; url=${target}">
 <script>window.location.replace(${JSON.stringify(target)});</script>
