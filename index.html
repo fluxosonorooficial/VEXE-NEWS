@@ -305,6 +305,24 @@ footer b{color:var(--text)}
 .lang-group{display:inline-flex;align-items:center;gap:2px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:3px}
 .lang-btn{background:transparent;border:none;color:var(--muted);font-weight:800;font-size:12px;padding:7px 9px;border-radius:16px;cursor:pointer;font-family:inherit;white-space:nowrap}
 .lang-btn.active{background:var(--purple);color:#fff}
+/* 🔔 SINO DE ALERTAS — discreto, sem animação chamativa */
+.bell-wrap{position:relative;flex:none}
+.bell-btn{position:relative;background:transparent;border:1px solid var(--line);color:var(--text);width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:17px;line-height:1;display:inline-flex;align-items:center;justify-content:center;font-family:inherit}
+.bell-btn:hover{border-color:var(--muted)}
+.bell-btn:focus-visible{outline:2px solid #ffd60a;outline-offset:2px}
+.bell-badge{position:absolute;top:-4px;right:-4px;min-width:18px;height:18px;padding:0 4px;border-radius:9px;background:#e63946;color:#fff;font-size:11px;font-weight:800;display:none;align-items:center;justify-content:center}
+.bell-badge.show{display:inline-flex}
+.bell-panel{position:absolute;top:calc(100% + 10px);right:0;width:min(340px,86vw);background:var(--card,#16162a);border:1px solid var(--line);border-radius:14px;box-shadow:0 16px 40px rgba(0,0,0,.55);padding:14px;z-index:60;display:none;text-align:left}
+.bell-panel.open{display:block}
+.bell-panel h3{font-size:15px;margin:0 0 8px}
+.bell-item{padding:10px 0;border-top:1px solid var(--line);font-size:14px}
+.bell-item:first-of-type{border-top:none}
+.bell-item .acts{margin-top:6px;display:flex;gap:8px;flex-wrap:wrap}
+.bell-item a{color:#ffd60a;font-weight:800;text-decoration:none;font-size:13px}
+.bell-empty{color:var(--muted);font-size:14px;line-height:1.5}
+.bell-foot{margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.bell-foot button{background:transparent;border:none;color:#ffd60a;font-weight:800;font-size:13px;cursor:pointer;padding:0;font-family:inherit}
+
 .game-link{cursor:pointer}
 .game-link:hover{text-decoration:underline;text-decoration-color:#ffd60a}
 .deal-cover.game-link:hover img{filter:brightness(1.12)}
@@ -577,6 +595,7 @@ nav.tabs button.active{background:linear-gradient(90deg,#ff2d50,#e63946);border-
     <div class="top-actions">
       <span class="install-wrap" id="install-wrap"><button class="install-btn" id="install-btn" type="button" onclick="installApp()" aria-label="Instalar o app do VEXGAME NEWS">📱 Instalar o app</button><button class="install-x" type="button" onclick="dismissInstall()" aria-label="Dispensar sugestão de instalar o app">✕</button></span>
       <span class="lang-group" role="group" aria-label="Idioma do site / Site language / Idioma del sitio"><button class="lang-btn" id="lang-pt" type="button" onclick="setLang('pt')" aria-label="Português">🇧🇷 PT</button><button class="lang-btn" id="lang-en" type="button" onclick="setLang('en')" aria-label="English">🇺🇸 EN</button><button class="lang-btn" id="lang-es" type="button" onclick="setLang('es')" aria-label="Español">🇪🇸 ES</button></span><span id="google_translate_element" aria-hidden="true"></span>
+      <span class="bell-wrap"><button class="bell-btn" id="bell-btn" type="button" onclick="toggleBellPanel(event)" aria-label="Alertas de preço e jogos grátis" aria-haspopup="true" aria-expanded="false">🔔<span class="bell-badge" id="bell-badge" aria-hidden="true"></span></button><div class="bell-panel" id="bell-panel" role="menu" aria-label="Suas novidades"></div></span>
       <a class="follow-yt" href="https://www.youtube.com/@VEXGAMENEWS" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path fill="#fff" d="M8 5.14v13.72c0 .8.87 1.3 1.56.88l10.5-6.86a1.04 1.04 0 0 0 0-1.76L9.56 4.26A1.03 1.03 0 0 0 8 5.14z"/></svg>YouTube</a>
       <a class="follow-vex" href="https://www.tiktok.com/@vexnewsbr" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path fill="#25F4EE" transform="translate(-.8,.5)" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/><path fill="#FE2C55" transform="translate(.8,-.5)" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/><path fill="#fff" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg><span class="follow-label">Siga o Vex</span></a>
     </div>
@@ -948,6 +967,7 @@ function renderDeals(){
   const matchQ = d => !qn || normTitle(d.title).includes(qn);
   const all = [...platItems].filter(d=>(activeDealStore==='Todas'||d.store===activeDealStore) && matchQ(d));
   renderPriceAlerts(br);
+  updateBell();
   const top5 = [...all].sort((a,b)=>b.discount-a.discount).slice(0,5);
   const best = top5[0];
   document.getElementById('deal-hero').innerHTML = best ? `<div class="hero" style="margin-top:0" onclick="window.open('${esc(best.link)}','_blank','noopener')"><div class="kicker">🏆 Melhor desconto • ${esc(best.store)} • -${best.discount}%</div><h2>${esc(best.title)}</h2><p>De <s>${esc(best.normalLabel)}</s> por <b style="color:#4ade80">${esc(best.saleLabel)}</b> — clique para abrir a oferta na loja oficial.</p><button class="share-toggle" type="button" onclick="event.stopPropagation();toggleDealShare('${slugify(best.title)}',this)">📤 Compartilhar</button><div class="deal-share" id="deal-share-${slugify(best.title)}">${dealShareRow(best)}</div></div>` : '';
@@ -1641,6 +1661,92 @@ function renderPriceAlerts(br){
     `</section>`;
 }
 
+
+/* ---- 🔔 SINO DE ALERTAS (discreto; painel só abre ao tocar) ---- */
+const SEEN_FREE_KEY='vex_seen_free', SEEN_DROPS_KEY='vex_seen_drops';
+function getSeenFree(){ try{ const v=localStorage.getItem(SEEN_FREE_KEY); return v===null?null:JSON.parse(v); }catch(e){ return []; } }
+function saveSeenFree(a){ try{ localStorage.setItem(SEEN_FREE_KEY, JSON.stringify(a)); }catch(e){} }
+function getSeenDrops(){ try{ return JSON.parse(localStorage.getItem(SEEN_DROPS_KEY)||'{}'); }catch(e){ return {}; } }
+function saveSeenDrops(o){ try{ localStorage.setItem(SEEN_DROPS_KEY, JSON.stringify(o)); }catch(e){} }
+function bellDrops(){
+  const alerts=getAlerts(); const out=[];
+  Object.keys(alerts).forEach(slug=>{
+    const a=alerts[slug]; const best=bestDealFor(a.title);
+    if(!best) return;
+    const now=dealSaleNum(best);
+    if(now < a.price - 0.005) out.push({slug,a,best,now,back:false});
+    else if(a.wasGone) out.push({slug,a,best,now,back:true});
+  });
+  return out;
+}
+function bellFreeNew(){
+  const cur=((DEALS.free_games||{}).epic_current||[]);
+  let seen=getSeenFree();
+  if(seen===null){ /* primeira visita: marca os atuais como vistos, sem poluir */
+    saveSeenFree(cur.map(d=>normTitle(d.title))); return [];
+  }
+  return cur.filter(d=>!seen.includes(normTitle(d.title)));
+}
+function bellNews(){
+  const seenD=getSeenDrops();
+  const drops=bellDrops();
+  const unseenDrops=drops.filter(x=>seenD[x.slug]!==x.now);
+  const freeNew=bellFreeNew();
+  return {drops, unseenDrops, freeNew, count:unseenDrops.length+freeNew.length};
+}
+function updateBell(){
+  const badge=document.getElementById('bell-badge'); if(!badge) return;
+  const n=bellNews().count;
+  badge.textContent=n>9?'9+':String(n);
+  badge.classList.toggle('show', n>0);
+  const btn=document.getElementById('bell-btn');
+  if(btn) btn.setAttribute('aria-label', n>0 ? ('Alertas: '+n+(n===1?' novidade':' novidades')) : 'Alertas de preço e jogos grátis');
+}
+function renderBellPanel(){
+  const panel=document.getElementById('bell-panel'); if(!panel) return;
+  const {drops, freeNew}=bellNews();
+  const hasAlerts=Object.keys(getAlerts()).length>0;
+  let html='<h3>🔔 Suas novidades</h3>';
+  if(!drops.length && !freeNew.length){
+    html+='<p class="bell-empty">'+(hasAlerts
+      ? 'Nenhuma novidade por enquanto. Quando um jogo do seu alerta baixar, ou entrar jogo grátis novo na Epic, aparece aqui.'
+      : 'Nada por aqui ainda. Toque em <b>“Avisar quando baixar”</b> numa promoção e o sino te avisa quando o preço cair. Jogos grátis novos da Epic também aparecem aqui.')+'</p>';
+  } else {
+    html+=drops.map(x=>'<div class="bell-item"><b>'+(x.back?'Voltou em oferta':'Baixou')+'! '+esc(x.a.title)+'</b>: de '+esc(x.a.label)+' por <b style="color:#4ade80">'+esc(x.best.saleLabel||fmtBRL(x.now))+'</b> na '+esc(x.best.store)+'<div class="acts"><a href="'+esc(x.best.link)+'" target="_blank" rel="noopener">Ir à oferta ↗</a></div></div>').join('');
+    html+=freeNew.map(d=>'<div class="bell-item"><b>🎮 Jogo grátis novo:</b> '+esc(d.title)+' na Epic Games<div class="acts"><a href="'+esc(d.link)+'" target="_blank" rel="noopener">Resgatar grátis ↗</a></div></div>').join('');
+  }
+  html+='<div class="bell-foot"><button type="button" onclick="closeBellPanel();showTab(\'deals\')">Ver meus alertas nas Promoções →</button></div>';
+  panel.innerHTML=html;
+}
+function markBellSeen(){
+  const {drops}=bellNews();
+  const seenD=getSeenDrops();
+  drops.forEach(x=>{ seenD[x.slug]=x.now; });
+  saveSeenDrops(seenD);
+  const cur=((DEALS.free_games||{}).epic_current||[]);
+  saveSeenFree(cur.map(d=>normTitle(d.title)));
+  updateBell();
+}
+function toggleBellPanel(ev){
+  if(ev) ev.stopPropagation();
+  const panel=document.getElementById('bell-panel'); if(!panel) return;
+  const open=panel.classList.toggle('open');
+  const btn=document.getElementById('bell-btn');
+  if(btn) btn.setAttribute('aria-expanded', open?'true':'false');
+  if(open){ renderBellPanel(); markBellSeen(); }
+}
+function closeBellPanel(){
+  const panel=document.getElementById('bell-panel'); if(!panel) return;
+  panel.classList.remove('open');
+  const btn=document.getElementById('bell-btn');
+  if(btn) btn.setAttribute('aria-expanded','false');
+}
+document.addEventListener('click', function(ev){
+  const panel=document.getElementById('bell-panel');
+  if(panel && panel.classList.contains('open') && !ev.target.closest('.bell-wrap')) closeBellPanel();
+});
+document.addEventListener('keydown', function(ev){ if(ev.key==='Escape') closeBellPanel(); });
+
 /* ---- 2) BUSCA NAS PROMOÇÕES ---- */
 function clearDealSearch(){
   activeDealQuery = '';
@@ -1837,6 +1943,7 @@ showInstallBtn();
 (function(){ const m = location.hash.match(/^#jogo=([a-z0-9-]+)$/); if(m) renderGamePage(m[1]); })();
 
 
+updateBell();
 renderTopbarDate();
 renderTicker();
 render();
