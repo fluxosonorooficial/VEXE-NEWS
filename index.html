@@ -1668,8 +1668,10 @@ function getSeenFree(){ try{ const v=localStorage.getItem(SEEN_FREE_KEY); return
 function saveSeenFree(a){ try{ localStorage.setItem(SEEN_FREE_KEY, JSON.stringify(a)); }catch(e){} }
 function getSeenDrops(){ try{ return JSON.parse(localStorage.getItem(SEEN_DROPS_KEY)||'{}'); }catch(e){ return {}; } }
 function saveSeenDrops(o){ try{ localStorage.setItem(SEEN_DROPS_KEY, JSON.stringify(o)); }catch(e){} }
+let DEMO_DROP=null;
 function bellDrops(){
   const alerts=getAlerts(); const out=[];
+  if(DEMO_DROP) out.push(DEMO_DROP);
   Object.keys(alerts).forEach(slug=>{
     const a=alerts[slug]; const best=bestDealFor(a.title);
     if(!best) return;
@@ -1746,6 +1748,19 @@ document.addEventListener('click', function(ev){
   if(panel && panel.classList.contains('open') && !ev.target.closest('.bell-wrap')) closeBellPanel();
 });
 document.addEventListener('keydown', function(ev){ if(ev.key==='Escape') closeBellPanel(); });
+/* ---- SIMULAÇÃO DO ALERTA (só com ?demo=alerta na URL; não afeta visitantes) ---- */
+if(new URLSearchParams(location.search).get('demo')==='alerta'){
+  setTimeout(function(){
+    DEMO_DROP={slug:'demo-ff7',a:{title:'FINAL FANTASY VII REBIRTH Digital Deluxe Edition',label:'R$ 59,98',price:59.98},best:{store:'Xbox',saleLabel:'R$ 39,98',link:'https://vexgamenews.com.br/#promocoes'},now:39.98,back:false};
+    updateBell();
+    const t=document.createElement('div');
+    t.textContent='🔔 Simulação: o preço baixou! Olha a bolinha no sino, no topo.';
+    t.style.cssText='position:fixed;left:50%;transform:translateX(-50%);bottom:24px;z-index:99;background:#1e1432;color:#fff;border:2px solid #ffd60a;border-radius:16px;padding:14px 20px;font-weight:800;box-shadow:0 10px 30px rgba(0,0,0,.5);max-width:90vw;text-align:center';
+    document.body.appendChild(t);
+    setTimeout(function(){ t.remove(); }, 8000);
+  }, 4000);
+}
+
 
 /* ---- 2) BUSCA NAS PROMOÇÕES ---- */
 function clearDealSearch(){
