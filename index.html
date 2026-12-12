@@ -868,6 +868,25 @@ html.natal .top img.avatar{border-color:#d4a017;box-shadow:0 0 0 2px rgba(212,16
   else iniciar();
 })();
 </script>
+<style id="logo-maior-css">
+/* ===== LOGO MAIOR NO CABECALHO (Wagner achou pequeno, 12/12/2026) =====
+   Avatar e nome crescem no desktop e no celular, sem apertar busca,
+   sino e redes: o subtitulo mantem o tamanho (nao alarga a marca) e o
+   respiro vertical cai 1px pra o cabecalho seguir compacto. */
+.top{gap:12px;padding:6px 0 5px}
+.top img.avatar{width:56px;height:56px;border-width:3px}
+.top h1{font-size:30px}
+.top small{margin-top:2px}
+@media(max-width:720px){
+  .top{gap:10px;padding:6px 0 4px}
+  .top img.avatar{width:46px;height:46px;border-width:2px}
+  .top h1{font-size:22px}
+}
+@media(max-width:380px){
+  .top img.avatar{width:44px;height:44px}
+  .top h1{font-size:21px}
+}
+</style>
 </head>
 <body>
 <div id="abertura" aria-hidden="true">
