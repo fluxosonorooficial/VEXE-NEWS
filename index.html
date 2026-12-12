@@ -1114,9 +1114,13 @@ function pickDestaques(){
     || (new Date(y.article.published_at) - new Date(x.article.published_at))
     || (y.body - x.body)
     || (x.article.id - y.article.id));
-  // Slide 1 é sempre a notícia mais recente do pool; as outras 4 são as
-  // maiores por pontuação, sem repetir a primeira.
-  const newest = pool.slice().sort((a, b) =>
+  // Slide 1: matéria própria (EXCLUSIVO VEXGAME NEWS) com menos de 24h
+  // fica fixa no topo do Destaque; sem matéria própria nova, é a notícia
+  // mais recente. As outras 4 são as maiores por pontuação, sem repetir.
+  const own = pool.filter(a => a.source === 'VEXGAME NEWS' &&
+    (Date.now() - new Date(a.published_at).getTime()) < 24*3600*1000)
+    .sort((a, b) => (new Date(b.published_at) - new Date(a.published_at)) || (b.id - a.id))[0];
+  const newest = own || pool.slice().sort((a, b) =>
     (new Date(b.published_at) - new Date(a.published_at)) || (b.id - a.id))[0];
   const first = scored.find(d => d.article.id === newest.id);
   const rest = scored.filter(d => d.article.id !== newest.id).slice(0, 4);
@@ -1242,7 +1246,7 @@ function render(){
   const showDestaque = activeCat==='Todas' && !q && activeSource==='Todas as fontes';
   const ds = showDestaque ? pickDestaques() : [];
   const heroIds = new Set(ds.map(d=>d.article.id));
-  const slides = ds.map((d, n) => { const a = d.article; return `<div class="car-slide${n===0?' active':''}"><div class="destaque" onclick="openArticle(${a.id})"><div class="destaque-media"${a.image?' style=\"--dbg:url(\''+esc(a.image)+'\')\"':''}>${coverHtml(a.image)}</div><div class="destaque-body"><span class="destaque-badge">⭐ DESTAQUE DO DIA</span>${a.category?`<span class="destaque-cat">${esc(a.category)}</span>`:''}<div class="kicker">${a.source==='VEXGAME NEWS'?'⭐ EXCLUSIVO VEXGAME NEWS':esc(a.source)} • ${relTime(a.published_at)} ${agoraBadge(a.published_at)}${n===0?' • 🆕 Mais recente':''}</div><h2>${esc(a.title)}</h2><p>${esc(a.excerpt)}</p><p class="why">${esc(destaqueWhy(d))}</p><span class="btn">Ler agora →</span><div class="share-row" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div><p class="auto-note">O primeiro destaque é sempre a notícia mais recente — os outros são as maiores do dia e mudam sozinhos quando chega uma notícia maior.</p></div></div></div>`; }).join('');
+  const slides = ds.map((d, n) => { const a = d.article; return `<div class="car-slide${n===0?' active':''}"><div class="destaque" onclick="openArticle(${a.id})"><div class="destaque-media"${a.image?' style=\"--dbg:url(\''+esc(a.image)+'\')\"':''}>${coverHtml(a.image)}</div><div class="destaque-body"><span class="destaque-badge">⭐ DESTAQUE DO DIA</span>${a.category?`<span class="destaque-cat">${esc(a.category)}</span>`:''}<div class="kicker">${a.source==='VEXGAME NEWS'?'⭐ EXCLUSIVO VEXGAME NEWS':esc(a.source)} • ${relTime(a.published_at)} ${agoraBadge(a.published_at)}${n===0 && a.source!=='VEXGAME NEWS' ? ' • 🆕 Mais recente' : ''}</div><h2>${esc(a.title)}</h2><p>${esc(a.excerpt)}</p><p class="why">${esc(destaqueWhy(d))}</p><span class="btn">Ler agora →</span><div class="share-row" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div><p class="auto-note">Matéria exclusiva da nossa redação fica no topo do Destaque por 24 horas — os outros destaques são as maiores notícias do dia e mudam sozinhos.</p></div></div></div>`; }).join('');
   carSlides = ds.map(d=>d.article.id);
   document.getElementById('destaque').innerHTML = ds.length ? `<div class="carrossel" id="carrossel" onmouseenter="carPause()" onmouseleave="carResumeSoon()"><div class="car-progress"><i id="car-progress"></i></div><div class="car-slides" id="car-slides">${slides}</div><div class="car-dots"><button class="car-arrow prev" type="button" aria-label="Destaque anterior" onclick="carGo(carIdx-1,true)">‹</button>${ds.map((d, n)=>`<button class="car-dot${n===0?' active':''}" type="button" aria-label="Ir para o destaque ${n+1}" onclick="carGo(${n},true)"></button>`).join('')}<span class="car-count" id="car-count">1 / ${ds.length}</span><button class="car-arrow next" type="button" aria-label="Próximo destaque" onclick="carGo(carIdx+1,true)">›</button></div><div class="car-thumbs">${ds.map((d, n)=>`<button class="car-thumb${n===0?' active':''}" type="button" aria-label="Ir para o destaque ${n+1}" onclick="carGo(${n},true)">${d.article.image?`<img src="${esc(d.article.image)}" alt="" loading="lazy">`:'<span class="car-thumb-fb">VEXGAME NEWS</span>'}</button>`).join('')}</div></div>` : '';
   // Lembra o destaque que o visitante estava vendo: ao recarregar a página
