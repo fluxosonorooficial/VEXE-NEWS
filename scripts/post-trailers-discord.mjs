@@ -36,6 +36,7 @@ const VIDEOS_FILE = "videos.js";
 const STATE_FILE = "discord-posted-videos.json";
 const STATE_KEEP = 500; // ids guardados no arquivo de estado
 const MAX_PER_RUN = 1; // no máximo 1 trailer por rodada (redução forte pedida pelo Wagner em 11/12/2026: não inundar o Discord; na dúvida, posta menos)
+const MIN_INTERVAL_MIN = 180; // no máximo 1 trailer a cada 3 horas (redução aprovada pelo Wagner em 11/12/2026 à noite: só os realmente grandes)
 const RECENT_HOURS = 48; // só trailers publicados nas últimas 48 h
 const WEBHOOK_URL = process.env.DISCORD_WEBHOOK_TRAILERS_URL || "";
 const DISCORD_COLOR = 16766730; // dourado, igual ao das notícias
@@ -104,10 +105,14 @@ export function isHighlightTrailer(video, nowMs) {
 
 // Candidatos da rodada: destacados, recentes, ainda não postados,
 // mais recentes primeiro, no máximo MAX_PER_RUN.
+// Peso do canal: com 1 trailer a cada 3 horas, os canais grandes
+// (PlayStation/Xbox/Nintendo/IGN) passam na frente — só os realmente
+// grandes entram; dentro do mesmo peso, o mais recente primeiro.
+const CHANNEL_WEIGHT = { "PlayStation Brasil": 5, "Xbox Brasil": 5, "Nintendo Blast": 4, "IGN Brasil": 4, "GameBlast": 3, "Combo Infinito": 3, "Flow Games Trailers": 3, "PSX Brasil": 2, "Omelete Z": 2 };
 export function pickCandidates(videos, postedSet, nowMs = Date.now()) {
   return videos
     .filter((v) => isHighlightTrailer(v, nowMs) && !postedSet.has(String(v.video_id)))
-    .sort((a, b) => new Date(b.published_at) - new Date(a.published_at))
+    .sort((a, b) => ((CHANNEL_WEIGHT[b.channel] || 1) - (CHANNEL_WEIGHT[a.channel] || 1)) || (new Date(b.published_at) - new Date(a.published_at)))
     .slice(0, MAX_PER_RUN);
 }
 
@@ -146,9 +151,20 @@ async function main() {
 
     const statePath = join(ROOT, STATE_FILE);
     let posted = [];
+    let lastPostedAt = null;
     let stateExists = existsSync(statePath);
     if (stateExists) {
-      try { posted = JSON.parse(readFileSync(statePath, "utf8")).posted || []; } catch { posted = []; }
+      try {
+        const state = JSON.parse(readFileSync(statePath, "utf8"));
+        posted = state.posted || [];
+        lastPostedAt = state.last_posted_at || null;
+      } catch { posted = []; }
+    }
+    // Cadência calma: no máximo 1 trailer a cada 3 horas.
+    const minsSinceLast = lastPostedAt ? (Date.now() - Date.parse(lastPostedAt)) / 60000 : Infinity;
+    if (minsSinceLast < MIN_INTERVAL_MIN) {
+      console.log(`  Discord trailers: último trailer há ${Math.round(minsSinceLast)} min (< ${MIN_INTERVAL_MIN} min) — aguardando a vez, nada postado.`);
+      return;
     }
     // Primeira rodada: semeia os 3 trailers que o Wagner já postou à mão
     // no canal de mídia, para nunca repostá-los.
@@ -178,7 +194,8 @@ async function main() {
     // quando houve postagem — sem ele, a próxima rodada repostaria tudo.
     if (!stateExists || candidates.length) {
       const kept = [...new Set(posted.map(String))].slice(-STATE_KEEP);
-      writeFileSync(statePath, JSON.stringify({ updated: new Date().toISOString(), posted: kept }, null, 2) + "\n");
+      const sentAny = candidates.some((v) => posted.map(String).includes(String(v.video_id)));
+      writeFileSync(statePath, JSON.stringify({ updated: new Date().toISOString(), last_posted_at: sentAny ? new Date().toISOString() : lastPostedAt, posted: kept }, null, 2) + "\n");
       console.log(`  Discord trailers: estado gravado em ${STATE_FILE} (${kept.length} ids guardados).`);
     }
   } catch (e) {
