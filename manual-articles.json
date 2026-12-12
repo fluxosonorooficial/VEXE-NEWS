@@ -61,5 +61,47 @@
       "A meta é alcançar o público além dos jogadores, sem exagerar no fan service",
       "O filme está em desenvolvimento há mais de uma década e foi para a Netflix em 2022"
     ]
+  },
+  {
+    "id": 2497,
+    "title": "Pesquisa interna vazada mostra confiança dos funcionários do Xbox em queda",
+    "excerpt": "Levantamento interno da Microsoft obtido pela imprensa gringa mostra queda no sentimento de pertencimento e na confiança na liderança do Xbox desde abril, em meio à reestruturação da divisão.",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "category": "Xbox",
+    "published_at": "2026-12-12T15:10:00.000Z",
+    "link": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
+    "image": "https://vexgamenews.com.br/vex-og.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "body": "O clima dentro do Xbox não anda dos melhores. Resultados vazados da pesquisa interna \"Signals\", que a Microsoft realiza duas vezes por ano com os funcionários, mostram que a equipe da divisão de games se sente menos parte da empresa e confia menos na liderança do que no começo do ano.\n\nSegundo o levantamento obtido pelo site Vertical Slice e repercutido pela Eurogamer, a nota geral de \"prosperidade\" (thriving) do Xbox caiu três pontos desde abril e agora está em 72 de 100. O índice mais baixo é o de \"pertencimento ao Xbox\", que despencou quatro pontos e ficou em 47. Já a \"confiança na liderança do Xbox\" recuou dois pontos, para 53. Até a participação na pesquisa caiu: de 74% para 69% dos funcionários elegíveis responderam.\n\nEm um e-mail aos funcionários sobre os resultados, a liderança de RH do Xbox teria reconhecido a distância entre como a equipe se sente em relação aos times imediatos e em relação à divisão como um todo, além de registrar o pedido por mais clareza sobre os rumos do negócio.\n\nO contexto ajuda a entender o resultado: Asha Sharma assumiu como CEO do Xbox em fevereiro, após a aposentadoria de Phil Spencer, e a reestruturação conduzida por ela deve cortar 3.200 empregos na divisão de games da Microsoft, com mais cortes a caminho, segundo a Eurogamer. A Microsoft foi procurada para comentar.\n\nFonte: Eurogamer (https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence), a partir de levantamento do Vertical Slice.",
+    "summary": "Pesquisa interna vazada da Microsoft mostra queda no pertencimento (47/100) e na confiança na liderança do Xbox (53/100) desde abril, em meio à reestruturação com milhares de cortes.",
+    "key_points": [
+      "Nota geral do Xbox caiu para 72 de 100, três pontos a menos que em abril",
+      "\"Pertencimento ao Xbox\" é o índice mais baixo: 47, queda de quatro pontos",
+      "\"Confiança na liderança\" recuou para 53; participação caiu de 74% para 69%",
+      "Contexto: nova CEO Asha Sharma e reestruturação com 3.200 cortes previstos"
+    ]
+  },
+  {
+    "id": 2498,
+    "title": "007 First Light passa de 5 milhões de cópias e vira o maior sucesso da IO Interactive",
+    "excerpt": "A IO Interactive anunciou que 007 First Light superou 5 milhões de cópias vendidas desde maio, tornando-se o jogo que mais rápido vendeu na história do estúdio de Hitman.",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "category": "Notícias",
+    "published_at": "2026-12-12T15:10:00.000Z",
+    "link": "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/ef374e5e4ede8c71f32d455652bc00f2fa7c035e/ss_ef374e5e4ede8c71f32d455652bc00f2fa7c035e.1920x1080.jpg?t=1796919836",
+    "has_body": true,
+    "has_summary": true,
+    "body": "James Bond está em alta nos games. A IO Interactive e a Amazon MGM Studios anunciaram que 007 First Light passou de 5 milhões de cópias vendidas em todas as plataformas desde o lançamento, em 27 de maio, para PS5, Xbox Series X|S e PC. Segundo o estúdio, é o jogo que mais rápido vendeu — e o mais bem avaliado — de sua história.\n\nA escalada foi consistente: 1,5 milhão de cópias nas primeiras 24 horas, 2,7 milhões na primeira semana e 4 milhões até agosto. O último milhão veio nos meses seguintes, ajudado pelo pacote inicial gratuito lançado em novembro.\n\nE o suporte continua: junto do anúncio, o jogo ganhou o DLC gratuito \"You Only Live Once\" e a confirmação de uma série de missões 00 ao longo de 2027, começando em fevereiro com \"Crown of the Aleph\". A versão de Nintendo Switch 2 chega em 18 de março de 2027, o que deve dar novo fôlego às vendas.\n\nFonte: Eurogamer (https://www.eurogamer.net/007-first-light-5-million-copies-sold), com anúncio da IO Interactive.",
+    "summary": "007 First Light superou 5 milhões de cópias desde maio e é o jogo que mais rápido vendeu na história da IO Interactive; novas missões chegam em 2027 e a versão de Switch 2 sai em março.",
+    "key_points": [
+      "Mais de 5 milhões de cópias desde 27 de maio (PS5, Xbox Series X|S e PC)",
+      "Maior e mais rápido sucesso da história da IO Interactive",
+      "DLC gratuito You Only Live Once já disponível; missões 00 ao longo de 2027",
+      "Versão de Nintendo Switch 2 chega em 18 de março de 2027"
+    ]
   }
 ]
