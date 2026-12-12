@@ -137,6 +137,32 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px;padding-bottom:24px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;cursor:pointer;transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease}
 .card:hover{border-color:var(--red);transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.45)}
+/* CARDS NOVOS (12/12/2026): categoria sobre a capa, estrela salvar,
+   compartilhar em ícones oficiais e TEXTO CONTIDO — nunca sai do card */
+.card{display:flex;flex-direction:column;overflow:hidden;min-width:0}
+.card:hover{border-color:#b537f2;transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,0,0,.55),0 0 0 1px rgba(181,55,242,.35),0 0 22px rgba(181,55,242,.18)}
+.card .cover{flex:none}
+.cat-badge{position:absolute;top:10px;left:10px;z-index:2;max-width:calc(100% - 76px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:var(--red);color:#fff;font-weight:900;font-size:11px;letter-spacing:.6px;text-transform:uppercase;padding:5px 12px;border-radius:20px;box-shadow:0 2px 10px rgba(0,0,0,.6)}
+.save-star{position:absolute;top:8px;right:8px;z-index:2;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.62);color:#fff;font-size:19px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.save-star:hover{border-color:#ffd60a;color:#ffd60a}
+.save-star.saved{background:#ffd60a;border-color:#ffd60a;color:#1a1200}
+.card .meta{font-size:11.5px;gap:6px;min-width:0}
+.card .meta .src-txt{font-weight:900;letter-spacing:.4px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+.card h3{font-size:17px;line-height:1.35;margin:8px 0 6px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;word-break:break-word;min-height:calc(1.35em * 2)}
+.card .excerpt{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;word-break:break-word;color:var(--muted);font-size:14px;line-height:1.5;margin:0}
+.card .tag-line{margin-top:10px}
+.card .tag-full,.card .tag-resumo{display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:bottom}
+.share-icons{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto;padding-top:14px}
+.share-ico{width:38px;height:38px;flex:none;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.18);cursor:pointer;padding:0;text-decoration:none;transition:transform .12s ease,box-shadow .12s ease}
+.share-ico:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.5)}
+.share-ico.wa{background:#25d366}.share-ico.fb{background:#1877f2}.share-ico.x{background:#000}
+.share-ico.th{background:#000}.share-ico.tg{background:#229ed9}.share-ico.cp{background:#7b2ff7}
+.share-ico.ig{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
+/* contenção também em promoção/lançamento/review */
+.deal-body h3,.review-card h3,.next-rel-card h3{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;word-break:break-word}
+.deal-body p,.review-card p{overflow-wrap:anywhere;word-break:break-word}
+@media(max-width:380px){.card h3{font-size:16px}.share-ico{width:36px;height:36px}}
+
 .card h3{text-shadow:0 1px 4px rgba(0,0,0,.6)}
 .modal h2{text-shadow:0 2px 8px rgba(0,0,0,.7)}
 /* Promoções */
@@ -1052,7 +1078,17 @@ function shareRow(id, compact){
   const cp = `<button class="share-btn cp" type="button" onclick="event.stopPropagation();copyLink(${id},this)"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" style="flex:none" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M10 14a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 10a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg> Copiar link</button>`;
   const ig = `<button class="share-btn ig" type="button" onclick="event.stopPropagation();copyLink(${id},this,'Link copiado! Cole nos stories ou na bio 📸')"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path fill="#fff" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg> Compartilhar no Instagram (copiar link)</button>`;
   const th = `<a class="share-btn th" href="https://www.threads.net/intent/post?text=${et}%20${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path fill="#fff" d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg> Compartilhar no Threads</a>`;
-  if(compact) return wa + fb + cp;
+  if(compact){
+    const ico=s=>{const m=s.match(/<svg[\s\S]*?<\/svg>/);return m?m[0]:'';};
+    const btn=(cls,href,label,src)=>`<a class="share-ico ${cls}" href="${href}" target="_blank" rel="noopener" aria-label="Compartilhar no ${label}" title="${label}" onclick="event.stopPropagation()">${ico(src)}</a>`;
+    return btn('wa',`https://wa.me/?text=${et}%20${eu}`,'WhatsApp',wa)
+      + btn('fb',`https://www.facebook.com/sharer/sharer.php?u=${eu}`,'Facebook',fb)
+      + btn('x',`https://twitter.com/intent/tweet?text=${et}&amp;url=${eu}`,'X',x)
+      + btn('th',`https://www.threads.net/intent/post?text=${et}%20${eu}`,'Threads',th)
+      + btn('tg',`https://t.me/share/url?url=${eu}&amp;text=${et}`,'Telegram',tg)
+      + `<button class="share-ico ig" type="button" aria-label="Compartilhar no Instagram (copiar link)" title="Instagram" onclick="event.stopPropagation();copyLink(${id},this,'Link copiado! Cole nos stories ou na bio 📸')">${ico(ig)}</button>`
+      + `<button class="share-ico cp" type="button" aria-label="Copiar link" title="Copiar link" onclick="event.stopPropagation();copyLink(${id},this)">${ico(cp)}</button>`;
+  }
   return wa + fb + x + th + tg + ig + cp;
 }
 function copyLink(id, btn, doneMsg){
@@ -1124,6 +1160,28 @@ function destaqueWhy(d){
   if (d.body > 700) reasons.push('matéria completa em português');
   if (d.ageH < 24) reasons.push('publicada hoje');
   return 'Por que é destaque: ' + reasons.join(' • ') + '.';
+}
+
+/* Tema/cor do selo de categoria do card (por categoria e palavras do título) */
+function catTheme(a){
+  const t=((a.category||'')+' '+(a.title||'')).toLowerCase();
+  if(/xbox|game pass/.test(t)) return {label:'Xbox', color:'#107c10'};
+  if(/playstation|ps5|ps4|ps plus/.test(t)) return {label:'PlayStation', color:'#0070d1'};
+  if(/nintendo|switch/.test(t)) return {label:'Nintendo', color:'#e60012'};
+  if(/anime|mangá|manga/.test(t)) return {label:'Anime', color:'#e91e8c'};
+  if(/filme|série|serie|netflix|cinema|streaming/.test(t)) return {label:'Filme e Série', color:'#7b2ff7'};
+  if(/\bpc\b|steam/.test(t)) return {label:'PC', color:'#00a8cc'};
+  if(a.category==='Ofertas') return {label:'Ofertas', color:'#16a34a'};
+  if(a.category==='Trailers') return {label:'Trailers', color:'#b537f2'};
+  if(a.category==='Lançamentos') return {label:'Lançamentos', color:'#ff8a00'};
+  if(a.category==='Reviews') return {label:'Reviews', color:'#f5b301'};
+  return {label:a.category||'Notícias', color:'#e63946'};
+}
+function cardCover(a){
+  const th=catTheme(a);
+  const inner=a.image?`<img src="${esc(a.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:'<span class="fallback-label">VEXGAME NEWS</span>';
+  const saved=isSaved(a.id);
+  return `<div class="cover">${inner}<span class="cat-badge" style="background:${th.color}">${esc(th.label)}</span><button class="save-star${saved?' saved':''}" type="button" aria-label="${saved?'Remover dos salvos':'Salvar matéria'}" title="${saved?'Salvo':'Salvar'}" onclick="event.stopPropagation();toggleSave(${a.id},event)">${saved?'★':'☆'}</button></div>`;
 }
 function coverHtml(img){return img?`<div class="cover"><img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:`<div class="cover"><span class="fallback-label">VEXGAME NEWS</span></div>`;}
 /* 🎮 CONTAGEM DO JOGO GRÁTIS (Epic) na home — lê o jogo grátis atual de
@@ -1213,12 +1271,11 @@ function render(){
   if (moreBtn) moreBtn.textContent = `Carregar mais notícias ↓ (${gridList.length - newsShown} restantes)`;
   document.getElementById('grid').innerHTML=shownList.map(a=>`
     <article class="card" onclick="openArticle(${a.id})">
-      ${coverHtml(a.image)}
-      <div class="meta">${a.source==='VEXGAME NEWS'?'<span class="src-own">⭐ EXCLUSIVO VEXGAME NEWS</span>':`<span class="src">${esc(a.source.toUpperCase())}</span>`}<span>${esc(a.category)}</span><span>${relTime(a.published_at)}</span><span>📖 ${readMins(a)} min</span>${agoraBadge(a.published_at)}</div>
-      <h3>${esc(a.title)}</h3><p>${esc(a.excerpt)}</p>
-      <p style="margin-top:10px">${FULL[a.id]&&FULL[a.id].body?'<span class="tag-full">✓ Matéria completa em português</span>':'<span class="tag-resumo">Resumo em português</span>'}</p>
-      <div class="save-row"><button class="save-btn${isSaved(a.id)?' saved':''}" type="button" onclick="event.stopPropagation();toggleSave(${a.id},event)">${isSaved(a.id)?'★ Salvo':'☆ Salvar'}</button></div>
-      <div class="share-row compact" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div>
+      ${cardCover(a)}
+      <div class="meta">${a.source==='VEXGAME NEWS'?'<span class="src-own">⭐ EXCLUSIVO VEXGAME NEWS</span>':`<span class="src-txt">${esc(a.source.toUpperCase())}</span>`}<span>• ${relTime(a.published_at)}</span><span>• ${readMins(a)} min de leitura</span></div>
+      <h3>${esc(a.title)}</h3><p class="excerpt">${esc(a.excerpt)}</p>
+      <p class="tag-line">${FULL[a.id]&&FULL[a.id].body?'<span class="tag-full">✓ Matéria completa em português</span>':'<span class="tag-resumo">Resumo em português</span>'}</p>
+      <div class="share-icons" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div>
     </article>`).join('') || (savedOnly ? '<p class="empty">Nenhuma matéria salva ainda. Toque em "☆ Salvar" numa matéria para guardá-la aqui.</p>' : '<p class="empty">Nenhuma matéria encontrada para essa busca.</p>');
 }
 function openArticle(id){
