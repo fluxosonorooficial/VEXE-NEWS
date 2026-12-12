@@ -673,6 +673,7 @@ nav.tabs button{padding:7px 15px;min-height:36px;font-size:13px}
     <button id="tab-videos" onclick="showTab('videos')">🎬 Gameplay &amp; Trailers</button>
     <button id="tab-deals" onclick="showTab('deals')">🏷️ Promoções</button>
     <button id="tab-reviews" onclick="showTab('reviews')">⭐ Reviews</button>
+    <button id="tab-tga" onclick="showTab('tga')">🏆 TGA 2026</button>
     <button id="tab-about" class="tab-about" onclick="openAbout()">ℹ️ Sobre o site</button>
   </nav>
 </div>
@@ -683,12 +684,6 @@ nav.tabs button{padding:7px 15px;min-height:36px;font-size:13px}
   <div id="news-view">
     <div class="filters" id="filters"></div>
     <div id="destaque"></div>
-    <section class="tga-sec" id="tga2026">
-      <h2>🏆 THE GAME AWARDS 2026</h2>
-      <p class="tga-sub"><b>GTA 6 é o Jogo do Ano!</b> A cerimônia terminou na madrugada desta sexta (11/12) e estes são os 12 maiores momentos da noite — os trailers estão na aba 🎬 Gameplay & Trailers, é só tocar na capa.</p>
-      <div class="tga-win">🏆 <b>PRINCIPAIS VENCEDORES:</b> Jogo do Ano, Direção, Narrativa, Trilha Sonora, Áudio, Atuação (Manni L. Perez, como Lucia) e Ação/Aventura: <b>GTA 6</b> (8 prêmios) • Direção de Arte: <b>Zelda: Ocarina of Time</b> • Ação: <b>Phantom Blade Zero</b> • RPG: <b>The Blood of Dawnwalker</b> • Indie: <b>Mina the Hollower</b> • Multiplayer e Impacto: <b>Big Walk</b> • Luta: <b>Marvel Tōkon: Fighting Souls</b> • Esporte/Corrida: <b>Star Wars: Galactic Racer</b> • Simulação/Estratégia: <b>Pokémon Pokopia</b> • Jogo Mais Aguardado: <b>The Witcher 4</b></div>
-      <p class="tga-more"><b>E mais:</b> Final Fantasy VII Revelation, Spyro: A Realm Beyond, Metro 2039, Tomb Raider: Legacy of Atlantis, The Simpsons: Hit &amp; Run (remaster), Dead Rising: Wreckoning (2028), It Takes Another Two, EXODUS (com demo), Until Dawn 2, The Lord of the Rings: Legolas, Cyberpunk: Night City Stories e a DLC Echoes of Spencer de Resident Evil Requiem. A cobertura completa da TGA continua chegando na grade de notícias abaixo. 👇</p>
-    </section>
     <div id="epic-countdown"></div>
     <div id="next-rel"></div>
     <div id="vex-video"></div>
@@ -700,7 +695,7 @@ nav.tabs button{padding:7px 15px;min-height:36px;font-size:13px}
   <div id="videos-view" style="display:none">
     <div id="vfeat"></div>
     <h3 class="deal-sec">🏆 THE GAME AWARDS 2026 — OS TRAILERS DA NOITE</h3>
-    <p class="deal-sec-sub">Os 12 maiores anúncios da TGA 2026 com trailer oficial — toque para assistir. O resumo completo está na home, logo abaixo do Destaque do Dia.</p>
+    <p class="deal-sec-sub">Os 12 maiores anúncios da TGA 2026 com trailer oficial — toque para assistir. O resumo completo, os vencedores e as notícias estão na aba 🏆 TGA 2026.</p>
     <div class="grid" id="vgrid" style="padding-top:16px"></div>
   </div>
   <div id="deals-view" style="display:none">
@@ -757,6 +752,26 @@ nav.tabs button{padding:7px 15px;min-height:36px;font-size:13px}
     <div class="search" style="margin-top:6px"><input id="rvq" type="search" placeholder="Buscar jogo... (ex.: Silksong, Clair Obscur)" oninput="renderReviews()"></div>
     <div class="grid" id="rvgrid" style="padding-top:8px"></div>
     <p style="color:var(--muted);font-size:13px;padding-bottom:20px">Mostrando <span id="rvcount"></span> reviews. Notas do Metacritic, com link para a página original de cada jogo.</p>
+  </div>
+  <div id="tga-view" style="display:none">
+    <div class="lanc-head">
+      <div class="kicker" style="color:#ffd76a;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.9)">🏆 Cobertura especial</div>
+      <h2>THE GAME AWARDS 2026</h2>
+      <p>Os vencedores, os 12 trailers da noite e as notícias da maior premiação dos games — tudo num lugar só.</p>
+    </div>
+    <section class="tga-sec" id="tga2026">
+      <h2>🏆 THE GAME AWARDS 2026</h2>
+      <p class="tga-sub"><b>GTA 6 é o Jogo do Ano!</b> A cerimônia terminou na madrugada desta sexta (11/12) e estes são os 12 maiores momentos da noite — os trailers oficiais estão logo abaixo, é só tocar na capa para assistir aqui no site.</p>
+      <div class="tga-win">🏆 <b>PRINCIPAIS VENCEDORES:</b> Jogo do Ano, Direção, Narrativa, Trilha Sonora, Áudio, Atuação (Manni L. Perez, como Lucia) e Ação/Aventura: <b>GTA 6</b> (8 prêmios) • Direção de Arte: <b>Zelda: Ocarina of Time</b> • Ação: <b>Phantom Blade Zero</b> • RPG: <b>The Blood of Dawnwalker</b> • Indie: <b>Mina the Hollower</b> • Multiplayer e Impacto: <b>Big Walk</b> • Luta: <b>Marvel Tōkon: Fighting Souls</b> • Esporte/Corrida: <b>Star Wars: Galactic Racer</b> • Simulação/Estratégia: <b>Pokémon Pokopia</b> • Jogo Mais Aguardado: <b>The Witcher 4</b></div>
+      <p class="tga-more"><b>E mais:</b> Final Fantasy VII Revelation, Spyro: A Realm Beyond, Metro 2039, Tomb Raider: Legacy of Atlantis, The Simpsons: Hit &amp; Run (remaster), Dead Rising: Wreckoning (2028), It Takes Another Two, EXODUS (com demo), Until Dawn 2, The Lord of the Rings: Legolas, Cyberpunk: Night City Stories e a DLC Echoes of Spencer de Resident Evil Requiem. As notícias da cobertura da TGA estão no fim desta aba. 👇</p>
+    </section>
+    <h3 class="deal-sec">🎬 OS 12 TRAILERS DA NOITE</h3>
+    <p class="deal-sec-sub">Os maiores anúncios da TGA 2026 com trailer oficial — toque para assistir aqui no site.</p>
+    <div class="grid" id="tga-grid" style="padding-top:16px"></div>
+    <h3 class="deal-sec">📰 NOTÍCIAS DA TGA 2026</h3>
+    <p class="deal-sec-sub">A cobertura da premiação e dos jogos anunciados na noite, direto da grade de notícias do site.</p>
+    <div class="grid" id="tga-news" style="padding-top:16px"></div>
+    <p style="color:var(--muted);font-size:13px;padding-bottom:20px">Mostrando <span id="tga-count"></span> matérias relacionadas à TGA 2026.</p>
   </div>
 </main>
 
@@ -876,15 +891,18 @@ function showTab(t){
   document.getElementById('deals-view').style.display=t==='deals'?'block':'none';
   document.getElementById('rel-view').style.display=t==='rel'?'block':'none';
   document.getElementById('reviews-view').style.display=t==='reviews'?'block':'none';
+  document.getElementById('tga-view').style.display=t==='tga'?'block':'none';
   document.getElementById('tab-news').classList.toggle('active',t==='news');
   document.getElementById('tab-videos').classList.toggle('active',t==='videos');
   document.getElementById('tab-deals').classList.toggle('active',t==='deals');
   document.getElementById('tab-rel').classList.toggle('active',t==='rel');
   document.getElementById('tab-reviews').classList.toggle('active',t==='reviews');
+  document.getElementById('tab-tga').classList.toggle('active',t==='tga');
   if(t==='videos')renderVideos();
   if(t==='deals')renderDeals();
   if(t==='rel')renderRel();
   if(t==='reviews')renderReviews();
+  if(t==='tga')renderTgaTab();
 }
 /* COMPARTILHAR PROMOÇÕES — igual às notícias, mas para ofertas: cada card tem
    botão Compartilhar (WhatsApp, Facebook, X, Telegram, Discord via copiar link
@@ -1601,6 +1619,38 @@ function tgaCard(t){return `<article class="card" onclick="openTgaVideo('${t.yt}
       <h3>${esc(t.title)}</h3><p>${esc(t.desc)}</p>
     </article>`;}
 function renderTga(){const el=document.getElementById('tga-grid');if(el)el.innerHTML=TGA.map(tgaCard).join('');}
+/* Aba 🏆 TGA 2026: trailers (grade acima) + notícias relacionadas da lista
+   atual. Termos fortes da premiação entram sempre; jogos da noite só com
+   matéria publicada a partir da véspera da cerimônia (10/12/2026), pra não
+   puxar notícia antiga sem relação com a TGA. */
+const TGA_NEWS_STRONG=['game awards','tga 2026'];
+const TGA_NEWS_EXCLUDE=['como completar','cheats','guia de','mod de','em promoção','em oferta','de desconto','listas de desejos'];
+const TGA_NEWS_GAMES=['gta 6','gta vi','grand theft auto','memento mori','injustice 3','witcher 4','knights of the old republic','judas','resident evil veronica','laufey','tales of the abyss','kingdom hearts 4','armored core',"back 4 blood 2",'phantom blade zero','blood of dawnwalker','mina the hollower','big walk','marvel tokon','marvel tōkon','galactic racer','pokopia','ocarina of time','final fantasy vii revelation','metro 2039','tomb raider: legacy of atlantis','hit & run','dead rising: wreckoning','it takes another two','exodus','until dawn 2','legolas','cyberpunk: night city','echoes of spencer'];
+function isTgaNews(a){
+  const txt=((a.title||'')+' '+(a.excerpt||'')).toLowerCase();
+  if(TGA_NEWS_EXCLUDE.some(k=>txt.includes(k))) return false;
+  if(TGA_NEWS_STRONG.some(k=>txt.includes(k))) return true;
+  const when=new Date(a.published_at).getTime();
+  if(isNaN(when) || when < new Date('2026-12-10T00:00:00-03:00').getTime()) return false;
+  const title=(a.title||'').toLowerCase();
+  return TGA_NEWS_GAMES.some(k=>title.includes(k));
+}
+function renderTgaNews(){
+  const el=document.getElementById('tga-news'); if(!el) return;
+  const strong=a=>TGA_NEWS_STRONG.some(k=>((a.title||'')+' '+(a.excerpt||'')).toLowerCase().includes(k))?0:1;
+  const list=ARTICLES.filter(isTgaNews)
+    .sort((a,b)=>(strong(a)-strong(b))||(new Date(b.published_at)-new Date(a.published_at))).slice(0,24);
+  const cnt=document.getElementById('tga-count'); if(cnt) cnt.textContent=list.length;
+  el.innerHTML=list.map(a=>`
+    <article class="card" onclick="openArticle(${a.id})">
+      ${cardCover(a)}
+      <div class="meta">${a.source==='VEXGAME NEWS'?'<span class="src-own">⭐ EXCLUSIVO VEXGAME NEWS</span>':`<span class="src-txt">${esc(a.source.toUpperCase())}</span>`}<span>• ${relTime(a.published_at)}</span><span>• ${readMins(a)} min de leitura</span></div>
+      <h3>${esc(a.title)}</h3><p class="excerpt">${esc(a.excerpt)}</p>
+      <p class="tag-line">${FULL[a.id]&&FULL[a.id].body?'<span class="tag-full">✓ Matéria completa em português</span>':'<span class="tag-resumo">Resumo em português</span>'}</p>
+      <div class="share-icons" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div>
+    </article>`).join('') || '<p class="empty">Nenhuma matéria da TGA 2026 na lista atual.</p>';
+}
+function renderTgaTab(){ renderTga(); renderTgaNews(); }
 function openTgaVideo(yt){const t=TGA.find(x=>x.yt===yt);if(!t)return;
   document.getElementById('player-content').innerHTML=`
     <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/${yt}?autoplay=1&rel=0" title="Trailer oficial de ${esc(t.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
@@ -2092,7 +2142,7 @@ render();
 renderTga();
 // Link direto para uma matéria: https://vexgamenews.com.br/?noticia=<id>
 // (é o link que os botões de compartilhar usam). Abre a matéria na hora.
-(function(){ try{ const q = new URLSearchParams(location.search); const id = parseInt(q.get('noticia') || '', 10); if(id && ARTICLES.some(a=>a.id===id)) openArticle(id); const rid = q.get('lancamento') || ''; if(rid && REL.some(g=>g.id===rid)){ showTab('rel'); openRel(rid); } const pid = q.get('promocao') || ''; if(pid){ showTab('deals'); setTimeout(function(){ const el = document.querySelector('[data-deal="'+pid+'"]'); if(el){ el.scrollIntoView({behavior:'smooth', block:'center'}); el.classList.add('flash'); setTimeout(function(){ el.classList.remove('flash'); }, 3000); } }, 300); } }catch(e){} })();
+(function(){ try{ const q = new URLSearchParams(location.search); const id = parseInt(q.get('noticia') || '', 10); if(id && ARTICLES.some(a=>a.id===id)) openArticle(id); if(q.get('aba')==='tga') showTab('tga'); const rid = q.get('lancamento') || ''; if(rid && REL.some(g=>g.id===rid)){ showTab('rel'); openRel(rid); } const pid = q.get('promocao') || ''; if(pid){ showTab('deals'); setTimeout(function(){ const el = document.querySelector('[data-deal="'+pid+'"]'); if(el){ el.scrollIntoView({behavior:'smooth', block:'center'}); el.classList.add('flash'); setTimeout(function(){ el.classList.remove('flash'); }, 3000); } }, 300); } }catch(e){} })();
 </script>
 <script>
   if ('serviceWorker' in navigator) {
