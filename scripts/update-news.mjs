@@ -1465,7 +1465,7 @@ function writeSharePages(articles) {
 // Pontuação do Destaque do Dia (mesma regra do index.html, portada para
 // cá): peso da fonte + 25 por texto completo + 10 por capa + até 24 por
 // temas grandes no título/resumo − até 14,4 pela idade.
-const DISCORD_MAJOR = { 'IGN': 30, 'GameSpot': 30, 'Polygon': 30, 'IGN Brasil': 30,
+const DISCORD_MAJOR = { 'VEXGAME NEWS': 35, 'IGN': 30, 'GameSpot': 30, 'Polygon': 30, 'IGN Brasil': 30,
   'Eurogamer': 20, 'GamesRadar+': 20, 'PC Gamer': 20, 'Kotaku': 20,
   'Rock Paper Shotgun': 20, 'Adrenaline': 20, 'MeuPS': 20, 'PSX Brasil': 20,
   'GameVicio': 20, 'Critical Hits': 20 };
