@@ -1722,18 +1722,23 @@ function discordText(s){
   for (const [ent, ch] of Object.entries(DISCORD_NAMED_ENTITIES)) out = out.split(ent).join(ch);
   return out.replace(/\s+/g, " ").trim();
 }
-async function postToDiscord(article){
+async function postToDiscord(article, { exclusive = false } = {}){
   const url = `${DISCORD_SITE_URL}/noticia/${article.id}/`;
   const title = discordText(article.title);
   const desc = discordText(article.excerpt).slice(0, 300);
   const payload = {
-    content: `📰 **${title}**`,
+    content: exclusive ? `⭐ **EXCLUSIVO VEXGAME NEWS**\n📰 **${title}**` : `📰 **${title}**`,
     embeds: [{
       title,
       description: desc,
       url,
       color: 16766730,
-      image: article.image && !isBrandCover(article.image) ? { url: article.image } : undefined,
+      // Matéria forçada (exclusiva) sempre vai com imagem no embed: a
+      // capa real dela; sem capa real, a imagem oficial do portal.
+      image: article.image && !isBrandCover(article.image)
+        ? { url: article.image }
+        : (exclusive ? { url: `${DISCORD_SITE_URL}/vex-og.jpg` } : undefined),
+      footer: exclusive ? { text: "⭐ EXCLUSIVO VEXGAME NEWS" } : undefined,
     }],
   };
   const res = await fetch(DISCORD_WEBHOOK_URL, {
@@ -1752,8 +1757,15 @@ async function postToDiscord(article){
 //   4. no máximo 1 por hora — mas bombástica de verdade (80+ pts) fura
 //      o intervalo e entra na hora;
 //   5. cada matéria é postada no máximo 1 vez (discord-posted.json).
-// Uma falha de rede/webhook nunca derruba a rodada: registra e segue.
-async function postTopNewsToDiscord(newArticles, merged, full){
+// Exceção pedida pelo Wagner (12/12/2026): matéria do
+// manual-articles.json com "discord_force": true posta na próxima
+// rodada furando intervalo, idade, top 5 e piso de pontos — uma vez
+// só (marcada em discord-posted.json como as outras) e com selo
+// ⭐ EXCLUSIVO VEXGAME NEWS. Na rodada em que ela posta, nenhuma outra
+// notícia posta junto (a cadência continua valendo para o resto).
+// Uma falha de rede/webhook nunca derruba a rodada: registra e segue
+// (a forçada não é marcada e tenta de novo na rodada seguinte).
+async function postTopNewsToDiscord(newArticles, merged, full, { onlyForced = false } = {}){
   if (!DISCORD_WEBHOOK_URL) { console.log("  Discord: sem webhook configurado (DISCORD_WEBHOOK_NEWS_URL) — nada postado."); return; }
   let posted = [];
   let lastPostedAt = 0;
@@ -1768,6 +1780,29 @@ async function postTopNewsToDiscord(newArticles, merged, full){
     } catch { posted = []; }
   }
   const postedSet = new Set(posted.map(String));
+  // Forçadas primeiro: discord_force fura intervalo/idade/pontos.
+  const forced = merged.filter((a) => a.discord_force === true && !postedSet.has(String(a.id)));
+  if (forced.length) {
+    let sentForced = 0;
+    for (const article of forced) {
+      try {
+        await postToDiscord(article, { exclusive: true });
+        posted.push(article.id);
+        sentForced++;
+        console.log(`  Discord: EXCLUSIVA postada (discord_force, furando o intervalo): "${article.title.slice(0, 70)}..."`);
+      } catch (e) {
+        console.log(`  Discord: FALHOU ao postar a exclusiva "${article.title.slice(0, 60)}...": ${e.message} (fica para a próxima rodada)`);
+      }
+      await sleep(500);
+    }
+    if (sentForced > 0) {
+      const kept = [...new Set(posted.map(String))].slice(-DISCORD_POSTED_KEEP);
+      writeFileSync(postedPath, JSON.stringify({ updated: new Date().toISOString(), last_posted_at: new Date().toISOString(), posted: kept }, null, 2) + "\n");
+      console.log(`  Discord: ${sentForced} exclusiva(s) enviada(s); estado gravado em ${DISCORD_POSTED_FILE} (${kept.length} ids guardados).`);
+    }
+    return; // nesta rodada só a exclusiva — cadência do resto intacta
+  }
+  if (onlyForced) return; // rodada sem mudança de conteúdo: só a forçada interessava
   const maxAgeMs = DISCORD_MAX_AGE_HOURS * 3600000;
   const pool = merged.filter((a) => a.image && !isBrandCover(a.image) && full[String(a.id)] && full[String(a.id)].body && full[String(a.id)].body.length > 700
     && (Date.now() - new Date(a.published_at).getTime()) <= maxAgeMs);
@@ -2243,10 +2278,14 @@ async function main() {
   // matérias diziam has_body:true sem ter corpo em full-articles.js).
   for (const a of merged) a.has_body = Boolean(full[String(a.id)] && full[String(a.id)].body);
 
+  // discord_force é instrução interna do robô (manual-articles.json):
+  // não vai para os arquivos públicos do site. A lista com a flag
+  // (merged) segue para a postagem no Discord no fim da rodada.
+  const mergedPublic = merged.map(({ discord_force, ...a }) => a);
   const stamp = new Date().toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo" });
   const articlesJs =
     `// ${merged.length} notícias em PT-BR — atualizado automaticamente em ${stamp} (Brasília) pelo GitHub Actions.\n` +
-    `window.VEX_ARTICLES = ${JSON.stringify(merged)};\n`;
+    `window.VEX_ARTICLES = ${JSON.stringify(mergedPublic)};\n`;
   const fullJs =
     `// Matérias completas em PT-BR — atualizado automaticamente em ${stamp} (Brasília).\n` +
     `// Matérias com "body" abrem com o texto completo em português; as demais trazem o resumo em PT-BR e o link da fonte original. O texto completo chega aos poucos (12 novas + 6 antigas por rodada, BR primeiro). Fontes BR (IGN Brasil, Adrenaline, Eurogamer PT, Canaltech, Flow Games, EiNerd, MeuPS, PSX Brasil, GameVicio e Critical Hits) já publicam em português: entram com texto completo sem tradução.\n` +
@@ -2294,25 +2333,30 @@ async function main() {
   if (DRY_RUN) { console.log("  --dry-run: nada foi gravado."); return; }
   // Sem matéria nova traduzida, o conteúdo é idêntico ao anterior:
   // não gravar nada evita 1 commit vazio a cada 5 minutos.
-  const sameArticles = JSON.stringify(merged) === existingBefore;
+  const sameArticles = JSON.stringify(mergedPublic) === existingBefore;
   const sameFull = JSON.stringify(full) === JSON.stringify(existingFull);
   if (sameArticles && sameFull) {
     console.log("  Sem mudanças no conteúdo — nada gravado, nenhum commit.");
+    // Mesmo sem mudança no site, uma exclusiva com discord_force ainda
+    // não postada (ex.: webhook falhou na rodada anterior) posta agora.
+    if (merged.some((a) => a.discord_force === true)) {
+      await postTopNewsToDiscord(translated, merged, full, { onlyForced: true });
+    }
     return;
   }
   writeFileSync(join(ROOT, "articles.js"), articlesJs);
-  writeFileSync(join(ROOT, "articles.json"), JSON.stringify(merged, null, 2));
+  writeFileSync(join(ROOT, "articles.json"), JSON.stringify(mergedPublic, null, 2));
   writeFileSync(join(ROOT, "full-articles.js"), fullJs);
   // Sitemap gerado da lista final de artigos, no mesmo ponto em que o
   // conteúdo muda: ele acompanha exatamente o que foi publicado.
-  writeFileSync(join(ROOT, "sitemap.xml"), buildSitemap(merged));
+  writeFileSync(join(ROOT, "sitemap.xml"), buildSitemap(mergedPublic));
   // Feed RSS gerado da mesma lista final, no mesmo ponto: um item por
   // matéria, com link, resumo, data e imagem em PT-BR.
-  writeFileSync(join(ROOT, "feed.xml"), buildRss(merged));
+  writeFileSync(join(ROOT, "feed.xml"), buildRss(mergedPublic));
   // Páginas de compartilhamento: uma por matéria da lista final, com
   // og:image real — sem elas, Discord/WhatsApp abrem 404 e a prévia
   // sai sem imagem. Só reescreve o que mudou.
-  const share = writeSharePages(merged);
+  const share = writeSharePages(mergedPublic);
   console.log("  Arquivos gravados: articles.js, articles.json, full-articles.js, sitemap.xml, feed.xml");
   console.log(`  Páginas de compartilhamento: ${share.created} novas, ${share.updated} atualizadas, ${share.unchanged} sem mudança (lista: ${merged.length})`);
 
