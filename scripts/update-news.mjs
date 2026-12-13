@@ -1812,15 +1812,17 @@ async function postTopNewsToDiscord(newArticles, merged, full, { onlyForced = fa
     return; // nesta rodada só a exclusiva — cadência do resto intacta
   }
   if (onlyForced) return; // rodada sem mudança de conteúdo: só a forçada interessava
-  /* RESUMO DIÁRIO (Wagner, 12/12/2026 à noite): em vez de vários links por
-     dia, UM post às 19h (Brasília) com as notícias mais top das últimas
-     24 h — e SÓ se forem top de verdade (exclusiva nossa ou 80+ pts).
-     Sem notícia nesse nível, silêncio: nada postado naquele dia. */
+  /* RESUMOS DO DIA (Wagner, 13/12/2026): DOIS posts por dia, 12h e 18h
+     (Brasília), com as notícias mais top — e SÓ se forem top de verdade
+     (exclusiva nossa ou 80+ pts). Sem notícia nesse nível, silêncio.
+     Assim não floda e a galera recebe no almoço e no fim do dia. */
   const { day, hour } = brtParts();
-  let digestDay = "";
-  try { digestDay = JSON.parse(readFileSync(postedPath, "utf8")).digest_day || ""; } catch { /* sem estado */ }
-  if (hour < 19 || hour >= 22 || digestDay === day) {
-    console.log(`  Discord: resumo diário às 19h (agora ${hour}h em Brasília${digestDay === day ? ", já postado hoje" : ""}) — nada postado.`);
+  const slot = (hour >= 12 && hour < 15) ? "12h" : (hour >= 18 && hour < 21) ? "18h" : "";
+  const slotKey = slot ? day + "-" + slot : "";
+  let digestSlots = [];
+  try { const st = JSON.parse(readFileSync(postedPath, "utf8")); digestSlots = st.digest_slots || (st.digest_day ? [st.digest_day + "-18h"] : []); } catch { /* sem estado */ }
+  if (!slot || digestSlots.includes(slotKey)) {
+    console.log(`  Discord: resumos às 12h e 18h (agora ${hour}h em Brasília${slot && digestSlots.includes(slotKey) ? ", já postado neste horário" : ""}) — nada postado.`);
     return;
   }
   const pool = merged.filter((a) => a.image && !isBrandCover(a.image) && full[String(a.id)] && full[String(a.id)].body && full[String(a.id)].body.length > 700
@@ -1836,14 +1838,14 @@ async function postTopNewsToDiscord(newArticles, merged, full, { onlyForced = fa
   }
   const lines = top.map((d, i) => `${i + 1}. [${discordText(d.article.title)}](${DISCORD_SITE_URL}/noticia/${d.article.id}/)${d.article.source === "VEXGAME NEWS" ? " ⭐" : ""}`);
   const payload = {
-    content: "📰 **RESUMO DO DIA — as notícias mais top**",
+    content: slot === "12h" ? "📰 **RESUMO DO ALMOÇO — as notícias mais top**" : "📰 **RESUMO DA NOITE — as notícias mais top**",
     embeds: [{
       title: "⭐ As mais top de hoje no VEXGAME NEWS",
       description: lines.join("\n\n").slice(0, 3500),
       url: DISCORD_SITE_URL,
       color: 16766730,
       image: top[0].article.image ? { url: top[0].article.image } : undefined,
-      footer: { text: "VEXGAME NEWS • resumo diário às 19h" },
+      footer: { text: "VEXGAME NEWS • resumos às 12h e 18h" },
     }],
   };
   try {
@@ -1856,8 +1858,9 @@ async function postTopNewsToDiscord(newArticles, merged, full, { onlyForced = fa
     if (!res.ok) throw new Error(`Discord HTTP ${res.status}`);
     for (const d of top) posted.push(d.article.id);
     const kept = [...new Set(posted.map(String))].slice(-DISCORD_POSTED_KEEP);
-    writeFileSync(postedPath, JSON.stringify({ updated: new Date().toISOString(), last_posted_at: new Date().toISOString(), digest_day: day, posted: kept }, null, 2) + "\n");
-    console.log(`  Discord: RESUMO DO DIA postado com ${top.length} notícia(s) top.`);
+    digestSlots.push(slotKey);
+    writeFileSync(postedPath, JSON.stringify({ updated: new Date().toISOString(), last_posted_at: new Date().toISOString(), digest_slots: digestSlots.slice(-14), posted: kept }, null, 2) + "\n");
+    console.log(`  Discord: RESUMO ${slot} postado com ${top.length} notícia(s) top.`);
   } catch (e) {
     console.log(`  Discord: FALHOU ao postar o resumo (${e.message}) — tenta de novo na próxima rodada.`);
   }

@@ -168,8 +168,12 @@ async function main() {
     const day = `${get("year")}-${get("month")}-${get("day")}`, hour = parseInt(get("hour"), 10) % 24;
     let digestDay = "";
     if (stateExists) { try { digestDay = JSON.parse(readFileSync(statePath, "utf8")).digest_day || ""; } catch { /* sem estado */ } }
-    if (hour < 19 || hour >= 22 || digestDay === day) {
-      console.log(`  Discord trailers: resumo diário às 19h (agora ${hour}h em Brasília${digestDay === day ? ", já postado hoje" : ""}) — nada postado.`);
+    const slot = (hour >= 12 && hour < 15) ? "12h" : (hour >= 18 && hour < 21) ? "18h" : "";
+    const slotKey = slot ? day + "-" + slot : "";
+    let digestSlots = [];
+    if (stateExists) { try { const st = JSON.parse(readFileSync(statePath, "utf8")); digestSlots = st.digest_slots || []; } catch {} }
+    if (!slot || digestSlots.includes(slotKey)) {
+      console.log(`  Discord trailers: resumos às 12h e 18h (agora ${hour}h em Brasília) — nada postado.`);
       return;
     }
     // Primeira rodada: semeia os 3 trailers que o Wagner já postou à mão
@@ -196,7 +200,7 @@ async function main() {
               url: "https://vexgamenews.com.br/?aba=videos",
               color: DISCORD_COLOR,
               image: { url: image },
-              footer: { text: "VEXGAME NEWS • resumo diário às 19h" },
+              footer: { text: "VEXGAME NEWS • resumos às 12h e 18h" },
             }],
           }),
           signal: AbortSignal.timeout(15000),
@@ -215,7 +219,7 @@ async function main() {
     if (!stateExists || candidates.length) {
       const kept = [...new Set(posted.map(String))].slice(-STATE_KEEP);
       const sentAny = candidates.some((v) => posted.map(String).includes(String(v.video_id)));
-      writeFileSync(statePath, JSON.stringify({ updated: new Date().toISOString(), last_posted_at: sentAny ? new Date().toISOString() : lastPostedAt, digest_day: sentAny ? day : digestDay, posted: kept }, null, 2) + "\n");
+      writeFileSync(statePath, JSON.stringify({ updated: new Date().toISOString(), last_posted_at: sentAny ? new Date().toISOString() : lastPostedAt, digest_slots: sentAny ? [...digestSlots, slotKey].slice(-14) : digestSlots, posted: kept }, null, 2) + "\n");
       console.log(`  Discord trailers: estado gravado em ${STATE_FILE} (${kept.length} ids guardados).`);
     }
   } catch (e) {
