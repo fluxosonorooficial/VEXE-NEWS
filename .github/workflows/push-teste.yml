@@ -21,10 +21,25 @@ jobs:
           ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
         run: |
           python3 - <<'PY'
-          import json, os, sys, urllib.request, urllib.error
+          import json, os, re, sys, urllib.request, urllib.error
 
-          app_id = os.environ.get("ONESIGNAL_APP_ID", "").strip()
-          api_key = os.environ.get("ONESIGNAL_REST_API_KEY", "").strip()
+          app_id_raw = os.environ.get("ONESIGNAL_APP_ID", "")
+          api_key_raw = os.environ.get("ONESIGNAL_REST_API_KEY", "")
+
+          # Sanitiza segredos colados com quebra de linha/espacos/aspas/caracteres invisiveis
+          # (causa do run 49048204744: "Invalid header value" antes de chegar ao OneSignal).
+          def clean(v):
+              return re.sub(r"[\s\u200b-\u200d\ufeff]+", "", v).strip(chr(34) + chr(39))
+          app_id = clean(app_id_raw)
+          api_key = clean(api_key_raw)
+          print(f"app_id: {len(app_id)} caracteres (esperado 36)")
+          print(f"api_key: {len(api_key)} caracteres, {len(api_key_raw) - len(api_key)} removidos na limpeza")
+          if not re.fullmatch(r"[0-9a-fA-F-]{36}", app_id or ""):
+              print("ERRO: ONESIGNAL_APP_ID nao parece um UUID de 36 caracteres — conferir o segredo no GitHub.")
+              sys.exit(1)
+          if not re.fullmatch(r"[\x21-\x7e]+", api_key or ""):
+              print("ERRO: ONESIGNAL_REST_API_KEY tem caractere invalido — recolocar o segredo no GitHub, colando so a chave.")
+              sys.exit(1)
           if not app_id or not api_key:
               print("ERRO: segredos ONESIGNAL_APP_ID / ONESIGNAL_REST_API_KEY ausentes.")
               sys.exit(1)
