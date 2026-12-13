@@ -1992,6 +1992,7 @@ async function updateChannelVideos(handle, file, varName, label) {
         if (typeof v.shorts === "boolean") known[v.video_id] = v.shorts;
     } catch { /* primeira vez */ }
     for (const v of list) {
+      if (/#shorts/i.test(v.title)) { v.shorts = true; continue; }
       if (v.video_id in known) { v.shorts = known[v.video_id]; continue; }
       try {
         const r = await fetch(`https://www.youtube.com/shorts/${v.video_id}`, {
