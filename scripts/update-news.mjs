@@ -1863,8 +1863,9 @@ function brtParts(date = new Date()){
   return { day: `${get("year")}-${get("month")}-${get("day")}`, hour: parseInt(get("hour"), 10) % 24 };
 }
 async function sendPushTopNews(merged, full){
-  const appId = process.env.ONESIGNAL_APP_ID || "";
-  const apiKey = process.env.ONESIGNAL_REST_API_KEY || "";
+  const cleanSecret = (v) => (v || "").replace(/[\s\u200b-\u200d\ufeff]+/g, "").replace(/^["']+|["']+$/g, "");
+  const appId = cleanSecret(process.env.ONESIGNAL_APP_ID);
+  const apiKey = cleanSecret(process.env.ONESIGNAL_REST_API_KEY);
   if (!appId || !apiKey) { console.log("  Push: OneSignal não configurado (segredos ausentes) — nada disparado."); return; }
   const { day, hour } = brtParts();
   if (hour < PUSH_WINDOW.start || hour >= PUSH_WINDOW.end) {
