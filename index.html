@@ -815,6 +815,57 @@ nav.tabs button{padding:7px 15px;min-height:36px;font-size:13px}
   .push-invite p{margin-bottom:8px}
 }
 @media(prefers-reduced-motion:reduce){.push-invite{animation:none}}
+
+/* ===== RESPONSIVO TOTAL (pedido do Wagner em 12/12/2026) =====
+   Qualquer tamanho de celular: pequeno (320px), comum, grande,
+   dobravel, tablet e deitado — nada cortando, nada vazando. */
+html,body{max-width:100%;overflow-x:clip}
+img,video,iframe,svg{max-width:100%}
+video,iframe{height:auto}
+.modal .box table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.modal .box pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.card h3,.deal-card h3,.destaque h2{overflow-wrap:anywhere}
+.top h1{font-size:clamp(19px,5.2vw,30px)}
+.destaque h2{font-size:clamp(21px,5.6vw,34px);line-height:1.15}
+@media(max-width:480px){
+  .grid,.deal-grid{grid-template-columns:1fr}
+  .plat-row{gap:5px}
+  .plat-btn{min-height:76px}
+  .plat-btn .plat-name{font-size:10.5px}
+  .modal .box{width:calc(100% - 20px);padding:18px 16px;margin:14px auto}
+  .bottom-nav button{font-size:10.5px}
+}
+@media(max-width:380px){
+  .wrap{padding:0 max(12px,env(safe-area-inset-right)) 0 max(12px,env(safe-area-inset-left))}
+  .plat-row{gap:4px}
+  .plat-btn{min-height:70px;padding:8px 1px 6px}
+  .plat-btn .plat-ico svg{width:22px;height:22px}
+  .plat-btn .plat-name{font-size:9.5px;letter-spacing:-.4px}
+  .plat-btn .plat-count{font-size:10px}
+  .lang-btn{padding:7px 6px;font-size:12px}
+  .ticker-label{font-size:11px;padding:4px 8px}
+  .bottom-nav button{font-size:10px;padding:4px 1px}
+  .bottom-nav button .bn-ico{font-size:18px}
+}
+@media(max-width:340px){
+  .top img.avatar{width:40px;height:40px}
+  .card{padding:12px}
+  .filters button,.filters select{padding:10px 12px;font-size:13px}
+  nav.tabs button{padding:10px 12px;font-size:12.5px}
+}
+@media(min-width:481px) and (max-width:720px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .deal-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(orientation:landscape) and (max-height:520px){
+  .topbar{display:none}
+  .top{padding:4px 0 2px}
+  .top img.avatar{width:38px;height:38px}
+  nav.tabs button{min-height:38px;padding:7px 13px}
+  .destaque .cover img,.car-slide .cover img{aspect-ratio:21/9}
+  .bottom-nav button{min-height:46px}
+  body{padding-bottom:calc(56px + env(safe-area-inset-bottom))}
+}
 </style>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV07VTCQ5S"></script>
