@@ -1956,17 +1956,18 @@ async function sendPushTopNews(merged, full){
     try { state = { ...state, ...JSON.parse(readFileSync(statePath, "utf8")) }; } catch { /* estado ilegível: começa limpo */ }
   }
   const sentToday = (state.sent_at || []).filter((iso) => brtParts(new Date(iso)).day === day);
-  if (sentToday.length >= PUSH_MAX_PER_DAY) {
+  const forced = merged.find((a) => a.push_force && !(state.posted||[]).map(String).includes(String(a.id)));
+  if (!forced && sentToday.length >= PUSH_MAX_PER_DAY) {
     console.log(`  Push: teto de ${PUSH_MAX_PER_DAY}/dia já atingido — nada disparado.`);
     return;
   }
   const lastSent = (state.sent_at || []).map((iso) => new Date(iso).getTime()).sort((a, b) => b - a)[0] || 0;
-  if (Date.now() - lastSent < PUSH_MIN_INTERVAL_MIN * 60000) {
+  if (!forced && Date.now() - lastSent < PUSH_MIN_INTERVAL_MIN * 60000) {
     console.log("  Push: intervalo mínimo de 4 h desde o último disparo — nada disparado.");
     return;
   }
   const postedSet = new Set((state.posted || []).map(String));
-  const candidates = merged
+  const candidates = (forced ? [forced] : merged)
     .filter((a) => !postedSet.has(String(a.id))
       && (Date.now() - new Date(a.published_at).getTime()) <= 6 * 3600000
       && full[String(a.id)] && full[String(a.id)].body && full[String(a.id)].body.length > 700)
@@ -2589,7 +2590,7 @@ async function main() {
   // discord_force é instrução interna do robô (manual-articles.json):
   // não vai para os arquivos públicos do site. A lista com a flag
   // (merged) segue para a postagem no Discord no fim da rodada.
-  const mergedPublic = merged.map(({ discord_force, ...a }) => a);
+  const mergedPublic = merged.map(({ discord_force, push_force, ...a }) => a);
   const stamp = new Date().toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo" });
   const articlesJs =
     `// ${merged.length} notícias em PT-BR — atualizado automaticamente em ${stamp} (Brasília) pelo GitHub Actions.\n` +
