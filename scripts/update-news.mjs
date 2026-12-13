@@ -1901,7 +1901,10 @@ async function sendPushTopNews(merged, full){
   const url = `${DISCORD_SITE_URL}/noticia/${article.id}/`;
   const payload = {
     app_id: appId,
-    included_segments: ["Subscribed Users"],
+    /* Segmento real do app (conferido no painel em 12/12/2026): o grupo
+       de inscritos se chama "Total Users"; "Subscribed Users" vem vazio. */
+    included_segments: ["Total Users"],
+    target_channel: "push",
     headings: { pt: exclusive ? "⭐ Exclusivo VEXGAME NEWS" : "🔥 Notícia bombástica", en: "VEXGAME NEWS" },
     contents: { pt: discordText(article.title).slice(0, 140), en: discordText(article.title).slice(0, 140) },
     url,
@@ -1915,7 +1918,13 @@ async function sendPushTopNews(merged, full){
       body: JSON.stringify(payload),
       signal: AbortSignal.timeout(15000),
     });
+    const data = await res.json().catch(() => ({}));
     if (!res.ok) throw new Error(`OneSignal HTTP ${res.status}`);
+    /* HTTP 200 com errors/id vazio = ninguém recebeu (ex.: 0 inscritos):
+       não marca como enviado, tenta de novo na próxima rodada. */
+    if (!data.id || (Array.isArray(data.errors) && data.errors.length)) {
+      throw new Error(`OneSignal sem destinatários (${JSON.stringify(data.errors || "sem id").slice(0, 120)})`);
+    }
     state.posted = [...new Set([...(state.posted || []).map(String), String(article.id)])].slice(-500);
     state.sent_at = [...(state.sent_at || []), new Date().toISOString()].slice(-50);
     writeFileSync(statePath, JSON.stringify(state, null, 2) + "\n");
