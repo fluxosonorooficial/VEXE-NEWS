@@ -967,6 +967,15 @@ header .top{padding-top:6px;padding-bottom:6px}
   .filters button,.filters select{min-height:42px}
   #reader-content p{font-size:16px;line-height:1.65}
 }
+.vex-gallery{margin:20px 0}
+.vex-gallery>h3{margin:0 0 14px;font-size:20px}
+.vex-gallery figure{margin:0 0 22px;background:rgba(255,255,255,.04);border:1px solid rgba(183,47,242,.35);border-radius:16px;overflow:hidden}
+.vex-gallery .gal-media{position:relative}
+.vex-gallery img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#141422}
+.vex-gallery .gal-num{position:absolute;top:10px;left:10px;background:rgba(11,11,20,.88);border:1px solid #ffd400;color:#ffd400;font-weight:800;border-radius:999px;padding:4px 12px;font-size:14px}
+.vex-gallery figcaption{padding:14px 16px}
+.vex-gallery figcaption b{display:block;font-size:18px;margin-bottom:4px}
+.vex-gallery figcaption span{color:var(--muted,#b8b8cc);font-size:15px;line-height:1.55}
 .vex-opinion{background:linear-gradient(135deg,rgba(123,47,247,.18),rgba(233,30,99,.12));border:1px solid rgba(183,47,242,.45);border-radius:16px;padding:16px;margin:18px 0}
 .vex-opinion b{color:#ffd400}
 .vex-opinion p{margin:8px 0 0}
@@ -2063,6 +2072,11 @@ function relatedVexVideo(a){
   if(!best||bestHit<2) return '';
   return `<div class="related-video"><b>📺 Vídeo do Vex sobre o assunto</b><iframe src="https://www.youtube-nocookie.com/embed/${esc(best.id)}" title="${esc(best.title)}" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
 }
+function galleryHtml(f){
+  const g=(f&&Array.isArray(f.gallery))?f.gallery.filter(x=>x&&typeof x.image==='string'&&x.image.startsWith('https://')):[];
+  if(!g.length) return '';
+  return `<div class="vex-gallery"><h3>🖼️ Galeria — ${g.length} imagens</h3>${g.map((x,i)=>`<figure><div class="gal-media"><img src="${esc(x.image)}" alt="${esc(x.title||'')}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"><span class="gal-num">${i+1}/${g.length}</span></div><figcaption><b>${esc(x.title||'')}</b><span>${esc(x.caption||'')}</span></figcaption></figure>`).join('')}</div>`;
+}
 function openArticle(id){
   const a=ARTICLES.find(x=>x.id===id); if(!a)return;
   regClick(id); // 🔥 Mais lidas: conta o clique neste aparelho
@@ -2076,7 +2090,7 @@ function openArticle(id){
     <h2>${esc(a.title)}</h2>
     <button class="save-btn big${isSaved(a.id)?' saved':''}" id="reader-save-btn" type="button" onclick="toggleSave(${a.id})">${isSaved(a.id)?'★ Salvo':'☆ Salvar'}</button>
     ${a.image?`<div class="cover reader-cover"><img src="${esc(a.image)}" alt="" loading="lazy" decoding="async" width="640" height="360" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:''}
-    ${summary}${kps}${body}${vexOpinion(a,f)}${relatedVexVideo(a)}
+    ${summary}${kps}${body}${galleryHtml(f)}${vexOpinion(a,f)}${relatedVexVideo(a)}
     ${!body?'<p style="color:var(--muted)">Esta matéria está em resumo aqui no VEXGAME NEWS. Para ler o texto completo, toque no botão da fonte original abaixo.</p>':''}
     <div class="share-block"><b>📣 Compartilhar esta matéria com seus amigos:</b><div class="share-row">${shareRow(a.id, false)}</div><p class="share-note">No Instagram, toque no botão e escolha: mandar no Direct ou postar nos Stories 📸</p></div>
     <a class="btn" href="${esc(a.link)}" target="_blank" rel="noopener">Abrir matéria original (${esc(a.source)}) ↗</a>
