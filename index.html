@@ -1204,7 +1204,7 @@ img{max-width:100%}
       <p style="margin-top:10px"><a class="btn" href="https://www.youtube.com/@nostalgiaremasterbr?sub_confirmation=1" target="_blank" rel="noopener">▶ Inscrever-se no Nostalgia Remaster BR</a></p>
     </div>
     <div id="nostalgia-hero"></div>
-    <h3 class="vexyt-sec">🎵 Aberturas recentes</h3>
+    <h3 class="vexyt-sec">🎬 Vídeos horizontais — aberturas completas</h3>
     <div class="grid" id="nostalgia-grid" style="padding-top:8px"></div>
     <h3 class="vexyt-sec">📱 Shorts de nostalgia</h3>
     <div class="vexyt-shorts" id="nostalgia-shorts"></div>
@@ -2343,7 +2343,7 @@ function nostCard(v){
     ${nostMeta(v)}<h3>${esc(v.title)}</h3></article>`;
 }
 function renderNostalgia(){
-  const horiz=NOSTALGIA.filter(v=>!v.shorts), vert=NOSTALGIA.filter(v=>v.shorts);
+  const isShort=v=>v.shorts||/#shorts/i.test(v.title); const horiz=NOSTALGIA.filter(v=>!isShort(v)), vert=NOSTALGIA.filter(isShort);
   const hero=document.getElementById('nostalgia-hero');
   if(hero) hero.innerHTML=horiz.length?`<article class="vexyt-hero" onclick="openNostalgia('${horiz[0].video_id}')" onmouseenter="vexPreview(this,'${horiz[0].video_id}')" onmouseleave="vexPreviewOff(this)"><div class="vthumb"><img src="https://i.ytimg.com/vi/${horiz[0].video_id}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${horiz[0].video_id}/hqdefault.jpg'" alt="Capa do vídeo ${esc(horiz[0].title)}" loading="eager" decoding="async"><span class="vexyt-badge">🔥 MAIS NOVO</span><span class="play">▶</span>${horiz[0].duration?`<span class="vexyt-dur">${esc(horiz[0].duration)}</span>`:''}</div><h3>${esc(horiz[0].title)}</h3>${nostMeta(horiz[0])}</article>`:'';
   const grid=document.getElementById('nostalgia-grid');
