@@ -977,7 +977,7 @@ header .top{padding-top:6px;padding-bottom:6px}
 
 .new-article-toast{position:fixed;left:50%;transform:translateX(-50%) translateY(20px);bottom:84px;z-index:9999;background:linear-gradient(90deg,#b3121f,#7b2ff7);color:#fff;border:1px solid #ffd400;border-radius:999px;padding:12px 20px;font-weight:800;box-shadow:0 10px 30px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:.35s;max-width:92vw;text-align:center;cursor:pointer}
 .new-article-toast.show{opacity:1;transform:translateX(-50%) translateY(0);pointer-events:auto}
-.home-fab{position:fixed;right:16px;bottom:84px;z-index:9998;background:linear-gradient(90deg,#b3121f,#7b2ff7);color:#fff;border:1px solid #ffd400;border-radius:999px;padding:11px 18px;font-weight:800;box-shadow:0 10px 26px rgba(0,0,0,.5);cursor:pointer;display:none}.home-fab.show{display:block}</style>
+</style>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV07VTCQ5S"></script>
 <script>
@@ -1224,7 +1224,7 @@ img{max-width:100%}
     <div class="grid" id="vgrid" style="padding-top:16px"></div>
   </div>
   <div id="vexyt-view" style="display:none">
-    <div class="deals-head">
+    <div class="deals-head"><button onclick="showTab('news');window.scrollTo({top:0,behavior:'smooth'})" style="background:linear-gradient(90deg,#b3121f,#7b2ff7);color:#fff;border:1px solid #ffd400;border-radius:999px;padding:9px 18px;font-weight:800;cursor:pointer;margin-bottom:10px">🏠 Voltar ao Início</button>
       <div class="kicker" style="color:#ffd76a;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase">📺 Canal oficial no YouTube</div>
       <h2>VÍDEOS DO VEX</h2>
       <p>Notícia gamer direto e sem enrolação, toda semana. Assiste aqui mesmo e já se inscreve pra não perder nenhum!</p>
@@ -3384,19 +3384,6 @@ if(VEX_ONESIGNAL_APP_ID) vexPushInit();
     }catch(e){}
   }
   setInterval(checkNew, 60000);
-})();
-</script>
-<script>
-/* Botão Início flutuante: aparece fora da home, ninguém fica preso numa aba. */
-(function(){
-  const b=document.createElement('button'); b.className='home-fab'; b.textContent='🏠 Início';
-  b.onclick=()=>{ showTab('news'); window.scrollTo({top:0,behavior:'smooth'}); };
-  document.body.appendChild(b);
-  setInterval(()=>{
-    const news=document.getElementById('news-view');
-    const onHome = news && news.style.display!=='none';
-    b.classList.toggle('show', !onHome);
-  },600);
 })();
 </script>
 </body>
