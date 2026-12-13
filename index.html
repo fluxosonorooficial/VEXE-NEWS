@@ -886,6 +886,10 @@ video,iframe{height:auto}
 @media(max-width:640px){.vexyt-short{flex-basis:148px}.vexyt-hero h3{font-size:18px}}
 .vthumb iframe.vex-preview{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
 .vfeat iframe.vex-preview{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none;z-index:1}
+.vfeat-duo{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.vfeat-duo .vfeat{margin:6px 0 4px}
+.vfeat-duo .vfeat-title{font-size:26px}
+@media(max-width:760px){.vfeat-duo{grid-template-columns:1fr}}
 </style>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV07VTCQ5S"></script>
@@ -2114,8 +2118,7 @@ function renderFeat(){
   const el=document.getElementById('vfeat'); if(!el) return;
   /* Segundo destaque girando todo dia (Wagner, 13/12/2026): GTA VI fixo
      no principal até o fim do ano; embaixo, um trailer grande por dia. */
-  const dayNum=Math.floor(Date.now()/86400000);
-  const second=TGA[1+(dayNum%5)]; // gira entre os 5 maiores depois do GTA VI
+  const second=TGA.find(x=>x.title.includes('Witcher 4'))||TGA[3]; // The Witcher 4 fixo ao lado do GTA VI (Wagner, 13/12/2026)
   const tops=TGA.slice(1,7);
   const hero=(x,badge)=>`<article class="vfeat" onclick="openTgaVideo('${x.yt}')" onmouseenter="vexPreview(this,'${x.yt}')" onmouseleave="vexPreviewOff(this)">
     <img src="https://i.ytimg.com/vi/${x.yt}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${x.yt}/hqdefault.jpg'" alt="Trailer oficial de ${esc(x.title)}">
@@ -2128,9 +2131,7 @@ function renderFeat(){
       <span class="vfeat-btn">▶ ASSISTIR AGORA</span>
     </div>
   </article>`;
-  el.innerHTML=hero(t,'🔥 EM DESTAQUE')
-  +`<h3 class="vfeat-more-title">⭐ DESTAQUE DO DIA</h3>`
-  +hero(second,'⭐ DESTAQUE DO DIA')
+  el.innerHTML=`<div class="vfeat-duo">`+hero(t,'🔥 EM DESTAQUE')+hero(second,'⭐ DESTAQUE')+`</div>`
   +`<h3 class="vfeat-more-title">🏆 TOP TRAILERS DO ANO</h3>
   <div class="vfeat-row">`+tops.map((x,i)=>`<article class="card vfeat-mini" onclick="openTgaVideo('${x.yt}')" onmouseenter="vexPreview(this,'${x.yt}')" onmouseleave="vexPreviewOff(this)">
       <div class="vthumb"><img src="https://i.ytimg.com/vi/${x.yt}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${x.yt}/hqdefault.jpg'" alt="Trailer oficial de ${esc(x.title)}" loading="lazy" decoding="async"><span class="vexyt-badge">#${i+2}</span><span class="play">▶</span></div>
