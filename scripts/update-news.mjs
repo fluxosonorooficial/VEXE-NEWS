@@ -1603,6 +1603,22 @@ function shareOgImage(a) {
   } catch { return raw; }
 }
 
+// X/Twitter: imagem DIRETA (sem proxy com query, que o card do X
+// rejeita e mostra placeholder quebrado — visto em 13/12/2026).
+function shareTwitterImage(a) {
+  if (SHARE_IMAGE_FIX[a.id]) return SHARE_IMAGE_FIX[a.id];
+  const raw = String(a.image || "").trim();
+  if (!raw || isBrandCover(raw)) return `${SITE_URL}/vex-og.jpg`;
+  if (/\/embed\//.test(raw) || /\.mp4(\?|$)/i.test(raw)) {
+    const emb = raw.match(/\/embed\/([A-Za-z0-9_-]{6,})/);
+    if (emb) return `https://i.ytimg.com/vi/${emb[1]}/hqdefault.jpg`;
+    return `${SITE_URL}/vex-og.jpg`;
+  }
+  if (/steamstatic\.com/.test(raw)) return raw.replace(/\.1920x1080\.jpg/, ".600x338.jpg").split("?")[0];
+  if (/\.(webp|avif)(\?|$)/i.test(raw)) return shareOgImage(a);
+  return raw.split("?")[0];
+}
+
 // JSON-LD (schema.org NewsArticle) da página de compartilhamento — é o
 // que o Google Notícias usa para entender a matéria. Montado com
 // JSON.stringify para escapar corretamente títulos com aspas, e com os
@@ -1645,7 +1661,7 @@ function buildSharePage(a) {
   const image = shareOgImage(a);
   const pageUrl = `${SITE_URL}/noticia/${a.id}/`;
   const target = `${SITE_URL}/?noticia=${a.id}`;
-  const t = esc(title), d = esc(desc), img = esc(image);
+  const t = esc(title), d = esc(desc), img = esc(image), twImg = esc(shareTwitterImage(a));
   return `<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -1670,7 +1686,7 @@ function buildSharePage(a) {
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${t}">
 <meta name="twitter:description" content="${d}">
-<meta name="twitter:image" content="${img}">
+<meta name="twitter:image" content="${twImg}">
 <meta name="twitter:image:alt" content="${t}">
 <script type="application/ld+json">${buildJsonLd(a, image, pageUrl)}</script>
 <meta http-equiv="refresh" content="0; url=${target}">
