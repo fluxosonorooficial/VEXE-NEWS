@@ -954,6 +954,26 @@ h1,h2,h3,p{overflow-wrap:break-word}
 .vfeat-thumb.on{border-color:#ffd60a}
 .vfeat-thumb.on img,.vfeat-thumb.on span{opacity:1}
 @media(max-width:640px){.vfeat-thumb{flex-basis:104px}.vfeat-count{top:10px;right:12px;font-size:12px}}
+
+/* Cabeçalho compacto + celular (13/12/2026) */
+header .top{padding-top:6px;padding-bottom:6px}
+.ticker{padding-top:4px;padding-bottom:4px}
+.filters{padding-top:8px;padding-bottom:8px}
+@media(max-width:720px){
+  header .top{gap:8px}
+  .card h3{font-size:17px;line-height:1.35}
+  .excerpt{font-size:14px;line-height:1.5}
+  .share-ico{width:42px;height:42px}
+  .filters button,.filters select{min-height:42px}
+  #reader-content p{font-size:16px;line-height:1.65}
+}
+.vex-opinion{background:linear-gradient(135deg,rgba(123,47,247,.18),rgba(233,30,99,.12));border:1px solid rgba(183,47,242,.45);border-radius:16px;padding:16px;margin:18px 0}
+.vex-opinion b{color:#ffd400}
+.vex-opinion p{margin:8px 0 0}
+.also-sources{font-size:12px;color:var(--muted);margin-top:8px}
+.also-sources a{color:#8fd3ff}
+.related-video{margin:18px 0}
+.related-video iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:14px}
 </style>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV07VTCQ5S"></script>
@@ -1969,27 +1989,68 @@ function render(){
   // botão "Carregar mais" soma 40. Trocar busca/categoria/Salvos volta para 40.
   const newsKey = activeCat + '|' + q + '|' + savedOnly + '|' + activeSource;
   if (newsKey !== lastNewsKey) { newsShown = 40; lastNewsKey = newsKey; }
-  const gridList = list; // sem Destaque do Dia, todas as matérias aparecem na grade
+  const grouped = (q||savedOnly) ? list.map(a=>({main:a,others:[]})) : groupDuplicates(list);
+  const gridList = grouped.map(g=>g.main);
   const shownList = gridList.slice(0, newsShown);
   const moreBtn = document.getElementById('load-more-btn');
   const moreWrap = document.getElementById('load-more-wrap');
   if (moreWrap) moreWrap.style.display = gridList.length > newsShown ? 'block' : 'none';
   if (moreBtn) moreBtn.textContent = `Carregar mais notícias ↓ (${gridList.length - newsShown} restantes)`;
+  const groupMap=new Map(grouped.map(g=>[g.main.id,g.others]));
   document.getElementById('grid').innerHTML=shownList.map(a=>`
     <article class="card" onclick="openArticle(${a.id})">
       ${cardCover(a)}
       <div class="meta">${a.source==='VEXGAME NEWS'?'<span class="src-own">⭐ EXCLUSIVO VEXGAME NEWS</span>':`<span class="src-txt">${esc(a.source.toUpperCase())}</span>`}<span>• ${relTime(a.published_at)}</span><span>• ${readMins(a)} min de leitura</span></div>
       <h3>${esc(a.title)}</h3><p class="excerpt">${esc(a.excerpt)}</p>
       <p class="tag-line">${FULL[a.id]&&FULL[a.id].body?'<span class="tag-full">✓ Matéria completa em português</span>':'<span class="tag-resumo">Resumo em português</span>'}</p>
+      ${(groupMap.get(a.id)||[]).length?`<p class="also-sources">Também em: ${(groupMap.get(a.id)||[]).map(o=>`<a href="${esc(o.link)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(o.source)}</a>`).join(' • ')}</p>`:''}
       <div class="share-icons" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div>
     </article>`).join('') || (savedOnly ? '<p class="empty">Nenhuma matéria salva ainda. Toque em "☆ Salvar" numa matéria para guardá-la aqui.</p>' : '<p class="empty">Nenhuma matéria encontrada para essa busca.</p>');
+}
+
+/* Agrupar repetidas: mesmo assunto em vários portais vira 1 card,
+   com "Também em:" apontando as outras fontes. */
+function titleTokens(title){
+  const stop=new Set('de da do das dos em no na nos nas para com por pelo pela um uma uns umas e ou a o as os ao aos que se é foi são ser ter tem mais como novo nova novos novas'.split(' '));
+  return new Set((title||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(w=>w.length>2&&!stop.has(w)));
+}
+function groupDuplicates(list){
+  const groups=[]; const used=new Set();
+  for(const a of list){
+    if(used.has(a.id)) continue;
+    const toks=titleTokens(a.title); const others=[];
+    for(const b of list){
+      if(b.id===a.id||used.has(b.id)||b.source===a.source) continue;
+      if(Math.abs(new Date(a.published_at)-new Date(b.published_at))>48*3600*1000) continue;
+      const bt=titleTokens(b.title); let hit=0; toks.forEach(w=>{if(bt.has(w))hit++;});
+      const sim=hit/Math.max(1,Math.min(toks.size,bt.size));
+      if(sim>=0.62&&hit>=3){ others.push(b); used.add(b.id); }
+    }
+    used.add(a.id); groups.push({main:a,others});
+  }
+  return groups;
+}
+function vexOpinion(a,f){
+  if(a.source!=='VEXGAME NEWS') return '';
+  const op=(f&&f.vex_opinion)||a.vex_opinion||'';
+  if(!op) return '';
+  return `<div class="vex-opinion"><b>🎙️ O que o Vex acha?</b><p>${esc(op)}</p></div>`;
+}
+function relatedVexVideo(a){
+  const vids=(window.VEX_CANAL_VIDEOS||[]).filter(v=>!v.shorts);
+  if(!vids.length) return '';
+  const toks=titleTokens(a.title); let best=null,bestHit=0;
+  for(const v of vids){ const vt=titleTokens(v.title); let hit=0; toks.forEach(w=>{if(vt.has(w))hit++;});
+    if(hit>bestHit){bestHit=hit;best=v;} }
+  if(!best||bestHit<2) return '';
+  return `<div class="related-video"><b>📺 Vídeo do Vex sobre o assunto</b><iframe src="https://www.youtube-nocookie.com/embed/${esc(best.id)}" title="${esc(best.title)}" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
 }
 function openArticle(id){
   const a=ARTICLES.find(x=>x.id===id); if(!a)return;
   regClick(id); // 🔥 Mais lidas: conta o clique neste aparelho
   renderMaisLidas();
   const f=FULL[id]||null;
-  const body=f&&f.body?f.body.split('\n\n').map(p=>`<p>${esc(p)}</p>`).join(''):'';
+  const body=f&&f.body?f.body.split('\n\n').map(p=>p.startsWith('• ')?`<p style="margin:4px 0 4px 14px">${esc(p)}</p>`:`<p>${esc(p)}</p>`).join(''):'';
   const kps=f&&f.key_points&&f.key_points.length?`<div class="kp"><b>Pontos principais</b><ul>${f.key_points.map(k=>`<li>${esc(k)}</li>`).join('')}</ul></div>`:'';
   const summary=f&&f.summary?`<p><b>Resumo em português:</b> ${esc(f.summary)}</p>`:`<p><b>Resumo em português:</b> ${esc(a.excerpt)}</p>`;
   document.getElementById('reader-content').innerHTML=`
@@ -1997,8 +2058,8 @@ function openArticle(id){
     <h2>${esc(a.title)}</h2>
     <button class="save-btn big${isSaved(a.id)?' saved':''}" id="reader-save-btn" type="button" onclick="toggleSave(${a.id})">${isSaved(a.id)?'★ Salvo':'☆ Salvar'}</button>
     ${a.image?`<div class="cover reader-cover"><img src="${esc(a.image)}" alt="" loading="lazy" decoding="async" width="640" height="360" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:''}
-    ${summary}${kps}${body}
-    ${!body?'<p style="color:var(--muted)">O texto completo desta matéria ainda não estava no snapshot. O resumo acima está em português, e a matéria original pode ser conferida no link abaixo.</p>':''}
+    ${summary}${kps}${body}${vexOpinion(a,f)}${relatedVexVideo(a)}
+    ${!body?'<p style="color:var(--muted)">Esta matéria está em resumo aqui no VEXGAME NEWS. Para ler o texto completo, toque no botão da fonte original abaixo.</p>':''}
     <div class="share-block"><b>📣 Compartilhar esta matéria com seus amigos:</b><div class="share-row">${shareRow(a.id, false)}</div><p class="share-note">No Instagram, toque no botão e escolha: mandar no Direct ou postar nos Stories 📸</p></div>
     <a class="btn" href="${esc(a.link)}" target="_blank" rel="noopener">Abrir matéria original (${esc(a.source)}) ↗</a>
     <button class="btn ghost" onclick="closeModal('reader')">← Voltar</button>`;
@@ -2270,6 +2331,7 @@ function renderTgaNews(){
       <div class="meta">${a.source==='VEXGAME NEWS'?'<span class="src-own">⭐ EXCLUSIVO VEXGAME NEWS</span>':`<span class="src-txt">${esc(a.source.toUpperCase())}</span>`}<span>• ${relTime(a.published_at)}</span><span>• ${readMins(a)} min de leitura</span></div>
       <h3>${esc(a.title)}</h3><p class="excerpt">${esc(a.excerpt)}</p>
       <p class="tag-line">${FULL[a.id]&&FULL[a.id].body?'<span class="tag-full">✓ Matéria completa em português</span>':'<span class="tag-resumo">Resumo em português</span>'}</p>
+      ${(groupMap.get(a.id)||[]).length?`<p class="also-sources">Também em: ${(groupMap.get(a.id)||[]).map(o=>`<a href="${esc(o.link)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(o.source)}</a>`).join(' • ')}</p>`:''}
       <div class="share-icons" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div>
     </article>`).join('') || '<p class="empty">Nenhuma matéria da TGA 2026 na lista atual.</p>';
 }
