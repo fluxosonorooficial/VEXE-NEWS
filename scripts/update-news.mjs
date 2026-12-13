@@ -1591,11 +1591,16 @@ function shareOgImage(a) {
     if (emb) return `https://i.ytimg.com/vi/${emb[1]}/hqdefault.jpg`;
     return `${SITE_URL}/vex-og.jpg`;
   }
-  // WhatsApp só mostra preview com imagem leve (<~300 KB): screenshot da
-  // Steam em 1920x1080 pesa 800 KB+ e some do preview. A variante
-  // 600x338 da mesma imagem resolve.
-  if (/steamstatic\.com/.test(raw)) return raw.replace(/\.1920x1080\.jpg/, ".600x338.jpg");
-  return raw;
+  // Prévia em TODAS as plataformas (pedido do Wagner em 13/12/2026):
+  // Facebook/X/WhatsApp/Telegram exigem imagem acessível, em JPG e de
+  // preferência 1200x630. Imagem externa crua falha: webp, tamanho
+  // gigante, hotlink bloqueado ou 600x338 pequeno demais pro Facebook.
+  // O weserv entrega sempre JPG 1200x630 leve (~110 KB) da capa real.
+  try {
+    const u = new URL(raw);
+    if (/images\.weserv\.nl/.test(u.host)) return raw;
+    return `https://images.weserv.nl/?url=${u.host}${u.pathname}&w=1200&h=630&fit=cover&output=jpg`;
+  } catch { return raw; }
 }
 
 // JSON-LD (schema.org NewsArticle) da página de compartilhamento — é o
@@ -1654,6 +1659,10 @@ function buildSharePage(a) {
 <meta property="og:title" content="${t}">
 <meta property="og:description" content="${d}">
 <meta property="og:image" content="${img}">
+<meta property="og:image:secure_url" content="${img}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="${t}">
 <meta property="article:published_time" content="${esc(a.published_at || "")}">
 <meta property="article:section" content="${esc(a.category || "Notícias")}">
