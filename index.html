@@ -898,6 +898,16 @@ video,iframe{height:auto}
 .vfeat-duo .vfeat-badge{font-size:10px;padding:4px 7px;top:8px;left:8px}
 .vfeat-duo .vfeat-play{width:40px;height:40px;font-size:17px}
 }
+.vfeat-carousel{position:relative}
+.vfeat-slide{display:none}
+.vfeat-slide.on{display:block;animation:vfeatFade .5s ease}
+@keyframes vfeatFade{from{opacity:.25}to{opacity:1}}
+.vfeat-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:44px;height:44px;border-radius:50%;border:2px solid #ffd60a;background:rgba(0,0,0,.65);color:#ffd60a;font-size:28px;line-height:1;cursor:pointer}
+.vfeat-arrow.left{left:12px}.vfeat-arrow.right{right:12px}
+.vfeat-dots{position:absolute;bottom:14px;right:18px;z-index:3;display:flex;gap:7px}
+.vfeat-dot{width:11px;height:11px;border-radius:50%;border:2px solid #ffd60a;background:transparent;cursor:pointer;padding:0}
+.vfeat-dot.on{background:#ffd60a}
+@media(max-width:640px){.vfeat-arrow{width:36px;height:36px;font-size:22px}.vfeat-dots{bottom:10px;right:12px}}
 </style>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV07VTCQ5S"></script>
@@ -2121,17 +2131,29 @@ function openTgaVideo(yt){const t=TGA.find(x=>x.yt===yt);if(!t)return;
     <button class="btn ghost" onclick="closeModal('player')">\u2190 Voltar</button>`;
   document.getElementById('player').classList.add('open');}
 /* Destaque exagerado da aba de trailers: o maior trailer do momento (TGA[0] = GTA VI). */
+/* Carrossel de trailers em destaque (Wagner, 13/12/2026): igual ao
+   Destaque de notícia — gira sozinho a cada 6 s, setas, pontinhos,
+   pausa no mouse/toque e desliza no dedo. GTA VI abre o carrossel. */
+let vfeatIdx=0, vfeatTimer=null;
+function vfeatGo(i){
+  const slides=document.querySelectorAll('.vfeat-slide');
+  if(!slides.length) return;
+  vfeatIdx=(i+slides.length)%slides.length;
+  slides.forEach((el,j)=>el.classList.toggle('on',j===vfeatIdx));
+  document.querySelectorAll('.vfeat-dot').forEach((el,j)=>el.classList.toggle('on',j===vfeatIdx));
+}
+function vfeatAuto(){
+  clearInterval(vfeatTimer);
+  vfeatTimer=setInterval(()=>vfeatGo(vfeatIdx+1),6000);
+}
 function renderFeat(){
-  const t=TGA[0]; if(!t) return;
   const el=document.getElementById('vfeat'); if(!el) return;
-  /* Segundo destaque girando todo dia (Wagner, 13/12/2026): GTA VI fixo
-     no principal até o fim do ano; embaixo, um trailer grande por dia. */
-  const second=TGA.find(x=>x.title.includes('Witcher 4'))||TGA[3]; // The Witcher 4 fixo ao lado do GTA VI (Wagner, 13/12/2026)
+  const feats=TGA.slice(0,5); // GTA VI, BioShock, Injustice 3, Witcher 4, KOTOR
   const tops=TGA.slice(1,7);
-  const hero=(x,badge)=>`<article class="vfeat" onclick="openTgaVideo('${x.yt}')" onmouseenter="vexPreview(this,'${x.yt}')" onmouseleave="vexPreviewOff(this)">
+  const slide=(x,i)=>`<article class="vfeat vfeat-slide${i===0?' on':''}" onclick="openTgaVideo('${x.yt}')" onmouseenter="vexPreview(this,'${x.yt}')" onmouseleave="vexPreviewOff(this)">
     <img src="https://i.ytimg.com/vi/${x.yt}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${x.yt}/hqdefault.jpg'" alt="Trailer oficial de ${esc(x.title)}">
     <div class="vfeat-grad"></div>
-    <span class="vfeat-badge">${badge}</span>
+    <span class="vfeat-badge">${i===0?'🔥 EM DESTAQUE':'⭐ DESTAQUE'}</span>
     <span class="vfeat-play">▶</span>
     <div class="vfeat-info">
       <h2 class="vfeat-title">${esc(x.title)}</h2>
@@ -2139,13 +2161,32 @@ function renderFeat(){
       <span class="vfeat-btn">▶ ASSISTIR AGORA</span>
     </div>
   </article>`;
-  el.innerHTML=`<div class="vfeat-duo">`+hero(t,'🔥 EM DESTAQUE')+hero(second,'⭐ DESTAQUE')+`</div>`
-  +`<h3 class="vfeat-more-title">🏆 TOP TRAILERS DO ANO</h3>
+  el.innerHTML=`<div class="vfeat-carousel" id="vfeat-carousel">`
+    +feats.map(slide).join('')
+    +`<button class="vfeat-arrow left" type="button" aria-label="Trailer anterior" onclick="event.stopPropagation();vfeatGo(vfeatIdx-1);vfeatAuto()">‹</button>
+      <button class="vfeat-arrow right" type="button" aria-label="Próximo trailer" onclick="event.stopPropagation();vfeatGo(vfeatIdx+1);vfeatAuto()">›</button>
+      <div class="vfeat-dots">${feats.map((x,i)=>`<button class="vfeat-dot${i===0?' on':''}" type="button" aria-label="Destaque ${i+1}: ${esc(x.title)}" onclick="event.stopPropagation();vfeatGo(${i});vfeatAuto()"></button>`).join('')}</div>
+    </div>
+  <h3 class="vfeat-more-title">🏆 TOP TRAILERS DO ANO</h3>
   <div class="vfeat-row">`+tops.map((x,i)=>`<article class="card vfeat-mini" onclick="openTgaVideo('${x.yt}')" onmouseenter="vexPreview(this,'${x.yt}')" onmouseleave="vexPreviewOff(this)">
       <div class="vthumb"><img src="https://i.ytimg.com/vi/${x.yt}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${x.yt}/hqdefault.jpg'" alt="Trailer oficial de ${esc(x.title)}" loading="lazy" decoding="async"><span class="vexyt-badge">#${i+2}</span><span class="play">▶</span></div>
       <div class="meta"><span class="src">THE GAME AWARDS 2026</span><span>${esc(x.tag)}</span><span>Trailer oficial</span></div>
       <h3>${esc(x.title)}</h3><p>${esc(x.desc)}</p>
     </article>`).join('')+`</div>`;
+  vfeatIdx=0; vfeatAuto();
+  const car=document.getElementById('vfeat-carousel');
+  if(car){
+    car.addEventListener('mouseenter',()=>clearInterval(vfeatTimer));
+    car.addEventListener('mouseleave',vfeatAuto);
+    let tx=null;
+    car.addEventListener('touchstart',(e)=>{tx=e.touches[0].clientX;clearInterval(vfeatTimer);},{passive:true});
+    car.addEventListener('touchend',(e)=>{
+      if(tx===null) return;
+      const dx=e.changedTouches[0].clientX-tx;
+      if(Math.abs(dx)>40) vfeatGo(vfeatIdx+(dx<0?1:-1));
+      tx=null; vfeatAuto();
+    },{passive:true});
+  }
 }
 
 /* 📺 VÍDEOS DO VEX (YouTube @VEXGAMENEWS) — aba própria + último vídeo na
