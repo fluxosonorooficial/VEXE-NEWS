@@ -35,9 +35,10 @@ on:
   workflow_dispatch: # permite rodar manualmente em Actions > Run workflow
     inputs:
       teste_push:
-        description: "Enviar push de teste (jogo grátis atual)"
-        type: boolean
-        default: false
+        description: "Push de teste: nao, gratis ou promocao"
+        type: choice
+        options: ["nao", "gratis", "promocao"]
+        default: "nao"
 
 permissions:
   contents: write
@@ -62,7 +63,7 @@ jobs:
         env:
           ONESIGNAL_APP_ID: ${{ secrets.ONESIGNAL_APP_ID }}
           ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
-          PUSH_DEALS_TEST: ${{ inputs.teste_push && '1' || '' }}
+          PUSH_DEALS_TEST: ${{ inputs.teste_push == 'promocao' && 'promo' || (inputs.teste_push == 'gratis' && '1' || '') }}
         run: node scripts/update-deals.mjs
 
       - name: Publicar mudanças (se houver)
