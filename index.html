@@ -1011,7 +1011,13 @@ html.natal .top img.avatar{border-color:#d4a017;box-shadow:0 0 0 2px rgba(212,16
   var TEMA_NATAL_ATIVO = true;
   var FIM_DO_NATAL = new Date('2026-12-26T23:59:59-03:00').getTime();
   window.__TEMA_NATAL__ = !!(TEMA_NATAL_ATIVO && Date.now() <= FIM_DO_NATAL);
-  if(!window.__TEMA_NATAL__) return;
+  if(!window.__TEMA_NATAL__){
+    document.addEventListener('DOMContentLoaded',function(){
+      var f=document.querySelectorAll('.top img.avatar, .abertura-anel img');
+      for(var i=0;i<f.length;i++){ f[i].onerror=null; f[i].src='vex-avatar.webp'; }
+    });
+    return;
+  }
   var pre=document.createElement('link'); pre.rel='preload'; pre.as='image'; pre.href='avatar-natal.webp';
   document.head.appendChild(pre);
   document.documentElement.classList.add('natal');
@@ -1149,7 +1155,7 @@ img{max-width:100%}
 <header><div class="wrap">
   <div class="topbar"><span id="topbar-date"></span><span class="live-now"><span class="live-dot" aria-hidden="true"></span>Atualizando ao vivo</span></div>
   <div class="top">
-    <img class="avatar" src="vex-avatar.webp" width="56" height="56" decoding="async" alt="Vex, apresentador do VEXGAME NEWS" onerror="this.style.display='none'">
+    <img class="avatar" src="avatar-natal.webp" width="56" height="56" fetchpriority="high" decoding="async" alt="Vex, apresentador do VEXGAME NEWS" onerror="this.onerror=null;this.src='vex-avatar.webp'">
     <div class="brand"><h1><span class="logo-vex">VEXGAME</span> <span class="logo-news">NEWS</span></h1>
     <small>Apresentado por Vex — notícias de games em português</small></div>
     <div class="search head-search" id="search-bar"><input id="q" type="search" placeholder="Buscar notícia, jogo..." aria-label="Buscar notícia ou jogo" oninput="headerSearch()"></div>
