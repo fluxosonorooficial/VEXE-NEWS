@@ -168,7 +168,7 @@ async function main() {
     const day = `${get("year")}-${get("month")}-${get("day")}`, hour = parseInt(get("hour"), 10) % 24;
     let digestDay = "";
     if (stateExists) { try { digestDay = JSON.parse(readFileSync(statePath, "utf8")).digest_day || ""; } catch { /* sem estado */ } }
-    if (hour < 19 || digestDay === day) {
+    if (hour < 19 || hour >= 22 || digestDay === day) {
       console.log(`  Discord trailers: resumo diário às 19h (agora ${hour}h em Brasília${digestDay === day ? ", já postado hoje" : ""}) — nada postado.`);
       return;
     }

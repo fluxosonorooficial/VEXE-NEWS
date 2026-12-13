@@ -1810,7 +1810,7 @@ async function postTopNewsToDiscord(newArticles, merged, full, { onlyForced = fa
   const { day, hour } = brtParts();
   let digestDay = "";
   try { digestDay = JSON.parse(readFileSync(postedPath, "utf8")).digest_day || ""; } catch { /* sem estado */ }
-  if (hour < 19 || digestDay === day) {
+  if (hour < 19 || hour >= 22 || digestDay === day) {
     console.log(`  Discord: resumo diário às 19h (agora ${hour}h em Brasília${digestDay === day ? ", já postado hoje" : ""}) — nada postado.`);
     return;
   }
