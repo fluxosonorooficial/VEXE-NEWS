@@ -1,5 +1,5 @@
 window.VEX_DEALS = {
- "generated_at": "12/12/2026, 23:31:57 (Brasília)",
+ "generated_at": "13/12/2026, 00:25:56 (Brasília)",
  "steam_br": [
   {
    "title": "Dying Light 2 Stay Human: Reloaded Edition",
@@ -168,16 +168,6 @@ window.VEX_DEALS = {
    "store": "Steam",
    "currency": "BRL",
    "link": "https://store.steampowered.com/app/1446780/?cc=br",
-   "saleLabel": "R$ 33,80",
-   "normalLabel": "R$ 169,00"
-  },
-  {
-   "title": "Resident Evil 3",
-   "discount": 80,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/952060/header.jpg",
-   "store": "Steam",
-   "currency": "BRL",
-   "link": "https://store.steampowered.com/app/952060/?cc=br",
    "saleLabel": "R$ 33,80",
    "normalLabel": "R$ 169,00"
   },
@@ -384,7 +374,7 @@ window.VEX_DEALS = {
   {
    "title": "EA SPORTS FC™ 27",
    "discount": 60,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1796407205",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1796407205",
    "store": "Steam",
    "currency": "BRL",
    "link": "https://store.steampowered.com/app/4080220/?cc=br",
@@ -400,6 +390,16 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/3159330/?cc=br",
    "saleLabel": "R$ 139,99",
    "normalLabel": "R$ 349,99"
+  },
+  {
+   "title": "Red Dead Redemption",
+   "discount": 60,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header.jpg",
+   "store": "Steam",
+   "currency": "BRL",
+   "link": "https://store.steampowered.com/app/2668510/?cc=br",
+   "saleLabel": "R$ 99,80",
+   "normalLabel": "R$ 249,50"
   }
  ],
  "nuuvem_br": [
@@ -1029,14 +1029,14 @@ window.VEX_DEALS = {
  ],
  "gog_br": [
   {
-   "title": "The Saboteur™",
-   "image": "https://images.gog-statics.com/9a75d59eaa74cc18c107944890a824fdac9decc652c126b1de6a0f427b311bb0.png",
+   "title": "Outward Definitive Edition",
+   "image": "https://images.gog-statics.com/7c4cd2e23abe549391b2a009eba3bc45c6096cb7c46a9d297c1054da64f2acb1.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/saboteur",
+   "link": "https://www.gog.com/pt/game/outward_definitive_edition",
    "saleLabel": "R$ 11,46",
-   "normalLabel": "R$ 115,10",
-   "discount": 90,
+   "normalLabel": "R$ 230,25",
+   "discount": 95,
    "lowestLabel": "R$ 11,32"
   },
   {
@@ -1051,16 +1051,6 @@ window.VEX_DEALS = {
    "lowestLabel": "R$ 5,63"
   },
   {
-   "title": "Dome Keeper",
-   "image": "https://images.gog-statics.com/319a7698ed8003c0d1bf6fba09f2c70028c36b8ec58d964a17996010deae5a0b.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/dome_keeper",
-   "saleLabel": "R$ 10,31",
-   "normalLabel": "R$ 103,58",
-   "discount": 90
-  },
-  {
    "title": "Beyond: Two Souls",
    "image": "https://images.gog-statics.com/772ab02feb2bea32e935ecaa9c202b15e084142fe444ea474e16dca75140c904.png",
    "store": "GOG",
@@ -1071,14 +1061,55 @@ window.VEX_DEALS = {
    "discount": 90
   },
   {
-   "title": "POSTAL 2",
-   "image": "https://images.gog-statics.com/d852a13d79875678614aee8b5f534cd391eafcc51d443053d42b8210f1cb1d2a.png",
+   "title": "Dome Keeper",
+   "image": "https://images.gog-statics.com/319a7698ed8003c0d1bf6fba09f2c70028c36b8ec58d964a17996010deae5a0b.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/postal_2",
-   "saleLabel": "R$ 5,70",
-   "normalLabel": "R$ 57,52",
+   "link": "https://www.gog.com/pt/game/dome_keeper",
+   "saleLabel": "R$ 10,31",
+   "normalLabel": "R$ 103,58",
+   "discount": 90
+  },
+  {
+   "title": "The Saboteur™",
+   "image": "https://images.gog-statics.com/9a75d59eaa74cc18c107944890a824fdac9decc652c126b1de6a0f427b311bb0.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/saboteur",
+   "saleLabel": "R$ 11,46",
+   "normalLabel": "R$ 115,10",
    "discount": 90,
+   "lowestLabel": "R$ 11,32"
+  },
+  {
+   "title": "Heavy Rain",
+   "image": "https://images.gog-statics.com/13122da71c5b9e500d76be62924427d9b3a0f09b37d3b53ee298bbe1e0263f7b.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/heavy_rain",
+   "saleLabel": "R$ 11,46",
+   "normalLabel": "R$ 115,10",
+   "discount": 90
+  },
+  {
+   "title": "Bendy: Lone Wolf",
+   "image": "https://images.gog-statics.com/d2dd57f3c6182429129cbf2172f386129dd050d7afeb97e79040e38d1267b695.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/bendy_lone_wolf",
+   "saleLabel": "R$ 11,46",
+   "normalLabel": "R$ 115,10",
+   "discount": 90
+  },
+  {
+   "title": "Tomb Raider: Underworld",
+   "image": "https://images.gog-statics.com/93ed2f65c201ee3bb0323de19946175bb0c4e4abda5b637574064c89c0cd12af.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/tomb_raider_underworld",
+   "saleLabel": "R$ 5,70",
+   "normalLabel": "R$ 51,76",
+   "discount": 89,
    "lowestLabel": "R$ 5,63"
   },
   {
@@ -1087,17 +1118,6 @@ window.VEX_DEALS = {
    "store": "GOG",
    "currency": "BRL",
    "link": "https://www.gog.com/pt/game/tomb_raider_anniversary",
-   "saleLabel": "R$ 5,70",
-   "normalLabel": "R$ 51,76",
-   "discount": 89,
-   "lowestLabel": "R$ 5,63"
-  },
-  {
-   "title": "Tomb Raider: Underworld",
-   "image": "https://images.gog-statics.com/93ed2f65c201ee3bb0323de19946175bb0c4e4abda5b637574064c89c0cd12af.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/tomb_raider_underworld",
    "saleLabel": "R$ 5,70",
    "normalLabel": "R$ 51,76",
    "discount": 89,
@@ -1137,22 +1157,33 @@ window.VEX_DEALS = {
    "lowestLabel": "R$ 8,48"
   },
   {
-   "title": "LEGO® City Undercover",
-   "image": "https://images.gog-statics.com/245942d25fdb2f5bbd125d4aa60b0dfdd8f8929453b5d0eaa1bae7e2ecbe7738.png",
+   "title": "Sleeping Dogs: Definitive Edition",
+   "image": "https://images.gog-statics.com/809c14faae9bdd30d35f5a8e75b8abc7227b33aebdd06517f56fe400cb5a24e7.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/lego_city_undercover",
+   "link": "https://www.gog.com/pt/game/sleeping_dogs_definitive_edition",
    "saleLabel": "R$ 17,22",
    "normalLabel": "R$ 115,10",
    "discount": 85,
    "lowestLabel": "R$ 17,21"
   },
   {
-   "title": "Sleeping Dogs: Definitive Edition",
-   "image": "https://images.gog-statics.com/809c14faae9bdd30d35f5a8e75b8abc7227b33aebdd06517f56fe400cb5a24e7.png",
+   "title": "Saints Row 2",
+   "image": "https://images.gog-statics.com/e5054aacbe4d66cc91783dfe5d2eb996e49d08523f8ed6f2cb07bd9cc747aed2.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/sleeping_dogs_definitive_edition",
+   "link": "https://www.gog.com/pt/game/saints_row_2",
+   "saleLabel": "R$ 8,58",
+   "normalLabel": "R$ 57,52",
+   "discount": 85,
+   "lowestLabel": "R$ 8,48"
+  },
+  {
+   "title": "LEGO® City Undercover",
+   "image": "https://images.gog-statics.com/245942d25fdb2f5bbd125d4aa60b0dfdd8f8929453b5d0eaa1bae7e2ecbe7738.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/lego_city_undercover",
    "saleLabel": "R$ 17,22",
    "normalLabel": "R$ 115,10",
    "discount": 85,
@@ -1181,17 +1212,6 @@ window.VEX_DEALS = {
    "lowestLabel": "R$ 17,01"
   },
   {
-   "title": "Saints Row 2",
-   "image": "https://images.gog-statics.com/e5054aacbe4d66cc91783dfe5d2eb996e49d08523f8ed6f2cb07bd9cc747aed2.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/saints_row_2",
-   "saleLabel": "R$ 8,58",
-   "normalLabel": "R$ 57,52",
-   "discount": 85,
-   "lowestLabel": "R$ 8,48"
-  },
-  {
    "title": "Sid Meier's Alpha Centauri™ Planetary Pack",
    "image": "https://images.gog-statics.com/799e7f0895267fb3ba028fd57380757704f00744676541acafabdb4b2c924ddf.png",
    "store": "GOG",
@@ -1212,14 +1232,14 @@ window.VEX_DEALS = {
    "discount": 83
   },
   {
-   "title": "Dungeon Keeper™ 2",
-   "image": "https://images.gog-statics.com/3f85f1590f99c8d3ff5c70321fd15e7f7b9e3db71d409bcf7549ae53934374d1.png",
+   "title": "The Elder Scrolls V: Skyrim Special Edition",
+   "image": "https://images.gog-statics.com/7a75d49946cb5ff732f0a889f44dd49fb3bede3ad7212c84b7c34a6d29aeff77.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/dungeon_keeper_2",
-   "saleLabel": "R$ 5,70",
-   "normalLabel": "R$ 34,49",
-   "discount": 83
+   "link": "https://www.gog.com/pt/game/the_elder_scrolls_v_skyrim_special_edition",
+   "saleLabel": "R$ 46,00",
+   "normalLabel": "R$ 230,25",
+   "discount": 80
   },
   {
    "title": "LOOM™",
@@ -1232,13 +1252,33 @@ window.VEX_DEALS = {
    "discount": 80
   },
   {
-   "title": "The Elder Scrolls V: Skyrim Special Edition",
-   "image": "https://images.gog-statics.com/7a75d49946cb5ff732f0a889f44dd49fb3bede3ad7212c84b7c34a6d29aeff77.png",
+   "title": "SimCity™ 3000 Unlimited",
+   "image": "https://images.gog-statics.com/d0f66a396223fd25a9f8799d216c93c5b00d9c0b83618cbe2011069a641d461b.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/the_elder_scrolls_v_skyrim_special_edition",
-   "saleLabel": "R$ 46,00",
-   "normalLabel": "R$ 230,25",
+   "link": "https://www.gog.com/pt/game/simcity_3000",
+   "saleLabel": "R$ 11,46",
+   "normalLabel": "R$ 57,52",
+   "discount": 80
+  },
+  {
+   "title": "LEGO® The Lord of the Rings™",
+   "image": "https://images.gog-statics.com/7820c4b577553997327cf5919e1628fc052062e1c4af421992b3d35a7944c7b6.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/lego_the_lord_of_the_rings",
+   "saleLabel": "R$ 22,97",
+   "normalLabel": "R$ 115,10",
+   "discount": 80
+  },
+  {
+   "title": "Sid Meier's Civilization IV®: The Complete Edition",
+   "image": "https://images.gog-statics.com/37ac843afc2b6d5f3b3b600483948cfc0f849a7c20a95adfcefe5c2b73caa4e7.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/sid_meiers_civilization_iv_the_complete_edition",
+   "saleLabel": "R$ 34,49",
+   "normalLabel": "R$ 172,67",
    "discount": 80
   },
   {
@@ -1272,16 +1312,6 @@ window.VEX_DEALS = {
    "discount": 80
   },
   {
-   "title": "Sid Meier's Civilization IV®: The Complete Edition",
-   "image": "https://images.gog-statics.com/37ac843afc2b6d5f3b3b600483948cfc0f849a7c20a95adfcefe5c2b73caa4e7.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/sid_meiers_civilization_iv_the_complete_edition",
-   "saleLabel": "R$ 34,49",
-   "normalLabel": "R$ 172,67",
-   "discount": 80
-  },
-  {
    "title": "CrossCode",
    "image": "https://images.gog-statics.com/e2c6641351abb0bd4c9e97c3506cde372365a3efac06df0e9734624928dc3035.png",
    "store": "GOG",
@@ -1289,16 +1319,6 @@ window.VEX_DEALS = {
    "link": "https://www.gog.com/pt/game/crosscode",
    "saleLabel": "R$ 22,97",
    "normalLabel": "R$ 115,10",
-   "discount": 80
-  },
-  {
-   "title": "SimCity™ 3000 Unlimited",
-   "image": "https://images.gog-statics.com/d0f66a396223fd25a9f8799d216c93c5b00d9c0b83618cbe2011069a641d461b.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/simcity_3000",
-   "saleLabel": "R$ 11,46",
-   "normalLabel": "R$ 57,52",
    "discount": 80
   },
   {
@@ -1320,26 +1340,6 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 8,00",
    "normalLabel": "R$ 34,49",
    "discount": 77
-  },
-  {
-   "title": "Alpha Protocol",
-   "image": "https://images.gog-statics.com/cb36244ce87f2f7039cff892b54c54a733f2cdbd6404b73ecd8211e067d968d4.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/alpha_protocol",
-   "saleLabel": "R$ 28,73",
-   "normalLabel": "R$ 115,10",
-   "discount": 75
-  },
-  {
-   "title": "Fallout 4: Game of the Year Edition",
-   "image": "https://images.gog-statics.com/8b074a51347f0377d0a60ac241e8c5535d829540fe9c2e7ddf9277e4cc6d53d1.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/fallout_4_game_of_the_year_edition",
-   "saleLabel": "R$ 57,52",
-   "normalLabel": "R$ 230,25",
-   "discount": 75
   }
  ],
  "xbox_br": [
@@ -2384,7 +2384,7 @@ window.VEX_DEALS = {
    },
    {
     "title": "ROB RUN",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/0cef00dbfabf5f15adbf8b18e84cc8ef53dce963/capsule_231x87.jpg?t=1795595062",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4262460/0cef00dbfabf5f15adbf8b18e84cc8ef53dce963/capsule_231x87.jpg?t=1795595062",
     "store": "Steam",
     "link": "https://store.steampowered.com/app/4262460/?cc=br"
    },
@@ -2401,16 +2401,16 @@ window.VEX_DEALS = {
     "link": "https://store.steampowered.com/app/2767030/?cc=br"
    },
    {
-    "title": "AION 2",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3393110/50275f9ab2067b40475999a7274274a1c98532fb/capsule_231x87.jpg?t=1797007685",
-    "store": "Steam",
-    "link": "https://store.steampowered.com/app/3393110/?cc=br"
-   },
-   {
     "title": "PUBG: BATTLEGROUNDS",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/header.jpg",
     "store": "Steam",
     "link": "https://store.steampowered.com/app/578080/?cc=br"
+   },
+   {
+    "title": "AION 2",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3393110/50275f9ab2067b40475999a7274274a1c98532fb/capsule_231x87.jpg?t=1797007685",
+    "store": "Steam",
+    "link": "https://store.steampowered.com/app/3393110/?cc=br"
    }
   ]
  }
