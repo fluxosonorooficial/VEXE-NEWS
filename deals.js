@@ -1,5 +1,5 @@
 window.VEX_DEALS = {
- "generated_at": "12/12/2026, 23:25:48 (Brasília)",
+ "generated_at": "12/12/2026, 23:28:37 (Brasília)",
  "steam_br": [
   {
    "title": "Dying Light 2 Stay Human: Reloaded Edition",
