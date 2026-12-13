@@ -55,6 +55,7 @@
 <script src="full-articles.js"></script>
 <script src="videos.js"></script>
 <script src="vex-canal.js"></script>
+<script src="nostalgia-canal.js"></script>
 <script src="deals.js"></script>
 <style>
 :root{--bg:#0b0b14;--card:#171724;--card2:#1f1f30;--text:#f2f2f8;--muted:#a9a9c0;--red:#e63946;--purple:#7b2ff7;--line:#2a2a40}
@@ -1154,6 +1155,7 @@ img{max-width:100%}
     <button id="tab-rel" onclick="showTab('rel')">📅 Lançamentos</button>
     <button id="tab-videos" onclick="showTab('videos')">🎬 Gameplay &amp; Trailers</button>
     <button id="tab-vexyt" onclick="showTab('vexyt')">📺 Vídeos do Vex</button>
+    <button id="tab-nostalgia" onclick="showTab('nostalgia')">🎧 Nostalgia</button>
     <button id="tab-deals" onclick="showTab('deals')">🏷️ Promoções</button>
     <button id="tab-reviews" onclick="showTab('reviews')">⭐ Reviews</button>
     <button id="tab-tga" onclick="showTab('tga')">🏆 TGA 2026</button>
@@ -1193,6 +1195,20 @@ img{max-width:100%}
     <div class="grid" id="vexyt-grid" style="padding-top:8px"></div>
     <h3 class="vexyt-sec">📱 Shorts verticais</h3>
     <div class="vexyt-shorts" id="vexyt-shorts"></div>
+  </div>
+  <div id="nostalgia-view" style="display:none">
+    <div class="deals-head">
+      <div class="kicker" style="color:#ffd76a;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase">🎧 Parceria VEXGAME NEWS × Nostalgia Remaster BR</div>
+      <h2>NOSTALGIA</h2>
+      <p>Aberturas clássicas de desenhos restauradas em 4K, com cover em português — Jetix, Cartoon Network, TV Globinho e Nickelodeon. Resgatar a magia da infância com a qualidade que ela merece.</p>
+      <p style="margin-top:10px"><a class="btn" href="https://www.youtube.com/@nostalgiaremasterbr?sub_confirmation=1" target="_blank" rel="noopener">▶ Inscrever-se no Nostalgia Remaster BR</a></p>
+    </div>
+    <div id="nostalgia-hero"></div>
+    <h3 class="vexyt-sec">🎵 Aberturas recentes</h3>
+    <div class="grid" id="nostalgia-grid" style="padding-top:8px"></div>
+    <h3 class="vexyt-sec">📱 Shorts de nostalgia</h3>
+    <div class="vexyt-shorts" id="nostalgia-shorts"></div>
+    <p style="color:var(--muted);font-size:13px;padding:14px 0 20px">Vídeos do canal parceiro <a href="https://www.youtube.com/@nostalgiaremasterbr" target="_blank" rel="noopener">Nostalgia Remaster BR</a> no YouTube.</p>
   </div>
   <div id="deals-view" style="display:none">
     <div class="deals-head">
@@ -1386,6 +1402,7 @@ function showTab(t){
   document.getElementById('news-view').style.display=t==='news'?'block':'none';
   document.getElementById('videos-view').style.display=t==='videos'?'block':'none';
   document.getElementById('vexyt-view').style.display=t==='vexyt'?'block':'none';
+  document.getElementById('nostalgia-view').style.display=t==='nostalgia'?'block':'none';
   document.getElementById('deals-view').style.display=t==='deals'?'block':'none';
   document.getElementById('rel-view').style.display=t==='rel'?'block':'none';
   document.getElementById('reviews-view').style.display=t==='reviews'?'block':'none';
@@ -1393,12 +1410,14 @@ function showTab(t){
   document.getElementById('tab-news').classList.toggle('active',t==='news');
   document.getElementById('tab-videos').classList.toggle('active',t==='videos');
   document.getElementById('tab-vexyt').classList.toggle('active',t==='vexyt');
+  document.getElementById('tab-nostalgia').classList.toggle('active',t==='nostalgia');
   document.getElementById('tab-deals').classList.toggle('active',t==='deals');
   document.getElementById('tab-rel').classList.toggle('active',t==='rel');
   document.getElementById('tab-reviews').classList.toggle('active',t==='reviews');
   document.getElementById('tab-tga').classList.toggle('active',t==='tga');
   if(t==='videos')renderVideos();
   if(t==='vexyt')renderVexYt();
+  if(t==='nostalgia')renderNostalgia();
   if(t==='deals')renderDeals();
   if(t==='rel')renderRel();
   if(t==='reviews')renderReviews();
@@ -2311,6 +2330,38 @@ function renderVexHome(){
   el.innerHTML=`<div class="vex-video"><img class="vex-video-avatar" src="vex-avatar.webp" alt="Vex, apresentador do VEXGAME NEWS" onerror="this.style.display='none'"><div class="vex-video-info"><span class="vex-video-kicker">📺 ÚLTIMO VÍDEO DO VEX</span><h3>${esc(v.title)}</h3><p>No YouTube @VEXGAMENEWS • ${relTime(v.published_at)}</p><button class="btn" type="button" onclick="openVexYt('${v.video_id}')">▶ Assistir agora</button> <button class="btn ghost" type="button" onclick="showTab('vexyt');window.scrollTo({top:0,behavior:'smooth'})">Ver todos</button></div></div>`;
 }
 
+/* 🎧 NOSTALGIA — canal parceiro Nostalgia Remaster BR (Jonsrn),
+   aprovado pelo Wagner em 13/12/2026. Lista de nostalgia-canal.js,
+   atualizada pelo robô. */
+const NOSTALGIA = window.NOSTALGIA_VIDEOS || [];
+function nostMeta(v){
+  return `<div class="meta"><span class="src">NOSTALGIA REMASTER BR</span>${v.views?`<span>${esc(v.views)}</span>`:''}<span>${relTime(v.published_at)}</span></div>`;
+}
+function nostCard(v){
+  return `<article class="card" onclick="openNostalgia('${v.video_id}')" onmouseenter="vexPreview(this,'${v.video_id}')" onmouseleave="vexPreviewOff(this)">
+    <div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg'" alt="Capa do vídeo ${esc(v.title)}" loading="lazy" decoding="async"><span class="play">▶</span>${v.duration?`<span class="vexyt-dur">${esc(v.duration)}</span>`:''}</div>
+    ${nostMeta(v)}<h3>${esc(v.title)}</h3></article>`;
+}
+function renderNostalgia(){
+  const horiz=NOSTALGIA.filter(v=>!v.shorts), vert=NOSTALGIA.filter(v=>v.shorts);
+  const hero=document.getElementById('nostalgia-hero');
+  if(hero) hero.innerHTML=horiz.length?`<article class="vexyt-hero" onclick="openNostalgia('${horiz[0].video_id}')" onmouseenter="vexPreview(this,'${horiz[0].video_id}')" onmouseleave="vexPreviewOff(this)"><div class="vthumb"><img src="https://i.ytimg.com/vi/${horiz[0].video_id}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${horiz[0].video_id}/hqdefault.jpg'" alt="Capa do vídeo ${esc(horiz[0].title)}" loading="eager" decoding="async"><span class="vexyt-badge">🔥 MAIS NOVO</span><span class="play">▶</span>${horiz[0].duration?`<span class="vexyt-dur">${esc(horiz[0].duration)}</span>`:''}</div><h3>${esc(horiz[0].title)}</h3>${nostMeta(horiz[0])}</article>`:'';
+  const grid=document.getElementById('nostalgia-grid');
+  if(grid) grid.innerHTML=horiz.length>1?horiz.slice(1).map(nostCard).join(''):'<p style="color:var(--muted)">As aberturas aparecem aqui já já.</p>';
+  const sh=document.getElementById('nostalgia-shorts');
+  if(sh) sh.innerHTML=vert.length?vert.map(v=>`<article class="vexyt-short" onclick="openNostalgia('${v.video_id}')" onmouseenter="vexPreview(this,'${v.video_id}')" onmouseleave="vexPreviewOff(this)"><div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg'" alt="Capa do Short ${esc(v.title)}" loading="lazy" decoding="async"><span class="play">▶</span></div><h3>${esc(v.title)}</h3><div class="meta"><span class="src">SHORT</span><span>${relTime(v.published_at)}</span></div></article>`).join(''):'<p style="color:var(--muted)">Nenhum Short por aqui ainda.</p>';
+}
+function openNostalgia(vid){
+  const v=NOSTALGIA.find(x=>x.video_id===vid); if(!v) return;
+  document.getElementById('player-content').innerHTML=`
+    <div class="player${v.shorts?' vertical':''}"><iframe src="https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&rel=0" title="${esc(v.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <h2 style="margin-top:14px">${esc(v.title)}</h2>
+    <div class="meta"><span class="src">NOSTALGIA REMASTER BR</span><span>${relTime(v.published_at)}</span></div>
+    <a class="btn" href="https://www.youtube.com/@nostalgiaremasterbr?sub_confirmation=1" target="_blank" rel="noopener">▶ Inscrever-se no canal</a>
+    <a class="btn ghost" href="https://youtu.be/${vid}" target="_blank" rel="noopener">Abrir no YouTube ↗</a>
+    <button class="btn ghost" onclick="closeModal('player')">← Voltar</button>`;
+  document.getElementById('player').classList.add('open');
+}
 function renderVideos(){
   renderFeat();
   document.getElementById('vgrid').innerHTML=TGA.map(tgaCard).join('')+VIDEOS.map(v=>`
