@@ -1935,6 +1935,49 @@ async function sendPushTopNews(merged, full){
   }
 }
 
+
+/* ===== 📺 Vídeos do canal VEXGAME NEWS (aba Vídeos do Vex + home) =====
+   Resolve o ID do canal a partir do handle, lê o RSS oficial do YouTube
+   e grava vex-canal.js com os vídeos mais recentes. Se falhar, mantém
+   o arquivo anterior. Pedido do Wagner em 12/12/2026. */
+async function updateVexChannelVideos() {
+  try {
+    const page = await fetch("https://www.youtube.com/@VEXGAMENEWS", {
+      headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36" },
+      signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+    });
+    if (!page.ok) throw new Error(`canal HTTP ${page.status}`);
+    const html = await page.text();
+    const m = html.match(/"channelId":"(UC[A-Za-z0-9_-]{22})"/) || html.match(/channel\/(UC[A-Za-z0-9_-]{22})/);
+    if (!m) throw new Error("ID do canal não encontrado na página");
+    const res = await fetch(`https://www.youtube.com/feeds/videos.xml?channel_id=${m[1]}`, {
+      headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36" },
+      signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+    });
+    if (!res.ok) throw new Error(`RSS HTTP ${res.status}`);
+    const xml = (await res.text()).replace(/<!\[CDATA\[/g, "").replace(/\]\]>/g, "");
+    const items = [];
+    for (const b of xml.match(/<entry>[\s\S]*?<\/entry>/gi) || []) {
+      const videoId = tag(b, "yt:videoId");
+      const title = stripHtml(tag(b, "title"));
+      const pub = new Date(tag(b, "published") || tag(b, "updated") || "");
+      if (!videoId || !title || Number.isNaN(pub.getTime())) continue;
+      items.push({ video_id: videoId, title, published_at: pub.toISOString() });
+    }
+    if (!items.length) throw new Error("RSS sem vídeos");
+    items.sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
+    const list = items.slice(0, 15);
+    if (!DRY_RUN) {
+      writeFileSync(join(ROOT, "vex-canal.js"),
+        "// Vídeos do canal VEXGAME NEWS no YouTube — atualizado automaticamente pelo robô de notícias.\n" +
+        `window.VEX_CANAL_VIDEOS = ${JSON.stringify(list)};\n`);
+    }
+    console.log(`  Canal VEXGAME NEWS: ${list.length} vídeos em vex-canal.js (mais novo: "${list[0].title.slice(0, 60)}")`);
+  } catch (e) {
+    console.log(`  Canal VEXGAME NEWS: FALHOU (${e.message}) — mantém vex-canal.js anterior.`);
+  }
+}
+
 async function main() {
   console.log(`== VEXGAME NEWS — atualização automática (${new Date().toISOString()}) ==`);
 
@@ -2425,6 +2468,7 @@ async function main() {
       console.log(`  Arquivo gravado: videos.js (${cleanVideos.length} vídeos, ${newVideos.length} novos)`);
     }
   }
+  await updateVexChannelVideos();
   if (DRY_RUN) { console.log("  --dry-run: nada foi gravado."); return; }
   // Sem matéria nova traduzida, o conteúdo é idêntico ao anterior:
   // não gravar nada evita 1 commit vazio a cada 5 minutos.
