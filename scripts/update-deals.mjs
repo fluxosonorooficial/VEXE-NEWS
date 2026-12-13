@@ -650,25 +650,26 @@ async function sendPushDeals(fs, path, outDir, payloadDeals) {
     return;
   }
   if (!appId || !apiKey) { console.log("Push promoções: OneSignal não configurado — nada disparado."); return; }
+  const testMode = process.env.PUSH_DEALS_TEST === "1"; // disparo manual de teste: ignora janela/teto/intervalo e não marca como enviado
   const parts = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", hour12: false }).formatToParts(new Date());
   const get = (t) => parts.find((x) => x.type === t)?.value;
   const day = `${get("year")}-${get("month")}-${get("day")}`, hour = Number(get("hour")) % 24;
   const dayOf = (iso) => new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(iso));
-  if (hour < 8 || hour >= 22) { console.log("Push promoções: fora da janela 08h–22h — nada disparado."); return; }
-  if ((state.sent_at || []).filter((iso) => dayOf(iso) === day).length >= 2) {
+  if (!testMode && (hour < 8 || hour >= 22)) { console.log("Push promoções: fora da janela 08h–22h — nada disparado."); return; }
+  if (!testMode && (state.sent_at || []).filter((iso) => dayOf(iso) === day).length >= 2) {
     console.log("Push promoções: teto de 2/dia já atingido — nada disparado."); return;
   }
   const lastSent = Math.max(0, ...(state.sent_at || []).map((iso) => new Date(iso).getTime()));
-  if (Date.now() - lastSent < 4 * 3600000) {
+  if (!testMode && Date.now() - lastSent < 4 * 3600000) {
     console.log("Push promoções: intervalo mínimo de 4 h — nada disparado."); return;
   }
   const posted = new Set(state.deals_posted.map(String));
-  const newFree = freeNow.find((d) => !posted.has(freeKey(d)));
+  const newFree = freeNow.find((d) => !posted.has(freeKey(d))) || (testMode ? freeNow[0] : null);
   let cand = null;
   if (newFree) cand = { key: freeKey(newFree), heading: "🎮 Jogo GRÁTIS na Epic Games!",
     text: `${newFree.title} — resgate grátis${newFree.untilLabel ? " até " + newFree.untilLabel : ""}. Fica pra sempre na biblioteca!`,
     slug: slugify(newFree.title), image: newFree.image };
-  else if (topPromo && !posted.has(promoKey(topPromo))) cand = { key: promoKey(topPromo),
+  else if (topPromo && (testMode || !posted.has(promoKey(topPromo)))) cand = { key: promoKey(topPromo),
     heading: `🔥 Promoção top: ${topPromo.discount}% OFF!`,
     text: `${topPromo.title} de ${topPromo.normalLabel} por ${topPromo.saleLabel} na ${topPromo.store}. Corre que é por tempo limitado!`,
     slug: slugify(topPromo.title), image: topPromo.image };
@@ -691,9 +692,11 @@ async function sendPushDeals(fs, path, outDir, payloadDeals) {
     const data = await res.json().catch(() => ({}));
     if (!res.ok || !data.id || (Array.isArray(data.errors) && data.errors.length))
       throw new Error(`OneSignal HTTP ${res.status} ${JSON.stringify(data.errors || "sem id").slice(0, 120)}`);
-    state.deals_posted = [...posted, cand.key].slice(-500);
-    state.sent_at = [...(state.sent_at || []), new Date().toISOString()].slice(-50);
-    fs.writeFileSync(statePath, JSON.stringify(state, null, 2) + "\n");
+    if (!testMode) {
+      state.deals_posted = [...posted, cand.key].slice(-500);
+      state.sent_at = [...(state.sent_at || []), new Date().toISOString()].slice(-50);
+      fs.writeFileSync(statePath, JSON.stringify(state, null, 2) + "\n");
+    }
     console.log("Push promoções: disparado:", cand.heading, "|", cand.text.slice(0, 80));
   } catch (e) {
     console.log(`Push promoções: FALHOU (${e.message}) — tenta de novo na próxima rodada.`);
