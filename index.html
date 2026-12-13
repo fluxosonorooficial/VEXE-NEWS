@@ -408,91 +408,6 @@ body{top:0!important}
   *{transition:none!important;animation-duration:.01ms!important}
 }
 
-/* INSTAGRAM: menu Direct ou Story (pedido do Wagner em 13/12/2026).
-   Direct usa o compartilhar nativo do aparelho (a pessoa escolhe o
-   Instagram e manda no direct); Story gera arte 1080x1920 da matéria
-   e compartilha a imagem, com o link copiado para a figurinha. */
-let igCurrent=null;
-function igMenu(id){
-  const a=ARTICLES.find(x=>x.id===id); if(!a) return;
-  igCurrent={title:a.title,url:articleUrl(id),image:a.image||''};
-  igShowMenu();
-}
-function igMenuRel(id){
-  const g=(typeof REL!=='undefined')?REL.find(x=>x.id===id):null;
-  igCurrent={title:g?g.title+' — lançamento '+g.date:'VEXGAME NEWS',url:relUrl(id),image:g?(g.cover||''):''};
-  igShowMenu();
-}
-function igShowMenu(){
-  if(document.getElementById('ig-menu-overlay')) return;
-  document.body.style.overflow='hidden';
-  const ov=document.createElement('div'); ov.className='ig-menu-overlay'; ov.id='ig-menu-overlay';
-  ov.innerHTML='<div class="ig-menu" role="dialog" aria-label="Compartilhar no Instagram">'
-    +'<h3>📸 Compartilhar no Instagram</h3><p>Escolha como quer compartilhar esta matéria:</p>'
-    +'<button type="button" class="ig-direct" onclick="igDirect()">📩 Mandar no Direct</button>'
-    +'<button type="button" class="ig-story" onclick="igStory()">📸 Postar nos Stories</button>'
-    +'<button type="button" class="ig-copy" onclick="igCopy(this)">🔗 Copiar link</button>'
-    +'<button type="button" class="ig-cancel" onclick="igCloseMenu()">Cancelar</button></div>';
-  ov.addEventListener('click',function(e){ if(e.target===ov) igCloseMenu(); });
-  document.body.appendChild(ov);
-}
-function igCloseMenu(){ const ov=document.getElementById('ig-menu-overlay'); if(ov) ov.remove(); document.body.style.overflow=''; }
-function igCopyText(text){
-  if(navigator.clipboard&&navigator.clipboard.writeText) return navigator.clipboard.writeText(text).catch(function(){});
-  const ta=document.createElement('textarea'); ta.value=text; ta.style.position='fixed'; ta.style.opacity='0';
-  document.body.appendChild(ta); ta.select(); try{document.execCommand('copy');}catch(e){} document.body.removeChild(ta);
-  return Promise.resolve();
-}
-function igCopy(btn){
-  if(!igCurrent) return;
-  igCopyText(igCurrent.url).then(function(){ if(btn) btn.textContent='✓ Link copiado!'; setTimeout(igCloseMenu,900); });
-}
-function igDirect(){
-  if(!igCurrent) return;
-  const data={title:'VEXGAME NEWS',text:igCurrent.title+' — VEXGAME NEWS',url:igCurrent.url};
-  igCloseMenu();
-  if(navigator.share){ navigator.share(data).catch(function(){}); }
-  else { igCopyText(igCurrent.url); window.open('https://www.instagram.com/direct/inbox/','_blank','noopener'); }
-}
-function igStory(){
-  if(!igCurrent) return;
-  const cur=igCurrent;
-  igCopyText(cur.url);
-  const finish=function(blob){
-    igCloseMenu();
-    if(blob&&navigator.share&&navigator.canShare){
-      const file=new File([blob],'vexgame-news-story.png',{type:'image/png'});
-      if(navigator.canShare({files:[file]})){ navigator.share({files:[file],title:'VEXGAME NEWS',text:cur.title+' '+cur.url}).catch(function(){}); return; }
-    }
-    if(blob){ const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='vexgame-news-story.png'; a.click(); setTimeout(function(){URL.revokeObjectURL(a.href);},4000); }
-  };
-  const draw=function(img){
-    const c=document.createElement('canvas'); c.width=1080; c.height=1920;
-    const x=c.getContext('2d');
-    const g=x.createLinearGradient(0,0,1080,1920); g.addColorStop(0,'#1a0f33'); g.addColorStop(.55,'#2b0a3d'); g.addColorStop(1,'#0d0a1f');
-    x.fillStyle=g; x.fillRect(0,0,1080,1920);
-    if(img){ const scale=Math.max(1080/img.width,980/img.height); const w=img.width*scale,h=img.height*scale;
-      x.save(); x.beginPath(); x.rect(0,0,1080,980); x.clip(); x.drawImage(img,(1080-w)/2,(980-h)/2,w,h); x.restore();
-      const fade=x.createLinearGradient(0,650,0,980); fade.addColorStop(0,'rgba(13,10,31,0)'); fade.addColorStop(1,'rgba(13,10,31,1)');
-      x.fillStyle=fade; x.fillRect(0,650,1080,330); }
-    x.textAlign='center';
-    x.fillStyle='#ffd400'; x.font='900 64px Arial, sans-serif'; x.fillText('VEXGAME NEWS',540,1120);
-    x.fillStyle='#ffffff'; x.font='800 58px Arial, sans-serif';
-    const words=cur.title.split(' '); let line='',lines=[];
-    words.forEach(function(w){ if((line+' '+w).trim().length>26){lines.push(line.trim());line=w;} else line+=' '+w; });
-    if(line.trim()) lines.push(line.trim());
-    lines.slice(0,6).forEach(function(l,i){ x.fillText(l,540,1240+i*76); });
-    x.fillStyle='#ffd400'; x.font='800 46px Arial, sans-serif';
-    x.fillText('👆 Toque no link para ler',540,1780);
-    x.fillStyle='#b9b3d9'; x.font='600 36px Arial, sans-serif';
-    x.fillText('vexgamenews.com.br',540,1850);
-    c.toBlob(finish,'image/png');
-  };
-  if(cur.image){ const img=new Image(); img.crossOrigin='anonymous';
-    img.onload=function(){draw(img);}; img.onerror=function(){draw(null);}; img.src=cur.image;
-  } else draw(null);
-}
-
 /* CARROSSEL DE DESTAQUES — vários destaques passando sozinhos (6s) + setas
    grandes e bolinhas. As setas são grandes e óbvias no desktop e no celular.
    O avanço automático pausa enquanto o visitante interage (mouse, toque ou
@@ -1772,6 +1687,90 @@ function copyLink(id, btn, doneMsg){
   const done = function(){ if(!btn) return; const old = btn.dataset.label || btn.textContent; btn.dataset.label = old; btn.textContent = doneMsg || '✓ Link copiado!'; setTimeout(function(){ btn.textContent = old; }, 2500); };
   const fallback = function(){ const ta = document.createElement('textarea'); ta.value = url; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); done(); }catch(e){ window.prompt('Copie o link da matéria:', url); } document.body.removeChild(ta); };
   if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(done).catch(fallback); } else { fallback(); }
+}
+/* INSTAGRAM: menu Direct ou Story (pedido do Wagner em 13/12/2026).
+   Direct usa o compartilhar nativo do aparelho (a pessoa escolhe o
+   Instagram e manda no direct); Story gera arte 1080x1920 da matéria
+   e compartilha a imagem, com o link copiado para a figurinha. */
+let igCurrent=null;
+function igMenu(id){
+  const a=ARTICLES.find(x=>x.id===id); if(!a) return;
+  igCurrent={title:a.title,url:articleUrl(id),image:a.image||''};
+  igShowMenu();
+}
+function igMenuRel(id){
+  const g=(typeof REL!=='undefined')?REL.find(x=>x.id===id):null;
+  igCurrent={title:g?g.title+' — lançamento '+g.date:'VEXGAME NEWS',url:relUrl(id),image:g?(g.cover||''):''};
+  igShowMenu();
+}
+function igShowMenu(){
+  if(document.getElementById('ig-menu-overlay')) return;
+  document.body.style.overflow='hidden';
+  const ov=document.createElement('div'); ov.className='ig-menu-overlay'; ov.id='ig-menu-overlay';
+  ov.innerHTML='<div class="ig-menu" role="dialog" aria-label="Compartilhar no Instagram">'
+    +'<h3>📸 Compartilhar no Instagram</h3><p>Escolha como quer compartilhar esta matéria:</p>'
+    +'<button type="button" class="ig-direct" onclick="igDirect()">📩 Mandar no Direct</button>'
+    +'<button type="button" class="ig-story" onclick="igStory()">📸 Postar nos Stories</button>'
+    +'<button type="button" class="ig-copy" onclick="igCopy(this)">🔗 Copiar link</button>'
+    +'<button type="button" class="ig-cancel" onclick="igCloseMenu()">Cancelar</button></div>';
+  ov.addEventListener('click',function(e){ if(e.target===ov) igCloseMenu(); });
+  document.body.appendChild(ov);
+}
+function igCloseMenu(){ const ov=document.getElementById('ig-menu-overlay'); if(ov) ov.remove(); document.body.style.overflow=''; }
+function igCopyText(text){
+  if(navigator.clipboard&&navigator.clipboard.writeText) return navigator.clipboard.writeText(text).catch(function(){});
+  const ta=document.createElement('textarea'); ta.value=text; ta.style.position='fixed'; ta.style.opacity='0';
+  document.body.appendChild(ta); ta.select(); try{document.execCommand('copy');}catch(e){} document.body.removeChild(ta);
+  return Promise.resolve();
+}
+function igCopy(btn){
+  if(!igCurrent) return;
+  igCopyText(igCurrent.url).then(function(){ if(btn) btn.textContent='✓ Link copiado!'; setTimeout(igCloseMenu,900); });
+}
+function igDirect(){
+  if(!igCurrent) return;
+  const data={title:'VEXGAME NEWS',text:igCurrent.title+' — VEXGAME NEWS',url:igCurrent.url};
+  igCloseMenu();
+  if(navigator.share){ navigator.share(data).catch(function(){}); }
+  else { igCopyText(igCurrent.url); window.open('https://www.instagram.com/direct/inbox/','_blank','noopener'); }
+}
+function igStory(){
+  if(!igCurrent) return;
+  const cur=igCurrent;
+  igCopyText(cur.url);
+  const finish=function(blob){
+    igCloseMenu();
+    if(blob&&navigator.share&&navigator.canShare){
+      const file=new File([blob],'vexgame-news-story.png',{type:'image/png'});
+      if(navigator.canShare({files:[file]})){ navigator.share({files:[file],title:'VEXGAME NEWS',text:cur.title+' '+cur.url}).catch(function(){}); return; }
+    }
+    if(blob){ const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='vexgame-news-story.png'; a.click(); setTimeout(function(){URL.revokeObjectURL(a.href);},4000); }
+  };
+  const draw=function(img){
+    const c=document.createElement('canvas'); c.width=1080; c.height=1920;
+    const x=c.getContext('2d');
+    const g=x.createLinearGradient(0,0,1080,1920); g.addColorStop(0,'#1a0f33'); g.addColorStop(.55,'#2b0a3d'); g.addColorStop(1,'#0d0a1f');
+    x.fillStyle=g; x.fillRect(0,0,1080,1920);
+    if(img){ const scale=Math.max(1080/img.width,980/img.height); const w=img.width*scale,h=img.height*scale;
+      x.save(); x.beginPath(); x.rect(0,0,1080,980); x.clip(); x.drawImage(img,(1080-w)/2,(980-h)/2,w,h); x.restore();
+      const fade=x.createLinearGradient(0,650,0,980); fade.addColorStop(0,'rgba(13,10,31,0)'); fade.addColorStop(1,'rgba(13,10,31,1)');
+      x.fillStyle=fade; x.fillRect(0,650,1080,330); }
+    x.textAlign='center';
+    x.fillStyle='#ffd400'; x.font='900 64px Arial, sans-serif'; x.fillText('VEXGAME NEWS',540,1120);
+    x.fillStyle='#ffffff'; x.font='800 58px Arial, sans-serif';
+    const words=cur.title.split(' '); let line='',lines=[];
+    words.forEach(function(w){ if((line+' '+w).trim().length>26){lines.push(line.trim());line=w;} else line+=' '+w; });
+    if(line.trim()) lines.push(line.trim());
+    lines.slice(0,6).forEach(function(l,i){ x.fillText(l,540,1240+i*76); });
+    x.fillStyle='#ffd400'; x.font='800 46px Arial, sans-serif';
+    x.fillText('👆 Toque no link para ler',540,1780);
+    x.fillStyle='#b9b3d9'; x.font='600 36px Arial, sans-serif';
+    x.fillText('vexgamenews.com.br',540,1850);
+    c.toBlob(finish,'image/png');
+  };
+  if(cur.image){ const img=new Image(); img.crossOrigin='anonymous';
+    img.onload=function(){draw(img);}; img.onerror=function(){draw(null);}; img.src=cur.image;
+  } else draw(null);
 }
 /* CARROSSEL DE DESTAQUES — slide 1 é sempre a notícia mais recente (com capa
    e texto completo quando houver); os outros 4 são os maiores por pontuação
