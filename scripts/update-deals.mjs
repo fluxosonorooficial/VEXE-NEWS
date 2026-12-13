@@ -619,6 +619,87 @@ async function nintendoDeals() {
   return items.slice(0, 30);
 }
 
+
+/* ===== Push: jogo grátis + promoção top (pedido do Wagner em 12/12/2026) =====
+   Mesmo teto das notícias: máximo 2/dia no total, intervalo de 4 h,
+   janela 08h–22h de Brasília, estado compartilhado em push-posted.json.
+   Só apita o que é NOVO: jogo grátis da Epic que ainda não foi avisado
+   ou promoção de 80%+ em jogo de R$ 60+ que ainda não foi avisada.
+   Na primeira rodada, só registra a base (não avisa o que já estava no ar). */
+async function sendPushDeals(fs, path, outDir, payloadDeals) {
+  const cleanSecret = (v) => (v || "").replace(/[\s\u200b-\u200d\ufeff]+/g, "").replace(/^["']+|["']+$/g, "");
+  const appId = cleanSecret(process.env.ONESIGNAL_APP_ID);
+  const apiKey = cleanSecret(process.env.ONESIGNAL_REST_API_KEY);
+  const statePath = path.join(outDir, "push-posted.json");
+  let state = { posted: [], sent_at: [] };
+  if (fs.existsSync(statePath)) {
+    try { state = { ...state, ...JSON.parse(fs.readFileSync(statePath, "utf8")) }; } catch { /* ilegível: limpo */ }
+  }
+  const freeNow = payloadDeals.free_games?.epic_current || [];
+  const paid = ["steam_br","nuuvem_br","ig_br","gog_br","xbox_br","playstation_br","nintendo_br"]
+    .flatMap((k) => payloadDeals[k] || []);
+  const topPromo = paid
+    .filter((d) => (d.discount || 0) >= 80 && parseBRL(d.normalLabel) >= 60)
+    .sort((a, b) => b.discount - a.discount || parseBRL(b.normalLabel) - parseBRL(a.normalLabel))[0] || null;
+  const freeKey = (d) => "free:" + d.title.toLowerCase();
+  const promoKey = (d) => `promo:${d.title.toLowerCase()}|${d.store}|${d.discount}`;
+  if (!Array.isArray(state.deals_posted)) {
+    state.deals_posted = [...freeNow.map(freeKey), ...(topPromo ? [promoKey(topPromo)] : [])].slice(-500);
+    fs.writeFileSync(statePath, JSON.stringify(state, null, 2) + "\n");
+    console.log("Push promoções: base registrada (sem avisar o que já estava no ar).");
+    return;
+  }
+  if (!appId || !apiKey) { console.log("Push promoções: OneSignal não configurado — nada disparado."); return; }
+  const parts = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", hour12: false }).formatToParts(new Date());
+  const get = (t) => parts.find((x) => x.type === t)?.value;
+  const day = `${get("year")}-${get("month")}-${get("day")}`, hour = Number(get("hour")) % 24;
+  const dayOf = (iso) => new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(iso));
+  if (hour < 8 || hour >= 22) { console.log("Push promoções: fora da janela 08h–22h — nada disparado."); return; }
+  if ((state.sent_at || []).filter((iso) => dayOf(iso) === day).length >= 2) {
+    console.log("Push promoções: teto de 2/dia já atingido — nada disparado."); return;
+  }
+  const lastSent = Math.max(0, ...(state.sent_at || []).map((iso) => new Date(iso).getTime()));
+  if (Date.now() - lastSent < 4 * 3600000) {
+    console.log("Push promoções: intervalo mínimo de 4 h — nada disparado."); return;
+  }
+  const posted = new Set(state.deals_posted.map(String));
+  const newFree = freeNow.find((d) => !posted.has(freeKey(d)));
+  let cand = null;
+  if (newFree) cand = { key: freeKey(newFree), heading: "🎮 Jogo GRÁTIS na Epic Games!",
+    text: `${newFree.title} — resgate grátis${newFree.untilLabel ? " até " + newFree.untilLabel : ""}. Fica pra sempre na biblioteca!`,
+    slug: slugify(newFree.title), image: newFree.image };
+  else if (topPromo && !posted.has(promoKey(topPromo))) cand = { key: promoKey(topPromo),
+    heading: `🔥 Promoção top: ${topPromo.discount}% OFF!`,
+    text: `${topPromo.title} de ${topPromo.normalLabel} por ${topPromo.saleLabel} na ${topPromo.store}. Corre que é por tempo limitado!`,
+    slug: slugify(topPromo.title), image: topPromo.image };
+  if (!cand) { console.log("Push promoções: nenhum jogo grátis/promoção top novo — nada disparado."); return; }
+  if (process.env.PUSH_DEALS_DRY === "1") { console.log("Push promoções (teste): avisaria:", cand.heading, "|", cand.text); return; }
+  try {
+    const res = await fetch("https://api.onesignal.com/notifications", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Authorization: `Key ${apiKey}` },
+      body: JSON.stringify({
+        app_id: appId, included_segments: ["Total Users"], target_channel: "push",
+        headings: { pt: cand.heading, en: "VEXGAME NEWS" },
+        contents: { pt: cand.text.slice(0, 140), en: cand.text.slice(0, 140) },
+        url: `https://vexgamenews.com.br/promocao/${cand.slug}/`,
+        chrome_web_icon: "https://vexgamenews.com.br/icon-192-v3.png",
+        ...(cand.image ? { chrome_web_image: cand.image } : {}),
+      }),
+      signal: AbortSignal.timeout(15000),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok || !data.id || (Array.isArray(data.errors) && data.errors.length))
+      throw new Error(`OneSignal HTTP ${res.status} ${JSON.stringify(data.errors || "sem id").slice(0, 120)}`);
+    state.deals_posted = [...posted, cand.key].slice(-500);
+    state.sent_at = [...(state.sent_at || []), new Date().toISOString()].slice(-50);
+    fs.writeFileSync(statePath, JSON.stringify(state, null, 2) + "\n");
+    console.log("Push promoções: disparado:", cand.heading, "|", cand.text.slice(0, 80));
+  } catch (e) {
+    console.log(`Push promoções: FALHOU (${e.message}) — tenta de novo na próxima rodada.`);
+  }
+}
+
 async function main() {
   const outIdx = process.argv.indexOf("--out");
   const outDir = outIdx >= 0 ? process.argv[outIdx + 1] : ".";
@@ -678,6 +759,7 @@ async function main() {
     ...f2p,
   ];
   await writeSharePages(fs, path, outDir, allDeals);
+  await sendPushDeals(fs, path, outDir, payload);
   console.log(`deals.js (tudo em R$): Steam BRL ${steam.length} | Nuuvem BRL ${nuuvem.length} | IG BRL ${ig.length} | GOG BRL ${gog.length} | Xbox BRL ${xbox.length} | PlayStation BRL ${playstation.length} | Nintendo BRL ${nintendo.length} | Epic grátis agora ${epic.current.length} | Epic em breve ${epic.upcoming.length} | Steam F2P ${f2p.length} | gerado ${generated}`);
   console.log("Epic grátis:", epic.current.map((d) => `${d.title} até ${d.untilLabel}`).join(" | ") || "(nenhum no momento)");
   console.log("Steam:", steam.slice(0, 5).map((d) => `${d.title} -${d.discount}% ${d.saleLabel}`).join(" | "));
