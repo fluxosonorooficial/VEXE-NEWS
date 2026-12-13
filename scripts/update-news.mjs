@@ -1803,40 +1803,54 @@ async function postTopNewsToDiscord(newArticles, merged, full, { onlyForced = fa
     return; // nesta rodada só a exclusiva — cadência do resto intacta
   }
   if (onlyForced) return; // rodada sem mudança de conteúdo: só a forçada interessava
-  const maxAgeMs = DISCORD_MAX_AGE_HOURS * 3600000;
-  const pool = merged.filter((a) => a.image && !isBrandCover(a.image) && full[String(a.id)] && full[String(a.id)].body && full[String(a.id)].body.length > 700
-    && (Date.now() - new Date(a.published_at).getTime()) <= maxAgeMs);
-  const scored = pool.map((a) => ({ article: a, score: discordScore(a, full[String(a.id)].body.length) }))
-    .sort((x, y) => (y.score - x.score) || (new Date(y.article.published_at) - new Date(x.article.published_at)) || (x.article.id - y.article.id));
-  const top5 = new Set(scored.slice(0, 5).map((d) => d.article.id));
-  // Trava de cadência: 1 por hora; bombástica (80+ pts) fura a trava.
-  const minsSinceLast = lastPostedAt ? (Date.now() - lastPostedAt) / 60000 : Infinity;
-  const minScoreNow = minsSinceLast < DISCORD_MIN_INTERVAL_MIN ? DISCORD_BOMB_SCORE : DISCORD_MIN_SCORE;
-  const candidates = scored
-    .filter((d) => top5.has(d.article.id) && d.score >= minScoreNow && !postedSet.has(String(d.article.id)))
-    .slice(0, DISCORD_MAX_PER_RUN);
-  if (!candidates.length) {
-    console.log(minsSinceLast < DISCORD_MIN_INTERVAL_MIN
-      ? `  Discord: cadência de 1/hora (última há ${minsSinceLast.toFixed(0)} min) e nenhuma bombástica — nada postado.`
-      : "  Discord: nenhuma matéria no nível do Destaque — nada postado.");
+  /* RESUMO DIÁRIO (Wagner, 12/12/2026 à noite): em vez de vários links por
+     dia, UM post às 19h (Brasília) com as notícias mais top das últimas
+     24 h — e SÓ se forem top de verdade (exclusiva nossa ou 80+ pts).
+     Sem notícia nesse nível, silêncio: nada postado naquele dia. */
+  const { day, hour } = brtParts();
+  let digestDay = "";
+  try { digestDay = JSON.parse(readFileSync(postedPath, "utf8")).digest_day || ""; } catch { /* sem estado */ }
+  if (hour < 19 || digestDay === day) {
+    console.log(`  Discord: resumo diário às 19h (agora ${hour}h em Brasília${digestDay === day ? ", já postado hoje" : ""}) — nada postado.`);
     return;
   }
-  let sent = 0;
-  for (const { article, score } of candidates) {
-    try {
-      await postToDiscord(article);
-      posted.push(article.id);
-      sent++;
-      console.log(`  Discord: postado (${score.toFixed(1)} pts): "${article.title.slice(0, 70)}..."`);
-    } catch (e) {
-      console.log(`  Discord: FALHOU ao postar "${article.title.slice(0, 60)}...": ${e.message} (fica para a próxima rodada)`);
-    }
-    await sleep(500);
+  const pool = merged.filter((a) => a.image && !isBrandCover(a.image) && full[String(a.id)] && full[String(a.id)].body && full[String(a.id)].body.length > 700
+    && (Date.now() - new Date(a.published_at).getTime()) <= 24 * 3600000
+    && !postedSet.has(String(a.id)));
+  const top = pool.map((a) => ({ article: a, score: discordScore(a, full[String(a.id)].body.length) }))
+    .filter((d) => d.article.source === "VEXGAME NEWS" || d.score >= DISCORD_BOMB_SCORE)
+    .sort((x, y) => (Number(y.article.source === "VEXGAME NEWS") - Number(x.article.source === "VEXGAME NEWS")) || (y.score - x.score) || (new Date(y.article.published_at) - new Date(x.article.published_at)))
+    .slice(0, 5);
+  if (!top.length) {
+    console.log("  Discord: nenhuma notícia top de verdade hoje (exclusiva ou 80+ pts) — resumo não postado.");
+    return;
   }
-  if (sent > 0) {
+  const lines = top.map((d, i) => `${i + 1}. [${discordText(d.article.title)}](${DISCORD_SITE_URL}/noticia/${d.article.id}/)${d.article.source === "VEXGAME NEWS" ? " ⭐" : ""}`);
+  const payload = {
+    content: "📰 **RESUMO DO DIA — as notícias mais top**",
+    embeds: [{
+      title: "⭐ As mais top de hoje no VEXGAME NEWS",
+      description: lines.join("\n\n").slice(0, 3500),
+      url: DISCORD_SITE_URL,
+      color: 16766730,
+      image: top[0].article.image ? { url: top[0].article.image } : undefined,
+      footer: { text: "VEXGAME NEWS • resumo diário às 19h" },
+    }],
+  };
+  try {
+    const res = await fetch(DISCORD_WEBHOOK_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+      signal: AbortSignal.timeout(15000),
+    });
+    if (!res.ok) throw new Error(`Discord HTTP ${res.status}`);
+    for (const d of top) posted.push(d.article.id);
     const kept = [...new Set(posted.map(String))].slice(-DISCORD_POSTED_KEEP);
-    writeFileSync(postedPath, JSON.stringify({ updated: new Date().toISOString(), last_posted_at: new Date().toISOString(), posted: kept }, null, 2) + "\n");
-    console.log(`  Discord: ${sent} post(s) enviado(s); estado gravado em ${DISCORD_POSTED_FILE} (${kept.length} ids guardados).`);
+    writeFileSync(postedPath, JSON.stringify({ updated: new Date().toISOString(), last_posted_at: new Date().toISOString(), digest_day: day, posted: kept }, null, 2) + "\n");
+    console.log(`  Discord: RESUMO DO DIA postado com ${top.length} notícia(s) top.`);
+  } catch (e) {
+    console.log(`  Discord: FALHOU ao postar o resumo (${e.message}) — tenta de novo na próxima rodada.`);
   }
 }
 

@@ -35,7 +35,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const VIDEOS_FILE = "videos.js";
 const STATE_FILE = "discord-posted-videos.json";
 const STATE_KEEP = 500; // ids guardados no arquivo de estado
-const MAX_PER_RUN = 1; // no máximo 1 trailer por rodada (redução forte pedida pelo Wagner em 11/12/2026: não inundar o Discord; na dúvida, posta menos)
+const MAX_PER_RUN = 3; // resumo diário: até 3 trailers gigantes num post só (Wagner, 12/12/2026) // no máximo 1 trailer por rodada (redução forte pedida pelo Wagner em 11/12/2026: não inundar o Discord; na dúvida, posta menos)
 const MIN_INTERVAL_MIN = 180; // no máximo 1 trailer a cada 3 horas (redução aprovada pelo Wagner em 11/12/2026 à noite: só os realmente grandes)
 const RECENT_HOURS = 48; // só trailers publicados nas últimas 48 h
 const WEBHOOK_URL = process.env.DISCORD_WEBHOOK_TRAILERS_URL || "";
@@ -160,10 +160,16 @@ async function main() {
         lastPostedAt = state.last_posted_at || null;
       } catch { posted = []; }
     }
-    // Cadência calma: no máximo 1 trailer a cada 3 horas.
-    const minsSinceLast = lastPostedAt ? (Date.now() - Date.parse(lastPostedAt)) / 60000 : Infinity;
-    if (minsSinceLast < MIN_INTERVAL_MIN) {
-      console.log(`  Discord trailers: último trailer há ${Math.round(minsSinceLast)} min (< ${MIN_INTERVAL_MIN} min) — aguardando a vez, nada postado.`);
+    /* RESUMO DIÁRIO (Wagner, 12/12/2026 à noite): um post só às 19h
+       (Brasília) com até 3 trailers gigantes das últimas 48 h, canais
+       grandes na frente. Sem trailer nesse nível, silêncio. */
+    const parts = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", hour12: false }).formatToParts(new Date());
+    const get = (t) => parts.find((x) => x.type === t).value;
+    const day = `${get("year")}-${get("month")}-${get("day")}`, hour = parseInt(get("hour"), 10) % 24;
+    let digestDay = "";
+    if (stateExists) { try { digestDay = JSON.parse(readFileSync(statePath, "utf8")).digest_day || ""; } catch { /* sem estado */ } }
+    if (hour < 19 || digestDay === day) {
+      console.log(`  Discord trailers: resumo diário às 19h (agora ${hour}h em Brasília${digestDay === day ? ", já postado hoje" : ""}) — nada postado.`);
       return;
     }
     // Primeira rodada: semeia os 3 trailers que o Wagner já postou à mão
@@ -171,23 +177,37 @@ async function main() {
     if (!stateExists) posted = [...MANUAL_SEED_IDS];
     const postedSet = new Set(posted.map(String));
 
-    const candidates = pickCandidates(videos, postedSet);
+    const candidates = pickCandidates(videos, postedSet)
+      .filter((v) => (CHANNEL_WEIGHT[v.channel] || 1) >= 4); // só canal grande = trailer gigante
     if (!candidates.length) {
-      console.log("  Discord trailers: nenhum trailer destacado novo — nada postado.");
+      console.log("  Discord trailers: nenhum trailer gigante hoje — resumo não postado.");
     } else {
-      let sent = 0;
-      for (const video of candidates) {
-        try {
-          await postTrailerToDiscord(video);
-          posted.push(video.video_id);
-          sent++;
-          console.log(`  Discord trailers: postado: "${discordText(video.title).slice(0, 70)}..." (${video.channel})`);
-        } catch (e) {
-          console.log(`  Discord trailers: FALHOU ao postar "${discordText(video.title).slice(0, 60)}...": ${e.message} (fica para a próxima rodada)`);
-        }
-        await sleep(500);
+      try {
+        const lines = candidates.map((v, i) => `${i + 1}. [${discordText(v.title)}](${v.link}) — ${v.channel}`);
+        const image = await verifyYoutubeThumb(youtubeThumbUrl(candidates[0].video_id));
+        const res = await fetch(WEBHOOK_URL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            content: "🎬 **TRAILERS DO DIA — só os gigantes**",
+            embeds: [{
+              title: "🎬 Os trailers mais top de hoje",
+              description: lines.join("\n\n").slice(0, 3500),
+              url: "https://vexgamenews.com.br/?aba=videos",
+              color: DISCORD_COLOR,
+              image: { url: image },
+              footer: { text: "VEXGAME NEWS • resumo diário às 19h" },
+            }],
+          }),
+          signal: AbortSignal.timeout(15000),
+        });
+        if (!res.ok) throw new Error(`Discord HTTP ${res.status}`);
+        for (const v of candidates) posted.push(v.video_id);
+        console.log(`  Discord trailers: RESUMO DO DIA postado com ${candidates.length} trailer(s).`);
+      } catch (e) {
+        console.log(`  Discord trailers: FALHOU ao postar o resumo (${e.message}) — tenta de novo na próxima rodada.`);
+        candidates.length = 0;
       }
-      console.log(`  Discord trailers: ${sent} post(s) enviado(s).`);
     }
 
     // Grava o estado sempre que ele não existe (semeia os manuais) ou
@@ -195,7 +215,7 @@ async function main() {
     if (!stateExists || candidates.length) {
       const kept = [...new Set(posted.map(String))].slice(-STATE_KEEP);
       const sentAny = candidates.some((v) => posted.map(String).includes(String(v.video_id)));
-      writeFileSync(statePath, JSON.stringify({ updated: new Date().toISOString(), last_posted_at: sentAny ? new Date().toISOString() : lastPostedAt, posted: kept }, null, 2) + "\n");
+      writeFileSync(statePath, JSON.stringify({ updated: new Date().toISOString(), last_posted_at: sentAny ? new Date().toISOString() : lastPostedAt, digest_day: sentAny ? day : digestDay, posted: kept }, null, 2) + "\n");
       console.log(`  Discord trailers: estado gravado em ${STATE_FILE} (${kept.length} ids guardados).`);
     }
   } catch (e) {
