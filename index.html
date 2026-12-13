@@ -1187,7 +1187,7 @@ img{max-width:100%}
     <div class="brand"><h1><span class="logo-vex">VEXGAME</span> <span class="logo-news">NEWS</span><span class="live-pill"><i></i>AO VIVO 24H</span></h1>
     <small>Apresentado por Vex — notícias de games em português</small></div>
     <div class="search head-search" id="search-bar"><input id="q" type="search" placeholder="Buscar notícia, jogo..." aria-label="Buscar notícia ou jogo" oninput="headerSearch()"></div>
-    <div class="top-actions">
+    <div class="top-actions"><button onclick="showTab('news');window.scrollTo({top:0,behavior:'smooth'})" style="background:linear-gradient(90deg,#b3121f,#7b2ff7);color:#fff;border:1px solid #ffd400;border-radius:999px;padding:8px 16px;font-weight:800;cursor:pointer;white-space:nowrap">🏠 Início</button>
       <span class="install-wrap" id="install-wrap"><button class="install-btn" id="install-btn" type="button" onclick="installApp()" aria-label="Instalar o app do VEXGAME NEWS">📱 Instalar o app</button><button class="install-x" type="button" onclick="dismissInstall()" aria-label="Dispensar sugestão de instalar o app">✕</button></span>
       <span class="lang-group" role="group" aria-label="Idioma do site / Site language / Idioma del sitio"><button class="lang-btn" id="lang-pt" type="button" onclick="setLang('pt')" aria-label="Português">🇧🇷 PT</button><button class="lang-btn" id="lang-en" type="button" onclick="setLang('en')" aria-label="English">🇺🇸 EN</button><button class="lang-btn" id="lang-es" type="button" onclick="setLang('es')" aria-label="Español">🇪🇸 ES</button></span><span id="google_translate_element" aria-hidden="true"></span>
       <span class="bell-wrap"><button class="bell-btn" id="bell-btn" type="button" onclick="toggleBellPanel(event)" aria-label="Alertas de preço e jogos grátis" aria-haspopup="true" aria-expanded="false">🔔<span class="bell-badge" id="bell-badge" aria-hidden="true"></span></button><div class="bell-panel" id="bell-panel" role="menu" aria-label="Suas novidades"></div></span>
@@ -1229,7 +1229,7 @@ img{max-width:100%}
     <div class="grid" id="vgrid" style="padding-top:16px"></div>
   </div>
   <div id="vexyt-view" style="display:none">
-    <div class="deals-head"><button onclick="showTab('news');window.scrollTo({top:0,behavior:'smooth'})" style="background:linear-gradient(90deg,#b3121f,#7b2ff7);color:#fff;border:1px solid #ffd400;border-radius:999px;padding:9px 18px;font-weight:800;cursor:pointer;margin-bottom:10px">🏠 Voltar ao Início</button>
+    <div class="deals-head">
       <div class="kicker" style="color:#ffd76a;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase">📺 Canal oficial no YouTube</div>
       <h2>VÍDEOS DO VEX</h2>
       <p>Notícia gamer direto e sem enrolação, toda semana. Assiste aqui mesmo e já se inscreve pra não perder nenhum!</p>
@@ -1242,7 +1242,7 @@ img{max-width:100%}
     <div class="vexyt-shorts" id="vexyt-shorts"></div>
   </div>
   <div id="nostalgia-view" style="display:none">
-    <div class="deals-head"><button onclick="showTab('news');window.scrollTo({top:0,behavior:'smooth'})" style="background:linear-gradient(90deg,#b3121f,#7b2ff7);color:#fff;border:1px solid #ffd400;border-radius:999px;padding:9px 18px;font-weight:800;cursor:pointer;margin-bottom:10px">🏠 Voltar ao Início</button>
+    <div class="deals-head">
       <div class="kicker" style="color:#ffd76a;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase">🎧 Parceria VEXGAME NEWS × Nostalgia Remaster BR</div>
       <h2>NOSTALGIA</h2>
       <p>Aberturas clássicas de desenhos restauradas em 4K, com cover em português — Jetix, Cartoon Network, TV Globinho e Nickelodeon. Resgatar a magia da infância com a qualidade que ela merece.</p>
@@ -1256,7 +1256,7 @@ img{max-width:100%}
     <p style="color:var(--muted);font-size:13px;padding:14px 0 20px">Vídeos do canal parceiro <a href="https://www.youtube.com/@nostalgiaremasterbr" target="_blank" rel="noopener">Nostalgia Remaster BR</a> no YouTube.</p>
   </div>
   <div id="deals-view" style="display:none">
-    <div class="deals-head"><button onclick="showTab('news');window.scrollTo({top:0,behavior:'smooth'})" style="background:linear-gradient(90deg,#b3121f,#7b2ff7);color:#fff;border:1px solid #ffd400;border-radius:999px;padding:9px 18px;font-weight:800;cursor:pointer;margin-bottom:10px">🏠 Voltar ao Início</button>
+    <div class="deals-head">
       <div class="kicker" style="color:#bbf7d0;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.9)">🏷️ Ofertas verificadas • Atualizado <span id="deals-date"></span></div>
       <h2>PROMOÇÕES DE GAMES</h2>
       <p>Os melhores descontos do momento — tudo em reais (R$). O preço é o da loja na hora da conferência e pode mudar.</p>
