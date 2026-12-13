@@ -1290,6 +1290,12 @@ const BODY_JUNK_PATTERNS = [
   /sign up/i,
   /\bcookie\b/i,
   /all rights reserved/i,
+  /apareceu primeiro em/i,
+  /^o post .* apareceu/i,
+  /leia tamb[ée]m/i,
+  /veja tamb[ée]m/i,
+  /siga (o|a) .* (no|na) (instagram|twitter|x|facebook|youtube)/i,
+  /compartilhe (esta|essa) (mat[ée]ria|not[íi]cia)/i,
   /^by\s+\S+.*published/i,
   /published\s+(on\s+)?(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\w*/i,
   /alert\(|console\.error|a\]:text-inherit/i,
@@ -1318,11 +1324,14 @@ function extractArticleBody(html) {
   // Tira blocos que nunca são texto da matéria (script, menu, rodapé,
   // figuras/legendas, formulários de newsletter, conteúdo relacionado).
   scope = scope.replace(/<(script|style|noscript|aside|nav|footer|header|figure|figcaption|form)[\s\S]*?<\/\1>/gi, " ");
-  const paras = [...scope.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)]
-    .map((m) => stripHtml(m[1]))
+  // Parágrafos + itens de lista + subtítulos, na ordem da página:
+  // lista de jogos/preços é o coração de muita matéria e sumia antes.
+  const paras = [...scope.matchAll(/<(p|li|h2|h3)[^>]*>([\s\S]*?)<\/\1>/gi)]
+    .map((m) => { const t = stripHtml(m[2]); return m[1].toLowerCase() === "li" && t ? "• " + t : t; })
     .filter((t) => t);
   const kept = [];
   for (const t of paras) {
+    if (t.startsWith("• ")) { if (t.length >= 4) kept.push(t); continue; }
     if (isJunkParagraph(t)) continue;
     // Depois de 3 parágrafos bons, um parágrafo sem ponto final costuma
     // ser o título de uma matéria relacionada — dali para frente não é
@@ -2146,7 +2155,7 @@ async function main() {
   const manualById = new Map(manualArticles.map((a) => [String(a.id), a]));
   // Na lista de artigos vão só os campos do card; corpo/resumo/pontos
   // vivem no full-articles.js (montado a partir do manualById).
-  manualArticles = manualArticles.map(({ body, summary, key_points, ...card }) => card);
+  manualArticles = manualArticles.map(({ body, summary, key_points, vex_opinion, ...card }) => card);
   const seenLinks = new Set(existing.map((a) => normalizeLink(a.link)));
   for (const a of manualArticles) seenLinks.add(normalizeLink(a.link));
   let maxId = existing.reduce((m, a) => Math.max(m, a.id || 0), 0);
@@ -2526,7 +2535,7 @@ async function main() {
     const prev = existingFull[id];
     const manual = manualById.get(id);
     if (manual && manual.body) {
-      full[id] = { body: manual.body, summary: manual.summary || a.excerpt, key_points: manual.key_points || [] };
+      full[id] = { body: manual.body, summary: manual.summary || a.excerpt, key_points: manual.key_points || [], vex_opinion: manual.vex_opinion || "" };
     } else if (br && br.body) {
       // Texto completo conseguido nesta rodada (novo ou backfill).
       full[id] = { body: br.body, summary: (prev && prev.summary) || a.excerpt, key_points: br.key_points };
