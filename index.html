@@ -2161,7 +2161,7 @@ function vexShortCard(v){
   return `<article class="vexyt-short" onclick="openVexYt('${v.video_id}')">
     <div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg" alt="Capa do Short ${esc(v.title)}" loading="lazy" decoding="async"><span class="play">▶</span></div>
     <h3>${esc(v.title)}</h3>
-    <div class="meta"><span class="src">SHORT</span>${v.views?`<span>${esc(v.views)}</span>`:}<span>${relTime(v.published_at)}</span></div>
+    <div class="meta"><span class="src">SHORT</span>${v.views?`<span>${esc(v.views)}</span>`:''}<span>${relTime(v.published_at)}</span></div>
   </article>`;
 }
 function renderVexYt(){
