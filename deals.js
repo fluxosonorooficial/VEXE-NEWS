@@ -1,5 +1,5 @@
 window.VEX_DEALS = {
- "generated_at": "13/12/2026, 03:36:22 (Brasília)",
+ "generated_at": "13/12/2026, 08:14:54 (Brasília)",
  "steam_br": [
   {
    "title": "Dying Light 2 Stay Human: Reloaded Edition",
@@ -78,6 +78,16 @@ window.VEX_DEALS = {
    "store": "Steam",
    "currency": "BRL",
    "link": "https://store.steampowered.com/app/361420/?cc=br",
+   "saleLabel": "R$ 8,89",
+   "normalLabel": "R$ 88,99"
+  },
+  {
+   "title": "HITMAN World of Assassination",
+   "discount": 90,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/header.jpg",
+   "store": "Steam",
+   "currency": "BRL",
+   "link": "https://store.steampowered.com/app/1659040/?cc=br",
    "saleLabel": "R$ 8,89",
    "normalLabel": "R$ 88,99"
   },
@@ -170,6 +180,16 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/952060/?cc=br",
    "saleLabel": "R$ 33,80",
    "normalLabel": "R$ 169,00"
+  },
+  {
+   "title": "Fallout 76",
+   "discount": 80,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/header.jpg",
+   "store": "Steam",
+   "currency": "BRL",
+   "link": "https://store.steampowered.com/app/1151340/?cc=br",
+   "saleLabel": "R$ 31,00",
+   "normalLabel": "R$ 155,00"
   },
   {
    "title": "Remnant: From the Ashes",
@@ -282,14 +302,14 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 89,99"
   },
   {
-   "title": "Resident Evil 5",
+   "title": "Assassin's Creed® Syndicate",
    "discount": 75,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/header.jpg",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368500/header.jpg",
    "store": "Steam",
    "currency": "BRL",
-   "link": "https://store.steampowered.com/app/21690/?cc=br",
-   "saleLabel": "R$ 22,25",
-   "normalLabel": "R$ 89,00"
+   "link": "https://store.steampowered.com/app/368500/?cc=br",
+   "saleLabel": "R$ 22,49",
+   "normalLabel": "R$ 89,99"
   },
   {
    "title": "Resident Evil 6",
@@ -380,26 +400,6 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/8870/?cc=br",
    "saleLabel": "R$ 10,50",
    "normalLabel": "R$ 29,99"
-  },
-  {
-   "title": "EA SPORTS FC™ 27",
-   "discount": 60,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1796407205",
-   "store": "Steam",
-   "currency": "BRL",
-   "link": "https://store.steampowered.com/app/4080220/?cc=br",
-   "saleLabel": "R$ 171,60",
-   "normalLabel": "R$ 429,00"
-  },
-  {
-   "title": "Assassin’s Creed Shadows",
-   "discount": 60,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/header.jpg",
-   "store": "Steam",
-   "currency": "BRL",
-   "link": "https://store.steampowered.com/app/3159330/?cc=br",
-   "saleLabel": "R$ 139,99",
-   "normalLabel": "R$ 349,99"
   }
  ],
  "nuuvem_br": [
@@ -717,16 +717,6 @@ window.VEX_DEALS = {
    "lowestLabel": "R$ 344,40"
   },
   {
-   "title": "SnowRunner - 5-Year Anniversary Edition",
-   "image": "https://gaming-cdn.com/images/products/20385/616x353/snowrunner-5-year-anniversary-edition-pc-mac-steam-cover.jpg",
-   "store": "Instant Gaming",
-   "currency": "BRL",
-   "link": "https://www.instant-gaming.com/pt/20385-snowrunner-5-year-anniversary-edition-pc-mac-steam/",
-   "saleLabel": "R$ 344,77",
-   "normalLabel": "R$ 770,12",
-   "discount": 55
-  },
-  {
    "title": "Sid Meier's Civilization VII Settler's Edition",
    "image": "https://gaming-cdn.com/images/products/20163/616x353/sid-meier-s-civilization-vii-settler-s-edition-pc-steam-cover.jpg",
    "store": "Instant Gaming",
@@ -1025,6 +1015,17 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 378,94",
    "normalLabel": "R$ 559,12",
    "discount": 32
+  },
+  {
+   "title": "Battlefield 6 Phantom Edition",
+   "image": "https://gaming-cdn.com/images/products/20306/616x353/battlefield-6-phantom-edition-xbox-series-x-s-microsoft-store-cover.jpg",
+   "store": "Instant Gaming",
+   "currency": "BRL",
+   "link": "https://www.instant-gaming.com/pt/20306-battlefield-6-phantom-edition-xbox-series-x-s-microsoft-store/",
+   "saleLabel": "R$ 470,90",
+   "normalLabel": "R$ 683,39",
+   "discount": 31,
+   "lowestLabel": "R$ 380,33"
   }
  ],
  "gog_br": [
@@ -1040,11 +1041,53 @@ window.VEX_DEALS = {
    "lowestLabel": "R$ 11,32"
   },
   {
+   "title": "Metro Exodus",
+   "image": "https://images.gog-statics.com/aaa1e5ec33d0c403029807a1e234460c79dc5c27b634dade9e3d4e9dc7778d2a.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/metro_exodus",
+   "saleLabel": "R$ 17,22",
+   "normalLabel": "R$ 172,67",
+   "discount": 90
+  },
+  {
    "title": "The Saboteur™",
    "image": "https://images.gog-statics.com/9a75d59eaa74cc18c107944890a824fdac9decc652c126b1de6a0f427b311bb0.png",
    "store": "GOG",
    "currency": "BRL",
    "link": "https://www.gog.com/pt/game/saboteur",
+   "saleLabel": "R$ 11,46",
+   "normalLabel": "R$ 115,10",
+   "discount": 90,
+   "lowestLabel": "R$ 11,32"
+  },
+  {
+   "title": "Planet of Lana",
+   "image": "https://images.gog-statics.com/015a405c56e48665bf9f4eda64ede22b3cfcbf3b598af8baadd3ffe292864005.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/planet_of_lana",
+   "saleLabel": "R$ 11,46",
+   "normalLabel": "R$ 115,10",
+   "discount": 90
+  },
+  {
+   "title": "Hitman: Codename 47",
+   "image": "https://images.gog-statics.com/e2f458e5d9f469a604aeb9438df998f74f78bc39c38b77b4c6f05e463ce800d8.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/hitman_codename_47",
+   "saleLabel": "R$ 4,55",
+   "normalLabel": "R$ 46,00",
+   "discount": 90,
+   "lowestLabel": "R$ 4,51"
+  },
+  {
+   "title": "Hitman: Absolution",
+   "image": "https://images.gog-statics.com/6f11f7a9ddfa5aca0cdbdeaaa4200e691f2560432d6e9ab555007d0125ac8e77.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/hitman_absolution",
    "saleLabel": "R$ 11,46",
    "normalLabel": "R$ 115,10",
    "discount": 90,
@@ -1058,37 +1101,6 @@ window.VEX_DEALS = {
    "link": "https://www.gog.com/pt/game/dome_keeper",
    "saleLabel": "R$ 10,31",
    "normalLabel": "R$ 103,58",
-   "discount": 90
-  },
-  {
-   "title": "Beyond: Two Souls",
-   "image": "https://images.gog-statics.com/772ab02feb2bea32e935ecaa9c202b15e084142fe444ea474e16dca75140c904.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/beyond_two_souls",
-   "saleLabel": "R$ 11,46",
-   "normalLabel": "R$ 115,10",
-   "discount": 90
-  },
-  {
-   "title": "Hitman: Blood Money",
-   "image": "https://images.gog-statics.com/cec1348b3067dec876242af1a972eedc6e7dad695b724a130914ec85a68ec8b7.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/hitman_blood_money",
-   "saleLabel": "R$ 5,70",
-   "normalLabel": "R$ 57,52",
-   "discount": 90,
-   "lowestLabel": "R$ 5,63"
-  },
-  {
-   "title": "Bendy: Lone Wolf",
-   "image": "https://images.gog-statics.com/d2dd57f3c6182429129cbf2172f386129dd050d7afeb97e79040e38d1267b695.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/bendy_lone_wolf",
-   "saleLabel": "R$ 11,46",
-   "normalLabel": "R$ 115,10",
    "discount": 90
   },
   {
@@ -1158,6 +1170,16 @@ window.VEX_DEALS = {
    "lowestLabel": "R$ 17,21"
   },
   {
+   "title": "Wizardry 8",
+   "image": "https://images.gog-statics.com/e4022bb6089e97082e99612ffa1dc0c407344a2d899eb6ed524565e650384939.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/wizardry_8",
+   "saleLabel": "R$ 8,58",
+   "normalLabel": "R$ 57,52",
+   "discount": 85
+  },
+  {
    "title": "Mad Max",
    "image": "https://images.gog-statics.com/0c95b9a655f85c2d73032cc90854dd5a88fabcd5cd313d3f64eae157f14f77c9.png",
    "store": "GOG",
@@ -1180,25 +1202,35 @@ window.VEX_DEALS = {
    "lowestLabel": "R$ 17,01"
   },
   {
-   "title": "Saints Row 2",
-   "image": "https://images.gog-statics.com/e5054aacbe4d66cc91783dfe5d2eb996e49d08523f8ed6f2cb07bd9cc747aed2.png",
+   "title": "Populous™: The Beginning",
+   "image": "https://images.gog-statics.com/d69af1e81db480da6cf87cc8e5a8d7fbc15faefc204a47b5434ef147c3cc966b.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/saints_row_2",
-   "saleLabel": "R$ 8,58",
-   "normalLabel": "R$ 57,52",
-   "discount": 85,
-   "lowestLabel": "R$ 8,48"
+   "link": "https://www.gog.com/pt/game/populous_the_beginning",
+   "saleLabel": "R$ 5,70",
+   "normalLabel": "R$ 34,49",
+   "discount": 83,
+   "lowestLabel": "R$ 5,63"
   },
   {
-   "title": "Romancing SaGa 3™",
-   "image": "https://images.gog-statics.com/e098e9eb2a451336427bfc8c14d9c9c040b3ef1e83f8145a8a0d7ece1897debb.png",
+   "title": "Dungeon Keeper™ 2",
+   "image": "https://images.gog-statics.com/3f85f1590f99c8d3ff5c70321fd15e7f7b9e3db71d409bcf7549ae53934374d1.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/romancing_saga_3",
-   "saleLabel": "R$ 29,88",
-   "normalLabel": "R$ 166,92",
-   "discount": 82
+   "link": "https://www.gog.com/pt/game/dungeon_keeper_2",
+   "saleLabel": "R$ 5,70",
+   "normalLabel": "R$ 34,49",
+   "discount": 83
+  },
+  {
+   "title": "Dungeon Keeper Gold™",
+   "image": "https://images.gog-statics.com/59d47094960f0ba6b8712a046a2022ba23c8047bc4c75fda94d6c8b2304e4794.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/dungeon_keeper",
+   "saleLabel": "R$ 5,70",
+   "normalLabel": "R$ 34,49",
+   "discount": 83
   },
   {
    "title": "The Elder Scrolls V: Skyrim Special Edition",
@@ -1221,13 +1253,13 @@ window.VEX_DEALS = {
    "discount": 80
   },
   {
-   "title": "LOOM™",
-   "image": "https://images.gog-statics.com/b2f038a55cb9c35a28bee435c471c44c04972311d0aa7eedf534db5e39fa5635.png",
+   "title": "Kane and Lynch: Dead Men™",
+   "image": "https://images.gog-statics.com/6b2fe11ee80352fcdcfbff89568c6886b447a6b34729426a8c7b0cc3d737b387.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/loom",
-   "saleLabel": "R$ 6,85",
-   "normalLabel": "R$ 34,49",
+   "link": "https://www.gog.com/pt/game/kane_and_lynch_dead_men",
+   "saleLabel": "R$ 8,00",
+   "normalLabel": "R$ 40,25",
    "discount": 80
   },
   {
@@ -1261,16 +1293,6 @@ window.VEX_DEALS = {
    "discount": 80
   },
   {
-   "title": "LEGO® The Lord of the Rings™",
-   "image": "https://images.gog-statics.com/7820c4b577553997327cf5919e1628fc052062e1c4af421992b3d35a7944c7b6.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/lego_the_lord_of_the_rings",
-   "saleLabel": "R$ 22,97",
-   "normalLabel": "R$ 115,10",
-   "discount": 80
-  },
-  {
    "title": "Chained Echoes",
    "image": "https://images.gog-statics.com/bae509451b3d59798b99d09271a9e244420bfb69abbf68ee81118fca3b012cf4.png",
    "store": "GOG",
@@ -1282,43 +1304,33 @@ window.VEX_DEALS = {
    "lowestLabel": "R$ 28,39"
   },
   {
-   "title": "CrossCode",
-   "image": "https://images.gog-statics.com/e2c6641351abb0bd4c9e97c3506cde372365a3efac06df0e9734624928dc3035.png",
+   "title": "Stronghold Crusader HD",
+   "image": "https://images.gog-statics.com/1d95dd25478d99ab214ad695e18f860ddd2a958a2a8be80e0b2a2dc746351e23.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/crosscode",
+   "link": "https://www.gog.com/pt/game/stronghold_crusader",
+   "saleLabel": "R$ 11,46",
+   "normalLabel": "R$ 57,52",
+   "discount": 80
+  },
+  {
+   "title": "LOOM™",
+   "image": "https://images.gog-statics.com/b2f038a55cb9c35a28bee435c471c44c04972311d0aa7eedf534db5e39fa5635.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/loom",
+   "saleLabel": "R$ 6,85",
+   "normalLabel": "R$ 34,49",
+   "discount": 80
+  },
+  {
+   "title": "Icewind Dale: Enhanced Edition",
+   "image": "https://images.gog-statics.com/07b99d39695f0b08d82487a86cfb784fe880da91dd53c0dc9269017a069c22f9.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/icewind_dale_enhanced_edition",
    "saleLabel": "R$ 22,97",
    "normalLabel": "R$ 115,10",
-   "discount": 80
-  },
-  {
-   "title": "Middle-earth™: Shadow of Mordor™ Game of the Year Edition",
-   "image": "https://images.gog-statics.com/455ff8097ca01fe893703d38b20f46bc9a539765256f9755ea9e592f48938763.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/middleearth_shadow_of_mordor",
-   "saleLabel": "R$ 22,97",
-   "normalLabel": "R$ 115,10",
-   "discount": 80
-  },
-  {
-   "title": "Kane and Lynch: Dead Men™",
-   "image": "https://images.gog-statics.com/6b2fe11ee80352fcdcfbff89568c6886b447a6b34729426a8c7b0cc3d737b387.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/kane_and_lynch_dead_men",
-   "saleLabel": "R$ 8,00",
-   "normalLabel": "R$ 40,25",
-   "discount": 80
-  },
-  {
-   "title": "Sid Meier's Civilization IV®: The Complete Edition",
-   "image": "https://images.gog-statics.com/37ac843afc2b6d5f3b3b600483948cfc0f849a7c20a95adfcefe5c2b73caa4e7.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/sid_meiers_civilization_iv_the_complete_edition",
-   "saleLabel": "R$ 34,49",
-   "normalLabel": "R$ 172,67",
    "discount": 80
   },
   {
@@ -1327,16 +1339,6 @@ window.VEX_DEALS = {
    "store": "GOG",
    "currency": "BRL",
    "link": "https://www.gog.com/pt/game/rayman_3_hoodlum_havoc",
-   "saleLabel": "R$ 8,00",
-   "normalLabel": "R$ 34,49",
-   "discount": 77
-  },
-  {
-   "title": "Nox™",
-   "image": "https://images.gog-statics.com/319f768899cd2190b977fc0b420ccb2169b375e14a43c3d88a4f2d740d1da6e7.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/nox",
    "saleLabel": "R$ 8,00",
    "normalLabel": "R$ 34,49",
    "discount": 77
@@ -1410,7 +1412,7 @@ window.VEX_DEALS = {
    "discount": 90
   },
   {
-   "title": "METRO Exodus",
+   "title": "METRO Exodus (Xbox)",
    "image": "https://store-images.s-microsoft.com/image/apps.857.65642028844779555.c518e652-fc85-4d6e-99a2-3e9ae1656a91.cf450892-9317-48fe-8d3b-f6083c6c5d9a?w=616&h=353",
    "store": "Xbox",
    "platform": "Xbox",
@@ -1830,6 +1832,17 @@ window.VEX_DEALS = {
    "discount": 90
   },
   {
+   "title": "Metro Exodus Gold Edition (PlayStation)",
+   "image": "https://image.api.playstation.com/vulcan/img/rnd/202011/0414/jphJwSUZ47ay08p8WWS3JKrG.png",
+   "store": "PlayStation",
+   "platform": "PS4 / PS5",
+   "currency": "BRL",
+   "link": "https://store.playstation.com/pt-br/product/UP2047-PPSA02395_00-821MEEGOLDEDGEN9",
+   "saleLabel": "R$ 21,49",
+   "normalLabel": "R$ 214,90",
+   "discount": 90
+  },
+  {
    "title": "LEGO® NINJAGO® O Filme: Video Game",
    "image": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/Ca4Ktnlx0l3iWZWEg9jHFyWJ.png",
    "store": "PlayStation",
@@ -1992,17 +2005,6 @@ window.VEX_DEALS = {
    "link": "https://store.playstation.com/pt-br/product/UP2047-CUSA01012_00-HOMEFRONT2000000",
    "saleLabel": "R$ 7,15",
    "normalLabel": "R$ 71,50",
-   "discount": 90
-  },
-  {
-   "title": "Deadlight: Director's Cut",
-   "image": "https://image.api.playstation.com/cdn/UP2047/CUSA04460_00/dqqGA7HzjpT0gnCKzb81M2D1V7cAxLA0.png",
-   "store": "PlayStation",
-   "platform": "PS4",
-   "currency": "BRL",
-   "link": "https://store.playstation.com/pt-br/product/UP2047-CUSA04460_00-DEADLIGHTPS40100",
-   "saleLabel": "R$ 6,25",
-   "normalLabel": "R$ 62,50",
    "discount": 90
   }
  ],
@@ -2384,7 +2386,7 @@ window.VEX_DEALS = {
    },
    {
     "title": "ROB RUN",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/0cef00dbfabf5f15adbf8b18e84cc8ef53dce963/capsule_231x87.jpg?t=1795595062",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4262460/0cef00dbfabf5f15adbf8b18e84cc8ef53dce963/capsule_231x87.jpg?t=1795595062",
     "store": "Steam",
     "link": "https://store.steampowered.com/app/4262460/?cc=br"
    },
@@ -2401,16 +2403,16 @@ window.VEX_DEALS = {
     "link": "https://store.steampowered.com/app/2767030/?cc=br"
    },
    {
+    "title": "AION 2",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3393110/50275f9ab2067b40475999a7274274a1c98532fb/capsule_231x87.jpg?t=1797007685",
+    "store": "Steam",
+    "link": "https://store.steampowered.com/app/3393110/?cc=br"
+   },
+   {
     "title": "PUBG: BATTLEGROUNDS",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/header.jpg",
     "store": "Steam",
     "link": "https://store.steampowered.com/app/578080/?cc=br"
-   },
-   {
-    "title": "AION 2",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3393110/50275f9ab2067b40475999a7274274a1c98532fb/capsule_231x87.jpg?t=1797007685",
-    "store": "Steam",
-    "link": "https://store.steampowered.com/app/3393110/?cc=br"
    }
   ]
  }
