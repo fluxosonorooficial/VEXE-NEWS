@@ -976,6 +976,10 @@ header .top{padding-top:6px;padding-bottom:6px}
 .vex-gallery figcaption{padding:14px 16px}
 .vex-gallery figcaption b{display:block;font-size:18px;margin-bottom:4px}
 .vex-gallery figcaption span{color:var(--muted,#b8b8cc);font-size:15px;line-height:1.55}
+/* 🖼️ ABA GALERIAS (13/12/2026) — botão destacado + selo nos cards da aba */
+#tab-galerias{border-color:#ffd400 !important;color:#ffd76a !important;box-shadow:0 0 0 1px rgba(255,212,0,.35),0 4px 16px rgba(255,140,0,.25)}
+#tab-galerias.active{background:linear-gradient(90deg,#b3121f,#7b2ff7) !important;color:#fff !important;border-color:#ffd400 !important}
+.gal-tag{display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:bottom;background:linear-gradient(90deg,#7b2ff7,#e91e63);color:#fff;font-size:11px;font-weight:800;padding:2px 8px;border-radius:5px}
 .vex-opinion{background:linear-gradient(135deg,rgba(123,47,247,.18),rgba(233,30,99,.12));border:1px solid rgba(183,47,242,.45);border-radius:16px;padding:16px;margin:18px 0}
 .vex-opinion b{color:#ffd400}
 .vex-opinion p{margin:8px 0 0}
@@ -1218,6 +1222,7 @@ img{max-width:100%}
     <button id="tab-rel" onclick="showTab('rel')">📅 Lançamentos</button>
     <button id="tab-videos" onclick="showTab('videos')">🎬 Gameplay &amp; Trailers</button>
     <button id="tab-vexyt" onclick="showTab('vexyt')">📺 Vídeos do Vex</button>
+    <button id="tab-galerias" onclick="showTab('galerias')">🖼️ Galerias</button>
     <button id="tab-nostalgia" onclick="showTab('nostalgia')">🎧 Nostalgia</button>
     
     <button id="tab-deals" onclick="showTab('deals')">🏷️ Promoções</button>
@@ -1258,6 +1263,15 @@ img{max-width:100%}
     <div class="grid" id="vexyt-grid" style="padding-top:8px"></div>
     <h3 class="vexyt-sec">📱 Shorts verticais</h3>
     <div class="vexyt-shorts" id="vexyt-shorts"></div>
+  </div>
+  <div id="galerias-view" style="display:none">
+    <div class="deals-head">
+      <div class="kicker" style="color:#ffd76a;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase">🖼️ Galeria de imagens</div>
+      <h2>GALERIAS</h2>
+      <p>Jogos, filmes e animes em galeria: imagem grande, legenda de cada uma e o olhar da redação. Toque num card para abrir a galeria completa.</p>
+    </div>
+    <div class="grid" id="galerias-grid" style="padding-top:8px"></div>
+    <p style="color:var(--muted);font-size:13px;padding-bottom:20px">Mostrando <span id="galerias-count"></span> galerias da redação.</p>
   </div>
   <div id="nostalgia-view" style="display:none">
     <div class="deals-head">
@@ -1466,6 +1480,7 @@ function showTab(t){ window.scrollTo(0,0); try{ localStorage.setItem('vex-tab',t
   document.getElementById('videos-view').style.display=t==='videos'?'block':'none';
   document.getElementById('vexyt-view').style.display=t==='vexyt'?'block':'none';
   document.getElementById('nostalgia-view').style.display=t==='nostalgia'?'block':'none';
+  var gv=document.getElementById('galerias-view'); if(gv) gv.style.display=t==='galerias'?'block':'none';
   var pv=document.getElementById('parcerias-view'); if(pv) pv.style.display=t==='parcerias'?'block':'none';
   document.getElementById('deals-view').style.display=t==='deals'?'block':'none';
   document.getElementById('rel-view').style.display=t==='rel'?'block':'none';
@@ -1474,7 +1489,7 @@ function showTab(t){ window.scrollTo(0,0); try{ localStorage.setItem('vex-tab',t
   document.getElementById('tab-news').classList.toggle('active',t==='news');
   document.getElementById('tab-videos').classList.toggle('active',t==='videos');
   document.getElementById('tab-vexyt').classList.toggle('active',t==='vexyt');
-  document.getElementById('tab-nostalgia').classList.toggle('active',t==='nostalgia');
+  document.getElementById('tab-galerias').classList.toggle('active',t==='galerias');document.getElementById('tab-nostalgia').classList.toggle('active',t==='nostalgia');
   document.getElementById('tab-deals').classList.toggle('active',t==='deals');
   document.getElementById('tab-rel').classList.toggle('active',t==='rel');
   document.getElementById('tab-reviews').classList.toggle('active',t==='reviews');
@@ -1482,6 +1497,7 @@ function showTab(t){ window.scrollTo(0,0); try{ localStorage.setItem('vex-tab',t
   if(t==='videos')renderVideos();
   if(t==='vexyt')renderVexYt();
   if(t==='nostalgia')renderNostalgia();
+  if(t==='galerias')renderGalerias();
   if(t==='deals')renderDeals();
   if(t==='rel')renderRel();
   if(t==='reviews')renderReviews();
@@ -2077,6 +2093,32 @@ function galleryHtml(f){
   if(!g.length) return '';
   return `<div class="vex-gallery"><h3>🖼️ Galeria — ${g.length} imagens</h3>${g.map((x,i)=>`<figure><div class="gal-media"><img src="${esc(x.image)}" alt="${esc(x.title||'')}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"><span class="gal-num">${i+1}/${g.length}</span></div><figcaption><b>${esc(x.title||'')}</b><span>${esc(x.caption||'')}</span></figcaption></figure>`).join('')}</div>`;
 }
+/* 🖼️ ABA GALERIAS — lista as matérias que têm galeria de imagens.
+   Quem tem galeria: marcador leve has_gallery no card (robô de notícias)
+   OU gallery no full-articles.js (FULL) — os dois caminhos, para a aba
+   funcionar mesmo antes da primeira rodada do robô com o marcador. */
+function galleryCount(a){
+  const f=FULL[a.id];
+  return (f&&Array.isArray(f.gallery))?f.gallery.filter(x=>x&&typeof x.image==='string'&&x.image.startsWith('https://')).length:0;
+}
+function renderGalerias(){
+  const grid=document.getElementById('galerias-grid'); if(!grid) return;
+  const list=ARTICLES.filter(a=>a&&(a.has_gallery||galleryCount(a)>0))
+    .sort((x,y)=>new Date(y.published_at)-new Date(x.published_at));
+  const countEl=document.getElementById('galerias-count');
+  if(countEl) countEl.textContent=list.length;
+  grid.innerHTML=list.map(a=>{
+    const n=galleryCount(a);
+    return `
+    <article class="card" onclick="openArticle(${a.id})">
+      ${cardCover(a)}
+      <div class="meta">${a.source==='VEXGAME NEWS'?'<span class="src-own">⭐ EXCLUSIVO VEXGAME NEWS</span>':`<span class="src-txt">${esc(a.source.toUpperCase())}</span>`}<span>• ${relTime(a.published_at)}</span><span>• ${readMins(a)} min de leitura</span></div>
+      <h3>${esc(a.title)}</h3><p class="excerpt">${esc(a.excerpt)}</p>
+      <p class="tag-line"><span class="gal-tag">🖼️ ${n?'Galeria com '+n+' imagens':'Galeria de imagens'}</span></p>
+      <div class="share-icons" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div>
+    </article>`;
+  }).join('') || '<p class="empty">Nenhuma galeria publicada ainda. Volta já já que vem galeria nova por aí! 🖼️</p>';
+}
 function openArticle(id){
   const a=ARTICLES.find(x=>x.id===id); if(!a)return;
   regClick(id); // 🔥 Mais lidas: conta o clique neste aparelho
@@ -2140,6 +2182,7 @@ function toggleSave(id, ev){
   const rb=document.getElementById('reader-save-btn');
   if(rb){ const saved=isSaved(id); rb.textContent=saved?'★ Salvo':'☆ Salvar'; rb.classList.toggle('saved',saved); }
   render();
+  if(typeof renderGalerias==='function') renderGalerias();
 }
 /* ⭐ REVIEWS — notas da crítica (Metacritic). Para adicionar um jogo,
    basta incluir um item no array REVIEWS abaixo, no mesmo formato. */
@@ -3025,7 +3068,7 @@ renderTga();
 // Link direto para uma matéria: https://vexgamenews.com.br/?noticia=<id>
 // (é o link que os botões de compartilhar usam). Abre a matéria na hora.
 window.addEventListener('popstate', function(){ const r=document.getElementById('reader'); if(r && r.classList.contains('open')){ r.classList.remove('open'); } });
-(function(){ try{ const q = new URLSearchParams(location.search); const id = parseInt(q.get('noticia') || '', 10); if(id && ARTICLES.some(a=>a.id===id)){ try{ history.replaceState(null,'',SITE_URL+'/'); }catch(e){} openArticle(id); } const aba=q.get('aba')||localStorage.getItem('vex-tab')||''; if(['videos','vexyt','nostalgia','deals','rel','reviews','tga'].includes(aba)) showTab(aba); const rid = q.get('lancamento') || ''; if(rid && REL.some(g=>g.id===rid)){ showTab('rel'); openRel(rid); } const pid = q.get('promocao') || ''; if(pid){ showTab('deals'); setTimeout(function(){ const el = document.querySelector('[data-deal="'+pid+'"]'); if(el){ el.scrollIntoView({behavior:'smooth', block:'center'}); el.classList.add('flash'); setTimeout(function(){ el.classList.remove('flash'); }, 3000); } }, 300); } }catch(e){} })();
+(function(){ try{ const q = new URLSearchParams(location.search); const id = parseInt(q.get('noticia') || '', 10); if(id && ARTICLES.some(a=>a.id===id)){ try{ history.replaceState(null,'',SITE_URL+'/'); }catch(e){} openArticle(id); } const aba=q.get('aba')||localStorage.getItem('vex-tab')||''; if(['videos','vexyt','nostalgia','galerias','deals','rel','reviews','tga'].includes(aba)) showTab(aba); const rid = q.get('lancamento') || ''; if(rid && REL.some(g=>g.id===rid)){ showTab('rel'); openRel(rid); } const pid = q.get('promocao') || ''; if(pid){ showTab('deals'); setTimeout(function(){ const el = document.querySelector('[data-deal="'+pid+'"]'); if(el){ el.scrollIntoView({behavior:'smooth', block:'center'}); el.classList.add('flash'); setTimeout(function(){ el.classList.remove('flash'); }, 3000); } }, 300); } }catch(e){} })();
 </script>
 <script>
   if ('serviceWorker' in navigator) {
@@ -3162,6 +3205,7 @@ function shareRelNative(id){
       render();
       if(typeof renderDeals === 'function') renderDeals();
       if(typeof renderVideos === 'function') renderVideos();
+      if(typeof renderGalerias === 'function') renderGalerias();
       if(typeof renderTgaNews === 'function') renderTgaNews();
       if(typeof renderMaisLidas === 'function') renderMaisLidas();
       if(typeof renderTicker === 'function') renderTicker();
@@ -3401,7 +3445,7 @@ if(VEX_ONESIGNAL_APP_ID) vexPushInit();
         maxId = newMax;
         ARTICLES = items;
         const y = window.scrollY;
-        try{ render(); }catch(e){}
+        try{ render(); if(typeof renderGalerias==='function') renderGalerias(); }catch(e){}
         window.scrollTo(0,y);
         let toast = document.getElementById('new-article-toast');
         if(!toast){ toast=document.createElement('button'); toast.id='new-article-toast'; toast.className='new-article-toast'; document.body.appendChild(toast); }
