@@ -2112,21 +2112,28 @@ function openTgaVideo(yt){const t=TGA.find(x=>x.yt===yt);if(!t)return;
 function renderFeat(){
   const t=TGA[0]; if(!t) return;
   const el=document.getElementById('vfeat'); if(!el) return;
-  const tops=TGA.slice(1,5);
-  el.innerHTML=`<article class="vfeat" onclick="openTgaVideo('${t.yt}')" onmouseenter="vexPreview(this,'${t.yt}')" onmouseleave="vexPreviewOff(this)">
-    <img src="https://i.ytimg.com/vi/${t.yt}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${t.yt}/hqdefault.jpg'" alt="Trailer oficial de ${esc(t.title)}">
+  /* Segundo destaque girando todo dia (Wagner, 13/12/2026): GTA VI fixo
+     no principal até o fim do ano; embaixo, um trailer grande por dia. */
+  const dayNum=Math.floor(Date.now()/86400000);
+  const second=TGA[1+(dayNum%5)]; // gira entre os 5 maiores depois do GTA VI
+  const tops=TGA.slice(1,7);
+  const hero=(x,badge)=>`<article class="vfeat" onclick="openTgaVideo('${x.yt}')" onmouseenter="vexPreview(this,'${x.yt}')" onmouseleave="vexPreviewOff(this)">
+    <img src="https://i.ytimg.com/vi/${x.yt}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${x.yt}/hqdefault.jpg'" alt="Trailer oficial de ${esc(x.title)}">
     <div class="vfeat-grad"></div>
-    <span class="vfeat-badge">🔥 EM DESTAQUE</span>
+    <span class="vfeat-badge">${badge}</span>
     <span class="vfeat-play">▶</span>
     <div class="vfeat-info">
-      <h2 class="vfeat-title">${esc(t.title)}</h2>
-      <p class="vfeat-desc">${esc(t.desc)}</p>
+      <h2 class="vfeat-title">${esc(x.title)}</h2>
+      <p class="vfeat-desc">${esc(x.desc)}</p>
       <span class="vfeat-btn">▶ ASSISTIR AGORA</span>
     </div>
-  </article>
-  <h3 class="vfeat-more-title">🔥 MAIS DESTAQUES</h3>
-  <div class="vfeat-row">`+tops.map(x=>`<article class="card vfeat-mini" onclick="openTgaVideo('${x.yt}')" onmouseenter="vexPreview(this,'${x.yt}')" onmouseleave="vexPreviewOff(this)">
-      <div class="vthumb"><img src="https://i.ytimg.com/vi/${x.yt}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${x.yt}/hqdefault.jpg'" alt="Trailer oficial de ${esc(x.title)}" loading="lazy" decoding="async"><span class="play">▶</span></div>
+  </article>`;
+  el.innerHTML=hero(t,'🔥 EM DESTAQUE')
+  +`<h3 class="vfeat-more-title">⭐ DESTAQUE DO DIA</h3>`
+  +hero(second,'⭐ DESTAQUE DO DIA')
+  +`<h3 class="vfeat-more-title">🏆 TOP TRAILERS DO ANO</h3>
+  <div class="vfeat-row">`+tops.map((x,i)=>`<article class="card vfeat-mini" onclick="openTgaVideo('${x.yt}')" onmouseenter="vexPreview(this,'${x.yt}')" onmouseleave="vexPreviewOff(this)">
+      <div class="vthumb"><img src="https://i.ytimg.com/vi/${x.yt}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${x.yt}/hqdefault.jpg'" alt="Trailer oficial de ${esc(x.title)}" loading="lazy" decoding="async"><span class="vexyt-badge">#${i+2}</span><span class="play">▶</span></div>
       <div class="meta"><span class="src">THE GAME AWARDS 2026</span><span>${esc(x.tag)}</span><span>Trailer oficial</span></div>
       <h3>${esc(x.title)}</h3><p>${esc(x.desc)}</p>
     </article>`).join('')+`</div>`;
