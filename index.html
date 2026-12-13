@@ -369,6 +369,21 @@ footer b{color:var(--text)}
 .push-toggle.on{background:#f5b301;color:#1a1200}
 .push-toggle:disabled{opacity:.55;cursor:default}
 .push-state{font-size:12px;color:var(--muted);margin-top:8px;text-align:center}
+.push-status{display:block;font-size:16px;font-weight:900;line-height:1.3;text-align:center;border-radius:10px;padding:10px 12px;margin:0 0 10px}
+.push-status.on{background:rgba(74,222,128,.16);border:1px solid #4ade80;color:#86efac}
+.push-status.off{background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--text)}
+.push-status.warn{background:rgba(230,57,70,.14);border:1px solid #e63946;color:#fda4af}
+.push-toggle{min-height:52px;font-size:16px}
+.bell-close{float:right;background:transparent;border:1px solid var(--line);color:var(--text);width:36px;height:36px;border-radius:50%;font-size:16px;cursor:pointer;font-family:inherit;line-height:1}
+/* SINO CLARO (12/12/2026): no celular o painel era cortado pelo
+   overflow-x do cabecalho (so aparecia a bordinha) e vazava pra
+   esquerda. Fixo na tela, inteiro e legivel. */
+@media(max-width:720px){
+  .bell-panel{position:fixed;left:12px;right:12px;top:calc(env(safe-area-inset-top) + 148px);
+    width:auto;max-height:calc(100dvh - 190px);overflow-y:auto;z-index:95;
+    border:2px solid rgba(245,179,1,.65);padding:16px}
+  .bell-panel h3{font-size:17px}
+}
 
 .game-link{cursor:pointer}
 .game-link:hover{text-decoration:underline;text-decoration-color:#ffd60a}
@@ -2193,7 +2208,7 @@ function renderBellPanel(){
   const panel=document.getElementById('bell-panel'); if(!panel) return;
   const {drops, freeNew}=bellNews();
   const hasAlerts=Object.keys(getAlerts()).length>0;
-  let html='<h3>🔔 Suas novidades</h3>'+pushBoxHtml();
+  let html='<button type="button" class="bell-close" onclick="closeBellPanel()" aria-label="Fechar">✕</button><h3>🔔 Suas novidades</h3>'+(typeof pushBoxHtml==='function'?pushBoxHtml():'');
   if(!drops.length && !freeNew.length){
     html+='<p class="bell-empty">'+(hasAlerts
       ? 'Nenhuma novidade por enquanto. Quando um jogo do seu alerta baixar, ou entrar jogo grátis novo na Epic, aparece aqui.'
@@ -2641,23 +2656,31 @@ function shareRelNative(id){
    Enquanto o App ID estiver vazio, nada carrega e o botão mostra
    "em breve" — sem erro e sem peso extra na página. */
 const VEX_ONESIGNAL_APP_ID = 'ef013a1f-f71b-4f89-8707-71362c1f07d2'; /* App ID público do OneSignal (12/12/2026) */
-let vexPushState = 'off'; /* off | on | blocked | unsupported | soon | busy */
+let vexPushState = 'checking'; /* checking | off | on | blocked | unsupported | busy */
 function pushBoxHtml(){
   const soon = !VEX_ONESIGNAL_APP_ID;
   const on = vexPushState === 'on';
-  const label = soon ? '🔔 Notificações em breve'
-    : vexPushState === 'busy' ? 'Aguarde…'
-    : vexPushState === 'blocked' ? '🔕 Notificações bloqueadas no navegador'
-    : vexPushState === 'unsupported' ? '🔕 Este navegador não suporta'
-    : on ? '🔔 Notificações ativadas — tocar para desativar'
-    : '🔔 Ativar notificações';
+  const status = soon ? '<span class="push-status off">Notificações em breve</span>'
+    : vexPushState === 'checking' ? '<span class="push-status off">⏳ Verificando se está ativado…</span>'
+    : vexPushState === 'busy' ? '<span class="push-status off">⏳ Aguarde…</span>'
+    : vexPushState === 'blocked' ? '<span class="push-status warn">🔕 Notificações BLOQUEADAS neste aparelho</span>'
+    : vexPushState === 'unsupported' ? '<span class="push-status warn">🔕 Este navegador não suporta notificações</span>'
+    : on ? '<span class="push-status on">✅ Notificações ATIVADAS</span>'
+    : '<span class="push-status off">⭕ Notificações DESATIVADAS</span>';
+  const label = soon ? 'Em breve'
+    : vexPushState === 'checking' || vexPushState === 'busy' ? 'Aguarde…'
+    : vexPushState === 'blocked' || vexPushState === 'unsupported' ? 'Indisponível aqui'
+    : on ? 'Desativar notificações'
+    : 'Ativar notificações';
   const state = soon ? 'Estamos preparando. Já já dá pra ativar aqui.'
-    : on ? 'Ativado neste aparelho. Só notícia top, no máximo 2 por dia.'
-    : vexPushState === 'blocked' ? 'Libere as notificações nas configurações do navegador/app para ativar.'
-    : 'Desativado neste aparelho. Você pode desligar quando quiser, aqui mesmo.';
-  const disabled = (soon || vexPushState === 'busy' || vexPushState === 'blocked' || vexPushState === 'unsupported') ? ' disabled' : '';
+    : on ? 'Ativado neste aparelho: só notícia top, no máximo 2 por dia. Toque no botão acima para desativar quando quiser.'
+    : vexPushState === 'blocked' ? 'Libere as notificações nas configurações do navegador/app e volte aqui para ativar.'
+    : vexPushState === 'checking' ? 'Um instante…'
+    : 'Desativado neste aparelho. Toque no botão acima para ativar — dá pra desligar aqui mesmo, quando quiser.';
+  const disabled = (soon || vexPushState === 'checking' || vexPushState === 'busy' || vexPushState === 'blocked' || vexPushState === 'unsupported') ? ' disabled' : '';
   return '<div class="push-box"><b>⚡ Só as notícias mais top</b>'
     + '<p>Exclusiva nossa e notícia bombástica, no máximo 2 por dia e nada de madrugada. Sem flood.</p>'
+    + status
     + '<button type="button" class="push-toggle' + (on ? ' on' : '') + '" aria-pressed="' + on + '"' + disabled
     + ' onclick="togglePushNotifications()">' + label + '</button>'
     + '<div class="push-state">' + state + '</div></div>';
@@ -2713,9 +2736,15 @@ if(VEX_ONESIGNAL_APP_ID){
         vexPushState = ev.current.optedIn ? 'on' : 'off';
         refreshPushBox();
       });
-    }catch(e){ /* sem push, o site segue normal */ }
+    }catch(e){ if(vexPushState==='checking') vexPushState='off'; }
     refreshPushBox();
   });
+  setTimeout(function(){
+    if(vexPushState==='checking' || vexPushState==='busy'){
+      vexPushState = (window.Notification && Notification.permission === 'denied') ? 'blocked' : 'off';
+      refreshPushBox();
+    }
+  }, 9000);
 }
 </script>
 </body>
