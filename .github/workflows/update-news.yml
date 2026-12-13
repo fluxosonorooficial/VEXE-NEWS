@@ -62,6 +62,10 @@ jobs:
           # no máximo 3 por rodada, sem repetir) — sem o segredo, ele só
           # registra e segue, sem postar nada.
           DISCORD_WEBHOOK_NEWS_URL: ${{ secrets.DISCORD_WEBHOOK_NEWS_URL }}
+          # Notificações push (OneSignal): App ID público + chave secreta.
+          # Sem os segredos, o robô só registra e não dispara nada.
+          ONESIGNAL_APP_ID: ${{ secrets.ONESIGNAL_APP_ID }}
+          ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
         run: node scripts/update-news.mjs
 
       - name: Publicar mudanças (se houver)
@@ -73,6 +77,7 @@ jobs:
           # Discord — o git add de um arquivo inexistente falha a rodada
           # inteira (exit 128 e nada é commitado), por isso o condicional.
           [ -f discord-posted.json ] && git add discord-posted.json
+          [ -f push-posted.json ] && git add push-posted.json
           if git diff --cached --quiet; then
             echo "Nenhuma matéria nova. Nada para publicar."
           else
