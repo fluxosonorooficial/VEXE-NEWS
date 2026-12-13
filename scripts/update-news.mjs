@@ -1954,9 +1954,9 @@ async function sendPushTopNews(merged, full){
    Resolve o ID do canal a partir do handle, lê o RSS oficial do YouTube
    e grava vex-canal.js com os vídeos mais recentes. Se falhar, mantém
    o arquivo anterior. Pedido do Wagner em 12/12/2026. */
-async function updateVexChannelVideos() {
+async function updateChannelVideos(handle, file, varName, label) {
   try {
-    const page = await fetch("https://www.youtube.com/@VEXGAMENEWS", {
+    const page = await fetch(`https://www.youtube.com/${handle}`, {
       headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36" },
       signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
     });
@@ -1987,8 +1987,8 @@ async function updateVexChannelVideos() {
        vex-canal.js anterior, sem reconsultar. */
     let known = {};
     try {
-      const prev = readFileSync(join(ROOT, "vex-canal.js"), "utf8");
-      for (const v of JSON.parse(prev.split("window.VEX_CANAL_VIDEOS = ")[1].replace(/;\s*$/, "")))
+      const prev = readFileSync(join(ROOT, file), "utf8");
+      for (const v of JSON.parse(prev.split(`window.${varName} = `)[1].replace(/;\s*$/, "")))
         if (typeof v.shorts === "boolean") known[v.video_id] = v.shorts;
     } catch { /* primeira vez */ }
     for (const v of list) {
@@ -2007,7 +2007,7 @@ async function updateVexChannelVideos() {
        "N visualizações" por vídeo. Falhou, segue sem os números. */
     for (const suffix of ["videos", "shorts"]) {
       try {
-        const pg = await fetch(`https://www.youtube.com/@VEXGAMENEWS/${suffix}`, {
+        const pg = await fetch(`https://www.youtube.com/${handle}/${suffix}`, {
           headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36", "Accept-Language": "pt-BR" },
           signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
         });
@@ -2025,13 +2025,13 @@ async function updateVexChannelVideos() {
       } catch { /* sem números nesta rodada */ }
     }
     if (!DRY_RUN) {
-      writeFileSync(join(ROOT, "vex-canal.js"),
-        "// Vídeos do canal VEXGAME NEWS no YouTube — atualizado automaticamente pelo robô de notícias.\n" +
-        `window.VEX_CANAL_VIDEOS = ${JSON.stringify(list)};\n`);
+      writeFileSync(join(ROOT, file),
+        `// Vídeos do canal ${label} no YouTube — atualizado automaticamente pelo robô de notícias.\n` +
+        `window.${varName} = ${JSON.stringify(list)};\n`);
     }
-    console.log(`  Canal VEXGAME NEWS: ${list.length} vídeos em vex-canal.js (mais novo: "${list[0].title.slice(0, 60)}")`);
+    console.log(`  Canal ${label}: ${list.length} vídeos em ${file} (mais novo: "${list[0].title.slice(0, 60)}")`);
   } catch (e) {
-    console.log(`  Canal VEXGAME NEWS: FALHOU (${e.message}) — mantém vex-canal.js anterior.`);
+    console.log(`  Canal ${label}: FALHOU (${e.message}) — mantém ${file} anterior.`);
   }
 }
 
@@ -2525,7 +2525,8 @@ async function main() {
       console.log(`  Arquivo gravado: videos.js (${cleanVideos.length} vídeos, ${newVideos.length} novos)`);
     }
   }
-  await updateVexChannelVideos();
+  await updateChannelVideos("@VEXGAMENEWS", "vex-canal.js", "VEX_CANAL_VIDEOS", "VEXGAME NEWS");
+  await updateChannelVideos("@nostalgiaremasterbr", "nostalgia-canal.js", "NOSTALGIA_VIDEOS", "Nostalgia Remaster BR");
   if (DRY_RUN) { console.log("  --dry-run: nada foi gravado."); return; }
   // Sem matéria nova traduzida, o conteúdo é idêntico ao anterior:
   // não gravar nada evita 1 commit vazio a cada 5 minutos.
