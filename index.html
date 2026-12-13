@@ -982,7 +982,15 @@ header .top{padding-top:6px;padding-bottom:6px}
 .live-pill i{width:9px;height:9px;border-radius:50%;background:#fff;display:block;animation:livePulse 1.4s infinite}
 @keyframes livePulse{50%{opacity:.35}}
 @media(max-width:640px){.live-pill{font-size:10px;padding:6px 10px;margin-left:6px}}
-header .wrap{max-width:1400px} @media(min-width:1100px){.top{justify-content:flex-start}.brand{margin-right:auto}}</style>
+header .wrap{max-width:1400px} @media(min-width:1100px){.top{justify-content:flex-start}.brand{margin-right:auto}}
+/* Cabeçalho encolhe ao rolar */
+header.scrolled .topbar,header.scrolled .ticker{display:none}
+header.scrolled .brand small{display:none}
+header.scrolled .avatar{width:40px;height:40px}
+.ticker-viewport{mask-image:linear-gradient(90deg,transparent,#000 60px,#000 calc(100% - 60px),transparent)}
+.card .share-row{margin-top:8px}
+.card .share-row .share-btn{padding:6px 9px;font-size:12px}
+</style>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV07VTCQ5S"></script>
 <script>
@@ -1443,7 +1451,7 @@ function setDealPlatform(p){ activeDealPlatform = p; activeDealStore = 'Todas'; 
 let activeMinDisc = 0, activeMaxPrice = 0, activeDealSort = 'discount';
 let activeDealQuery = '';
 let DEAL_GROUPS = {};
-function showTab(t){ try{ localStorage.setItem('vex-tab',t); history.replaceState(null,'', t==='news'?SITE_URL+'/':SITE_URL+'/?aba='+t); }catch(e){}
+function showTab(t){ window.scrollTo(0,0); try{ localStorage.setItem('vex-tab',t); history.replaceState(null,'', t==='news'?SITE_URL+'/':SITE_URL+'/?aba='+t); }catch(e){}
   document.getElementById('news-view').style.display=t==='news'?'block':'none';
   document.getElementById('videos-view').style.display=t==='videos'?'block':'none';
   document.getElementById('vexyt-view').style.display=t==='vexyt'?'block':'none';
@@ -3390,6 +3398,9 @@ if(VEX_ONESIGNAL_APP_ID) vexPushInit();
   }
   setInterval(checkNew, 60000);
 })();
+</script>
+<script>
+window.addEventListener('scroll',()=>{document.querySelector('header').classList.toggle('scrolled',window.scrollY>140)},{passive:true});
 </script>
 </body>
 </html>
