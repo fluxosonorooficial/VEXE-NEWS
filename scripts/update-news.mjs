@@ -2489,7 +2489,11 @@ async function main() {
   // Mesma ordem da fila: BR primeiro, mais novas primeiro.
   const backfillCandidates = sortBodyQueue(
     [...existing]
-      .filter((a) => !(existingFull[String(a.id)] && existingFull[String(a.id)].body))
+      .filter((a) => { const b = existingFull[String(a.id)] && existingFull[String(a.id)].body;
+        if (!b) return true;
+        // Corpo antigo com lixo de rodapé ou chamando lista que não veio:
+        // busca de novo com a extração nova (listas incluídas).
+        return /apareceu primeiro em/i.test(b) || (/confira:|veja a lista|listamos/i.test(b) && !b.includes("•")); })
       .filter((a) => !translated.some((t) => t.id === a.id))
       .filter((a) => !retryBlocked(a.id))
   ).slice(0, MAX_FULL_BACKFILL_PER_RUN);
@@ -2541,6 +2545,7 @@ async function main() {
       full[id] = { body: br.body, summary: (prev && prev.summary) || a.excerpt, key_points: br.key_points };
     } else if (prev) {
       full[id] = { ...prev };
+      if (full[id].body) full[id].body = full[id].body.split("\n\n").filter((par) => !BODY_JUNK_PATTERNS.some((re) => re.test(par))).join("\n\n");
       if (br && br.retryAfter) full[id].body_retry_after = br.retryAfter;
     } else if (translated.some((t) => t.id === a.id) || (br && br.retryAfter)) {
       full[id] = { summary: a.excerpt, key_points: [] };
