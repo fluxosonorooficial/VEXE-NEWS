@@ -48,6 +48,7 @@
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://i.ytimg.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <script src="articles.js"></script>
@@ -361,6 +362,13 @@ footer b{color:var(--text)}
 .bell-empty{color:var(--muted);font-size:14px;line-height:1.5}
 .bell-foot{margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
 .bell-foot button{background:transparent;border:none;color:#ffd60a;font-weight:800;font-size:13px;cursor:pointer;padding:0;font-family:inherit}
+.push-box{border:1px solid rgba(245,179,1,.45);background:rgba(245,179,1,.07);border-radius:12px;padding:12px;margin:0 0 12px}
+.push-box b{display:block;font-size:14px;margin-bottom:4px}
+.push-box p{color:var(--muted);font-size:13px;line-height:1.45;margin:0 0 10px}
+.push-toggle{width:100%;min-height:44px;border-radius:22px;border:1px solid #f5b301;background:transparent;color:#ffd76a;font-weight:800;font-size:14px;cursor:pointer;font-family:inherit;padding:10px 14px}
+.push-toggle.on{background:#f5b301;color:#1a1200}
+.push-toggle:disabled{opacity:.55;cursor:default}
+.push-state{font-size:12px;color:var(--muted);margin-top:8px;text-align:center}
 
 .game-link{cursor:pointer}
 .game-link:hover{text-decoration:underline;text-decoration-color:#ffd60a}
@@ -812,7 +820,7 @@ html.natal .top img.avatar{border-color:#d4a017;box-shadow:0 0 0 2px rgba(212,16
   var FIM_DO_NATAL = new Date('2026-12-26T23:59:59-03:00').getTime();
   window.__TEMA_NATAL__ = !!(TEMA_NATAL_ATIVO && Date.now() <= FIM_DO_NATAL);
   if(!window.__TEMA_NATAL__) return;
-  var pre=document.createElement('link'); pre.rel='preload'; pre.as='image'; pre.href='avatar-natal.png';
+  var pre=document.createElement('link'); pre.rel='preload'; pre.as='image'; pre.href='avatar-natal.webp';
   document.head.appendChild(pre);
   document.documentElement.classList.add('natal');
   function porGorro(){
@@ -820,7 +828,7 @@ html.natal .top img.avatar{border-color:#d4a017;box-shadow:0 0 0 2px rgba(212,16
     var fotos=document.querySelectorAll('.top img.avatar, .abertura-anel img');
     for(var i=0;i<fotos.length;i++){
       fotos[i].onerror=function(){ this.onerror=null; this.src='vex-avatar.webp'; };
-      if(fotos[i].getAttribute('src')!=='avatar-natal.png') fotos[i].src='avatar-natal.png';
+      if(fotos[i].getAttribute('src')!=='avatar-natal.webp') fotos[i].src='avatar-natal.webp';
     }
     var rot=document.querySelector('.ticker-label');
     if(rot && rot.textContent.indexOf('🎄')<0) rot.textContent='🎄 '+rot.textContent;
@@ -887,10 +895,45 @@ html.natal .top img.avatar{border-color:#d4a017;box-shadow:0 0 0 2px rgba(212,16
   .top h1{font-size:21px}
 }
 </style>
+<style id="otimizacao-mobile-css">
+/* ===== OTIMIZACAO CELULAR/TABLET (12/12/2026) =====
+   Tablet (721-1024px) nao e desktop apertado nem celular esticado:
+   toque de 44px, abas/filtros em fileira rolavel, acoes do cabecalho
+   sem rotulo comprido e Destaque sem espremer o texto na paisagem. */
+img{max-width:100%}
+.card,.deal-card{content-visibility:auto;contain-intrinsic-size:auto 430px}
+@media(min-width:721px) and (max-width:1024px){
+  .top-actions{gap:6px;flex-wrap:wrap;justify-content:flex-end;align-items:center}
+  .top-actions>a.follow-yt,.top-actions>a.follow-ig,.top-actions>a.follow-vex{
+    flex:0 0 44px;width:44px;height:44px;min-height:44px;border-radius:50%;
+    padding:0;display:inline-flex;align-items:center;justify-content:center;font-size:0}
+  .top-actions>a .follow-label{display:none}
+  .top-actions>a svg{width:20px;height:20px}
+  .bell-btn{width:44px;height:44px;min-height:44px}
+  .lang-btn,.install-btn{min-height:44px}
+  nav.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  nav.tabs::-webkit-scrollbar{display:none}
+  nav.tabs button{flex:none;min-height:44px;padding:10px 16px}
+  .filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:10px 2px}
+  .filters::-webkit-scrollbar{display:none}
+  .filters button,.filters select{flex:none;min-height:44px;padding:10px 16px;white-space:nowrap}
+  .deal-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr))}
+  .modal .box{width:calc(100% - 40px);padding:26px}
+  .modal p{font-size:17px;line-height:1.7}
+  .close{min-height:44px;padding:10px 16px}
+  .share-ico{width:44px;height:44px}
+}
+@media(min-width:560px) and (max-width:720px){
+  .grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
+}
+@media(min-width:901px) and (max-width:1100px){
+  .destaque-media{flex-basis:min(52%,520px)}
+}
+</style>
 </head>
 <body>
 <div id="abertura" aria-hidden="true">
-  <div class="abertura-anel"><img src="avatar-natal.png" alt="" onerror="this.onerror=null;this.src='vex-avatar.webp'"></div>
+  <div class="abertura-anel"><img src="avatar-natal.webp" width="132" height="132" fetchpriority="high" decoding="async" alt="" onerror="this.onerror=null;this.src='vex-avatar.webp'"></div>
   <div class="abertura-nome">VEXGAME NEWS</div>
   <div class="abertura-slogan">NOTÍCIAS GAMER</div>
   <div class="abertura-barra"><i></i></div>
@@ -914,7 +957,7 @@ html.natal .top img.avatar{border-color:#d4a017;box-shadow:0 0 0 2px rgba(212,16
 <header><div class="wrap">
   <div class="topbar"><span id="topbar-date"></span><span class="live-now"><span class="live-dot" aria-hidden="true"></span>Atualizando ao vivo</span></div>
   <div class="top">
-    <img class="avatar" src="vex-avatar.webp" alt="Vex, apresentador do VEXGAME NEWS" onerror="this.style.display='none'">
+    <img class="avatar" src="vex-avatar.webp" width="56" height="56" decoding="async" alt="Vex, apresentador do VEXGAME NEWS" onerror="this.style.display='none'">
     <div class="brand"><h1><span class="logo-vex">VEXGAME</span> <span class="logo-news">NEWS</span></h1>
     <small>Apresentado por Vex — notícias de games em português</small></div>
     <div class="search head-search" id="search-bar"><input id="q" type="search" placeholder="Buscar notícia, jogo..." aria-label="Buscar notícia ou jogo" oninput="headerSearch()"></div>
@@ -1062,7 +1105,7 @@ html.natal .top img.avatar{border-color:#d4a017;box-shadow:0 0 0 2px rgba(212,16
 <div class="modal" id="about"><div class="box">
   <button class="close" onclick="closeModal('about')">✕ Fechar</button>
   <div class="about-hero">
-    <img src="vex-avatar.webp" alt="Vex, apresentador do VEXGAME NEWS" onerror="this.style.display='none'">
+    <img src="vex-avatar.webp" width="96" height="96" loading="lazy" decoding="async" alt="Vex, apresentador do VEXGAME NEWS" onerror="this.style.display='none'">
     <div><h2>SOBRE O SITE</h2>
     <p>VEXGAME NEWS — notícias de games em português, apresentadas por Vex.</p></div>
   </div>
@@ -1232,7 +1275,7 @@ function dealCard(d){
   const free = d.saleLabel==='GRÁTIS' || d.discount>=100;
   const slug = slugify(d.title);
   return `<article class="deal-card" data-deal="${slug}">
-    <div class="deal-cover game-link" role="button" tabindex="0" aria-label="Ver página de ${esc(d.title)}" onclick="openGame('${slug}')" onkeydown="if(event.key==='Enter')openGame('${slug}')">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge${free?' free':''}">${free?'GRÁTIS':'-'+d.discount+'%'}</span></div>
+    <div class="deal-cover game-link" role="button" tabindex="0" aria-label="Ver página de ${esc(d.title)}" onclick="openGame('${slug}')" onkeydown="if(event.key==='Enter')openGame('${slug}')">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge${free?' free':''}">${free?'GRÁTIS':'-'+d.discount+'%'}</span></div>
     <div class="deal-body">
       <h3 class="game-link" onclick="openGame('${slug}')" title="Ver página do jogo">${esc(d.title)}</h3>
       <div><span class="deal-store">${esc(d.store)}${d.platform && d.platform!==d.store ? ' • '+esc(d.platform) : '' } • R$</span></div>
@@ -1249,7 +1292,7 @@ function topDealCard(d, rank){
   const free = d.saleLabel==='GRÁTIS' || d.discount>=100;
   const slug = slugify(d.title);
   return `<article class="deal-card top" data-deal="${slug}">
-    <div class="deal-cover game-link" role="button" tabindex="0" aria-label="Ver página de ${esc(d.title)}" onclick="openGame('${slug}')" onkeydown="if(event.key==='Enter')openGame('${slug}')">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge${free?' free':''}">${free?'GRÁTIS':'-'+d.discount+'%'}</span><span class="deal-rank">#${rank}</span></div>
+    <div class="deal-cover game-link" role="button" tabindex="0" aria-label="Ver página de ${esc(d.title)}" onclick="openGame('${slug}')" onkeydown="if(event.key==='Enter')openGame('${slug}')">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge${free?' free':''}">${free?'GRÁTIS':'-'+d.discount+'%'}</span><span class="deal-rank">#${rank}</span></div>
     <div class="deal-body">
       <h3 class="game-link" onclick="openGame('${slug}')" title="Ver página do jogo">${esc(d.title)}</h3>
       <div><span class="deal-store">${esc(d.store)}${d.platform && d.platform!==d.store ? ' • '+esc(d.platform) : '' } • R$</span></div>
@@ -1265,7 +1308,7 @@ function topDealCard(d, rank){
 function freeCard(d, soon){
   const slug = slugify(d.title);
   return `<article class="deal-card" data-deal="${slug}">
-    <div class="deal-cover game-link" role="button" tabindex="0" aria-label="Ver página de ${esc(d.title)}" onclick="openGame('${slug}')" onkeydown="if(event.key==='Enter')openGame('${slug}')">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge free">${soon?'EM BREVE':'GRÁTIS'}</span></div>
+    <div class="deal-cover game-link" role="button" tabindex="0" aria-label="Ver página de ${esc(d.title)}" onclick="openGame('${slug}')" onkeydown="if(event.key==='Enter')openGame('${slug}')">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge free">${soon?'EM BREVE':'GRÁTIS'}</span></div>
     <div class="deal-body">
       <h3 class="game-link" onclick="openGame('${slug}')" title="Ver página do jogo">${esc(d.title)}</h3>
       <div><span class="deal-store">${esc(d.store)}</span></div>
@@ -1337,7 +1380,7 @@ function renderDeals(){
     : '<p class="empty">Nenhum jogo grátis por tempo limitado no momento — volte na próxima atualização.</p>';
   document.getElementById('f2p-grid').innerHTML = (fg.steam_f2p||[]).map(d=>`
     <article class="deal-card" data-deal="${slugify(d.title)}">
-      <div class="deal-cover">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge free">GRÁTIS</span></div>
+      <div class="deal-cover">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge free">GRÁTIS</span></div>
       <div class="deal-body">
         <h3>${esc(d.title)}</h3>
         <div><span class="deal-store">${esc(d.store)}</span></div>
@@ -1507,11 +1550,11 @@ function catTheme(a){
 }
 function cardCover(a){
   const th=catTheme(a);
-  const inner=a.image?`<img src="${esc(a.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:'<span class="fallback-label">VEXGAME NEWS</span>';
+  const inner=a.image?`<img src="${esc(a.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:'<span class="fallback-label">VEXGAME NEWS</span>';
   const saved=isSaved(a.id);
   return `<div class="cover">${inner}<span class="cat-badge" style="background:${th.color}">${esc(th.label)}</span><button class="save-star${saved?' saved':''}" type="button" aria-label="${saved?'Remover dos salvos':'Salvar matéria'}" title="${saved?'Salvo':'Salvar'}" onclick="event.stopPropagation();toggleSave(${a.id},event)">${saved?'★':'☆'}</button></div>`;
 }
-function coverHtml(img){return img?`<div class="cover"><img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:`<div class="cover"><span class="fallback-label">VEXGAME NEWS</span></div>`;}
+function coverHtml(img,eager){return img?`<div class="cover"><img src="${esc(img)}" alt="" ${eager?'loading="eager" fetchpriority="high"':'loading="lazy"'} decoding="async" width="640" height="360" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:`<div class="cover"><span class="fallback-label">VEXGAME NEWS</span></div>`;}
 /* 🎮 CONTAGEM DO JOGO GRÁTIS (Epic) na home — lê o jogo grátis atual de
    deals.js (DEALS.free_games.epic_current) e mostra quanto falta para
    acabar, atualizando a cada segundo. Some sozinho quando não há jogo
@@ -1534,7 +1577,7 @@ function renderEpicCountdown(overview){
   var end=new Date(g.until).getTime();
   if(isNaN(end) || end<=Date.now()){ el.innerHTML=''; return; }
   el.innerHTML=`<div class="epic-cd" onclick="showTab('deals')">
-    ${g.image?`<img src="${esc(g.image)}" alt="" loading="lazy" onerror="this.style.display='none'">`:''}
+    ${g.image?`<img src="${esc(g.image)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">`:''}
     <div class="epic-cd-info"><span class="epic-cd-kicker">🎮 GRÁTIS NA EPIC GAMES</span><h3>${esc(g.title)}</h3><div class="epic-cd-timer"><span id="epic-cd">${epicCdText(end-Date.now())}</span> <small>para acabar • até ${esc(g.untilLabel||'')}</small></div></div>
     <a class="btn" href="${esc(g.link||'#')}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Resgatar ↗</a>
   </div>`;
@@ -1547,7 +1590,7 @@ function renderNextRel(overview){
   if(!overview){ el.innerHTML=''; return; }
   var upcoming=[...REL].sort((a,b)=>a.sort.localeCompare(b.sort)).filter(function(g){ var l=relDaysLeft(g); return l && l.indexOf('lançou')<0; }).slice(0,3);
   if(!upcoming.length){ el.innerHTML=''; return; }
-  el.innerHTML=`<div class="next-rel"><h2>🗓️ PRÓXIMOS LANÇAMENTOS</h2><div class="next-rel-grid">${upcoming.map(function(g){ return `<article class="next-rel-card soon" onclick="openRel('${g.id}')">${g.cover?`<img src="${esc(g.cover)}" alt="" loading="lazy" onerror="this.style.display='none'">`:''}<span class="nr-body"><h4>${esc(g.title)}</h4><span class="nr-meta">📅 ${esc(g.date)} • ${esc(g.genre)}</span><br><span class="count-badge">🔥 ${esc(relDaysLeft(g))}</span></span></article>`; }).join('')}</div><button class="btn ghost next-rel-more" type="button" onclick="showTab('rel')">Ver todos os lançamentos →</button></div>`;
+  el.innerHTML=`<div class="next-rel"><h2>🗓️ PRÓXIMOS LANÇAMENTOS</h2><div class="next-rel-grid">${upcoming.map(function(g){ return `<article class="next-rel-card soon" onclick="openRel('${g.id}')">${g.cover?`<img src="${esc(g.cover)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">`:''}<span class="nr-body"><h4>${esc(g.title)}</h4><span class="nr-meta">📅 ${esc(g.date)} • ${esc(g.genre)}</span><br><span class="count-badge">🔥 ${esc(relDaysLeft(g))}</span></span></article>`; }).join('')}</div><button class="btn ghost next-rel-more" type="button" onclick="showTab('rel')">Ver todos os lançamentos →</button></div>`;
 }
 function syncHeaderH(){var hd=document.querySelector('header');if(hd)document.documentElement.style.setProperty('--header-h',hd.offsetHeight+'px');}
 window.addEventListener('resize',syncHeaderH);
@@ -1590,9 +1633,9 @@ function render(){
   const showDestaque = activeCat==='Todas' && !q && activeSource==='Todas as fontes';
   const ds = showDestaque ? pickDestaques() : [];
   const heroIds = new Set(ds.map(d=>d.article.id));
-  const slides = ds.map((d, n) => { const a = d.article; return `<div class="car-slide${n===0?' active':''}"><div class="destaque" onclick="openArticle(${a.id})"><div class="destaque-media"${a.image?' style=\"--dbg:url(\''+esc(a.image)+'\')\"':''}>${coverHtml(a.image)}</div><div class="destaque-body"><span class="destaque-badge">⭐ DESTAQUE DO DIA</span>${a.category?`<span class="destaque-cat">${esc(a.category)}</span>`:''}<div class="kicker">${a.source==='VEXGAME NEWS'?'⭐ EXCLUSIVO VEXGAME NEWS':esc(a.source)} • ${relTime(a.published_at)} ${agoraBadge(a.published_at)}${n===0 && a.source!=='VEXGAME NEWS' ? ' • 🆕 Mais recente' : ''}</div><h2>${esc(a.title)}</h2><p>${esc(a.excerpt)}</p><p class="why">${esc(destaqueWhy(d))}</p><span class="btn">Ler agora →</span><div class="share-row" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div><p class="auto-note">Matéria exclusiva da nossa redação fica no topo do Destaque por 24 horas — os outros destaques são as maiores notícias do dia e mudam sozinhos.</p></div></div></div>`; }).join('');
+  const slides = ds.map((d, n) => { const a = d.article; return `<div class="car-slide${n===0?' active':''}"><div class="destaque" onclick="openArticle(${a.id})"><div class="destaque-media"${a.image?' style=\"--dbg:url(\''+esc(a.image)+'\')\"':''}>${coverHtml(a.image,n===0)}</div><div class="destaque-body"><span class="destaque-badge">⭐ DESTAQUE DO DIA</span>${a.category?`<span class="destaque-cat">${esc(a.category)}</span>`:''}<div class="kicker">${a.source==='VEXGAME NEWS'?'⭐ EXCLUSIVO VEXGAME NEWS':esc(a.source)} • ${relTime(a.published_at)} ${agoraBadge(a.published_at)}${n===0 && a.source!=='VEXGAME NEWS' ? ' • 🆕 Mais recente' : ''}</div><h2>${esc(a.title)}</h2><p>${esc(a.excerpt)}</p><p class="why">${esc(destaqueWhy(d))}</p><span class="btn">Ler agora →</span><div class="share-row" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div><p class="auto-note">Matéria exclusiva da nossa redação fica no topo do Destaque por 24 horas — os outros destaques são as maiores notícias do dia e mudam sozinhos.</p></div></div></div>`; }).join('');
   carSlides = ds.map(d=>d.article.id);
-  document.getElementById('destaque').innerHTML = ds.length ? `<div class="carrossel" id="carrossel" onmouseenter="carPause()" onmouseleave="carResumeSoon()"><div class="car-progress"><i id="car-progress"></i></div><div class="car-slides" id="car-slides">${slides}</div><div class="car-dots"><button class="car-arrow prev" type="button" aria-label="Destaque anterior" onclick="carGo(carIdx-1,true)">‹</button>${ds.map((d, n)=>`<button class="car-dot${n===0?' active':''}" type="button" aria-label="Ir para o destaque ${n+1}" onclick="carGo(${n},true)"></button>`).join('')}<span class="car-count" id="car-count">1 / ${ds.length}</span><button class="car-arrow next" type="button" aria-label="Próximo destaque" onclick="carGo(carIdx+1,true)">›</button></div><div class="car-thumbs">${ds.map((d, n)=>`<button class="car-thumb${n===0?' active':''}" type="button" aria-label="Ir para o destaque ${n+1}" onclick="carGo(${n},true)">${d.article.image?`<img src="${esc(d.article.image)}" alt="" loading="lazy">`:'<span class="car-thumb-fb">VEXGAME NEWS</span>'}</button>`).join('')}</div></div>` : '';
+  document.getElementById('destaque').innerHTML = ds.length ? `<div class="carrossel" id="carrossel" onmouseenter="carPause()" onmouseleave="carResumeSoon()"><div class="car-progress"><i id="car-progress"></i></div><div class="car-slides" id="car-slides">${slides}</div><div class="car-dots"><button class="car-arrow prev" type="button" aria-label="Destaque anterior" onclick="carGo(carIdx-1,true)">‹</button>${ds.map((d, n)=>`<button class="car-dot${n===0?' active':''}" type="button" aria-label="Ir para o destaque ${n+1}" onclick="carGo(${n},true)"></button>`).join('')}<span class="car-count" id="car-count">1 / ${ds.length}</span><button class="car-arrow next" type="button" aria-label="Próximo destaque" onclick="carGo(carIdx+1,true)">›</button></div><div class="car-thumbs">${ds.map((d, n)=>`<button class="car-thumb${n===0?' active':''}" type="button" aria-label="Ir para o destaque ${n+1}" onclick="carGo(${n},true)">${d.article.image?`<img src="${esc(d.article.image)}" alt="" loading="lazy" decoding="async">`:'<span class="car-thumb-fb">VEXGAME NEWS</span>'}</button>`).join('')}</div></div>` : '';
   // Lembra o destaque que o visitante estava vendo: ao recarregar a página
   // o carrossel volta para o mesmo slide, em vez de voltar sempre ao 1º.
   let savedCar = 0;
@@ -1638,7 +1681,7 @@ function openArticle(id){
     <div class="meta">${a.source==='VEXGAME NEWS'?'<span class="src-own">⭐ EXCLUSIVO VEXGAME NEWS</span>':`<span class="src">${esc(a.source.toUpperCase())}</span>`}<span>${esc(a.category)}</span><span>${relTime(a.published_at)}</span>${a.source==='VEXGAME NEWS'?'<span>Por <b>Redação VEXGAME NEWS</b></span>':''}</div>
     <h2>${esc(a.title)}</h2>
     <button class="save-btn big${isSaved(a.id)?' saved':''}" id="reader-save-btn" type="button" onclick="toggleSave(${a.id})">${isSaved(a.id)?'★ Salvo':'☆ Salvar'}</button>
-    ${a.image?`<div class="cover reader-cover"><img src="${esc(a.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:''}
+    ${a.image?`<div class="cover reader-cover"><img src="${esc(a.image)}" alt="" loading="lazy" decoding="async" width="640" height="360" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:''}
     ${summary}${kps}${body}
     ${!body?'<p style="color:var(--muted)">O texto completo desta matéria ainda não estava no snapshot. O resumo acima está em português, e a matéria original pode ser conferida no link abaixo.</p>':''}
     <div class="share-block"><b>📣 Compartilhar esta matéria com seus amigos:</b><div class="share-row">${shareRow(a.id, false)}</div><p class="share-note">No Instagram não há botão de compartilhar na web — toque em "Instagram" para copiar o link e colar nos stories ou na bio.</p></div>
@@ -1712,7 +1755,7 @@ function renderReviews(){
   document.getElementById('rvcount').textContent=list.length;
   document.getElementById('rvgrid').innerHTML=list.map(r=>`
     <article class="review-card" onclick="openReview(${REVIEWS.indexOf(r)})" style="cursor:pointer">
-      ${r.cover?`<div class="rel-cover${r.yt?' click':''}" ${r.yt?`onclick="event.stopPropagation();openReviewVideo(${REVIEWS.indexOf(r)})"`:""}><img src="${esc(r.cover)}" alt="Capa de ${esc(r.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.rel-cover').style.display='none'">${r.yt?`<span class="rel-play">▶</span>`:''}</div>`:''}
+      ${r.cover?`<div class="rel-cover${r.yt?' click':''}" ${r.yt?`onclick="event.stopPropagation();openReviewVideo(${REVIEWS.indexOf(r)})"`:""}><img src="${esc(r.cover)}" alt="Capa de ${esc(r.title)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('.rel-cover').style.display='none'">${r.yt?`<span class="rel-play">▶</span>`:''}</div>`:''}
       <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px">
         <div><h3 class="game-link" onclick="event.stopPropagation();openGame('${slugify(r.title)}')" title="Ver página do jogo">${esc(r.title)}</h3><div class="review-meta">${esc(r.platform)} • Lançado em ${esc(r.date)}</div></div>
         <div style="text-align:right;flex:none"><div class="review-score">${r.score}<small>/100</small></div><span class="review-seal${r.score>=90?'':' otimo'}">${reviewSeal(r.score)}</span></div>
@@ -1728,7 +1771,7 @@ function openReview(i){
   document.getElementById('reader-content').innerHTML=`
     <div class="meta"><span class="src">REVIEW • ${esc(r.platform.toUpperCase())}</span><span>Lançado em ${esc(r.date)}</span><span>Nota ${r.score}/100 • ${reviewSeal(r.score)}</span></div>
     <h2>${esc(r.title)}</h2>
-    ${r.cover?`<div class="rel-cover"><img src="${esc(r.cover)}" alt="Capa de ${esc(r.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.rel-cover').style.display='none'"></div>`:''}
+    ${r.cover?`<div class="rel-cover"><img src="${esc(r.cover)}" alt="Capa de ${esc(r.title)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('.rel-cover').style.display='none'"></div>`:''}
     <div style="display:flex;align-items:center;gap:12px;margin:6px 0"><div class="review-score">${r.score}<small>/100</small></div><span class="review-seal${r.score>=90?'':' otimo'}">${reviewSeal(r.score)}</span></div>
     <p>${esc(r.summary)}</p>
     ${r.yt?`<button class="rel-trailer" type="button" onclick="openReviewVideo(${i})">▶ Assistir trailer oficial</button>`:''}
@@ -1796,7 +1839,7 @@ function relCard(g, soon){
   const left = relDaysLeft(g);
   return `
     <article class="card${soon?' soon':''}" onclick="openRel('${g.id}')">
-      ${g.cover?`<div class="rel-cover${g.yt?' click':''}" ${g.yt?`onclick="event.stopPropagation();openRelVideo('${g.id}')"`:""}><img src="${esc(g.cover)}" alt="Capa de ${esc(g.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.rel-cover').style.display='none'">${g.yt?`<span class="rel-play">▶</span>`:''}</div>`:''}
+      ${g.cover?`<div class="rel-cover${g.yt?' click':''}" ${g.yt?`onclick="event.stopPropagation();openRelVideo('${g.id}')"`:""}><img src="${esc(g.cover)}" alt="Capa de ${esc(g.title)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('.rel-cover').style.display='none'">${g.yt?`<span class="rel-play">▶</span>`:''}</div>`:''}
       <div class="rel-when">${g.day?`<span class="rel-day">${esc(g.day)}</span>`:''}<span class="rel-month">📅 ${esc(g.mon)}</span>${left?`<span class="count-badge${left.indexOf('lançou')>=0?' today':''}">${soon?'🔥 ':''}${left}</span>`:''}</div>
       <div class="meta"><span class="src">${esc(g.genre.toUpperCase())}</span><span>${esc(g.date)}</span></div>
       <h3 class="game-link" onclick="event.stopPropagation();openGame('${slugify(g.title)}')" title="Ver página do jogo">${esc(g.title)}</h3><p>${esc(g.summary)}</p>
@@ -1809,7 +1852,7 @@ function renderRel(){
   document.getElementById('rel-filters').innerHTML=REL_MONTHS.map(c=>`<button class="${c===activeRelMonth?'active':''}" onclick="activeRelMonth='${c}';renderRel()">${esc(c)}</button>`).join('');
   const sorted=[...REL].sort((a,b)=>a.sort.localeCompare(b.sort));
   const soonIds = new Set(sorted.filter(g=>{const l=relDaysLeft(g);return l&&l.indexOf('lançou')<0;}).slice(0,3).map(g=>g.id));
-  document.getElementById('rel-strip').innerHTML=sorted.slice(0,8).map(r=>`<button class="rel-card${soonIds.has(r.id)?' soon':''}" type="button" onclick="openRel('${r.id}')">${r.cover?`<img src="${esc(r.cover)}" alt="" loading="lazy" style="width:100%;border-radius:8px;display:block;margin-bottom:8px;aspect-ratio:16/9;object-fit:cover" onerror="this.style.display='none'">`:''}<span class="rel-date">📅 ${esc(r.date)}</span><h4>${esc(r.title)}</h4><span>${esc(r.genre)} • toque para ver a ficha</span>${relDaysLeft(r)?`<br><span class="count-badge${relDaysLeft(r).indexOf('lançou')>=0?' today':''}">${soonIds.has(r.id)?'🔥 ':''}${esc(relDaysLeft(r))}</span>`:''}</button>`).join('');
+  document.getElementById('rel-strip').innerHTML=sorted.slice(0,8).map(r=>`<button class="rel-card${soonIds.has(r.id)?' soon':''}" type="button" onclick="openRel('${r.id}')">${r.cover?`<img src="${esc(r.cover)}" alt="" loading="lazy" decoding="async" style="width:100%;border-radius:8px;display:block;margin-bottom:8px;aspect-ratio:16/9;object-fit:cover" onerror="this.style.display='none'">`:''}<span class="rel-date">📅 ${esc(r.date)}</span><h4>${esc(r.title)}</h4><span>${esc(r.genre)} • toque para ver a ficha</span>${relDaysLeft(r)?`<br><span class="count-badge${relDaysLeft(r).indexOf('lançou')>=0?' today':''}">${soonIds.has(r.id)?'🔥 ':''}${esc(relDaysLeft(r))}</span>`:''}</button>`).join('');
   const list=sorted.filter(g=>(activeRelMonth==='Todas'||g.month===activeRelMonth)&&(!q||(g.title+' '+g.summary+' '+g.platforms+' '+g.genre).toLowerCase().includes(q)));
   document.getElementById('rcount').textContent=list.length;
   document.getElementById('rgrid').innerHTML=list.map(g=>relCard(g, soonIds.has(g.id))).join('') || '<p class="empty">Nenhum lançamento encontrado para essa busca.</p>';
@@ -1841,7 +1884,7 @@ function openRel(id){
   document.getElementById('reader-content').innerHTML=`
     <div class="meta"><span class="src">${esc(g.genre.toUpperCase())}</span><span>📅 ${esc(g.date)}</span></div>
     <h2>${esc(g.title)}</h2>
-    ${g.cover?`<div class="rel-cover"><img src="${esc(g.cover)}" alt="Capa de ${esc(g.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.rel-cover').style.display='none'"></div>`:''}
+    ${g.cover?`<div class="rel-cover"><img src="${esc(g.cover)}" alt="Capa de ${esc(g.title)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('.rel-cover').style.display='none'"></div>`:''}
     ${g.yt?`<button class="rel-trailer" type="button" onclick="openRelVideo('${g.id}')">▶ Assistir trailer oficial</button>`:''}
     <p><b>Data de lançamento:</b> ${esc(g.date)}</p>
     <p><b>Plataformas:</b> ${esc(g.platforms)}</p>
@@ -1879,7 +1922,7 @@ const TGA=[
  {yt:"y1LmAyZke7s",title:"Back 4 Blood 2",tag:"🆕 AN\u00daNCIO",desc:"Os zumbis est\u00e3o de volta: Back 4 Blood 2 foi anunciado oficialmente, com trailer na premia\u00e7\u00e3o. A sequ\u00eancia do shooter cooperativo de zumbis da Turtle Rock \u00e9 um dos retornos mais pedidos pelos f\u00e3s de co-op."}
 ];
 function tgaCard(t){return `<article class="card" onclick="openTgaVideo('${t.yt}')">
-      <div class="vthumb"><img src="https://i.ytimg.com/vi/${t.yt}/hqdefault.jpg" alt="Trailer oficial de ${esc(t.title)}" loading="lazy"><span class="play">\u25b6</span></div>
+      <div class="vthumb"><img src="https://i.ytimg.com/vi/${t.yt}/hqdefault.jpg" alt="Trailer oficial de ${esc(t.title)}" loading="lazy" decoding="async"><span class="play">\u25b6</span></div>
       <div class="meta"><span class="src">THE GAME AWARDS 2026</span><span>${esc(t.tag)}</span><span>Trailer oficial</span></div>
       <h3>${esc(t.title)}</h3><p>${esc(t.desc)}</p>
     </article>`;}
@@ -1943,7 +1986,7 @@ function renderFeat(){
   </article>
   <h3 class="vfeat-more-title">🔥 MAIS DESTAQUES</h3>
   <div class="vfeat-row">`+tops.map(x=>`<article class="card vfeat-mini" onclick="openTgaVideo('${x.yt}')">
-      <div class="vthumb"><img src="https://i.ytimg.com/vi/${x.yt}/hqdefault.jpg" alt="Trailer oficial de ${esc(x.title)}" loading="lazy"><span class="play">▶</span></div>
+      <div class="vthumb"><img src="https://i.ytimg.com/vi/${x.yt}/hqdefault.jpg" alt="Trailer oficial de ${esc(x.title)}" loading="lazy" decoding="async"><span class="play">▶</span></div>
       <div class="meta"><span class="src">THE GAME AWARDS 2026</span><span>${esc(x.tag)}</span><span>Trailer oficial</span></div>
       <h3>${esc(x.title)}</h3><p>${esc(x.desc)}</p>
     </article>`).join('')+`</div>`;
@@ -1952,7 +1995,7 @@ function renderVideos(){
   renderFeat();
   document.getElementById('vgrid').innerHTML=TGA.map(tgaCard).join('')+VIDEOS.map(v=>`
     <article class="card" onclick="openVideo('${v.video_id}')">
-      <div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg" alt="Capa de ${esc(v.game)}" loading="lazy"><span class="play">▶</span><span class="dur">${fmtDur(v.duration_seconds)}</span></div>
+      <div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg" alt="Capa de ${esc(v.game)}" loading="lazy" decoding="async"><span class="play">▶</span><span class="dur">${fmtDur(v.duration_seconds)}</span></div>
       <div class="meta"><span class="src">${esc(v.channel.toUpperCase())}</span><span>${esc(v.kind)}</span>${v.week_launch?'<span>🔥 Lançamento da semana</span>':''}</div>
       <h3>${esc(v.game)}</h3><p>${esc(v.summary)}</p>
       <p style="margin-top:8px;color:var(--muted);font-size:13px">${[v.genre,v.platforms,v.release_info].filter(Boolean).map(esc).join(' • ')}</p>
@@ -2150,7 +2193,7 @@ function renderBellPanel(){
   const panel=document.getElementById('bell-panel'); if(!panel) return;
   const {drops, freeNew}=bellNews();
   const hasAlerts=Object.keys(getAlerts()).length>0;
-  let html='<h3>🔔 Suas novidades</h3>';
+  let html='<h3>🔔 Suas novidades</h3>'+pushBoxHtml();
   if(!drops.length && !freeNew.length){
     html+='<p class="bell-empty">'+(hasAlerts
       ? 'Nenhuma novidade por enquanto. Quando um jogo do seu alerta baixar, ou entrar jogo grátis novo na Epic, aparece aqui.'
@@ -2292,7 +2335,7 @@ function renderGamePage(slug){
   document.getElementById('game-content').innerHTML = `
     <div class="meta"><span class="src">🎮 PÁGINA DO JOGO</span>${rel?`<span>📅 Lançamento: ${esc(rel.date)}</span>`:''}${rev?`<span>⭐ Nota ${rev.score}/100</span>`:''}</div>
     <h2>${esc(title)}</h2>
-    ${cover?`<div class="game-hero"><img src="${esc(cover)}" alt="Capa de ${esc(title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:''}
+    ${cover?`<div class="game-hero"><img src="${esc(cover)}" alt="Capa de ${esc(title)}" loading="lazy" decoding="async" width="640" height="360" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:''}
     ${rel?`<p><span class="count-badge${relDaysLeft(rel).indexOf('lançou')>=0?' today':''}">${esc(relDaysLeft(rel)||rel.date)}</span></p>
     <p><b>Plataformas:</b> ${esc(rel.platforms)} • <b>Gênero:</b> ${esc(rel.genre)}</p><p>${esc(rel.summary)}</p>`:''}
     ${best?`<div class="game-price-box"><div style="font-weight:800">💰 Melhor preço agora</div>
@@ -2307,9 +2350,9 @@ function renderGamePage(slug){
       <p>${esc(rev.summary)}</p>
       <p>Fonte da nota: <a href="${esc(rev.link)}" target="_blank" rel="noopener">Metacritic ↗</a></p>`:''}
     ${yt?`<h3 style="margin-top:16px">🎬 Trailer oficial</h3>
-      <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/${yt}?rel=0" title="Trailer oficial de ${esc(title)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`:''}
+      <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/${yt}?rel=0" title="Trailer oficial de ${esc(title)}" loading="lazy" decoding="async" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`:''}
     <h3 style="margin-top:16px">📰 Notícias relacionadas</h3>
-    ${news.length ? news.map(a=>`<button class="game-news-item" type="button" onclick="closeGame();openArticle(${a.id})">${a.image?`<img src="${esc(a.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span><b>${esc(a.title)}</b><small>${esc(a.source||'')} • ${esc(relTime(a.published_at))}</small></span></button>`).join('')
+    ${news.length ? news.map(a=>`<button class="game-news-item" type="button" onclick="closeGame();openArticle(${a.id})">${a.image?`<img src="${esc(a.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span><b>${esc(a.title)}</b><small>${esc(a.source||'')} • ${esc(relTime(a.published_at))}</small></span></button>`).join('')
       : '<p style="color:var(--muted)">Nenhuma notícia recente deste jogo por aqui ainda.</p>'}
     <div class="share-block"><b>📣 Compartilhar esta página:</b><div class="share-row">
       <a class="share-btn wa" href="https://wa.me/?text=${encodeURIComponent(title+' no VEXGAME NEWS: '+shareUrl)}" target="_blank" rel="noopener"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path fill="#06281a" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> WhatsApp</a>
@@ -2587,6 +2630,93 @@ function shareRelNative(id){
   document.addEventListener('touchend', endTouch, {passive:true});
   document.addEventListener('touchcancel', endTouch, {passive:true});
 })();
+</script>
+
+<script>
+/* ===== NOTIFICAÇÕES PUSH — só notícias TOP (12/12/2026) =====
+   OneSignal (gratuito): o site é estático (GitHub Pages) e não guarda
+   inscrições; quem guarda e dispara é o OneSignal. O App ID é PÚBLICO
+   (pode ficar no código). A chave secreta de disparo NUNCA fica aqui:
+   ela vive nos GitHub Secrets e só o robô de notícias usa.
+   Enquanto o App ID estiver vazio, nada carrega e o botão mostra
+   "em breve" — sem erro e sem peso extra na página. */
+const VEX_ONESIGNAL_APP_ID = 'ef013a1f-f71b-4f89-8707-71362c1f07d2'; /* App ID público do OneSignal (12/12/2026) */
+let vexPushState = 'off'; /* off | on | blocked | unsupported | soon | busy */
+function pushBoxHtml(){
+  const soon = !VEX_ONESIGNAL_APP_ID;
+  const on = vexPushState === 'on';
+  const label = soon ? '🔔 Notificações em breve'
+    : vexPushState === 'busy' ? 'Aguarde…'
+    : vexPushState === 'blocked' ? '🔕 Notificações bloqueadas no navegador'
+    : vexPushState === 'unsupported' ? '🔕 Este navegador não suporta'
+    : on ? '🔔 Notificações ativadas — tocar para desativar'
+    : '🔔 Ativar notificações';
+  const state = soon ? 'Estamos preparando. Já já dá pra ativar aqui.'
+    : on ? 'Ativado neste aparelho. Só notícia top, no máximo 2 por dia.'
+    : vexPushState === 'blocked' ? 'Libere as notificações nas configurações do navegador/app para ativar.'
+    : 'Desativado neste aparelho. Você pode desligar quando quiser, aqui mesmo.';
+  const disabled = (soon || vexPushState === 'busy' || vexPushState === 'blocked' || vexPushState === 'unsupported') ? ' disabled' : '';
+  return '<div class="push-box"><b>⚡ Só as notícias mais top</b>'
+    + '<p>Exclusiva nossa e notícia bombástica, no máximo 2 por dia e nada de madrugada. Sem flood.</p>'
+    + '<button type="button" class="push-toggle' + (on ? ' on' : '') + '" aria-pressed="' + on + '"' + disabled
+    + ' onclick="togglePushNotifications()">' + label + '</button>'
+    + '<div class="push-state">' + state + '</div></div>';
+}
+function refreshPushBox(){
+  const panel = document.getElementById('bell-panel');
+  if(panel && panel.classList.contains('open')) renderBellPanel();
+}
+async function togglePushNotifications(){
+  if(!VEX_ONESIGNAL_APP_ID || !window.OneSignalDeferred) return;
+  vexPushState = 'busy'; refreshPushBox();
+  window.OneSignalDeferred.push(async function(OneSignal){
+    try{
+      if(OneSignal.User.PushSubscription.optedIn){
+        await OneSignal.User.PushSubscription.optOut();
+        vexPushState = 'off';
+      }else{
+        await OneSignal.Notifications.requestPermission();
+        if(OneSignal.Notifications.permission){
+          await OneSignal.User.PushSubscription.optIn();
+          vexPushState = OneSignal.User.PushSubscription.optedIn ? 'on' : 'off';
+        }else{
+          vexPushState = (window.Notification && Notification.permission === 'denied') ? 'blocked' : 'off';
+        }
+      }
+    }catch(e){
+      vexPushState = (window.Notification && Notification.permission === 'denied') ? 'blocked' : 'off';
+    }
+    refreshPushBox();
+  });
+}
+if(VEX_ONESIGNAL_APP_ID){
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  const sdk = document.createElement('script');
+  sdk.src = 'https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js';
+  sdk.defer = true;
+  document.head.appendChild(sdk);
+  window.OneSignalDeferred.push(async function(OneSignal){
+    try{
+      await OneSignal.init({
+        appId: VEX_ONESIGNAL_APP_ID,
+        /* Worker do OneSignal em subpasta: não briga com o sw.js do PWA,
+           que continua dono da raiz (/). */
+        serviceWorkerPath: 'push/onesignal/OneSignalSDKWorker.js',
+        serviceWorkerParam: { scope: '/push/onesignal/' },
+        notifyButton: { enable: false }, /* botão é o nosso, no sino */
+        welcomeNotification: { disable: true }
+      });
+      if(!OneSignal.Notifications.isPushSupported()) vexPushState = 'unsupported';
+      else if(window.Notification && Notification.permission === 'denied') vexPushState = 'blocked';
+      else vexPushState = OneSignal.User.PushSubscription.optedIn ? 'on' : 'off';
+      OneSignal.User.PushSubscription.addEventListener('change', function(ev){
+        vexPushState = ev.current.optedIn ? 'on' : 'off';
+        refreshPushBox();
+      });
+    }catch(e){ /* sem push, o site segue normal */ }
+    refreshPushBox();
+  });
+}
 </script>
 </body>
 </html>
