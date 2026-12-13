@@ -685,7 +685,8 @@ async function sendPushDeals(fs, path, outDir, payloadDeals) {
         contents: { pt: cand.text.slice(0, 140), en: cand.text.slice(0, 140) },
         url: `https://vexgamenews.com.br/promocao/${cand.slug}/`,
         chrome_web_icon: "https://vexgamenews.com.br/icon-192-v3.png",
-        ...(cand.image ? { chrome_web_image: cand.image } : {}),
+        /* Sem foto grande: no Poco/HyperOS a notificação com imagem grande
+           da loja não aparecia (entregue, mas sem mostrar). Só o ícone. */
       }),
       signal: AbortSignal.timeout(15000),
     });
