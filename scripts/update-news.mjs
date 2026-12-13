@@ -2586,6 +2586,9 @@ async function main() {
   // has_body antigo — sincroniza o campo com a realidade (antes, 60
   // matérias diziam has_body:true sem ter corpo em full-articles.js).
   for (const a of merged) a.has_body = Boolean(full[String(a.id)] && full[String(a.id)].body);
+  // Marcador leve da aba 🖼️ Galerias: o card diz se a matéria tem galeria
+  // sem carregar as imagens (elas seguem só no full-articles.js).
+  for (const a of merged) a.has_gallery = Boolean(full[String(a.id)] && Array.isArray(full[String(a.id)].gallery) && full[String(a.id)].gallery.length);
 
   // discord_force é instrução interna do robô (manual-articles.json):
   // não vai para os arquivos públicos do site. A lista com a flag
