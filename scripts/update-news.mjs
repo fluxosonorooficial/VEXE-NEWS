@@ -1920,8 +1920,12 @@ async function postTopNewsToDiscord(newArticles, merged, full, { onlyForced = fa
 
 
 // ------------------------------------------------- Push: só notícia TOP
-// Regra (Wagner, 12/12/2026): notificação no celular SÓ do que é top —
-// exclusiva VEXGAME NEWS ou bombástica (80+ pts, mesma régua do Discord).
+// Regra (Wagner, 12/12/2026; ajuste 13/12/2026): notificação no celular
+// SÓ do que é top — exclusiva VEXGAME NEWS ou bombástica de outro portal
+// (70+ pts). A régua antiga de 80 era quase inalcançável fora da IGN
+// (portal de 20 pts + texto + capa + 2 temas = 79), então quase nunca
+// chegava alerta de outro portal. Com 70, IGN precisa de 1 tema forte e
+// portal de 20 pts precisa de 2 — continua seletivo, sem floodar.
 // Teto de 2 por dia (horário de Brasília), intervalo mínimo de 4 h entre
 // disparos e janela respeitosa 08h–22h (nada de madrugada; candidata fora
 // da janela espera a próxima rodada dentro do horário, se ainda tiver
@@ -1931,7 +1935,7 @@ async function postTopNewsToDiscord(newArticles, merged, full, { onlyForced = fa
 // Sem segredos, registra e segue: o site e o Discord não são afetados.
 const PUSH_MAX_PER_DAY = 2;
 const PUSH_MIN_INTERVAL_MIN = 240;
-const PUSH_BOMB_SCORE = 80;
+const PUSH_BOMB_SCORE = 70;
 const PUSH_WINDOW = { start: 8, end: 22 }; // horas em America/Sao_Paulo
 const PUSH_POSTED_FILE = "push-posted.json";
 function brtParts(date = new Date()){
