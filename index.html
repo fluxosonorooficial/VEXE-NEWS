@@ -424,7 +424,8 @@ function igMenuRel(id){
   igShowMenu();
 }
 function igShowMenu(){
-  igCloseMenu();
+  if(document.getElementById('ig-menu-overlay')) return;
+  document.body.style.overflow='hidden';
   const ov=document.createElement('div'); ov.className='ig-menu-overlay'; ov.id='ig-menu-overlay';
   ov.innerHTML='<div class="ig-menu" role="dialog" aria-label="Compartilhar no Instagram">'
     +'<h3>📸 Compartilhar no Instagram</h3><p>Escolha como quer compartilhar esta matéria:</p>'
@@ -435,7 +436,7 @@ function igShowMenu(){
   ov.addEventListener('click',function(e){ if(e.target===ov) igCloseMenu(); });
   document.body.appendChild(ov);
 }
-function igCloseMenu(){ const ov=document.getElementById('ig-menu-overlay'); if(ov) ov.remove(); }
+function igCloseMenu(){ const ov=document.getElementById('ig-menu-overlay'); if(ov) ov.remove(); document.body.style.overflow=''; }
 function igCopyText(text){
   if(navigator.clipboard&&navigator.clipboard.writeText) return navigator.clipboard.writeText(text).catch(function(){});
   const ta=document.createElement('textarea'); ta.value=text; ta.style.position='fixed'; ta.style.opacity='0';
