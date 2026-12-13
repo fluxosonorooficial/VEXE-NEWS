@@ -884,6 +884,7 @@ video,iframe{height:auto}
 .vexyt-shorts{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
 .vexyt-short{flex:0 0 168px;scroll-snap-align:start}
 @media(max-width:640px){.vexyt-short{flex-basis:148px}.vexyt-hero h3{font-size:18px}}
+.vthumb iframe.vex-preview{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
 </style>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV07VTCQ5S"></script>
@@ -2137,6 +2138,25 @@ const VEX_CANAL = window.VEX_CANAL_VIDEOS || [];
 function vexMeta(v){
   return `<div class="meta"><span class="src">VEXGAME NEWS</span>${v.views?`<span>${esc(v.views)}</span>`:''}<span>${relTime(v.published_at)}</span><button class="vexyt-share" type="button" onclick="event.stopPropagation();shareVexYt('${v.video_id}')">🔗 Compartilhar</button></div>`;
 }
+/* Prévia ao passar o mouse (ideia do Wagner, 13/12/2026): depois de
+   0,4 s sobre o card, o vídeo toca mudo dentro da capa; saiu o mouse,
+   volta a capa. Clique continua abrindo o player completo com som. */
+function vexPreview(el,vid){
+  if(window.matchMedia('(hover: none)').matches) return;
+  el._pvTimer=setTimeout(()=>{
+    const box=el.querySelector('.vthumb'); if(!box||box.querySelector('iframe')) return;
+    const f=document.createElement('iframe');
+    f.className='vex-preview';
+    f.src='https://www.youtube-nocookie.com/embed/'+vid+'?autoplay=1&mute=1&controls=0&rel=0&playsinline=1';
+    f.allow='autoplay; encrypted-media';
+    f.title='Prévia do vídeo';
+    box.appendChild(f);
+  },400);
+}
+function vexPreviewOff(el){
+  clearTimeout(el._pvTimer);
+  const f=el.querySelector('iframe.vex-preview'); if(f) f.remove();
+}
 function shareVexYt(vid){
   const v=VEX_CANAL.find(x=>x.video_id===vid); if(!v) return;
   const url='https://youtu.be/'+vid;
@@ -2144,21 +2164,21 @@ function shareVexYt(vid){
   else if(navigator.clipboard){ navigator.clipboard.writeText(url); alert('Link copiado! Cola onde quiser.'); }
 }
 function vexYtCard(v){
-  return `<article class="card" onclick="openVexYt('${v.video_id}')">
+  return `<article class="card" onclick="openVexYt('${v.video_id}')" onmouseenter="vexPreview(this,'${v.video_id}')" onmouseleave="vexPreviewOff(this)">
     <div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg'" alt="Capa do vídeo ${esc(v.title)}" loading="lazy" decoding="async"><span class="play">▶</span>${v.duration?`<span class="vexyt-dur">${esc(v.duration)}</span>`:''}</div>
     ${vexMeta(v)}
     <h3>${esc(v.title)}</h3>
   </article>`;
 }
 function vexHeroCard(v){
-  return `<article class="vexyt-hero" onclick="openVexYt('${v.video_id}')">
+  return `<article class="vexyt-hero" onclick="openVexYt('${v.video_id}')" onmouseenter="vexPreview(this,'${v.video_id}')" onmouseleave="vexPreviewOff(this)">
     <div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg'" alt="Capa do vídeo ${esc(v.title)}" loading="eager" decoding="async"><span class="vexyt-badge">🔥 MAIS NOVO</span><span class="play">▶</span>${v.duration?`<span class="vexyt-dur">${esc(v.duration)}</span>`:''}</div>
     <h3>${esc(v.title)}</h3>
     ${vexMeta(v)}
   </article>`;
 }
 function vexShortCard(v){
-  return `<article class="vexyt-short" onclick="openVexYt('${v.video_id}')">
+  return `<article class="vexyt-short" onclick="openVexYt('${v.video_id}')" onmouseenter="vexPreview(this,'${v.video_id}')" onmouseleave="vexPreviewOff(this)">
     <div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg'" alt="Capa do Short ${esc(v.title)}" loading="lazy" decoding="async"><span class="play">▶</span></div>
     <h3>${esc(v.title)}</h3>
     <div class="meta"><span class="src">SHORT</span>${v.views?`<span>${esc(v.views)}</span>`:''}<span>${relTime(v.published_at)}</span></div>
