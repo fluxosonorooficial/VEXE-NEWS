@@ -54,6 +54,7 @@
 <script src="articles.js"></script>
 <script src="full-articles.js"></script>
 <script src="videos.js"></script>
+<script src="vex-canal.js"></script>
 <script src="deals.js"></script>
 <style>
 :root{--bg:#0b0b14;--card:#171724;--card2:#1f1f30;--text:#f2f2f8;--muted:#a9a9c0;--red:#e63946;--purple:#7b2ff7;--line:#2a2a40}
@@ -1078,6 +1079,7 @@ img{max-width:100%}
     <button id="tab-news" class="active" onclick="showTab('news')">📰 Notícias</button>
     <button id="tab-rel" onclick="showTab('rel')">📅 Lançamentos</button>
     <button id="tab-videos" onclick="showTab('videos')">🎬 Gameplay &amp; Trailers</button>
+    <button id="tab-vexyt" onclick="showTab('vexyt')">📺 Vídeos do Vex</button>
     <button id="tab-deals" onclick="showTab('deals')">🏷️ Promoções</button>
     <button id="tab-reviews" onclick="showTab('reviews')">⭐ Reviews</button>
     <button id="tab-tga" onclick="showTab('tga')">🏆 TGA 2026</button>
@@ -1104,6 +1106,15 @@ img{max-width:100%}
     <h3 class="deal-sec">🏆 THE GAME AWARDS 2026 — OS TRAILERS DA NOITE</h3>
     <p class="deal-sec-sub">Os 12 maiores anúncios da TGA 2026 com trailer oficial — toque para assistir. O resumo completo, os vencedores e as notícias estão na aba 🏆 TGA 2026.</p>
     <div class="grid" id="vgrid" style="padding-top:16px"></div>
+  </div>
+  <div id="vexyt-view" style="display:none">
+    <div class="deals-head">
+      <div class="kicker" style="color:#ffd76a;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase">📺 Canal oficial no YouTube</div>
+      <h2>VÍDEOS DO VEX</h2>
+      <p>Notícia gamer direto e sem enrolação, toda semana. Assiste aqui mesmo e já se inscreve pra não perder nenhum!</p>
+      <p style="margin-top:10px"><a class="btn" href="https://www.youtube.com/@VEXGAMENEWS?sub_confirmation=1" target="_blank" rel="noopener">▶ Inscrever-se no canal</a></p>
+    </div>
+    <div class="grid" id="vexyt-grid" style="padding-top:16px"></div>
   </div>
   <div id="deals-view" style="display:none">
     <div class="deals-head">
@@ -1296,17 +1307,20 @@ let DEAL_GROUPS = {};
 function showTab(t){
   document.getElementById('news-view').style.display=t==='news'?'block':'none';
   document.getElementById('videos-view').style.display=t==='videos'?'block':'none';
+  document.getElementById('vexyt-view').style.display=t==='vexyt'?'block':'none';
   document.getElementById('deals-view').style.display=t==='deals'?'block':'none';
   document.getElementById('rel-view').style.display=t==='rel'?'block':'none';
   document.getElementById('reviews-view').style.display=t==='reviews'?'block':'none';
   document.getElementById('tga-view').style.display=t==='tga'?'block':'none';
   document.getElementById('tab-news').classList.toggle('active',t==='news');
   document.getElementById('tab-videos').classList.toggle('active',t==='videos');
+  document.getElementById('tab-vexyt').classList.toggle('active',t==='vexyt');
   document.getElementById('tab-deals').classList.toggle('active',t==='deals');
   document.getElementById('tab-rel').classList.toggle('active',t==='rel');
   document.getElementById('tab-reviews').classList.toggle('active',t==='reviews');
   document.getElementById('tab-tga').classList.toggle('active',t==='tga');
   if(t==='videos')renderVideos();
+  if(t==='vexyt')renderVexYt();
   if(t==='deals')renderDeals();
   if(t==='rel')renderRel();
   if(t==='reviews')renderReviews();
@@ -1725,9 +1739,8 @@ function render(){
   var overview = activeCat==='Todas' && !q && activeSource==='Todas as fontes' && !savedOnly;
   renderEpicCountdown(overview);
   renderNextRel(overview);
-  // Seção "Último vídeo do Vex" DESATIVADA a pedido do Wagner em 10/12/2026
-  // (sem TikTok no site por enquanto). Para voltar, descomente a linha abaixo.
-  // renderVexVideo();
+  // Último vídeo do Vex (YouTube) na home — pedido do Wagner em 12/12/2026.
+  if(overview) renderVexHome(); else { const vv=document.getElementById('vex-video'); if(vv) vv.innerHTML=''; }
   document.getElementById('count').textContent=list.length;
   // DESTAQUE DO DIA — a melhor notícia, escolhida automaticamente
   // (ver pickDestaque). Só aparece na visão geral (sem busca e sem filtro
@@ -2095,6 +2108,41 @@ function renderFeat(){
       <h3>${esc(x.title)}</h3><p>${esc(x.desc)}</p>
     </article>`).join('')+`</div>`;
 }
+
+/* 📺 VÍDEOS DO VEX (YouTube @VEXGAMENEWS) — aba própria + último vídeo na
+   home. Lista vem de vex-canal.js, atualizado sozinho pelo robô de
+   notícias a cada rodada. Pedido do Wagner em 12/12/2026. */
+const VEX_CANAL = window.VEX_CANAL_VIDEOS || [];
+function vexYtCard(v){
+  return `<article class="card" onclick="openVexYt('${v.video_id}')">
+    <div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg" alt="Capa do vídeo ${esc(v.title)}" loading="lazy" decoding="async"><span class="play">▶</span></div>
+    <div class="meta"><span class="src">VEXGAME NEWS</span><span>${relTime(v.published_at)}</span></div>
+    <h3>${esc(v.title)}</h3>
+  </article>`;
+}
+function renderVexYt(){
+  const el=document.getElementById('vexyt-grid'); if(!el) return;
+  el.innerHTML = VEX_CANAL.length ? VEX_CANAL.map(vexYtCard).join('')
+    : '<p style="color:var(--muted)">Os vídeos do canal aparecem aqui já já. <a href="https://www.youtube.com/@VEXGAMENEWS" target="_blank" rel="noopener">Ver no YouTube ↗</a></p>';
+}
+function openVexYt(vid){
+  const v=VEX_CANAL.find(x=>x.video_id===vid); if(!v) return;
+  document.getElementById('player-content').innerHTML=`
+    <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&rel=0" title="${esc(v.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <h2 style="margin-top:14px">${esc(v.title)}</h2>
+    <div class="meta"><span class="src">VEXGAME NEWS</span><span>${relTime(v.published_at)}</span></div>
+    <a class="btn" href="https://www.youtube.com/@VEXGAMENEWS?sub_confirmation=1" target="_blank" rel="noopener">▶ Inscrever-se no canal</a>
+    <a class="btn ghost" href="https://youtu.be/${vid}" target="_blank" rel="noopener">Abrir no YouTube ↗</a>
+    <button class="btn ghost" onclick="closeModal('player')">← Voltar</button>`;
+  document.getElementById('player').classList.add('open');
+}
+/* Último vídeo do canal na home (substitui a antiga seção do TikTok). */
+function renderVexHome(){
+  const el=document.getElementById('vex-video'); if(!el) return;
+  const v=VEX_CANAL[0]; if(!v){ el.innerHTML=''; return; }
+  el.innerHTML=`<div class="vex-video"><img class="vex-video-avatar" src="vex-avatar.webp" alt="Vex, apresentador do VEXGAME NEWS" onerror="this.style.display='none'"><div class="vex-video-info"><span class="vex-video-kicker">📺 ÚLTIMO VÍDEO DO VEX</span><h3>${esc(v.title)}</h3><p>No YouTube @VEXGAMENEWS • ${relTime(v.published_at)}</p><button class="btn" type="button" onclick="openVexYt('${v.video_id}')">▶ Assistir agora</button> <button class="btn ghost" type="button" onclick="showTab('vexyt');window.scrollTo({top:0,behavior:'smooth'})">Ver todos</button></div></div>`;
+}
+
 function renderVideos(){
   renderFeat();
   document.getElementById('vgrid').innerHTML=TGA.map(tgaCard).join('')+VIDEOS.map(v=>`
