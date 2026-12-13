@@ -1840,6 +1840,90 @@ async function postTopNewsToDiscord(newArticles, merged, full, { onlyForced = fa
   }
 }
 
+
+// ------------------------------------------------- Push: só notícia TOP
+// Regra (Wagner, 12/12/2026): notificação no celular SÓ do que é top —
+// exclusiva VEXGAME NEWS ou bombástica (80+ pts, mesma régua do Discord).
+// Teto de 2 por dia (horário de Brasília), intervalo mínimo de 4 h entre
+// disparos e janela respeitosa 08h–22h (nada de madrugada; candidata fora
+// da janela espera a próxima rodada dentro do horário, se ainda tiver
+// menos de 6 h). Cada matéria dispara no máximo 1 vez (push-posted.json).
+// Segredos só via ambiente (GitHub Secrets): ONESIGNAL_APP_ID (público)
+// e ONESIGNAL_REST_API_KEY (secreta — nunca no código nem no chat).
+// Sem segredos, registra e segue: o site e o Discord não são afetados.
+const PUSH_MAX_PER_DAY = 2;
+const PUSH_MIN_INTERVAL_MIN = 240;
+const PUSH_BOMB_SCORE = 80;
+const PUSH_WINDOW = { start: 8, end: 22 }; // horas em America/Sao_Paulo
+const PUSH_POSTED_FILE = "push-posted.json";
+function brtParts(date = new Date()){
+  const parts = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo",
+    year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", hour12: false }).formatToParts(date);
+  const get = (t) => parts.find((x) => x.type === t).value;
+  return { day: `${get("year")}-${get("month")}-${get("day")}`, hour: parseInt(get("hour"), 10) % 24 };
+}
+async function sendPushTopNews(merged, full){
+  const appId = process.env.ONESIGNAL_APP_ID || "";
+  const apiKey = process.env.ONESIGNAL_REST_API_KEY || "";
+  if (!appId || !apiKey) { console.log("  Push: OneSignal não configurado (segredos ausentes) — nada disparado."); return; }
+  const { day, hour } = brtParts();
+  if (hour < PUSH_WINDOW.start || hour >= PUSH_WINDOW.end) {
+    console.log(`  Push: fora da janela 08h–22h (agora ${hour}h em Brasília) — nada disparado.`);
+    return;
+  }
+  let state = { posted: [], sent_at: [] };
+  const statePath = join(ROOT, PUSH_POSTED_FILE);
+  if (existsSync(statePath)) {
+    try { state = { ...state, ...JSON.parse(readFileSync(statePath, "utf8")) }; } catch { /* estado ilegível: começa limpo */ }
+  }
+  const sentToday = (state.sent_at || []).filter((iso) => brtParts(new Date(iso)).day === day);
+  if (sentToday.length >= PUSH_MAX_PER_DAY) {
+    console.log(`  Push: teto de ${PUSH_MAX_PER_DAY}/dia já atingido — nada disparado.`);
+    return;
+  }
+  const lastSent = (state.sent_at || []).map((iso) => new Date(iso).getTime()).sort((a, b) => b - a)[0] || 0;
+  if (Date.now() - lastSent < PUSH_MIN_INTERVAL_MIN * 60000) {
+    console.log("  Push: intervalo mínimo de 4 h desde o último disparo — nada disparado.");
+    return;
+  }
+  const postedSet = new Set((state.posted || []).map(String));
+  const candidates = merged
+    .filter((a) => !postedSet.has(String(a.id))
+      && (Date.now() - new Date(a.published_at).getTime()) <= 6 * 3600000
+      && full[String(a.id)] && full[String(a.id)].body && full[String(a.id)].body.length > 700)
+    .map((a) => ({ article: a, exclusive: a.source === "VEXGAME NEWS",
+      score: discordScore(a, full[String(a.id)].body.length) }))
+    .filter((d) => d.exclusive || d.score >= PUSH_BOMB_SCORE)
+    .sort((x, y) => (Number(y.exclusive) - Number(x.exclusive)) || (y.score - x.score));
+  if (!candidates.length) { console.log("  Push: nenhuma notícia top nova — nada disparado."); return; }
+  const { article, exclusive, score } = candidates[0];
+  const url = `${DISCORD_SITE_URL}/noticia/${article.id}/`;
+  const payload = {
+    app_id: appId,
+    included_segments: ["Subscribed Users"],
+    headings: { pt: exclusive ? "⭐ Exclusivo VEXGAME NEWS" : "🔥 Notícia bombástica", en: "VEXGAME NEWS" },
+    contents: { pt: discordText(article.title).slice(0, 140), en: discordText(article.title).slice(0, 140) },
+    url,
+    chrome_web_icon: `${DISCORD_SITE_URL}/icon-192-v3.png`,
+    ...(article.image && !isBrandCover(article.image) ? { chrome_web_image: article.image } : {}),
+  };
+  try {
+    const res = await fetch("https://api.onesignal.com/notifications", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Authorization: `Key ${apiKey}` },
+      body: JSON.stringify(payload),
+      signal: AbortSignal.timeout(15000),
+    });
+    if (!res.ok) throw new Error(`OneSignal HTTP ${res.status}`);
+    state.posted = [...new Set([...(state.posted || []).map(String), String(article.id)])].slice(-500);
+    state.sent_at = [...(state.sent_at || []), new Date().toISOString()].slice(-50);
+    writeFileSync(statePath, JSON.stringify(state, null, 2) + "\n");
+    console.log(`  Push: disparado (${exclusive ? "exclusiva" : score.toFixed(1) + " pts"}): "${article.title.slice(0, 70)}..."`);
+  } catch (e) {
+    console.log(`  Push: FALHOU (${e.message}) — tenta de novo na próxima rodada.`);
+  }
+}
+
 async function main() {
   console.log(`== VEXGAME NEWS — atualização automática (${new Date().toISOString()}) ==`);
 
@@ -2342,6 +2426,7 @@ async function main() {
     if (merged.some((a) => a.discord_force === true)) {
       await postTopNewsToDiscord(translated, merged, full, { onlyForced: true });
     }
+    await sendPushTopNews(merged, full);
     return;
   }
   writeFileSync(join(ROOT, "articles.js"), articlesJs);
@@ -2365,6 +2450,7 @@ async function main() {
   // em --dry-run (o retorno do dry-run fica antes daqui) e nunca falha
   // a rodada por causa do Discord (erros são registrados e ignorados).
   await postTopNewsToDiscord(translated, merged, full);
+  await sendPushTopNews(merged, full);
 }
 
 main().catch((e) => { console.error("ERRO FATAL:", e); process.exit(1); });
