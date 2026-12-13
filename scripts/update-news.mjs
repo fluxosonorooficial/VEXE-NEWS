@@ -2002,6 +2002,28 @@ async function updateVexChannelVideos() {
         v.shorts = r.status === 200;
       } catch { v.shorts = false; }
     }
+    /* Views e duração reais (modelo aprovado pelo Wagner em 13/12/2026):
+       páginas /videos e /shorts do canal trazem badge de duração e
+       "N visualizações" por vídeo. Falhou, segue sem os números. */
+    for (const suffix of ["videos", "shorts"]) {
+      try {
+        const pg = await fetch(`https://www.youtube.com/@VEXGAMENEWS/${suffix}`, {
+          headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36", "Accept-Language": "pt-BR" },
+          signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+        });
+        if (!pg.ok) continue;
+        const pageHtml = await pg.text();
+        for (const v of list) {
+          const i = pageHtml.indexOf(`/vi/${v.video_id}/`);
+          if (i < 0) continue;
+          const seg = pageHtml.slice(i, i + 14000);
+          const dur = seg.match(/thumbnailBadgeViewModel":\{"text":"([\d:]+)"/);
+          if (dur && !v.duration) v.duration = dur[1];
+          const views = seg.match(/"accessibilityLabel":"([^"]*visualiza[^"]*)"/);
+          if (views && !v.views) v.views = views[1];
+        }
+      } catch { /* sem números nesta rodada */ }
+    }
     if (!DRY_RUN) {
       writeFileSync(join(ROOT, "vex-canal.js"),
         "// Vídeos do canal VEXGAME NEWS no YouTube — atualizado automaticamente pelo robô de notícias.\n" +
