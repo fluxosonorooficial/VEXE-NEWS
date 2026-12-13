@@ -2656,26 +2656,31 @@ function shareRelNative(id){
    Enquanto o App ID estiver vazio, nada carrega e o botão mostra
    "em breve" — sem erro e sem peso extra na página. */
 const VEX_ONESIGNAL_APP_ID = 'ef013a1f-f71b-4f89-8707-71362c1f07d2'; /* App ID público do OneSignal (12/12/2026) */
-let vexPushState = 'checking'; /* checking | off | on | blocked | unsupported | busy */
+let vexPushState = 'checking'; /* checking | off | on | blocked | unsupported | busy | error */
+let vexOneSignal = null;        /* SDK pronto (init concluído) ou null */
+let vexPushInitPromise = null;  /* tentativa de inicialização em andamento */
 function pushBoxHtml(){
   const soon = !VEX_ONESIGNAL_APP_ID;
   const on = vexPushState === 'on';
   const status = soon ? '<span class="push-status off">Notificações em breve</span>'
     : vexPushState === 'checking' ? '<span class="push-status off">⏳ Verificando se está ativado…</span>'
     : vexPushState === 'busy' ? '<span class="push-status off">⏳ Aguarde…</span>'
+    : vexPushState === 'error' ? '<span class="push-status warn">⚠️ Não consegui conectar agora</span>'
     : vexPushState === 'blocked' ? '<span class="push-status warn">🔕 Notificações BLOQUEADAS neste aparelho</span>'
     : vexPushState === 'unsupported' ? '<span class="push-status warn">🔕 Este navegador não suporta notificações</span>'
     : on ? '<span class="push-status on">✅ Notificações ATIVADAS</span>'
     : '<span class="push-status off">⭕ Notificações DESATIVADAS</span>';
   const label = soon ? 'Em breve'
     : vexPushState === 'checking' || vexPushState === 'busy' ? 'Aguarde…'
+    : vexPushState === 'error' ? 'Tentar de novo'
     : vexPushState === 'blocked' || vexPushState === 'unsupported' ? 'Indisponível aqui'
     : on ? 'Desativar notificações'
     : 'Ativar notificações';
   const state = soon ? 'Estamos preparando. Já já dá pra ativar aqui.'
     : on ? 'Ativado neste aparelho: só notícia top, no máximo 2 por dia. Toque no botão acima para desativar quando quiser.'
     : vexPushState === 'blocked' ? 'Libere as notificações nas configurações do navegador/app e volte aqui para ativar.'
-    : vexPushState === 'checking' ? 'Um instante…'
+    : vexPushState === 'checking' || vexPushState === 'busy' ? 'Um instante…'
+    : vexPushState === 'error' ? 'A conexão com o serviço de notificações falhou. Confira a internet e toque em Tentar de novo.'
     : 'Desativado neste aparelho. Toque no botão acima para ativar — dá pra desligar aqui mesmo, quando quiser.';
   const disabled = (soon || vexPushState === 'checking' || vexPushState === 'busy' || vexPushState === 'blocked' || vexPushState === 'unsupported') ? ' disabled' : '';
   return '<div class="push-box"><b>⚡ Só as notícias mais top</b>'
@@ -2689,63 +2694,88 @@ function refreshPushBox(){
   const panel = document.getElementById('bell-panel');
   if(panel && panel.classList.contains('open')) renderBellPanel();
 }
+function vexPushTimeout(promise, ms){
+  return Promise.race([promise, new Promise(function(_, reject){
+    setTimeout(function(){ reject(new Error('timeout')); }, ms);
+  })]);
+}
+function vexPushSyncState(){
+  if(!vexOneSignal) return;
+  if(!vexOneSignal.Notifications.isPushSupported()) vexPushState = 'unsupported';
+  else if(window.Notification && Notification.permission === 'denied') vexPushState = 'blocked';
+  else vexPushState = vexOneSignal.User.PushSubscription.optedIn ? 'on' : 'off';
+}
+/* Inicializa UMA vez por tentativa, com teto de tempo: se o SDK não
+   carregar ou o init travar/falhar, cai em 'error' com botão de tentar
+   de novo — nunca fica em Aguarde eterno. */
+function vexPushInit(){
+  if(vexOneSignal) return Promise.resolve(vexOneSignal);
+  if(vexPushInitPromise) return vexPushInitPromise;
+  vexPushState = 'checking'; refreshPushBox();
+  vexPushInitPromise = vexPushTimeout(new Promise(function(resolve, reject){
+    window.OneSignalDeferred = window.OneSignalDeferred || [];
+    window.OneSignalDeferred.push(async function(OneSignal){
+      try{
+        await OneSignal.init({
+          appId: VEX_ONESIGNAL_APP_ID,
+          /* Worker do OneSignal em subpasta: não briga com o sw.js do PWA,
+             que continua dono da raiz (/). */
+          serviceWorkerPath: 'push/onesignal/OneSignalSDKWorker.js',
+          serviceWorkerParam: { scope: '/push/onesignal/' },
+          notifyButton: { enable: false }, /* botão é o nosso, no sino */
+          welcomeNotification: { disable: true }
+        });
+        vexOneSignal = OneSignal;
+        OneSignal.User.PushSubscription.addEventListener('change', function(ev){
+          vexPushState = ev.current.optedIn ? 'on' : 'off';
+          refreshPushBox();
+        });
+        resolve(OneSignal);
+      }catch(e){ reject(e); }
+    });
+    if(!document.querySelector('script[data-vex-onesignal]')){
+      const sdk = document.createElement('script');
+      sdk.src = 'https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js';
+      sdk.defer = true;
+      sdk.dataset.vexOnesignal = '1';
+      sdk.onerror = function(){ sdk.remove(); reject(new Error('sdk-load')); };
+      document.head.appendChild(sdk);
+    }
+  }), 10000).then(function(){
+    vexPushSyncState(); refreshPushBox();
+    return vexOneSignal;
+  }).catch(function(){
+    vexPushInitPromise = null; /* libera nova tentativa pelo botão */
+    vexPushState = (window.Notification && Notification.permission === 'denied') ? 'blocked' : 'error';
+    refreshPushBox();
+    return null;
+  });
+  return vexPushInitPromise;
+}
 async function togglePushNotifications(){
-  if(!VEX_ONESIGNAL_APP_ID || !window.OneSignalDeferred) return;
+  if(!VEX_ONESIGNAL_APP_ID) return;
+  /* Sem SDK pronto, o toque tenta inicializar de novo em vez de
+     enfileirar no OneSignalDeferred e travar em Aguarde. */
+  if(!vexOneSignal){ await vexPushInit(); return; }
   vexPushState = 'busy'; refreshPushBox();
-  window.OneSignalDeferred.push(async function(OneSignal){
-    try{
-      if(OneSignal.User.PushSubscription.optedIn){
-        await OneSignal.User.PushSubscription.optOut();
-        vexPushState = 'off';
+  try{
+    await vexPushTimeout((async function(){
+      if(vexOneSignal.User.PushSubscription.optedIn){
+        await vexOneSignal.User.PushSubscription.optOut();
       }else{
-        await OneSignal.Notifications.requestPermission();
-        if(OneSignal.Notifications.permission){
-          await OneSignal.User.PushSubscription.optIn();
-          vexPushState = OneSignal.User.PushSubscription.optedIn ? 'on' : 'off';
-        }else{
-          vexPushState = (window.Notification && Notification.permission === 'denied') ? 'blocked' : 'off';
+        await vexOneSignal.Notifications.requestPermission();
+        if(vexOneSignal.Notifications.permission){
+          await vexOneSignal.User.PushSubscription.optIn();
         }
       }
-    }catch(e){
-      vexPushState = (window.Notification && Notification.permission === 'denied') ? 'blocked' : 'off';
-    }
-    refreshPushBox();
-  });
+    })(), 20000);
+    vexPushSyncState();
+  }catch(e){
+    vexPushState = (window.Notification && Notification.permission === 'denied') ? 'blocked' : 'error';
+  }
+  refreshPushBox();
 }
-if(VEX_ONESIGNAL_APP_ID){
-  window.OneSignalDeferred = window.OneSignalDeferred || [];
-  const sdk = document.createElement('script');
-  sdk.src = 'https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js';
-  sdk.defer = true;
-  document.head.appendChild(sdk);
-  window.OneSignalDeferred.push(async function(OneSignal){
-    try{
-      await OneSignal.init({
-        appId: VEX_ONESIGNAL_APP_ID,
-        /* Worker do OneSignal em subpasta: não briga com o sw.js do PWA,
-           que continua dono da raiz (/). */
-        serviceWorkerPath: 'push/onesignal/OneSignalSDKWorker.js',
-        serviceWorkerParam: { scope: '/push/onesignal/' },
-        notifyButton: { enable: false }, /* botão é o nosso, no sino */
-        welcomeNotification: { disable: true }
-      });
-      if(!OneSignal.Notifications.isPushSupported()) vexPushState = 'unsupported';
-      else if(window.Notification && Notification.permission === 'denied') vexPushState = 'blocked';
-      else vexPushState = OneSignal.User.PushSubscription.optedIn ? 'on' : 'off';
-      OneSignal.User.PushSubscription.addEventListener('change', function(ev){
-        vexPushState = ev.current.optedIn ? 'on' : 'off';
-        refreshPushBox();
-      });
-    }catch(e){ if(vexPushState==='checking') vexPushState='off'; }
-    refreshPushBox();
-  });
-  setTimeout(function(){
-    if(vexPushState==='checking' || vexPushState==='busy'){
-      vexPushState = (window.Notification && Notification.permission === 'denied') ? 'blocked' : 'off';
-      refreshPushBox();
-    }
-  }, 9000);
-}
+if(VEX_ONESIGNAL_APP_ID) vexPushInit();
 </script>
 </body>
 </html>
