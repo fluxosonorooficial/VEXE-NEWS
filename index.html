@@ -2060,8 +2060,8 @@ const TGA=[
  {yt:"F5d_0lerlL8",title:"Armored Core: Prisoner's Vigil",tag:"🆕 AN\u00daNCIO",desc:"A FromSoftware anunciou um novo Armored Core: Prisoner's Vigil, com o primeiro trailer exibido na premia\u00e7\u00e3o. A s\u00e9rie de combate entre mechas gigantes volta depois do sucesso de Fires of Rubicon."},
  {yt:"y1LmAyZke7s",title:"Back 4 Blood 2",tag:"🆕 AN\u00daNCIO",desc:"Os zumbis est\u00e3o de volta: Back 4 Blood 2 foi anunciado oficialmente, com trailer na premia\u00e7\u00e3o. A sequ\u00eancia do shooter cooperativo de zumbis da Turtle Rock \u00e9 um dos retornos mais pedidos pelos f\u00e3s de co-op."}
 ];
-function tgaCard(t){return `<article class="card" onclick="openTgaVideo('${t.yt}')">
-      <div class="vthumb"><img src="https://i.ytimg.com/vi/${t.yt}/hqdefault.jpg" alt="Trailer oficial de ${esc(t.title)}" loading="lazy" decoding="async"><span class="play">\u25b6</span></div>
+function tgaCard(t){return `<article class="card" onclick="openTgaVideo('${t.yt}')" onmouseenter="vexPreview(this,'${t.yt}')" onmouseleave="vexPreviewOff(this)">
+      <div class="vthumb"><img src="https://i.ytimg.com/vi/${t.yt}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${t.yt}/hqdefault.jpg'" alt="Trailer oficial de ${esc(t.title)}" loading="lazy" decoding="async"><span class="play">\u25b6</span></div>
       <div class="meta"><span class="src">THE GAME AWARDS 2026</span><span>${esc(t.tag)}</span><span>Trailer oficial</span></div>
       <h3>${esc(t.title)}</h3><p>${esc(t.desc)}</p>
     </article>`;}
@@ -2124,8 +2124,8 @@ function renderFeat(){
     </div>
   </article>
   <h3 class="vfeat-more-title">🔥 MAIS DESTAQUES</h3>
-  <div class="vfeat-row">`+tops.map(x=>`<article class="card vfeat-mini" onclick="openTgaVideo('${x.yt}')">
-      <div class="vthumb"><img src="https://i.ytimg.com/vi/${x.yt}/hqdefault.jpg" alt="Trailer oficial de ${esc(x.title)}" loading="lazy" decoding="async"><span class="play">▶</span></div>
+  <div class="vfeat-row">`+tops.map(x=>`<article class="card vfeat-mini" onclick="openTgaVideo('${x.yt}')" onmouseenter="vexPreview(this,'${x.yt}')" onmouseleave="vexPreviewOff(this)">
+      <div class="vthumb"><img src="https://i.ytimg.com/vi/${x.yt}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${x.yt}/hqdefault.jpg'" alt="Trailer oficial de ${esc(x.title)}" loading="lazy" decoding="async"><span class="play">▶</span></div>
       <div class="meta"><span class="src">THE GAME AWARDS 2026</span><span>${esc(x.tag)}</span><span>Trailer oficial</span></div>
       <h3>${esc(x.title)}</h3><p>${esc(x.desc)}</p>
     </article>`).join('')+`</div>`;
@@ -2216,8 +2216,8 @@ function renderVexHome(){
 function renderVideos(){
   renderFeat();
   document.getElementById('vgrid').innerHTML=TGA.map(tgaCard).join('')+VIDEOS.map(v=>`
-    <article class="card" onclick="openVideo('${v.video_id}')">
-      <div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg" alt="Capa de ${esc(v.game)}" loading="lazy" decoding="async"><span class="play">▶</span><span class="dur">${fmtDur(v.duration_seconds)}</span></div>
+    <article class="card" onclick="openVideo('${v.video_id}')" onmouseenter="vexPreview(this,'${v.video_id}')" onmouseleave="vexPreviewOff(this)">
+      <div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg'" alt="Capa de ${esc(v.game)}" loading="lazy" decoding="async"><span class="play">▶</span><span class="dur">${fmtDur(v.duration_seconds)}</span></div>
       <div class="meta"><span class="src">${esc(v.channel.toUpperCase())}</span><span>${esc(v.kind)}</span>${v.week_launch?'<span>🔥 Lançamento da semana</span>':''}</div>
       <h3>${esc(v.game)}</h3><p>${esc(v.summary)}</p>
       <p style="margin-top:8px;color:var(--muted);font-size:13px">${[v.genre,v.platforms,v.release_info].filter(Boolean).map(esc).join(' • ')}</p>
