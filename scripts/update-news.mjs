@@ -1592,6 +1592,10 @@ const SHARE_IMAGE_FIX = {
 };
 
 function shareOgImage(a) {
+  // Capa hospedada no próprio site (og/<id>.jpg): Threads/Facebook/X
+  // buscam direto do vexgamenews.com.br, sem proxy de terceiros.
+  try { if (existsSync(join(ROOT, "og", `${a.id}.jpg`))) return `${SITE_URL}/og/${a.id}.jpg`; } catch {}
+
   if (SHARE_IMAGE_FIX[a.id]) return SHARE_IMAGE_FIX[a.id];
   const raw = String(a.image || "").trim();
   if (!raw || isBrandCover(raw)) return `${SITE_URL}/vex-og.jpg`;
@@ -1615,6 +1619,7 @@ function shareOgImage(a) {
 // X/Twitter: imagem DIRETA (sem proxy com query, que o card do X
 // rejeita e mostra placeholder quebrado — visto em 13/12/2026).
 function shareTwitterImage(a) {
+  try { if (existsSync(join(ROOT, "og", `${a.id}.jpg`))) return `${SITE_URL}/og/${a.id}.jpg`; } catch {}
   if (SHARE_IMAGE_FIX[a.id]) return SHARE_IMAGE_FIX[a.id];
   const raw = String(a.image || "").trim();
   if (!raw || isBrandCover(raw)) return `${SITE_URL}/vex-og.jpg`;
@@ -1710,6 +1715,28 @@ function buildSharePage(a) {
 `;
 }
 
+async function ensureOgImages(articles) {
+  // Baixa a capa convertida (JPG 1200x630) e guarda no repo em og/<id>.jpg
+  // pras prévias de Threads/Facebook/X/WhatsApp nunca dependerem de proxy.
+  let done = 0;
+  for (const a of articles.slice(0, 60)) {
+    if (done >= 25) break;
+    const file = join(ROOT, "og", `${a.id}.jpg`);
+    if (existsSync(file)) continue;
+    const url = shareOgImage(a);
+    if (!url || url.includes("/og/")) continue;
+    try {
+      const res = await fetch(url, { signal: AbortSignal.timeout(10000) });
+      if (!res.ok) continue;
+      const buf = Buffer.from(await res.arrayBuffer());
+      if (buf.length < 3000 || buf[0] !== 0xff || buf[1] !== 0xd8) continue;
+      mkdirSync(join(ROOT, "og"), { recursive: true });
+      writeFileSync(file, buf);
+      done++;
+    } catch {}
+  }
+  if (done) console.log(`  Capas de prévia hospedadas: ${done} novas em og/`);
+}
 function writeSharePages(articles) {
   let created = 0, updated = 0, unchanged = 0;
   for (const a of articles) {
@@ -2640,6 +2667,7 @@ async function main() {
   // Páginas de compartilhamento: uma por matéria da lista final, com
   // og:image real — sem elas, Discord/WhatsApp abrem 404 e a prévia
   // sai sem imagem. Só reescreve o que mudou.
+  await ensureOgImages(mergedPublic);
   const share = writeSharePages(mergedPublic);
   console.log("  Arquivos gravados: articles.js, articles.json, full-articles.js, sitemap.xml, feed.xml");
   console.log(`  Páginas de compartilhamento: ${share.created} novas, ${share.updated} atualizadas, ${share.unchanged} sem mudança (lista: ${merged.length})`);
