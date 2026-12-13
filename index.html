@@ -185,7 +185,7 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
 .deals-head{background:linear-gradient(180deg,rgba(0,0,0,.5),rgba(0,0,0,.8)),linear-gradient(135deg,#0a2e12,#123a1a 55%,#2a0a4a);border:1px solid var(--line);border-radius:14px;padding:22px;margin:14px 0}
 .deals-head h2{font-family:Anton,Impact,sans-serif;font-size:30px;line-height:1.15;margin:6px 0;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.65),0 4px 16px rgba(0,0,0,.9)}
 .deals-head p{color:#ececf6;text-shadow:0 1px 6px rgba(0,0,0,.85)}
-.deal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:14px;padding-bottom:24px}
+.deal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:14px;padding-bottom:24px;align-items:start}
 .deal-card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease}
 .deal-card:hover{border-color:#22c55e;transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.45)}
 .deal-card.top{border:2px solid #facc15;box-shadow:0 0 0 1px rgba(250,204,21,.4),0 8px 24px rgba(0,0,0,.4)}
@@ -194,10 +194,10 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
 .deal-cover img{width:100%;height:100%;object-fit:cover;display:block}
 .deal-badge{position:absolute;top:8px;left:8px;background:#16a34a;color:#fff;font-weight:800;font-size:15px;padding:4px 10px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.6)}
 .deal-badge.free{background:#e63946}
-.deal-body{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.deal-body{padding:12px;display:flex;flex-direction:column;gap:7px}
 .deal-body h3{font-size:15px;line-height:1.35}
 .deal-store{display:inline-block;background:var(--card2);border:1px solid var(--line);color:var(--text);font-size:11px;font-weight:800;padding:2px 8px;border-radius:20px}
-.deal-prices{display:flex;align-items:baseline;gap:8px;margin-top:auto}
+.deal-prices{display:flex;align-items:baseline;gap:8px}
 .deal-old{color:var(--muted);text-decoration:line-through;font-size:13px}
 .deal-new{color:#4ade80;font-size:20px;font-weight:800}
 .deal-new.free{color:#ff8fa3}
@@ -1417,10 +1417,10 @@ const DEALS = window.VEX_DEALS || { steam_br: [] };
    - Sem URL direta verificada, deixe videoUrl: '' e o botão leva ao perfil @vexnewsbr.
    Título/data abaixo são do vídeo postado em 10/12/2026, confirmado pelo Wagner. */
 const VEX_VIDEO = {
-  title: 'KINGDOM HEARTS 4: VINCENT VOLTOU! 👑 Mansão Mal-Assombrada!',
-  date: '13/12/2026',
+  title: 'GTA VI levou 8 prêmios na TGA 2026! 😱🏆',
+  date: '11/12/2026',
   profileUrl: 'https://www.tiktok.com/@vexnewsbr',
-  videoUrl: 'https://www.tiktok.com/@vexnewsbr/video/7718830554187107590'
+  videoUrl: 'https://www.tiktok.com/@vexnewsbr/video/7718400948791430421'
 };
 let activeDealStore = 'Todas';
 let activeDealPlatform = 'Todas';
