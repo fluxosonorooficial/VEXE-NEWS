@@ -1909,7 +1909,8 @@ async function sendPushTopNews(merged, full){
     contents: { pt: discordText(article.title).slice(0, 140), en: discordText(article.title).slice(0, 140) },
     url,
     chrome_web_icon: `${DISCORD_SITE_URL}/icon-192-v3.png`,
-    ...(article.image && !isBrandCover(article.image) ? { chrome_web_image: article.image } : {}),
+    /* Sem foto grande: no Poco/HyperOS notificação com imagem grande
+       era entregue mas não aparecia (testado em 12/12/2026). Só o ícone. */
   };
   try {
     const res = await fetch("https://api.onesignal.com/notifications", {
