@@ -990,7 +990,7 @@ header.scrolled .avatar{width:40px;height:40px}
 .ticker-viewport{mask-image:linear-gradient(90deg,transparent,#000 60px,#000 calc(100% - 60px),transparent)}
 .card .share-row{margin-top:8px}
 .card .share-row .share-btn{padding:6px 9px;font-size:12px}
-</style>
+header.scrolled .topbar,header.scrolled .ticker{display:none!important} .tabs button{transform:none!important;animation:none!important}</style>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV07VTCQ5S"></script>
 <script>
@@ -3412,7 +3412,7 @@ if(VEX_ONESIGNAL_APP_ID) vexPushInit();
 })();
 </script>
 <script>
-window.addEventListener('scroll',()=>{document.querySelector('header').classList.toggle('scrolled',window.scrollY>140)},{passive:true});
+window.addEventListener('scroll',()=>{document.querySelector('header').classList.toggle('scrolled',window.scrollY>220)},{passive:true});
 </script>
 </body>
 </html>
