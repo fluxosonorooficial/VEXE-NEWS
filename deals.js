@@ -1,5 +1,5 @@
 window.VEX_DEALS = {
- "generated_at": "12/12/2026, 23:28:37 (Brasília)",
+ "generated_at": "12/12/2026, 23:31:57 (Brasília)",
  "steam_br": [
   {
    "title": "Dying Light 2 Stay Human: Reloaded Edition",
@@ -78,6 +78,16 @@ window.VEX_DEALS = {
    "store": "Steam",
    "currency": "BRL",
    "link": "https://store.steampowered.com/app/361420/?cc=br",
+   "saleLabel": "R$ 8,89",
+   "normalLabel": "R$ 88,99"
+  },
+  {
+   "title": "HITMAN World of Assassination",
+   "discount": 90,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/header.jpg",
+   "store": "Steam",
+   "currency": "BRL",
+   "link": "https://store.steampowered.com/app/1659040/?cc=br",
    "saleLabel": "R$ 8,89",
    "normalLabel": "R$ 88,99"
   },
@@ -390,16 +400,6 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/3159330/?cc=br",
    "saleLabel": "R$ 139,99",
    "normalLabel": "R$ 349,99"
-  },
-  {
-   "title": "Red Dead Redemption",
-   "discount": 60,
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header.jpg",
-   "store": "Steam",
-   "currency": "BRL",
-   "link": "https://store.steampowered.com/app/2668510/?cc=br",
-   "saleLabel": "R$ 99,80",
-   "normalLabel": "R$ 249,50"
   }
  ],
  "nuuvem_br": [
@@ -1029,14 +1029,14 @@ window.VEX_DEALS = {
  ],
  "gog_br": [
   {
-   "title": "Outward Definitive Edition",
-   "image": "https://images.gog-statics.com/7c4cd2e23abe549391b2a009eba3bc45c6096cb7c46a9d297c1054da64f2acb1.png",
+   "title": "The Saboteur™",
+   "image": "https://images.gog-statics.com/9a75d59eaa74cc18c107944890a824fdac9decc652c126b1de6a0f427b311bb0.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/outward_definitive_edition",
+   "link": "https://www.gog.com/pt/game/saboteur",
    "saleLabel": "R$ 11,46",
-   "normalLabel": "R$ 230,25",
-   "discount": 95,
+   "normalLabel": "R$ 115,10",
+   "discount": 90,
    "lowestLabel": "R$ 11,32"
   },
   {
@@ -1082,46 +1082,15 @@ window.VEX_DEALS = {
    "lowestLabel": "R$ 5,63"
   },
   {
-   "title": "Blasphemous (GOG)",
-   "image": "https://images.gog-statics.com/9a314d0f1080d67b2171ddace631337f0a31af8601ef8dc63cb4184f6f9e81b7.png",
+   "title": "Tomb Raider: Anniversary",
+   "image": "https://images.gog-statics.com/70db6adcba1b0c8347da80beeae413d56ce27475dbd69d1435e0ee1d0bf52011.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/blasphemous",
-   "saleLabel": "R$ 14,34",
-   "normalLabel": "R$ 143,89",
-   "discount": 90,
-   "lowestLabel": "R$ 14,22"
-  },
-  {
-   "title": "Heavy Rain",
-   "image": "https://images.gog-statics.com/13122da71c5b9e500d76be62924427d9b3a0f09b37d3b53ee298bbe1e0263f7b.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/heavy_rain",
-   "saleLabel": "R$ 11,46",
-   "normalLabel": "R$ 115,10",
-   "discount": 90
-  },
-  {
-   "title": "The Saboteur™",
-   "image": "https://images.gog-statics.com/9a75d59eaa74cc18c107944890a824fdac9decc652c126b1de6a0f427b311bb0.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/saboteur",
-   "saleLabel": "R$ 11,46",
-   "normalLabel": "R$ 115,10",
-   "discount": 90,
-   "lowestLabel": "R$ 11,32"
-  },
-  {
-   "title": "Bendy: Lone Wolf",
-   "image": "https://images.gog-statics.com/d2dd57f3c6182429129cbf2172f386129dd050d7afeb97e79040e38d1267b695.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/bendy_lone_wolf",
-   "saleLabel": "R$ 11,46",
-   "normalLabel": "R$ 115,10",
-   "discount": 90
+   "link": "https://www.gog.com/pt/game/tomb_raider_anniversary",
+   "saleLabel": "R$ 5,70",
+   "normalLabel": "R$ 51,76",
+   "discount": 89,
+   "lowestLabel": "R$ 5,63"
   },
   {
    "title": "Tomb Raider: Underworld",
@@ -1129,17 +1098,6 @@ window.VEX_DEALS = {
    "store": "GOG",
    "currency": "BRL",
    "link": "https://www.gog.com/pt/game/tomb_raider_underworld",
-   "saleLabel": "R$ 5,70",
-   "normalLabel": "R$ 51,76",
-   "discount": 89,
-   "lowestLabel": "R$ 5,63"
-  },
-  {
-   "title": "Tomb Raider: Anniversary",
-   "image": "https://images.gog-statics.com/70db6adcba1b0c8347da80beeae413d56ce27475dbd69d1435e0ee1d0bf52011.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/tomb_raider_anniversary",
    "saleLabel": "R$ 5,70",
    "normalLabel": "R$ 51,76",
    "discount": 89,
@@ -1179,22 +1137,22 @@ window.VEX_DEALS = {
    "lowestLabel": "R$ 8,48"
   },
   {
-   "title": "Sleeping Dogs: Definitive Edition",
-   "image": "https://images.gog-statics.com/809c14faae9bdd30d35f5a8e75b8abc7227b33aebdd06517f56fe400cb5a24e7.png",
+   "title": "LEGO® City Undercover",
+   "image": "https://images.gog-statics.com/245942d25fdb2f5bbd125d4aa60b0dfdd8f8929453b5d0eaa1bae7e2ecbe7738.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/sleeping_dogs_definitive_edition",
+   "link": "https://www.gog.com/pt/game/lego_city_undercover",
    "saleLabel": "R$ 17,22",
    "normalLabel": "R$ 115,10",
    "discount": 85,
    "lowestLabel": "R$ 17,21"
   },
   {
-   "title": "LEGO® City Undercover",
-   "image": "https://images.gog-statics.com/245942d25fdb2f5bbd125d4aa60b0dfdd8f8929453b5d0eaa1bae7e2ecbe7738.png",
+   "title": "Sleeping Dogs: Definitive Edition",
+   "image": "https://images.gog-statics.com/809c14faae9bdd30d35f5a8e75b8abc7227b33aebdd06517f56fe400cb5a24e7.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/lego_city_undercover",
+   "link": "https://www.gog.com/pt/game/sleeping_dogs_definitive_edition",
    "saleLabel": "R$ 17,22",
    "normalLabel": "R$ 115,10",
    "discount": 85,
@@ -1244,6 +1202,36 @@ window.VEX_DEALS = {
    "discount": 83
   },
   {
+   "title": "Populous™",
+   "image": "https://images.gog-statics.com/b204ca2c47568297dc9eb8c0363b8c3f36b3c83cd061ed5f21475ee818dd35e9.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/populous",
+   "saleLabel": "R$ 5,70",
+   "normalLabel": "R$ 34,49",
+   "discount": 83
+  },
+  {
+   "title": "Dungeon Keeper™ 2",
+   "image": "https://images.gog-statics.com/3f85f1590f99c8d3ff5c70321fd15e7f7b9e3db71d409bcf7549ae53934374d1.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/dungeon_keeper_2",
+   "saleLabel": "R$ 5,70",
+   "normalLabel": "R$ 34,49",
+   "discount": 83
+  },
+  {
+   "title": "LOOM™",
+   "image": "https://images.gog-statics.com/b2f038a55cb9c35a28bee435c471c44c04972311d0aa7eedf534db5e39fa5635.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/loom",
+   "saleLabel": "R$ 6,85",
+   "normalLabel": "R$ 34,49",
+   "discount": 80
+  },
+  {
    "title": "The Elder Scrolls V: Skyrim Special Edition",
    "image": "https://images.gog-statics.com/7a75d49946cb5ff732f0a889f44dd49fb3bede3ad7212c84b7c34a6d29aeff77.png",
    "store": "GOG",
@@ -1251,6 +1239,16 @@ window.VEX_DEALS = {
    "link": "https://www.gog.com/pt/game/the_elder_scrolls_v_skyrim_special_edition",
    "saleLabel": "R$ 46,00",
    "normalLabel": "R$ 230,25",
+   "discount": 80
+  },
+  {
+   "title": "DOOM (2016)",
+   "image": "https://images.gog-statics.com/82a7cd303997644e10450fad1be3a3666f5cb0cfbc1fa44b38b429e607e64426.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/doom_2016",
+   "saleLabel": "R$ 22,97",
+   "normalLabel": "R$ 115,10",
    "discount": 80
   },
   {
@@ -1264,23 +1262,13 @@ window.VEX_DEALS = {
    "discount": 80
   },
   {
-   "title": "LOOM™",
-   "image": "https://images.gog-statics.com/b2f038a55cb9c35a28bee435c471c44c04972311d0aa7eedf534db5e39fa5635.png",
+   "title": "Prince of Persia®: The Sands of Time",
+   "image": "https://images.gog-statics.com/b39f745aea99e997ec9eb2052761bdb3e93985e8eb07c23b54c86c448350da9f.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/loom",
-   "saleLabel": "R$ 6,85",
-   "normalLabel": "R$ 34,49",
-   "discount": 80
-  },
-  {
-   "title": "DOOM (2016)",
-   "image": "https://images.gog-statics.com/82a7cd303997644e10450fad1be3a3666f5cb0cfbc1fa44b38b429e607e64426.png",
-   "store": "GOG",
-   "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/doom_2016",
-   "saleLabel": "R$ 22,97",
-   "normalLabel": "R$ 115,10",
+   "link": "https://www.gog.com/pt/game/prince_of_persia_the_sands_of_time",
+   "saleLabel": "R$ 11,46",
+   "normalLabel": "R$ 57,52",
    "discount": 80
   },
   {
@@ -1314,34 +1302,44 @@ window.VEX_DEALS = {
    "discount": 80
   },
   {
-   "title": "Icewind Dale: Enhanced Edition",
-   "image": "https://images.gog-statics.com/07b99d39695f0b08d82487a86cfb784fe880da91dd53c0dc9269017a069c22f9.png",
+   "title": "Rayman 3: Hoodlum Havoc",
+   "image": "https://images.gog-statics.com/7776ac03bba9015d3141eb5cb0f07ef3acd0abd4c04f3d70d82de074784e77f3.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/icewind_dale_enhanced_edition",
-   "saleLabel": "R$ 22,97",
-   "normalLabel": "R$ 115,10",
-   "discount": 80
+   "link": "https://www.gog.com/pt/game/rayman_3_hoodlum_havoc",
+   "saleLabel": "R$ 8,00",
+   "normalLabel": "R$ 34,49",
+   "discount": 77
   },
   {
-   "title": "Middle-earth™: Shadow of Mordor™ Game of the Year Edition",
-   "image": "https://images.gog-statics.com/455ff8097ca01fe893703d38b20f46bc9a539765256f9755ea9e592f48938763.png",
+   "title": "Nox™",
+   "image": "https://images.gog-statics.com/319f768899cd2190b977fc0b420ccb2169b375e14a43c3d88a4f2d740d1da6e7.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/middleearth_shadow_of_mordor",
-   "saleLabel": "R$ 22,97",
-   "normalLabel": "R$ 115,10",
-   "discount": 80
+   "link": "https://www.gog.com/pt/game/nox",
+   "saleLabel": "R$ 8,00",
+   "normalLabel": "R$ 34,49",
+   "discount": 77
   },
   {
-   "title": "Baldur's Gate: Enhanced Edition",
-   "image": "https://images.gog-statics.com/90ba7463dae94110fd495957a6311648a6e1999bab1a0fcc2d5176b3f46141e8.png",
+   "title": "Alpha Protocol",
+   "image": "https://images.gog-statics.com/cb36244ce87f2f7039cff892b54c54a733f2cdbd6404b73ecd8211e067d968d4.png",
    "store": "GOG",
    "currency": "BRL",
-   "link": "https://www.gog.com/pt/game/baldurs_gate_enhanced_edition",
-   "saleLabel": "R$ 22,97",
+   "link": "https://www.gog.com/pt/game/alpha_protocol",
+   "saleLabel": "R$ 28,73",
    "normalLabel": "R$ 115,10",
-   "discount": 80
+   "discount": 75
+  },
+  {
+   "title": "Fallout 4: Game of the Year Edition",
+   "image": "https://images.gog-statics.com/8b074a51347f0377d0a60ac241e8c5535d829540fe9c2e7ddf9277e4cc6d53d1.png",
+   "store": "GOG",
+   "currency": "BRL",
+   "link": "https://www.gog.com/pt/game/fallout_4_game_of_the_year_edition",
+   "saleLabel": "R$ 57,52",
+   "normalLabel": "R$ 230,25",
+   "discount": 75
   }
  ],
  "xbox_br": [
