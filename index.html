@@ -2186,7 +2186,7 @@ function vfeatAuto(){
 }
 function renderFeat(){
   const el=document.getElementById('vfeat'); if(!el) return;
-  const feats=TGA.slice(0,5); // GTA VI, BioShock, Injustice 3, Witcher 4, KOTOR
+  const feats=[0,1,2,3,4,9].map(i=>TGA[i]).filter(Boolean); // GTA VI, BioShock, Injustice 3, Witcher 4, KOTOR e Kingdom Hearts 4 (pedido do Wagner: sumiu por anos e voltou no TGA)
   const tops=TGA.slice(1,7);
   const slide=(x,i)=>`<article class="vfeat vfeat-slide${i===0?' on':''}" onclick="openTgaVideo('${x.yt}')" onmouseenter="vexPreview(this,'${x.yt}')" onmouseleave="vexPreviewOff(this)">
     <img src="https://i.ytimg.com/vi/${x.yt}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${x.yt}/hqdefault.jpg'" alt="Trailer oficial de ${esc(x.title)}">
