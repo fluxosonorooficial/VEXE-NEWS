@@ -1954,7 +1954,7 @@ async function sendPushTopNews(merged, full){
    Resolve o ID do canal a partir do handle, lê o RSS oficial do YouTube
    e grava vex-canal.js com os vídeos mais recentes. Se falhar, mantém
    o arquivo anterior. Pedido do Wagner em 12/12/2026. */
-async function updateChannelVideos(handle, file, varName, label) {
+async function updateChannelVideos(handle, file, varName, label, limit = 15) {
   try {
     const page = await fetch(`https://www.youtube.com/${handle}`, {
       headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36" },
@@ -1980,7 +1980,50 @@ async function updateChannelVideos(handle, file, varName, label) {
     }
     if (!items.length) throw new Error("RSS sem vídeos");
     items.sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
-    const list = items.slice(0, 15);
+    const list = items.slice(0, limit);
+    /* Canal parceiro tem 114 vídeos e o RSS só traz 15: completa com a
+       página /videos e /shorts do canal (30 por página), com título,
+       views, duração e data aproximada pelo "há X". Pedido do Wagner
+       em 13/12/2026: mostrar mais vídeos do Nostalgia. */
+    if (limit > list.length) {
+      const seen = new Set(list.map(v => v.video_id));
+      for (const [suffix, isShort] of [["videos", false], ["shorts", true]]) {
+        try {
+          const pg = await fetch(`https://www.youtube.com/${handle}/${suffix}`, {
+            headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36", "Accept-Language": "pt-BR" },
+            signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+          });
+          if (!pg.ok) continue;
+          const html = await pg.text();
+          const m = html.match(/var ytInitialData = (\{[\s\S]*?\});<\/script>/);
+          if (!m) continue;
+          const data = JSON.parse(m[1]);
+          const lockups = [];
+          (function walk(o) {
+            if (!o || typeof o !== "object") return;
+            if (o.lockupViewModel) lockups.push(o.lockupViewModel);
+            for (const v of Object.values(o)) walk(v);
+          })(data);
+          for (const l of lockups) {
+            if (list.length >= limit) break;
+            const id = l.contentId;
+            if (!id || seen.has(id)) continue;
+            const meta = l.metadata?.lockupMetadataViewModel;
+            const title = meta?.title?.content;
+            if (!title) continue;
+            const parts = meta?.metadata?.contentMetadataViewModel?.metadataRows?.[0]?.metadataParts || [];
+            const views = parts.find(x => /visualiza/.test(x.accessibilityLabel || ""))?.accessibilityLabel;
+            const ago = parts.map(x => x.text?.content || "").find(t => /^há /.test(t)) || "";
+            const num = parseInt((ago.match(/\d+/) || ["30"])[0], 10);
+            const days = /hora/.test(ago) ? 0 : /dia/.test(ago) ? num : /semana/.test(ago) ? num * 7 : /mês|meses/.test(ago) ? num * 30 : /ano/.test(ago) ? num * 365 : 30;
+            const badge = JSON.stringify(l.contentImage || "").match(/"text":"([\d:]+)"/);
+            list.push({ video_id: id, title, published_at: new Date(Date.now() - days * 864e5).toISOString(), shorts: isShort, ...(views ? { views } : {}), ...(badge ? { duration: badge[1] } : {}) });
+            seen.add(id);
+          }
+        } catch { /* segue com o que tem */ }
+      }
+      list.sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
+    }
     /* Separa horizontal de vertical (Shorts) — pedido do Wagner em
        12/12/2026. O RSS não diz o formato: /shorts/<id> responde 200 se
        for Short e redireciona se for horizontal. Já conhecidos vêm do
@@ -2527,7 +2570,7 @@ async function main() {
     }
   }
   await updateChannelVideos("@VEXGAMENEWS", "vex-canal.js", "VEX_CANAL_VIDEOS", "VEXGAME NEWS");
-  await updateChannelVideos("@nostalgiaremasterbr", "nostalgia-canal.js", "NOSTALGIA_VIDEOS", "Nostalgia Remaster BR");
+  await updateChannelVideos("@nostalgiaremasterbr", "nostalgia-canal.js", "NOSTALGIA_VIDEOS", "Nostalgia Remaster BR", 30);
   if (DRY_RUN) { console.log("  --dry-run: nada foi gravado."); return; }
   // Sem matéria nova traduzida, o conteúdo é idêntico ao anterior:
   // não gravar nada evita 1 commit vazio a cada 5 minutos.
