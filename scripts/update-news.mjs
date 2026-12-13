@@ -1981,6 +1981,27 @@ async function updateVexChannelVideos() {
     if (!items.length) throw new Error("RSS sem vídeos");
     items.sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
     const list = items.slice(0, 15);
+    /* Separa horizontal de vertical (Shorts) — pedido do Wagner em
+       12/12/2026. O RSS não diz o formato: /shorts/<id> responde 200 se
+       for Short e redireciona se for horizontal. Já conhecidos vêm do
+       vex-canal.js anterior, sem reconsultar. */
+    let known = {};
+    try {
+      const prev = readFileSync(join(ROOT, "vex-canal.js"), "utf8");
+      for (const v of JSON.parse(prev.split("window.VEX_CANAL_VIDEOS = ")[1].replace(/;\s*$/, "")))
+        if (typeof v.shorts === "boolean") known[v.video_id] = v.shorts;
+    } catch { /* primeira vez */ }
+    for (const v of list) {
+      if (v.video_id in known) { v.shorts = known[v.video_id]; continue; }
+      try {
+        const r = await fetch(`https://www.youtube.com/shorts/${v.video_id}`, {
+          method: "HEAD", redirect: "manual",
+          headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36" },
+          signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+        });
+        v.shorts = r.status === 200;
+      } catch { v.shorts = false; }
+    }
     if (!DRY_RUN) {
       writeFileSync(join(ROOT, "vex-canal.js"),
         "// Vídeos do canal VEXGAME NEWS no YouTube — atualizado automaticamente pelo robô de notícias.\n" +
