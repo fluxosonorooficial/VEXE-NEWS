@@ -874,6 +874,16 @@ video,iframe{height:auto}
 .vexyt-short .vthumb img{width:100%;height:100%;object-fit:cover;display:block}
 .vexyt-short h3{font-size:14px;margin:8px 2px 0;line-height:1.35}
 .player.vertical{aspect-ratio:9/16;max-width:400px;margin:0 auto}
+.vexyt-hero{cursor:pointer;margin-top:16px}
+.vexyt-hero .vthumb{aspect-ratio:16/9;border-radius:16px;overflow:hidden;position:relative;background:#000;border:2px solid #ffd76a}
+.vexyt-hero .vthumb img{width:100%;height:100%;object-fit:cover;display:block}
+.vexyt-badge{position:absolute;top:12px;left:12px;background:#ffd76a;color:#000;font-weight:900;font-size:12px;padding:5px 10px;border-radius:8px;letter-spacing:.5px}
+.vexyt-dur{position:absolute;bottom:10px;right:10px;background:rgba(0,0,0,.85);color:#fff;font-weight:700;font-size:13px;padding:3px 8px;border-radius:7px}
+.vexyt-hero h3{font-size:21px;line-height:1.3;margin:12px 2px 4px}
+.vexyt-share{background:none;border:0;color:var(--muted);cursor:pointer;font:inherit;padding:0}
+.vexyt-shorts{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.vexyt-short{flex:0 0 168px;scroll-snap-align:start}
+@media(max-width:640px){.vexyt-short{flex-basis:148px}.vexyt-hero h3{font-size:18px}}
 </style>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV07VTCQ5S"></script>
@@ -1121,6 +1131,7 @@ img{max-width:100%}
       <p>Notícia gamer direto e sem enrolação, toda semana. Assiste aqui mesmo e já se inscreve pra não perder nenhum!</p>
       <p style="margin-top:10px"><a class="btn" href="https://www.youtube.com/@VEXGAMENEWS?sub_confirmation=1" target="_blank" rel="noopener">▶ Inscrever-se no canal</a></p>
     </div>
+    <div id="vexyt-hero"></div>
     <h3 class="vexyt-sec">🎬 Vídeos horizontais</h3>
     <div class="grid" id="vexyt-grid" style="padding-top:8px"></div>
     <h3 class="vexyt-sec">📱 Shorts verticais</h3>
@@ -2123,24 +2134,42 @@ function renderFeat(){
    home. Lista vem de vex-canal.js, atualizado sozinho pelo robô de
    notícias a cada rodada. Pedido do Wagner em 12/12/2026. */
 const VEX_CANAL = window.VEX_CANAL_VIDEOS || [];
+function vexMeta(v){
+  return `<div class="meta"><span class="src">VEXGAME NEWS</span>${v.views?`<span>${esc(v.views)}</span>`:''}<span>${relTime(v.published_at)}</span><button class="vexyt-share" type="button" onclick="event.stopPropagation();shareVexYt('${v.video_id}')">🔗 Compartilhar</button></div>`;
+}
+function shareVexYt(vid){
+  const v=VEX_CANAL.find(x=>x.video_id===vid); if(!v) return;
+  const url='https://youtu.be/'+vid;
+  if(navigator.share){ navigator.share({title:v.title,url}).catch(()=>{}); }
+  else if(navigator.clipboard){ navigator.clipboard.writeText(url); alert('Link copiado! Cola onde quiser.'); }
+}
 function vexYtCard(v){
   return `<article class="card" onclick="openVexYt('${v.video_id}')">
-    <div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg" alt="Capa do vídeo ${esc(v.title)}" loading="lazy" decoding="async"><span class="play">▶</span></div>
-    <div class="meta"><span class="src">VEXGAME NEWS</span><span>${relTime(v.published_at)}</span></div>
+    <div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg" alt="Capa do vídeo ${esc(v.title)}" loading="lazy" decoding="async"><span class="play">▶</span>${v.duration?`<span class="vexyt-dur">${esc(v.duration)}</span>`:''}</div>
+    ${vexMeta(v)}
     <h3>${esc(v.title)}</h3>
+  </article>`;
+}
+function vexHeroCard(v){
+  return `<article class="vexyt-hero" onclick="openVexYt('${v.video_id}')">
+    <div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg" alt="Capa do vídeo ${esc(v.title)}" loading="eager" decoding="async"><span class="vexyt-badge">🔥 MAIS NOVO</span><span class="play">▶</span>${v.duration?`<span class="vexyt-dur">${esc(v.duration)}</span>`:''}</div>
+    <h3>${esc(v.title)}</h3>
+    ${vexMeta(v)}
   </article>`;
 }
 function vexShortCard(v){
   return `<article class="vexyt-short" onclick="openVexYt('${v.video_id}')">
     <div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg" alt="Capa do Short ${esc(v.title)}" loading="lazy" decoding="async"><span class="play">▶</span></div>
     <h3>${esc(v.title)}</h3>
-    <div class="meta"><span class="src">SHORT</span><span>${relTime(v.published_at)}</span></div>
+    <div class="meta"><span class="src">SHORT</span>${v.views?`<span>${esc(v.views)}</span>`:}<span>${relTime(v.published_at)}</span></div>
   </article>`;
 }
 function renderVexYt(){
   const el=document.getElementById('vexyt-grid'); if(!el) return;
   const horiz=VEX_CANAL.filter(v=>!v.shorts), vert=VEX_CANAL.filter(v=>v.shorts);
-  el.innerHTML = horiz.length ? horiz.map(vexYtCard).join('')
+  const heroEl=document.getElementById('vexyt-hero');
+  if(heroEl) heroEl.innerHTML = horiz.length ? vexHeroCard(horiz[0]) : '';
+  el.innerHTML = horiz.length>1 ? horiz.slice(1).map(vexYtCard).join('')
     : '<p style="color:var(--muted)">Os vídeos do canal aparecem aqui já já. <a href="https://www.youtube.com/@VEXGAMENEWS" target="_blank" rel="noopener">Ver no YouTube ↗</a></p>';
   const elS=document.getElementById('vexyt-shorts');
   if(elS) elS.innerHTML = vert.length ? vert.map(vexShortCard).join('')
