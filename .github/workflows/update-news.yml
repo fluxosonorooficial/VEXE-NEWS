@@ -73,6 +73,7 @@ jobs:
           git config user.name "vexgame-news-bot"
           git config user.email "vexgame-news-bot@users.noreply.github.com"
           git add articles.js articles.json full-articles.js sitemap.xml feed.xml videos.js noticia/
+          [ -d og ] && git add og/
           [ -f vex-canal.js ] && git add vex-canal.js
           [ -f nostalgia-canal.js ] && git add nostalgia-canal.js
           # discord-posted.json só existe depois da primeira postagem no
