@@ -1,5 +1,89 @@
 [
   {
+    "id": 2849,
+    "title": "🖼️ Galeria: 8 animes pra ficar de olho — Gantz, Dragon Ball, One Piece e mais",
+    "excerpt": "Gantz em edição de luxo, Dragon Ball Super: Beerus pegando fogo, novidade de One Piece pelo próprio Oda e os shonen do inverno de 2027: a galeria de animes do VEXGAME NEWS chegou.",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gantz-deluxe-edition-chega-em-abril-de-2027-com-tres-volumes-reunidos-featured.jpg",
+    "link": "https://vexgamenews.com.br/?aba=galerias",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "category": "Animes",
+    "published_at": "2026-12-13T21:46:00.000Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": true
+  },
+  {
+    "id": 2848,
+    "title": "🖼️ Galeria: 8 filmes gigantes no radar — Vingadores, Duna, Sonic 4 e mais",
+    "excerpt": "Vingadores: Doutor Destino e Duna: Parte 3 chegando juntos, Sonic 4 quebrando recorde e Godzilla fazendo história: reunimos em galeria os filmes que estão dominando a conversa.",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-e-duna-podem-superar-us-1-bilhao-na-bilheteria-de-estreia-featured.webp",
+    "link": "https://vexgamenews.com.br/?aba=galerias",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "category": "Filmes",
+    "published_at": "2026-12-13T21:45:00.000Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": true
+  },
+  {
+    "id": 2850,
+    "title": "Cinebiografia de Marta ganha primeiro pôster oficial",
+    "excerpt": "A cinebiografia de Marta teve seu primeiro pôster oficial divulgado em 13 de dezembro de 2026. O cartaz foi compartilhado pela atriz Alice Carvalho, que integra o projeto. pic.twitter.com/7RlHDBL8Eg — alicinha delegata (",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-13T21:42:32.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/cinebiografia-de-marta-ganha-primeiro-poster-oficial",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/cinebiografia-de-marta-ganha-primeiro-poster-oficial-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 2851,
+    "title": "Dragon Ball GT poderia continuar em uma linha do tempo própria",
+    "excerpt": "Uma linha do tempo própria permitiria que Dragon Ball GT continuasse sem interferir na cronologia principal da franquia. A proposta também abriria espaço para revisar escolhas da série e aproveitar ideias como o Super Sa",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-13T21:39:49.000Z",
+    "link": "https://criticalhits.com.br/anime/dragon-ball-gt-poderia-continuar-em-uma-linha-do-tempo-propria",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dragon-ball-gt-poderia-continuar-em-uma-linha-do-tempo-propria-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 2852,
+    "title": "GTA 6 impulsiona recordes na Steam em jogos antigos da Rockstar",
+    "excerpt": "O lançamento de GTA 6 impulsionou recordes na Steam para vários jogos antigos da Rockstar, de Red Dead Redemption 2 a títulos clássicos da série Grand Theft Auto. O movimento foi registrado nos dias seguintes à chegada d",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-13T21:38:12.000Z",
+    "link": "https://criticalhits.com.br/games/gta-6-impulsiona-recordes-na-steam-em-jogos-antigos-da-rockstar",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gta-6-impulsiona-recordes-na-steam-em-jogos-antigos-da-rockstar-featured-scaled.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 2853,
+    "title": "The Simpsons: Hit & Run Remaster, Activision vai revelar novidades em 19 de abril de 2027",
+    "excerpt": "A data marca os 40 anos da primeira aparição da família Simpson na televisão americana.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-13T21:36:03.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/simpsons-hit-run-remaster-novidades-abril",
+    "image": "https://i.ytimg.com/vi/-lu931xSg0o/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 2845,
     "title": "Os 10 Personagens Mais Fortes Derrotados por Doutor Destino na Marvel",
     "excerpt": "Doutor Destino já venceu alguns dos seres mais poderosos da Marvel, de deuses asgardianos a entidades cósmicas. Victor von Doom combina inteligência científica, armadura avançada e magia para superar adversários que, em ",
@@ -10,7 +94,8 @@
     "link": "https://criticalhits.com.br/quadrinhos/os-10-personagens-mais-fortes-derrotados-por-doutor-destino-na-marvel",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-10-personagens-mais-fortes-derrotados-por-doutor-destino-na-marvel-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2846,
@@ -23,7 +108,8 @@
     "link": "https://criticalhits.com.br/anime/gantz-deluxe-edition-chega-em-abril-de-2027-com-tres-volumes-reunidos",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gantz-deluxe-edition-chega-em-abril-de-2027-com-tres-volumes-reunidos-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2840,
@@ -36,7 +122,8 @@
     "category": "Games",
     "published_at": "2026-12-13T21:10:00.000Z",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": true
   },
   {
     "id": 2847,
@@ -49,7 +136,8 @@
     "link": "https://criticalhits.com.br/games/diretor-explica-escolha-de-lady-gaga-para-the-witcher-4",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/diretor-explica-escolha-de-lady-gaga-para-the-witcher-4-featured.png",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2841,
@@ -62,7 +150,8 @@
     "link": "https://criticalhits.com.br/games/eiji-aonuma-diz-que-jovens-ajudam-a-pensar-no-proximo-zelda",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/eiji-aonuma-diz-que-jovens-ajudam-a-pensar-no-proximo-zelda-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2842,
@@ -75,7 +164,8 @@
     "link": "https://www.gamevicio.com/noticias/2026/12/path-of-exile-2-682-mil-jogadores-steam",
     "image": "https://www.gamevicio.com/wp-content/uploads/2026/11/lancamentos-dezembro-2026-dawn-of-war-4-path-of-exile-2-3.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2843,
@@ -88,7 +178,8 @@
     "link": "https://canaltech.com.br/games/lojas-de-jogos-de-pc-que-nao-existem-mais",
     "image": "https://tl.ctcdn.com.br/ZT5fKpEIOtaLdabQ0U9fxpOEh-w=/1200x675/smart/filters:format(webp):quality(85)/71c2e19f-aee2-4a7d-a6c5-9638e2338525.png",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2844,
@@ -101,7 +192,8 @@
     "link": "https://criticalhits.com.br/games/os-6-jogos-e-expansoes-de-bioshock-na-ordem-ideal-para-jogar",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-6-jogos-e-expansoes-de-bioshock-na-ordem-ideal-para-jogar-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2838,
@@ -114,7 +206,8 @@
     "link": "https://meups.com.br/noticias/red-dead-redemption-2-equilibrar-o-mundo-de-gta",
     "image": "https://i.ytimg.com/vi/gmA6MrX81z4/maxresdefault.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2839,
@@ -127,7 +220,8 @@
     "link": "https://criticalhits.com.br/anime/10-animes-em-que-a-tecnologia-avancada-supera-poderes-sobrenaturais",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-animes-em-que-a-tecnologia-avancada-supera-poderes-sobrenaturais-featured.png",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2831,
@@ -140,7 +234,8 @@
     "link": "https://meups.com.br/promocoes/007-first-light-specialist-edition-cupom",
     "image": "https://meups.com.br/wp-content/uploads/2026/09/007-First-Light.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2832,
@@ -153,7 +248,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/vingadores-e-duna-podem-superar-us-1-bilhao-na-bilheteria-de-estreia",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-e-duna-podem-superar-us-1-bilhao-na-bilheteria-de-estreia-featured.webp",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2833,
@@ -166,7 +262,8 @@
     "link": "https://criticalhits.com.br/anime/10-animes-da-crunchyroll-mais-marcantes-da-ultima-decada",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-animes-da-crunchyroll-mais-marcantes-da-ultima-decada-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2834,
@@ -179,7 +276,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/noah-jupe-pode-viver-franklin-richards-adulto-em-vingadores-guerras-secretas",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/noah-jupe-pode-viver-franklin-richards-adulto-em-vingadores-guerras-secretas-featured.webp",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2819,
@@ -192,7 +290,8 @@
     "link": "https://criticalhits.com.br/anime/6-animes-de-harem-com-sistemas-de-nivel",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/6-animes-de-harem-com-sistemas-de-nivel-4.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2820,
@@ -205,7 +304,8 @@
     "link": "https://meups.com.br/noticias/sonic-4-o-filme-bate-recordes-primeiro-trailer",
     "image": "https://i.ytimg.com/vi/lbnbHkpQRPw/maxresdefault.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2821,
@@ -218,7 +318,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/magneto-enfrenta-doutor-destino-em-novo-clipe-de-vingadores",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/magneto-enfrenta-doutor-destino-em-novo-clipe-de-vingadores-featured.webp",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2822,
@@ -231,7 +332,8 @@
     "link": "https://criticalhits.com.br/anime/dragon-ball-xenoverse-3-tera-protagonista-customizavel-e-novo-aliado",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dragon-ball-xenoverse-3-tera-protagonista-customizavel-e-novo-aliado-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2823,
@@ -244,7 +346,8 @@
     "link": "https://criticalhits.com.br/games/gta-vi-perde-um-ponto-e-fica-com-media-98-no-metacritic",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gta-vi-perde-um-ponto-e-fica-com-media-98-no-metacritic-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2824,
@@ -257,7 +360,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/marvel-divulga-poster-de-vingadores-doutor-destino-com-o-quarteto-fantastico",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/marvel-divulga-poster-de-vingadores-doutor-destino-com-o-quarteto-fantastico-featured.webp",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2825,
@@ -270,7 +374,8 @@
     "link": "https://criticalhits.com.br/games/thief-remastered-recebe-mod-de-bussola-inspirado-em-deadly-shadows",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/thief-remastered-recebe-mod-de-bussola-inspirado-em-deadly-shadows-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2826,
@@ -283,7 +388,8 @@
     "link": "https://meups.com.br/noticias/gta-vi-cai-98-metacritic-apos-receber-analise-baixa",
     "image": "https://meups.com.br/wp-content/uploads/2026/11/GTA-VI-27.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2827,
@@ -296,7 +402,8 @@
     "link": "https://criticalhits.com.br/games/cd-projekt-red-da-pistas-de-que-geralt-continuara-vivo-em-the-witcher-4",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/cd-projekt-red-da-pistas-de-que-geralt-continuara-vivo-em-the-witcher-4-featured.webp",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2828,
@@ -309,7 +416,8 @@
     "link": "https://criticalhits.com.br/games/fortnite-revela-colaboracao-com-vingadores-doutor-destino-no-reload",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/fortnite-revela-colaboracao-com-vingadores-doutor-destino-no-reload-featured.webp",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2829,
@@ -322,7 +430,8 @@
     "link": "https://criticalhits.com.br/games/suposto-teaser-de-fortnite-com-vingadores-doutor-destino-aparece-na-web",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/suposto-teaser-de-fortnite-com-vingadores-doutor-destino-aparece-na-web-featured.webp",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2830,
@@ -335,7 +444,8 @@
     "link": "https://www.adrenaline.com.br/games/pc-games/nova-extensao-para-navegador-resgata-os-jogos-gratis-da-epic-steam-e-gog-para-voce",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/extensao-resgate-jogos-gratis-navegador-640x400.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2835,
@@ -348,7 +458,8 @@
     "link": "https://meups.com.br/noticias/the-witcher-4-1-milhao-de-wishlists-lady-gaga",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/The-Witcher-4-3.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2807,
@@ -361,7 +472,8 @@
     "link": "https://psxbrasil.com.br/top-x-28-jogos-underrated-do-ps3",
     "image": "https://i.ytimg.com/vi/cFrs5UGB-ns/maxresdefault.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2808,
@@ -374,7 +486,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/vingadores-doutor-destino-bate-recorde-de-pre-venda-nos-eua",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-doutor-destino-bate-recorde-de-pre-venda-nos-eua-featured.webp",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2809,
@@ -387,7 +500,8 @@
     "link": "https://criticalhits.com.br/anime/zeikin-de-katta-hon-ganha-anime-em-abril-de-2027-e-divulga-primeiro-trailer",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/zeikin-de-katta-hon-ganha-anime-em-abril-de-2027-e-divulga-primeiro-trailer-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2810,
@@ -400,7 +514,8 @@
     "link": "https://meups.com.br/noticias/sega-pede-fas-votarem-classica-holofotes-2027",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/SEGA.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2811,
@@ -413,7 +528,8 @@
     "link": "https://www.gamevicio.com/noticias/2026/12/halo-campaign-evolved-firefight-winter-update",
     "image": "https://i.ytimg.com/vi/aiCXIZ5u-2o/maxresdefault.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2836,
@@ -426,7 +542,8 @@
     "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-rpg-para-playstation-em-oferta-com-ate-90-de-desconto-2",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/03/Final-Fantasy-XVI-pode-chegar-a-outras-plataformas-alem-do-PC-640x400.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2812,
@@ -439,7 +556,8 @@
     "link": "https://criticalhits.com.br/games/os-10-jogos-de-mundo-aberto-com-regioes-secretas-gigantes-que-voce-pode-perder",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-10-jogos-de-mundo-aberto-com-regioes-secretas-gigantes-que-voce-pode-perder-4.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2813,
@@ -452,7 +570,8 @@
     "link": "https://criticalhits.com.br/games/crop-chega-ao-steam-em-2027-com-terror-rural",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/crop-chega-ao-steam-em-2027-com-terror-rural-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2837,
@@ -465,7 +584,8 @@
     "link": "https://www.adrenaline.com.br/games/sega-convida-jogadores-a-votarem-em-jogos-classicos-para-o-sega-universe-2027",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/sega-universe-2027-votacao-640x400.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2814,
@@ -478,7 +598,8 @@
     "link": "https://www.gamevicio.com/noticias/2026/12/007-first-light-5-milhoes-dlc-doja-cat",
     "image": "https://i.ytimg.com/vi/pvoM6WwKrzw/maxresdefault.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2815,
@@ -491,7 +612,8 @@
     "link": "https://criticalhits.com.br/anime/4-animes-de-acao-quase-tao-bons-quanto-jujutsu-kaisen",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/4-animes-de-acao-quase-tao-bons-quanto-jujutsu-kaisen-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2816,
@@ -504,7 +626,8 @@
     "link": "https://criticalhits.com.br/anime/dragon-ball-super-beerus-reforca-a-luta-entre-goku-blue-e-freeza-dourado-no-episodio-11",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dragon-ball-super-beerus-da-novo-destaque-a-estreia-de-freeza-dourado-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2817,
@@ -517,7 +640,8 @@
     "link": "https://criticalhits.com.br/games/fallen-conquista-terceiro-major-com-a-furia-e-chama-vitoria-de-segundo-conto-de-fadas",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/fallen-conquista-terceiro-major-com-a-furia-e-chama-vitoria-de-segundo-conto-de-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2818,
@@ -530,7 +654,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/godzilla-minus-zero-bate-recorde-de-bilheteria-nos-eua",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/godzilla-minus-zero-bate-recorde-de-bilheteria-nos-eua-featured.webp",
     "has_body": false,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2798,
@@ -543,7 +668,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/denis-villeneuve-explica-escolha-de-robert-pattinson-para-james-bond",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/denis-villeneuve-explica-escolha-de-robert-pattinson-para-james-bond-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2799,
@@ -556,7 +682,8 @@
     "link": "https://criticalhits.com.br/games/earthion-ganhara-cartucho-iluminado-para-mega-drive",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/earthion-ganhara-cartucho-iluminado-para-mega-drive-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2800,
@@ -569,7 +696,8 @@
     "link": "https://criticalhits.com.br/games/jogadores-ja-zeram-gta-vi-no-pc-com-ports-feitos-por-fas",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/jogadores-ja-zeram-gta-vi-no-pc-com-ports-feitos-por-fas-featured.webp",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2801,
@@ -582,7 +710,8 @@
     "link": "https://criticalhits.com.br/games/diretor-de-clair-obscur-cobra-a-capcom-por-devil-may-cry-6",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/diretor-de-clair-obscur-cobra-a-capcom-por-devil-may-cry-6-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2802,
@@ -595,7 +724,8 @@
     "link": "https://criticalhits.com.br/musica/deen-castronovo-morreu-aos-62-anos-apos-deixar-o-journey",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/deen-castronovo-morreu-aos-62-anos-apos-deixar-o-journey-featured.webp",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2803,
@@ -608,7 +738,8 @@
     "link": "https://criticalhits.com.br/anime/3-animes-shonen-imperdiveis-do-inverno-de-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/3-animes-shonen-imperdiveis-do-inverno-de-2027-3.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2804,
@@ -621,7 +752,8 @@
     "link": "https://criticalhits.com.br/games/the-lost-wild-chega-ao-pc-em-2027-com-terror-e-dinossauros",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-lost-wild-chega-ao-pc-em-2027-com-terror-e-dinossauros-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2805,
@@ -634,7 +766,8 @@
     "link": "https://criticalhits.com.br/games/the-simpsons-hit-run-tera-novidades-em-19-de-abril-de-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-simpsons-hit-run-tera-novidades-em-19-de-abril-de-2027-featured.jpg",
     "has_body": false,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2806,
@@ -647,7 +780,8 @@
     "link": "https://www.gamevicio.com/noticias/2026/12/drunken-goddess-reflux-2-milhoes-copias-vendidas",
     "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/drunken-goddess-reflux-2-milhoes-copias-vendidas.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2790,
@@ -660,7 +794,8 @@
     "link": "https://www.gamevicio.com/noticias/2026/12/the-witcher-4-livros-sapkowski-canone",
     "image": "https://i.ytimg.com/vi/9m71sMCwWFU/maxresdefault.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2791,
@@ -673,7 +808,8 @@
     "link": "https://criticalhits.com.br/anime/madoka-magica-ganha-trailer-com-dublagem-em-ingles-do-novo-filme",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/madoka-magica-ganha-trailer-dublado-do-novo-filme-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2792,
@@ -686,7 +822,8 @@
     "link": "https://criticalhits.com.br/anime/oda-confirma-que-os-piratas-de-bonney-se-separaram-durante-o-timeskip",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/oda-confirma-que-os-piratas-de-bonney-se-separaram-durante-o-timeskip-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2793,
@@ -699,7 +836,8 @@
     "link": "https://criticalhits.com.br/games/os-8-melhores-jogos-e-expansoes-da-cd-projekt-red-do-mais-forte-ao-mais-fraco",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-8-melhores-jogos-e-expansoes-da-cd-projekt-red-do-mais-forte-ao-mais-fraco-3.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2794,
@@ -712,7 +850,8 @@
     "link": "https://meups.com.br/noticias/the-simpsons-hit-run-tera-novidades-em-19-de-abril",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/The-Simpsons-Hit-Run.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2795,
@@ -725,7 +864,8 @@
     "link": "https://br.ign.com/descontos/158486/r-450-off-ps5-slim-com-leitor-de-disco-e-dois-jogos-entra-em-oferta-relampago-na-amazon",
     "image": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_ny7z.jpg",
     "has_body": false,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2796,
@@ -738,7 +878,8 @@
     "link": "https://criticalhits.com.br/games/gta-6-acelera-migracao-do-ps4-para-o-ps5",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gta-6-acelera-migracao-do-ps4-para-o-ps5-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2797,
@@ -751,7 +892,8 @@
     "link": "https://criticalhits.com.br/anime/o-melhor-assassino-do-mundo-tera-12-episodios-na-2a-temporada",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/o-melhor-assassino-do-mundo-tera-12-episodios-na-2a-temporada-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2786,
@@ -764,7 +906,8 @@
     "link": "https://criticalhits.com.br/quadrinhos/serie-de-angela-irma-de-thor-estreia-nos-quadrinhos-em-fevereiro-de-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/marvel-lanca-serie-de-angela-em-fevereiro-de-2027-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2787,
@@ -777,7 +920,8 @@
     "link": "https://criticalhits.com.br/games/streamer-encerra-desafio-de-balteus-apos-799-dias",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/streamer-encerra-desafio-de-balteus-apos-799-dias-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2788,
@@ -790,7 +934,8 @@
     "link": "https://criticalhits.com.br/games/fallen-diz-que-yekindar-e-molodoy-ajudaram-a-reviver-o-cs-brasileiro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/fallen-diz-que-yekindar-e-molodoy-ajudaram-a-reviver-o-cs-brasileiro-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2789,
@@ -803,7 +948,8 @@
     "link": "https://criticalhits.com.br/anime/os-10-animes-pre-2000-mais-dificeis-de-assistir",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-10-animes-pre-2000-mais-dificeis-de-assistir-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2780,
@@ -816,7 +962,8 @@
     "category": "Games",
     "published_at": "2026-12-13T16:11:44.000Z",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2781,
@@ -829,7 +976,8 @@
     "link": "https://criticalhits.com.br/games/marathon-recebe-cryo-archive-em-modo-pve-em-15-de-dezembro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/marathon-recebe-cryo-archive-em-modo-pve-em-15-de-dezembro-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2782,
@@ -842,7 +990,8 @@
     "link": "https://meups.com.br/noticias/cto-da-playstation-diz-que-ia-orcamentos",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/CTO-PLAYSTATION.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2783,
@@ -855,7 +1004,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/john-leguizamo-temeu-ser-odiado-por-cena-com-caes-em-a-odisseia",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/john-leguizamo-temeu-ser-odiado-por-cena-com-caes-em-a-odisseia-featured.webp",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2784,
@@ -868,7 +1018,8 @@
     "link": "https://criticalhits.com.br/anime/shirobako-ganhara-seu-primeiro-filme-live-action",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/shirobako-ganhara-seu-primeiro-filme-live-action-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2785,
@@ -881,7 +1032,8 @@
     "link": "https://criticalhits.com.br/games/roger-craig-smith-pode-dublar-batman-no-proximo-jogo-arkham-da-rocksteady",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/roger-craig-smith-pode-dublar-batman-no-proximo-jogo-arkham-da-rocksteady-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2772,
@@ -894,7 +1046,8 @@
     "link": "https://criticalhits.com.br/games/sonic-heroes-ganha-versao-para-pc-com-melhorias-feitas-por-fas",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/sonic-heroes-ganha-versao-para-pc-com-melhorias-feitas-por-fas-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2773,
@@ -907,7 +1060,8 @@
     "link": "https://criticalhits.com.br/games/ninja-critica-uso-de-ia-em-fortnite-apos-demissoes-na-epic-games",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ninja-critica-uso-de-ia-em-fortnite-apos-demissoes-na-epic-games-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2774,
@@ -920,7 +1074,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/florence-pugh-diz-que-duna-parte-3-foi-menos-caotico-que-vingadores",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/florence-pugh-diz-que-duna-parte-3-foi-menos-caotico-que-vingadores-featured.webp",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2775,
@@ -933,7 +1088,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/dean-deblois-se-diz-aberto-ao-remake-de-como-treinar-o-seu-dragao-3",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dean-deblois-se-diz-aberto-ao-remake-de-como-treinar-o-seu-dragao-3-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2776,
@@ -946,7 +1102,8 @@
     "link": "https://criticalhits.com.br/games/back-4-blood-2-troca-cartas-por-mapas-abertos-e-chega-em-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/back-4-blood-2-troca-cartas-por-mapas-abertos-e-chega-em-2027-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2777,
@@ -959,7 +1116,8 @@
     "link": "https://criticalhits.com.br/anime/the-worlds-finest-assassin-ganha-trailer-da-2a-temporada-prevista-para-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-worlds-finest-assassin-ganha-trailer-da-2a-temporada-prevista-para-2027-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2763,
@@ -972,7 +1130,8 @@
     "link": "https://meups.com.br/noticias/back-4-blood-2-abandona-sistema-de-cartas",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/BACK-4-BLOOD-2-1.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2764,
@@ -985,7 +1144,8 @@
     "link": "https://criticalhits.com.br/quadrinhos/os-8-herois-dos-x-men-que-precisam-dos-poderes-para-sobreviver",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-8-herois-dos-x-men-que-precisam-dos-poderes-para-sobreviver-4.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2765,
@@ -998,7 +1158,8 @@
     "link": "https://flowgames.gg/razer-anuncia-linha-de-perifericos-em-parceria-faker",
     "image": "https://flowgames.gg/wp-content/uploads/2026/12/Faker-Collection-Main-KV.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2766,
@@ -1011,7 +1172,8 @@
     "link": "https://canaltech.com.br/games/melhor-jogo-remake-2026",
     "image": "https://tl.ctcdn.com.br/cGgIQu47k6qG3cqkiQSMP8zojvQ=/1200x675/smart/filters:format(webp):quality(85)/ee4ad745-90d5-4b2f-9090-1e3017e42e82.png",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2767,
@@ -1024,7 +1186,8 @@
     "link": "https://meups.com.br/noticias/silver-palace-ganha-trailer-atinge-35-milhoes-pre-registros",
     "image": "https://i.ytimg.com/vi/ccTIbxJbzlE/maxresdefault.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2768,
@@ -1037,7 +1200,8 @@
     "link": "https://criticalhits.com.br/games/esports/furia-vence-navi-e-conquista-o-pgl-singapore-major",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/furia-vence-navi-e-conquista-o-pgl-singapore-major-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2769,
@@ -1050,7 +1214,8 @@
     "link": "https://criticalhits.com.br/artigos/as-5-armas-mais-poderosas-de-transformers",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-5-armas-mais-poderosas-de-transformers-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2770,
@@ -1063,7 +1228,8 @@
     "link": "https://criticalhits.com.br/games/os-8-pokemon-humanoides-mais-fortes-do-mega-mewtwo-ao-machamp",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-8-pokemon-humanoides-mais-fortes-do-mega-mewtwo-ao-machamp-4.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2771,
@@ -1076,7 +1242,8 @@
     "link": "https://criticalhits.com.br/anime/japao-redireciona-dominios-do-bato-to-para-servicos-legais",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/japao-redireciona-dominios-do-bato-to-para-servicos-legais-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2761,
@@ -1089,7 +1256,8 @@
     "link": "https://criticalhits.com.br/games/astarion-lidera-nova-serie-de-quadrinhos-de-baldurs-gate-3-em-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/astarion-lidera-nova-serie-de-quadrinhos-de-baldurs-gate-3-em-2027-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2762,
@@ -1102,7 +1270,8 @@
     "link": "https://meups.com.br/noticias/fortnite-recebe-skins-de-kung-fu-panda-hello-neighbor",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/Fortnite-1-1.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2756,
@@ -1115,7 +1284,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/dumbledore-assume-papel-de-detetive-em-harry-potter-da-hbo",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dumbledore-assume-papel-de-detetive-em-harry-potter-da-hbo-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2757,
@@ -1128,7 +1298,8 @@
     "link": "https://criticalhits.com.br/games/nte-prepara-maior-expansao-e-apresenta-heroina-que-cruza-a-cidade",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/nte-prepara-maior-expansao-e-apresenta-heroina-que-cruza-a-cidade-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2758,
@@ -1141,7 +1312,8 @@
     "link": "https://meups.com.br/lancamentos/silver-palace-agita-lancamentos-da-semana-ps4-ps5",
     "image": "https://i.ytimg.com/vi/4-IkvS8lZ5U/maxresdefault.jpg",
     "has_body": false,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2749,
@@ -1154,7 +1326,8 @@
     "category": "Games",
     "published_at": "2026-12-13T14:12:21.000Z",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2759,
@@ -1167,7 +1340,8 @@
     "link": "https://criticalhits.com.br/games/8-jrpgs-para-jogar-nas-ferias-de-fim-de-ano",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/8-jrpgs-para-jogar-nas-ferias-de-fim-de-ano-3.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2753,
@@ -1180,7 +1354,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/teaser-de-vingadores-doutor-destino-mostra-thor-carregando-mjolnir-para-steve-rogers",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/teaser-de-vingadores-doutor-destino-mostra-thor-carregando-mjolnir-para-steve-featured.webp",
     "has_body": false,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2754,
@@ -1193,7 +1368,8 @@
     "link": "https://criticalhits.com.br/games/marathon-libera-teste-gratis-na-steam-ate-17-de-dezembro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/marathon-libera-teste-gratis-na-steam-ate-17-de-dezembro-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2755,
@@ -1206,7 +1382,8 @@
     "link": "https://meups.com.br/noticias/injustice-3-todos-os-personagens-confirmados-e-rumores-do-elenco",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/injustice-3-super-choque.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2750,
@@ -1219,7 +1396,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/lee-majors-morre-aos-87-anos-e-deixa-legado-em-o-homem-de-seis-milhoes-de-dolares",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/lee-majors-morre-aos-87-anos-e-deixa-legado-em-o-homem-de-seis-milhoes-de-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2751,
@@ -1232,7 +1410,8 @@
     "link": "https://criticalhits.com.br/games/10-jogos-single-player-mais-marcantes-dos-anos-2000",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-jogos-single-player-mais-marcantes-dos-anos-2000-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2752,
@@ -1245,7 +1424,8 @@
     "link": "https://meups.com.br/promocoes/controles-dualsense-especiais-de-marvels-wolverine-200-off",
     "image": "https://meups.com.br/wp-content/uploads/2026/08/DualSense-Edicao-Limitada-Marvels-Wolverine.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2743,
@@ -1258,7 +1438,8 @@
     "link": "https://criticalhits.com.br/quadrinhos/absolute-batman-revela-nova-origem-de-professor-pyg",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/absolute-batman-revela-nova-origem-de-professor-pyg-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2744,
@@ -1271,7 +1452,8 @@
     "link": "https://criticalhits.com.br/games/tales-of-the-abyss-reprise-tera-campanha-de-40-a-50-horas",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/tales-of-the-abyss-reprise-tera-campanha-de-40-a-50-horas-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2745,
@@ -1284,7 +1466,8 @@
     "link": "https://meups.com.br/promocoes/10-grandes-jogos-menor-preco-historico-ps-store-13-12",
     "image": "https://meups.com.br/wp-content/uploads/2026/09/PS-Store.webp",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2760,
@@ -1297,7 +1480,8 @@
     "link": "https://meups.com.br/noticias/nte-personagem-que-balanca-como-o-homem-aranha-e-promete-sua-maior-expansao",
     "image": "https://i.ytimg.com/vi/347on91Y0GM/maxresdefault.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2731,
@@ -1310,7 +1494,8 @@
     "link": "https://meups.com.br/noticias/tales-of-the-abyss-reprise-campanha-de-50-horas",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/tales-of-the-abyss-reprise-1.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2732,
@@ -1323,7 +1508,8 @@
     "link": "https://criticalhits.com.br/games/ratchet-clank-tera-multiplicador-de-parafusos-5x-no-ps-plus-deluxe",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ratchet-clank-tera-multiplicador-de-parafusos-5x-no-ps-plus-deluxe-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2733,
@@ -1336,7 +1522,8 @@
     "link": "https://criticalhits.com.br/anime/7-novos-animes-isekai-da-temporada-de-inverno-de-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/7-novos-animes-isekai-da-temporada-de-inverno-de-2027-4.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2734,
@@ -1349,7 +1536,8 @@
     "link": "https://criticalhits.com.br/games/persona-4-revival-chega-em-fevereiro-com-combate-reformulado",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/persona-4-revival-chega-em-fevereiro-com-combate-reformulado-featured-scaled.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2735,
@@ -1362,7 +1550,8 @@
     "link": "https://meups.com.br/noticias/ratchet-clank-ps-plus-novidade-modo-challenge",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/Ratchet-Clank.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2736,
@@ -1375,7 +1564,8 @@
     "link": "https://criticalhits.com.br/games/fallout-4-recebe-projetos-creation-verified-previstos-para-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/fallout-4-recebe-projetos-creation-verified-previstos-para-2027-featured-scaled.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2737,
@@ -1388,7 +1578,8 @@
     "link": "https://br.ign.com/fallout-4/158309/eles-reduziram-a-mecanica-muitas-vezes-nao-parece-mais-um-rpg-diretor-criativo-de-new-vegas-detona-b",
     "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_c72q.jpg",
     "has_body": false,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2719,
@@ -1401,7 +1592,8 @@
     "link": "https://meups.com.br/noticias/roger-craig-smith-sera-a-voz-de-batman-em-injustice-3-no-lugar-de-kevin-conroy",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/roger-craig-smith.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2720,
@@ -1414,7 +1606,8 @@
     "link": "https://flowgames.gg/silent-hill-3-recomp-deixa-classico-mais-moderno-pc",
     "image": "https://i.ytimg.com/vi/buO0s10FFvc/maxresdefault.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2721,
@@ -1427,7 +1620,8 @@
     "link": "https://criticalhits.com.br/games/sony-pictures-animation-lanca-curta-para-o-winterfest-de-fortnite",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/sony-pictures-animation-lanca-curta-para-o-winterfest-de-fortnite-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2722,
@@ -1440,7 +1634,8 @@
     "link": "https://criticalhits.com.br/anime/5-personagens-de-anime-invictos-que-sao-dificeis-de-superar",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/5-personagens-de-anime-invictos-que-sao-dificeis-de-superar-5.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2723,
@@ -1453,7 +1648,8 @@
     "link": "https://meups.com.br/noticias/sony-pictures-animation-curta-winterfest-fortnite",
     "image": "https://i.ytimg.com/vi/EMy3_dPvKus/maxresdefault.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2724,
@@ -1466,7 +1662,8 @@
     "link": "https://meups.com.br/noticias/fortnite-crossover-final-fantasy-vii-remake-janeiro",
     "image": "https://i.ytimg.com/vi/2rB675svEGA/maxresdefault.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2725,
@@ -1479,7 +1676,8 @@
     "link": "https://criticalhits.com.br/games/playground-games-revela-novas-imagens-de-fable-e-apresenta-kingswold",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/playground-games-revela-novas-imagens-de-fable-e-apresenta-kingswold-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2726,
@@ -1492,7 +1690,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/serie-de-harry-potter-sera-feita-sem-inteligencia-artificial-diz-diretor",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/serie-de-harry-potter-sera-feita-sem-inteligencia-artificial-diz-diretor-featured.webp",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2727,
@@ -1505,7 +1704,8 @@
     "link": "https://criticalhits.com.br/games/eve-online-sofre-vazamento-de-dados-que-pode-expor-identidades-de-jogadores",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/eve-online-sofre-vazamento-de-dados-que-pode-expor-identidades-de-jogadores-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2728,
@@ -1518,7 +1718,8 @@
     "link": "https://criticalhits.com.br/games/koei-tecmo-anuncia-romance-of-the-three-kingdoms-xv-pelos-40-anos-da-serie",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/koei-tecmo-anuncia-romance-of-the-three-kingdoms-xv-pelos-40-anos-da-serie-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2729,
@@ -1531,7 +1732,8 @@
     "link": "https://meups.com.br/noticias/novas-imagens-de-fable-universo-de-albion",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/FABLE-5.jpeg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2730,
@@ -1544,7 +1746,8 @@
     "link": "https://canaltech.com.br/games/porque-a-nintendo-e-tao-cara",
     "image": "https://tl.ctcdn.com.br/Zb1TwLkREdb-xwWSAePDun93694=/1200x675/smart/filters:format(webp):quality(85)/5f89629c-9857-4395-b7d8-05d0b0637900.jpeg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2738,
@@ -1557,7 +1760,8 @@
     "link": "https://criticalhits.com.br/games/drunken-goddess-reflux-vende-mais-de-2-milhoes-de-copias",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/drunken-goddess-reflux-vende-mais-de-2-milhoes-de-copias-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2739,
@@ -1570,7 +1774,8 @@
     "link": "https://meups.com.br/noticias/romance-of-the-three-kingdoms-xv-e-anunciado",
     "image": "https://i.ytimg.com/vi/CEGn9zHFN-w/maxresdefault.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2740,
@@ -1583,7 +1788,8 @@
     "link": "https://criticalhits.com.br/games/kingdom-hearts-iv-pode-esconder-tonberry-de-final-fantasy",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/kingdom-hearts-iv-pode-esconder-tonberry-de-final-fantasy-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2741,
@@ -1596,7 +1802,8 @@
     "link": "https://criticalhits.com.br/games/red-dead-redemption-2-ajudou-a-rockstar-a-elevar-os-npcs-de-gta-6",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/red-dead-redemption-2-ajudou-a-rockstar-a-elevar-os-npcs-de-gta-6-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2714,
@@ -1609,7 +1816,8 @@
     "link": "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/59dae9ceff1db372fe9b0f7f19c0e8bddce11c46/ss_59dae9ceff1db372fe9b0f7f19c0e8bddce11c46.1920x1080.jpg?t=1796737201",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2742,
@@ -1622,7 +1830,8 @@
     "link": "https://meups.com.br/noticias/equipe-do-remake-de-bioshock-perguntou-a-ken-levine",
     "image": "https://i.ytimg.com/vi/DoiVmke0Em8/maxresdefault.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2746,
@@ -1635,7 +1844,8 @@
     "link": "https://criticalhits.com.br/anime/7-animes-que-definiram-o-padrao-moderno-desde-2015",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/7-animes-que-definiram-o-padrao-moderno-desde-2015-6.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2715,
@@ -1648,7 +1858,8 @@
     "link": "https://criticalhits.com.br/games/fromsoftware-explica-por-que-prisoners-vigil-nao-e-armored-core-7",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/fromsoftware-explica-por-que-prisoners-vigil-nao-e-armored-core-7-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2716,
@@ -1661,7 +1872,8 @@
     "link": "https://criticalhits.com.br/games/phasmophobia-reforma-42-edgefield-road-e-traz-krampus-de-volta",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/phasmophobia-reforma-42-edgefield-road-e-traz-krampus-de-volta-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2747,
@@ -1674,7 +1886,8 @@
     "link": "https://br.ign.com/red-dead-redemption-2/158307/ambicioso-mod-gratuito-promete-realizar-o-sonho-de-jogar-o-modo-historia-de-red-dead-redemption-2-co",
     "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_yk52.jpg",
     "has_body": false,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2710,
@@ -1687,7 +1900,8 @@
     "link": "https://www.metacritic.com/game/stage-tour/",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452700/c79468e2e515bcd2c90ee57f962ba4a1ee8394b4/ss_c79468e2e515bcd2c90ee57f962ba4a1ee8394b4.1920x1080.jpg?t=1796885758",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2717,
@@ -1700,7 +1914,8 @@
     "link": "https://flowgames.gg/natal-de-bermuda-neve-disney-lorcana",
     "image": "https://flowgames.gg/wp-content/uploads/2026/12/Disney-Natal.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2718,
@@ -1713,7 +1928,8 @@
     "link": "https://meups.com.br/noticias/porque-armored-core-prisioners-vigil-nao-e-armored-core-7",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/ARMORED-CORE-1.jpeg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2748,
@@ -1726,7 +1942,8 @@
     "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-thq-nordic-em-oferta-na-steam-com-ate-90-de-desconto-2",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/03/remnant-II-640x400.webp",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2711,
@@ -1739,7 +1956,8 @@
     "link": "https://www.gamevicio.com/noticias/2026/12/remake-bioshock-ken-levine-historia-gameplay",
     "image": "https://i.ytimg.com/vi/_iucY0e_mjc/maxresdefault.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2702,
@@ -1752,7 +1970,8 @@
     "link": "https://www.gamespot.com/articles/kingdom-hearts-4-lets-you-fight-alongside-ff7s-hot-vamp-vincent-valentine-in-2027/",
     "image": "https://i.ytimg.com/vi/F2yrbkEypxU/maxresdefault.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2712,
@@ -1765,7 +1984,8 @@
     "link": "https://criticalhits.com.br/games/ecos-de-spencer-ganha-detalhes-e-chega-em-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ecos-de-spencer-ganha-detalhes-e-chega-em-2027-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2713,
@@ -1778,7 +1998,8 @@
     "link": "https://criticalhits.com.br/games/os-10-jogos-mais-aguardados-pelos-leitores-da-famitsu-em-dezembro-de-2026",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-10-jogos-mais-aguardados-pelos-leitores-da-famitsu-em-dezembro-de-2026-2.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2703,
@@ -1791,7 +2012,8 @@
     "link": "https://criticalhits.com.br/games/spyro-a-realm-beyond-abre-pre-venda-no-brasil-por-r-199",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/spyro-a-realm-beyond-abre-pre-venda-no-brasil-por-r-199-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2704,
@@ -1804,7 +2026,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/vingadores-doutor-destino-pode-bater-recorde-de-pre-venda-nos-eua",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-doutor-destino-pode-bater-recorde-de-pre-venda-nos-eua-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2705,
@@ -1817,7 +2040,8 @@
     "link": "https://www.gamevicio.com/noticias/2026/12/witcher-4-lady-gaga-1-milhao-wishlists",
     "image": "https://i.ytimg.com/vi/9m71sMCwWFU/maxresdefault.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2706,
@@ -1830,7 +2054,8 @@
     "link": "https://criticalhits.com.br/anime/blue-box-episodio-11-da-temporada-2-data-de-estreia-e-onde-assistir",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/blue-box-episodio-11-da-temporada-2-data-de-estreia-e-onde-assistir-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2707,
@@ -1843,7 +2068,8 @@
     "link": "https://criticalhits.com.br/anime/ao-ashi-temporada-2-episodio-12-data-de-estreia-e-onde-assistir",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ao-ashi-temporada-2-episodio-12-data-de-estreia-e-onde-assistir-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2778,
@@ -1856,7 +2082,8 @@
     "link": "https://meups.com.br/noticias/007-first-light-atinge-5-milhoes-de-vendas",
     "image": "https://meups.com.br/wp-content/uploads/2026/05/007-First-Light.webp",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2708,
@@ -1869,7 +2096,8 @@
     "link": "https://meups.com.br/noticias/star-wars-jedi-e-anunciado-com-o-fim-de-cal-kestis",
     "image": "https://meups.com.br/wp-content/uploads/2026/05/007-First-Light.webp",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2709,
@@ -1882,7 +2110,8 @@
     "link": "https://www.gamevicio.com/noticias/2026/12/spyro-realm-beyond-edicoes-precos",
     "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/spyro-realm-beyond-edicoes-precos-switch-2.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2699,
@@ -1895,7 +2124,8 @@
     "link": "https://www.youtube.com/@nostalgiaremasterbr",
     "image": "https://i.ytimg.com/vi/Z9G1Mf6TZRs/hqdefault.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2700,
@@ -1908,7 +2138,8 @@
     "link": "https://criticalhits.com.br/anime/5-animes-de-acao-de-2026-que-valem-a-pena-assistir",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/5-animes-de-acao-de-2026-que-valem-a-pena-assistir-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2698,
@@ -1921,7 +2152,8 @@
     "link": "https://criticalhits.com.br/games/geralt-sera-mentor-de-ciri-em-the-witcher-4",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/geralt-sera-mentor-de-ciri-em-the-witcher-4-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2701,
@@ -1934,7 +2166,8 @@
     "link": "https://br.ign.com/divinity/158305/se-voce-passou-horas-no-editor-de-baldurs-gate-3-espere-ate-ver-ate-onde-a-larian-quer-ir-com-divini",
     "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_zuw9.jpg",
     "has_body": false,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2689,
@@ -1947,7 +2180,8 @@
     "link": "https://meups.com.br/noticias/geralt-sera-um-mentor-para-ciri-em-the-witcher-4",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/the-witcher-4-1.jpeg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2690,
@@ -1960,7 +2194,8 @@
     "link": "https://criticalhits.com.br/anime/as-10-melhores-lutas-do-arco-do-reino-spade-de-black-clover",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-10-melhores-lutas-do-arco-do-reino-spade-de-black-clover-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2677,
@@ -1973,7 +2208,8 @@
     "link": "https://criticalhits.com.br/anime/diarios-de-uma-apotecaria-ganha-cena-inedita-no-japao-que-fas-internacionais-nao-podem-ver",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/diarios-de-uma-apotecaria-ganha-cena-inedita-no-japao-que-fas-internacionais-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2678,
@@ -1986,7 +2222,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/vanessa-kirby-diz-que-futuro-de-sue-storm-no-mcu-esta-so-comecando",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vanessa-kirby-diz-que-futuro-de-sue-storm-no-mcu-esta-so-comecando-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2679,
@@ -1999,7 +2236,8 @@
     "link": "https://criticalhits.com.br/anime/anime-de-isshiki-san-estreia-em-7-de-janeiro-com-musica-de-asaka",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/anime-de-isshiki-san-estreia-em-7-de-janeiro-com-musica-de-asaka-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2680,
@@ -2012,7 +2250,8 @@
     "link": "https://criticalhits.com.br/games/ro-laren-ganha-protagonismo-em-novo-jogo-de-star-trek",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ro-laren-ganha-protagonismo-em-novo-jogo-de-star-trek-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2681,
@@ -2025,7 +2264,8 @@
     "link": "https://criticalhits.com.br/games/the-legend-of-zelda-ganha-colecao-de-cartas-com-21-jogos",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-legend-of-zelda-ganha-colecao-de-cartas-com-21-jogos-featured-scaled.png",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2682,
@@ -2038,7 +2278,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/resident-evil-revela-designs-descartados-de-bebes-zumbis",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/resident-evil-revela-designs-descartados-de-bebes-zumbis-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2683,
@@ -2051,7 +2292,8 @@
     "link": "https://criticalhits.com.br/anime/manga-a-girl-her-guard-dog-retorna-em-13-de-janeiro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/manga-a-girl-her-guard-dog-retorna-em-13-de-janeiro-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2684,
@@ -2064,7 +2306,8 @@
     "link": "https://criticalhits.com.br/anime/universal-studios-japan-detalha-evento-de-detective-conan-para-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/universal-studios-japan-detalha-evento-de-detective-conan-para-2027-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2685,
@@ -2077,7 +2320,8 @@
     "link": "https://criticalhits.com.br/games/disgaea-7-no-steam-tera-mudancas-de-preco-e-novos-dlcs-em-16-de-dezembro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/disgaea-7-no-steam-tera-mudancas-de-preco-e-novos-dlcs-em-16-de-dezembro-featured.png",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2686,
@@ -2090,7 +2334,8 @@
     "link": "https://criticalhits.com.br/games/crows-requiem-leva-sobrevivencia-pos-apocaliptica-a-steam-em-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/crows-requiem-leva-sobrevivencia-pos-apocaliptica-a-steam-em-2027-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2687,
@@ -2103,7 +2348,8 @@
     "link": "https://criticalhits.com.br/games/sega-abre-votacao-do-sega-universe-para-escolher-franquias-de-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/sega-abre-votacao-do-sega-universe-para-escolher-franquias-de-2027-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2688,
@@ -2116,7 +2362,8 @@
     "link": "https://criticalhits.com.br/anime/tales-of-matsurika-ganha-trailer-e-confirma-estreia-em-5-de-janeiro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/tales-of-matsurika-ganha-trailer-e-confirma-estreia-em-5-de-janeiro-featured.png",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2691,
@@ -2129,7 +2376,8 @@
     "link": "https://criticalhits.com.br/anime/os-5-personagens-de-anime-mais-inteligentes",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-5-personagens-de-anime-mais-inteligentes-featured-scaled.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2692,
@@ -2142,7 +2390,8 @@
     "link": "https://criticalhits.com.br/anime/ghost-end-of-night-estreia-nos-cinemas-dos-eua-em-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ghost-end-of-night-estreia-nos-cinemas-dos-eua-em-2027-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2693,
@@ -2155,7 +2404,8 @@
     "link": "https://criticalhits.com.br/games/star-wars-shatterpoint-retorna-a-era-das-sequencias-em-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/star-wars-shatterpoint-retorna-a-era-das-sequencias-em-2027-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2694,
@@ -2168,7 +2418,8 @@
     "link": "https://criticalhits.com.br/games/kitaria-fables-2-chega-em-22-de-abril-de-2027-com-modo-cooperativo",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/kitaria-fables-2-chega-em-22-de-abril-de-2027-com-modo-cooperativo-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2695,
@@ -2181,7 +2432,8 @@
     "link": "https://criticalhits.com.br/games/pokemon-plakoro-ganha-dragonite-e-altaria-como-novos-iniciais",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/pokemon-plakoro-ganha-dragonite-e-altaria-como-novos-iniciais-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2696,
@@ -2194,7 +2446,8 @@
     "link": "https://criticalhits.com.br/games/jogadores-de-gta-6-recebem-banimentos-no-xbox-por-nome-de-conquista",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/jogadores-de-gta-6-recebem-banimentos-no-xbox-por-nome-de-conquista-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2697,
@@ -2207,7 +2460,8 @@
     "link": "https://br.ign.com/john-romero/158304/podemos-fazer-coisas-que-nao-podiamos-fazer-antes-novo-jogo-do-criador-de-doom-estava-em-apuros-mas",
     "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_sxnq.jpg",
     "has_body": false,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2676,
@@ -2220,7 +2474,8 @@
     "link": "https://criticalhits.com.br/anime/os-4-gigantes-mais-fortes-da-historia-dos-animes",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-4-gigantes-mais-fortes-da-historia-dos-animes-featured.png",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2675,
@@ -2233,7 +2488,8 @@
     "link": "https://criticalhits.com.br/anime/10-animes-de-fantasia-sombria-para-assistir",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-animes-de-fantasia-sombria-para-assistir-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2673,
@@ -2246,7 +2502,8 @@
     "link": "https://br.ign.com/strategos/158299/no-estilo-total-war-atualmente-em-acesso-antecipado-jogo-de-estrategia-classico-ganha-data-de-lancam",
     "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_rbkz.jpg",
     "has_body": false,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2674,
@@ -2259,7 +2516,8 @@
     "link": "https://criticalhits.com.br/games/10-atividades-de-gta-vi-para-fazer-depois-de-zerar",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-atividades-de-gta-vi-para-fazer-depois-de-zerar-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2661,
@@ -2272,7 +2530,8 @@
     "link": "https://criticalhits.com.br/livros/os-8-guerreiros-mais-fortes-da-terra-media-do-mais-fraco-ao-mais-forte",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-8-guerreiros-mais-fortes-da-terra-media-do-mais-fraco-ao-mais-forte-featured-scaled.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2662,
@@ -2285,7 +2544,8 @@
     "link": "https://criticalhits.com.br/dicas/crazy-8-ball-codigos-dezembro-2026",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/1797148993789.jpg",
     "has_body": false,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2663,
@@ -2298,7 +2558,8 @@
     "link": "https://criticalhits.com.br/dicas/clean-the-stadium-codigos-dezembro-2026",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/1797148977991.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2664,
@@ -2311,7 +2572,8 @@
     "link": "https://criticalhits.com.br/dicas/roll-army-to-fight-codigos-dezembro-2026",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/1797148962280.jpg",
     "has_body": false,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2665,
@@ -2324,7 +2586,8 @@
     "link": "https://criticalhits.com.br/dicas/gym-monster-codigos-dezembro-2026",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/1797148939772.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2666,
@@ -2337,7 +2600,8 @@
     "link": "https://criticalhits.com.br/dicas/anime-cards-x-codigos-dezembro-2026",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/1797148923452.jpg",
     "has_body": false,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2667,
@@ -2350,7 +2614,8 @@
     "link": "https://criticalhits.com.br/dicas/be-venom-for-animals-codigos-dezembro-2026",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/1797148903359.jpg",
     "has_body": false,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2668,
@@ -2363,7 +2628,8 @@
     "link": "https://criticalhits.com.br/dicas/carolina-leaners-codigos-dezembro-2026",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/1797148880719.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2669,
@@ -2376,7 +2642,8 @@
     "link": "https://criticalhits.com.br/dicas/roll-knights-to-fight-codigos-dezembro-2026",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/1797148858745.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2649,
@@ -2389,7 +2656,8 @@
     "link": "https://criticalhits.com.br/games/code-veronica-nunca-recebeu-o-numero-3-por-decisao-interna-da-capcom",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/1797148764823.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2650,
@@ -2402,7 +2670,8 @@
     "link": "https://criticalhits.com.br/anime/manga-de-narnia-chega-ao-brasil-em-duas-edicoes-de-luxo-em-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/manga-de-narnia-chega-ao-brasil-em-duas-edicoes-de-luxo-em-2027-featured.webp",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2651,
@@ -2415,7 +2684,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/anthony-russo-diz-que-doutor-destino-de-downey-sera-bem-diferente-de-tony-stark",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/robert-downey-jr-queria-trazer-pepper-potts-de-volta-em-vingadores-doutor-2.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2652,
@@ -2428,7 +2698,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/duna-parte-3-e-vingadores-doutor-destino-dividem-a-estreia-em-dezembro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/03/vingadores-duna.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2653,
@@ -2441,7 +2712,8 @@
     "link": "https://criticalhits.com.br/games/saber-esclarece-que-kotor-remake-nao-tem-previsao-de-lancamento",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/saber-esclarece-que-kotor-remake-nao-tem-previsao-de-lancamento-3.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2654,
@@ -2454,7 +2726,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/andrew-garfield-nega-participacao-em-vingadores-doutor-destino",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-doutor-destino-tera-surpresas-nos-creditos-featured.webp",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2655,
@@ -2467,7 +2740,8 @@
     "link": "https://criticalhits.com.br/anime/code-deve-contra-atacar-no-capitulo-40-de-boruto-two-blue-vortex",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/code-deve-contra-atacar-no-capitulo-40-de-boruto-two-blue-vortex-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2656,
@@ -2480,7 +2754,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/joe-carnahan-escreve-roteiro-de-bad-boys-5-com-ajuda-de-ia",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/1797148392932.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2657,
@@ -2493,7 +2768,8 @@
     "link": "https://criticalhits.com.br/games/gta-6-reacende-rumores-de-retorno-a-liberty-city-com-easter-egg",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-atividades-de-gta-vi-para-fazer-depois-de-zerar-2.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2658,
@@ -2506,7 +2782,8 @@
     "link": "https://criticalhits.com.br/anime/demon-slayer-deve-colocar-gyomei-e-sanemi-contra-kokushibo",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/demon-slayer-deve-colocar-gyomei-e-sanemi-contra-kokushibo-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2659,
@@ -2519,7 +2796,8 @@
     "link": "https://criticalhits.com.br/anime/dragon-ball-super-beerus-mantem-piccolo-vivo-na-luta-contra-freeza",
     "image": "https://criticalhits.com.br/wp-content/uploads/2023/05/dragon-ball-piccolo-Critical-Hits.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2660,
@@ -2532,7 +2810,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/walker-scobell-imagina-os-herois-do-olimpo-como-saga-de-filmes",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/percy-jackson-e-os-olimpianos-lanca-episodios-5-e-6-em-4-de-dezembro-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2670,
@@ -2545,7 +2824,8 @@
     "link": "https://criticalhits.com.br/anime/sss-class-revival-hunter-estreia-na-crunchyroll-em-6-de-janeiro-de-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/sss-class-revival-hunter-estreia-na-crunchyroll-em-6-de-janeiro-de-2027-2.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2671,
@@ -2558,7 +2838,8 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/kevin-feige-despista-sobre-miles-morales-em-vingadores-doutor-destino",
     "image": "https://criticalhits.com.br/wp-content/uploads/2025/11/Miles-Morales.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2672,
@@ -2571,7 +2852,8 @@
     "link": "https://criticalhits.com.br/games/lenovo-libera-os-jogos-evoland-gratis-na-steam-em-dezembro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/lenovo-libera-os-jogos-evoland-gratis-na-steam-em-dezembro-2.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2648,
@@ -2584,7 +2866,8 @@
     "link": "https://criticalhits.com.br/dicas/gta-6-o-que-fazer-antes-do-fim-do-capitulo-4",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gta-6-o-que-fazer-antes-do-fim-do-capitulo-4-featured.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2647,
@@ -2597,7 +2880,8 @@
     "link": "https://psxbrasil.com.br/guns-of-eschaton-review",
     "image": "https://i.ytimg.com/vi/xLr_PGSlSrA/maxresdefault.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2644,
@@ -2610,7 +2894,8 @@
     "link": "https://psxbrasil.com.br/path-of-exile-2-impressoes",
     "image": "https://i.ytimg.com/vi/wC-d30wEGNU/maxresdefault.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2645,
@@ -2623,7 +2908,8 @@
     "link": "https://psxbrasil.com.br/novo-trailer-e-detalhes-da-atualizacao-firefight-de-halo-campaign-evolved",
     "image": "https://i.ytimg.com/vi/A2irdPhMUxQ/maxresdefault.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2646,
@@ -2636,7 +2922,8 @@
     "link": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-com-ate-90-de-desconto-confira",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2642,
@@ -2649,7 +2936,8 @@
     "link": "https://www.ign.com/articles/joe-carnahan-says-he-wrote-a-version-of-bad-boys-5-in-just-35-weeks-thanks-to-ai",
     "image": "https://assets-prd.ignimgs.com/2023/01/31/bad-boys-for-life-review-blogroll-1579118195182-1675194632280.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2643,
@@ -2662,59 +2950,8 @@
     "link": "https://www.ign.com/articles/charlie-cox-knows-marvel-could-recast-daredevil-but-says-it-doesnt-worry-me",
     "image": "https://assets-prd.ignimgs.com/2026/04/28/daredevil-episode-7-thumb-1777406647281.jpg",
     "has_body": true,
-    "has_summary": true
-  },
-  {
-    "id": 2640,
-    "title": "LEGO Pokémon no 12.12! Set de Pokébola aparece com 40% de desconto na Amazon",
-    "excerpt": "Com 2.386 peças, a Pokébola abre e revela o laboratório do Professor Oak e uma cena de batalha. Confira a oferta do 12.12 na Amazon, leve um modelo de decoração para fãs adultos de Pokémon e clique para ver o preço atual",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-13T02:51:22.000Z",
-    "link": "https://br.ign.com/descontos/158473/lego-pokemon-no-1212-set-de-pokebola-aparece-com-40-de-desconto-na-amazon",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/ign-22_fj8c.png",
-    "has_body": false,
-    "has_summary": true
-  },
-  {
-    "id": 2641,
-    "title": "PRÉVIA | Eu só espero que Dungeons & Dragons: Long Rest Tavern não termine um jogo genérico",
-    "excerpt": "Título apresenta muitos elementos típicos de D&D, mas ainda pode ser um bom, mas genérico jogo de gerenciamento.",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-13T02:42:11.000Z",
-    "link": "https://www.adrenaline.com.br/games/dungeons-dragons-long-rest-tavern-previa",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/00-dungeons-and-dragons-tavern-rest-640x400.jpg",
-    "has_body": true,
-    "has_summary": true
-  },
-  {
-    "id": 2639,
-    "title": "The Witcher 4 mantém os livros como cânone da franquia",
-    "excerpt": "Os livros como cânone e principal referência da história de The Witcher 4: essa é a orientação que Philipp Weber, diretor de narrativa do jogo, confirmou ao falar sobre a adaptação das obras de Andrzej Sapkowski. Weber e",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-13T01:53:13.000Z",
-    "link": "https://criticalhits.com.br/games/the-witcher-4-mantem-os-livros-como-canone-da-franquia",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-witcher-4-mantem-os-livros-como-canone-da-franquia-featured.jpg",
-    "has_body": true,
-    "has_summary": true
-  },
-  {
-    "id": 2636,
-    "title": "O que você está jogando neste fim de semana? #246",
-    "excerpt": "Com o objetivo de interagir mais com os nossos usuários, queremos saber: o que vocês estão jogando neste fim de semana? Todo fim de semana colocaremos aqui o que alguns membros da equipe estão jogando e esperamos as resp",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-13T01:11:24.000Z",
-    "link": "https://psxbrasil.com.br/o-que-voce-esta-jogando-neste-fim-de-semana-246",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/02/Red-Dead-Redemption-2_2018_09-20-18_012-scaled.jpg",
-    "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2620,
@@ -2727,7 +2964,8 @@
     "link": "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/667d1763ae26137aafbc3140963621f530b43289/ss_667d1763ae26137aafbc3140963621f530b43289.1920x1080.jpg?t=1795743151",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2497,
@@ -2740,7 +2978,8 @@
     "link": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Xbox_Series_X_2.jpg/1280px-Xbox_Series_X_2.jpg",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2498,
@@ -2753,7 +2992,8 @@
     "link": "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/ef374e5e4ede8c71f32d455652bc00f2fa7c035e/ss_ef374e5e4ede8c71f32d455652bc00f2fa7c035e.1920x1080.jpg?t=1796919836",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2395,
@@ -2766,7 +3006,8 @@
     "link": "https://www.ign.com/articles/path-of-exile-2-servers-arent-even-up-yet-but-it-already-has-over-200000-concurrent-players",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/29a8f70e50291aa9fab22a51ec8334f3eedeb267/ss_29a8f70e50291aa9fab22a51ec8334f3eedeb267.1920x1080.jpg?t=1797031047",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2396,
@@ -2779,7 +3020,8 @@
     "link": "https://www.gamespot.com/articles/bioshock-movie-is-not-a-cash-grab-boss-says/",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/0000002508.1920x1080.jpg?t=1796926728",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 2378,
@@ -2792,6 +3034,7 @@
     "link": "https://www.gamespot.com/articles/dont-expect-future-remedy-games-to-follow-control-resonants-new-direction/",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/b50eac45ecb88c9f487f44697196c9fb8cae8195/ss_b50eac45ecb88c9f487f44697196c9fb8cae8195.1920x1080.jpg?t=1796909401",
     "has_body": true,
-    "has_summary": true
+    "has_summary": true,
+    "has_gallery": false
   }
 ]
