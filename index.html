@@ -885,6 +885,7 @@ video,iframe{height:auto}
 .vexyt-short{flex:0 0 168px;scroll-snap-align:start}
 @media(max-width:640px){.vexyt-short{flex-basis:148px}.vexyt-hero h3{font-size:18px}}
 .vthumb iframe.vex-preview{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
+.vfeat iframe.vex-preview{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none;z-index:1}
 </style>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV07VTCQ5S"></script>
@@ -2112,7 +2113,7 @@ function renderFeat(){
   const t=TGA[0]; if(!t) return;
   const el=document.getElementById('vfeat'); if(!el) return;
   const tops=TGA.slice(1,5);
-  el.innerHTML=`<article class="vfeat" onclick="openTgaVideo('${t.yt}')">
+  el.innerHTML=`<article class="vfeat" onclick="openTgaVideo('${t.yt}')" onmouseenter="vexPreview(this,'${t.yt}')" onmouseleave="vexPreviewOff(this)">
     <img src="https://i.ytimg.com/vi/${t.yt}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${t.yt}/hqdefault.jpg'" alt="Trailer oficial de ${esc(t.title)}">
     <div class="vfeat-grad"></div>
     <span class="vfeat-badge">🔥 EM DESTAQUE</span>
@@ -2144,7 +2145,7 @@ function vexMeta(v){
 function vexPreview(el,vid){
   if(window.matchMedia('(hover: none)').matches) return;
   el._pvTimer=setTimeout(()=>{
-    const box=el.querySelector('.vthumb'); if(!box||box.querySelector('iframe')) return;
+    const box=el.querySelector('.vthumb')||el; if(!box||box.querySelector('iframe')) return;
     const f=document.createElement('iframe');
     f.className='vex-preview';
     f.src='https://www.youtube-nocookie.com/embed/'+vid+'?autoplay=1&mute=1&controls=0&rel=0&playsinline=1';
