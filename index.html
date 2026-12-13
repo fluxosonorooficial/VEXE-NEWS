@@ -977,6 +977,11 @@ header .top{padding-top:6px;padding-bottom:6px}
 
 .new-article-toast{position:fixed;left:50%;transform:translateX(-50%) translateY(20px);bottom:84px;z-index:9999;background:linear-gradient(90deg,#b3121f,#7b2ff7);color:#fff;border:1px solid #ffd400;border-radius:999px;padding:12px 20px;font-weight:800;box-shadow:0 10px 30px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:.35s;max-width:92vw;text-align:center;cursor:pointer}
 .new-article-toast.show{opacity:1;transform:translateX(-50%) translateY(0);pointer-events:auto}
+
+.live-pill{display:inline-flex;align-items:center;gap:7px;background:#b3121f;color:#fff;font-weight:800;font-size:12px;line-height:1;padding:7px 14px;border-radius:999px;vertical-align:middle;margin-left:10px;white-space:nowrap}
+.live-pill i{width:9px;height:9px;border-radius:50%;background:#fff;display:block;animation:livePulse 1.4s infinite}
+@keyframes livePulse{50%{opacity:.35}}
+@media(max-width:640px){.live-pill{font-size:10px;padding:6px 10px;margin-left:6px}}
 </style>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV07VTCQ5S"></script>
@@ -1179,7 +1184,7 @@ img{max-width:100%}
   <div class="topbar"><span id="topbar-date"></span><span class="live-now"><span class="live-dot" aria-hidden="true"></span>Atualizando ao vivo</span></div>
   <div class="top">
     <img class="avatar" src="avatar-natal.webp" width="56" height="56" fetchpriority="high" decoding="async" alt="Vex, apresentador do VEXGAME NEWS" onerror="this.onerror=null;this.src='vex-avatar.webp'">
-    <div class="brand"><h1><span class="logo-vex">VEXGAME</span> <span class="logo-news">NEWS</span></h1>
+    <div class="brand"><h1><span class="logo-vex">VEXGAME</span> <span class="logo-news">NEWS</span><span class="live-pill"><i></i>AO VIVO 24H</span></h1>
     <small>Apresentado por Vex — notícias de games em português</small></div>
     <div class="search head-search" id="search-bar"><input id="q" type="search" placeholder="Buscar notícia, jogo..." aria-label="Buscar notícia ou jogo" oninput="headerSearch()"></div>
     <div class="top-actions">
