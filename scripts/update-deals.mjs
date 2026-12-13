@@ -114,7 +114,7 @@ async function headOk(url) {
 }
 
 async function steamDeals() {
-  const url = "https://store.steampowered.com/search/results/?query&start=0&count=100&dynamic_data=&sort_by=_ASC&specials=1&infinite=1&cc=BR&l=portuguese";
+  const url = "https://store.steampowered.com/search/results/?query&start=0&count=60&dynamic_data=&sort_by=_ASC&specials=1&infinite=1&cc=BR&l=portuguese";
   const res = await fetch(url, { headers: UA, signal: AbortSignal.timeout(20000) });
   if (!res.ok) throw new Error("Steam search HTTP " + res.status);
   const data = await res.json();
@@ -143,7 +143,7 @@ async function steamDeals() {
     out.push({ appid, title, sale, normal, discount, capsule });
   }
   out.sort((a, b) => b.discount - a.discount || b.normal - a.normal);
-  const top = out.slice(0, 40);
+  const top = out.slice(0, 32);
   // Verifica a capa de cada jogo (header.jpg, fallback a capa da linha).
   for (const d of top) {
     const header = `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${d.appid}/header.jpg`;
@@ -228,7 +228,7 @@ async function steamFreeToPlay() {
 }
 // Ofertas da Nuuvem (loja brasileira, preços nativos em R$).
 // Raspagem da página de promoções (server-rendered, sem login): lê as
-// páginas 1-6 ordenadas por desconto. O preço atual vem do JSON embutido
+// páginas 1-4 ordenadas por desconto. O preço atual vem do JSON embutido
 // no botão de wishlist de cada card; o preço antigo vem do span do card
 // (pareados por ordem — verificado: o desconto calculado bate com o span).
 // Filtro de qualidade: só jogos (nada de DLC), preço >= R$ 10 e desconto
@@ -237,7 +237,7 @@ async function nuuvemDeals() {
   const UA_NUV = { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36" };
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const items = [];
-  for (let p = 1; p <= 6; p++) {
+  for (let p = 1; p <= 4; p++) {
     const url = `https://www.nuuvem.com/br-pt/catalog/platforms/pc/price/promo/sort/discount/sort-mode/desc/page/${p}`;
     // A Nuuvem às vezes devolve 403 para os IPs do GitHub Actions (em
     // 10/12/2026 a rodada das 20:11 funcionou e as das 20:19 e 20:23
@@ -268,10 +268,10 @@ async function nuuvemDeals() {
       if (j.ga4_item?.item_category4 === "DLC") continue;
       items.push({ title: j.name.trim(), image: j.image_url || null, store: "Nuuvem", currency: "BRL", link: j.url, saleLabel: fmtBRL(sale), normalLabel: fmtBRL(normal), discount });
     }
-    if (p < 6) await sleep(2000);
+    if (p < 4) await sleep(2000);
   }
   items.sort((a, b) => b.discount - a.discount);
-  return items.slice(0, 30);
+  return items.slice(0, 20);
 }
 
 // Taxa BRL da Instant Gaming, publicada pela própria loja na página de
@@ -328,7 +328,7 @@ async function igDeals() {
     deduped.push(d);
   }
   deduped.sort((a, b) => b.discount - a.discount);
-  const top = deduped.slice(0, 30);
+  const top = deduped.slice(0, 20);
   for (const d of top) {
     if (!(await headOk(d.image))) d.image = null;
     delete d._platform;
@@ -379,7 +379,7 @@ async function usdBrlRate() {
 // em USD e são convertidos pela taxa do dia (ver usdBrlRate).
 async function gogDeals() {
   const rate = await usdBrlRate();
-  const url = "https://catalog.gog.com/v1/catalog?limit=80&productType=game&sort=discount&order=desc";
+  const url = "https://catalog.gog.com/v1/catalog?limit=50&productType=game&sort=discount&order=desc";
   const res = await fetch(url, { headers: UA, signal: AbortSignal.timeout(20000) });
   if (!res.ok) throw new Error("GOG catalog HTTP " + res.status);
   const data = await res.json();
@@ -397,7 +397,7 @@ async function gogDeals() {
     items.push({ title: String(p.title).trim(), image: p.coverHorizontal || null, store: "GOG", currency: "BRL", link: `https://www.gog.com/pt/game/${p.slug}`, saleLabel: fmtBRL(sale), normalLabel: fmtBRL(normal), discount });
   }
   items.sort((a, b) => b.discount - a.discount);
-  const top = items.slice(0, 30);
+  const top = items.slice(0, 20);
   for (const d of top) {
     if (d.image && !(await headOk(d.image))) d.image = null;
   }
@@ -532,12 +532,12 @@ async function xboxDeals() {
     }
   }
   items.sort((a, b) => b.discount - a.discount || parseBRL(b.normalLabel) - parseBRL(a.normalLabel));
-  return items.slice(0, 30);
+  return items.slice(0, 16);
 }
 
 // PlayStation: API GraphQL pública da PS Store (a mesma do site, sem
 // login), locale pt-BR = preços em R$. As categorias "deals" vêm vazias
-// no Brasil, então varremos os mais vendidos de PS5 e PS4 (3 páginas de
+// no Brasil, então varremos os mais vendidos de PS5 e PS4 (2 páginas de
 // 100 em cada) e filtramos quem está com desconto de verdade, fora preço
 // exclusivo de assinante PS Plus (isTiedToSubscription).
 async function playstationDeals() {
@@ -545,7 +545,7 @@ async function playstationDeals() {
   const cats = ["4cbf39e2-5749-4970-ba81-93a489e4570c", "44d8bb20-653e-431e-8ad0-c0a365f68d2f"]; // PS5, PS4
   const byId = new Map();
   for (const cid of cats) {
-    for (const offset of [0, 100, 200]) {
+    for (const offset of [0, 100]) {
       const vars = { id: cid, pageArgs: { size: 100, offset }, sortBy: { name: "sales30", isAscending: false }, filterBy: [], facetOptions: [] };
       const ext = { persistedQuery: { version: 1, sha256Hash: HASH } };
       const url = "https://web.np.playstation.com/api/graphql/v1/op?operationName=categoryGridRetrieve&variables=" + encodeURIComponent(JSON.stringify(vars)) + "&extensions=" + encodeURIComponent(JSON.stringify(ext));
@@ -573,7 +573,7 @@ async function playstationDeals() {
   }
   const items = [...byId.values()];
   items.sort((a, b) => b.discount - a.discount || parseBRL(b.normalLabel) - parseBRL(a.normalLabel));
-  return items.slice(0, 30);
+  return items.slice(0, 16);
 }
 
 // Nintendo: índice público de busca da eShop BR (Algolia, chave de leitura
@@ -616,93 +616,7 @@ async function nintendoDeals() {
     }
   }
   items.sort((a, b) => b.discount - a.discount || parseBRL(b.normalLabel) - parseBRL(a.normalLabel));
-  return items.slice(0, 30);
-}
-
-
-/* ===== Push: jogo grátis + promoção top (pedido do Wagner em 12/12/2026) =====
-   Mesmo teto das notícias: máximo 2/dia no total, intervalo de 4 h,
-   janela 08h–22h de Brasília, estado compartilhado em push-posted.json.
-   Só apita o que é NOVO: jogo grátis da Epic que ainda não foi avisado
-   ou promoção de 80%+ em jogo de R$ 60+ que ainda não foi avisada.
-   Na primeira rodada, só registra a base (não avisa o que já estava no ar). */
-async function sendPushDeals(fs, path, outDir, payloadDeals) {
-  const cleanSecret = (v) => (v || "").replace(/[\s\u200b-\u200d\ufeff]+/g, "").replace(/^["']+|["']+$/g, "");
-  const appId = cleanSecret(process.env.ONESIGNAL_APP_ID);
-  const apiKey = cleanSecret(process.env.ONESIGNAL_REST_API_KEY);
-  const statePath = path.join(outDir, "push-posted.json");
-  let state = { posted: [], sent_at: [] };
-  if (fs.existsSync(statePath)) {
-    try { state = { ...state, ...JSON.parse(fs.readFileSync(statePath, "utf8")) }; } catch { /* ilegível: limpo */ }
-  }
-  const freeNow = payloadDeals.free_games?.epic_current || [];
-  const paid = ["steam_br","nuuvem_br","ig_br","gog_br","xbox_br","playstation_br","nintendo_br"]
-    .flatMap((k) => payloadDeals[k] || []);
-  const topPromo = paid
-    .filter((d) => (d.discount || 0) >= 80 && parseBRL(d.normalLabel) >= 60)
-    .sort((a, b) => b.discount - a.discount || parseBRL(b.normalLabel) - parseBRL(a.normalLabel))[0] || null;
-  const freeKey = (d) => "free:" + d.title.toLowerCase();
-  const promoKey = (d) => `promo:${d.title.toLowerCase()}|${d.store}|${d.discount}`;
-  if (!Array.isArray(state.deals_posted)) {
-    state.deals_posted = [...freeNow.map(freeKey), ...(topPromo ? [promoKey(topPromo)] : [])].slice(-500);
-    fs.writeFileSync(statePath, JSON.stringify(state, null, 2) + "\n");
-    console.log("Push promoções: base registrada (sem avisar o que já estava no ar).");
-    return;
-  }
-  if (!appId || !apiKey) { console.log("Push promoções: OneSignal não configurado — nada disparado."); return; }
-  const testMode = ["1","promo"].includes(process.env.PUSH_DEALS_TEST);
-  const testPromo = process.env.PUSH_DEALS_TEST === "promo"; // disparo manual de teste: ignora janela/teto/intervalo e não marca como enviado
-  const parts = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", hour12: false }).formatToParts(new Date());
-  const get = (t) => parts.find((x) => x.type === t)?.value;
-  const day = `${get("year")}-${get("month")}-${get("day")}`, hour = Number(get("hour")) % 24;
-  const dayOf = (iso) => new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(iso));
-  if (!testMode && (hour < 8 || hour >= 22)) { console.log("Push promoções: fora da janela 08h–22h — nada disparado."); return; }
-  if (!testMode && (state.sent_at || []).filter((iso) => dayOf(iso) === day).length >= 2) {
-    console.log("Push promoções: teto de 2/dia já atingido — nada disparado."); return;
-  }
-  const lastSent = Math.max(0, ...(state.sent_at || []).map((iso) => new Date(iso).getTime()));
-  if (!testMode && Date.now() - lastSent < 4 * 3600000) {
-    console.log("Push promoções: intervalo mínimo de 4 h — nada disparado."); return;
-  }
-  const posted = new Set(state.deals_posted.map(String));
-  const newFree = testPromo ? null : (freeNow.find((d) => !posted.has(freeKey(d))) || (testMode ? freeNow[0] : null));
-  let cand = null;
-  if (newFree) cand = { key: freeKey(newFree), heading: "🎮 Jogo GRÁTIS na Epic Games!",
-    text: `${newFree.title} — resgate grátis${newFree.untilLabel ? " até " + newFree.untilLabel : ""}. Fica pra sempre na biblioteca!`,
-    slug: slugify(newFree.title), image: newFree.image };
-  else if ((topPromo || (testPromo ? paid.slice().sort((a,b)=>(b.discount||0)-(a.discount||0))[0] : null)) && (testMode || !posted.has(promoKey(topPromo)))) { const tp = topPromo || paid.slice().sort((a,b)=>(b.discount||0)-(a.discount||0))[0]; cand = { key: promoKey(tp),
-    heading: `🔥 Promoção top: ${tp.discount}% OFF!`,
-    text: `${tp.title} de ${tp.normalLabel} por ${tp.saleLabel} na ${tp.store}. Corre que é por tempo limitado!`,
-    slug: slugify(tp.title), image: tp.image }; }
-  if (!cand) { console.log("Push promoções: nenhum jogo grátis/promoção top novo — nada disparado."); return; }
-  if (process.env.PUSH_DEALS_DRY === "1") { console.log("Push promoções (teste): avisaria:", cand.heading, "|", cand.text); return; }
-  try {
-    const res = await fetch("https://api.onesignal.com/notifications", {
-      method: "POST",
-      headers: { "Content-Type": "application/json", Authorization: `Key ${apiKey}` },
-      body: JSON.stringify({
-        app_id: appId, included_segments: ["Total Users"], target_channel: "push",
-        headings: { pt: cand.heading, en: "VEXGAME NEWS" },
-        contents: { pt: cand.text.slice(0, 140), en: cand.text.slice(0, 140) },
-        url: `https://vexgamenews.com.br/promocao/${cand.slug}/`,
-        chrome_web_icon: "https://vexgamenews.com.br/icon-192-v3.png",
-        /* Sem foto grande: no Poco/HyperOS a notificação com imagem grande
-           da loja não aparecia (entregue, mas sem mostrar). Só o ícone. */
-      }),
-      signal: AbortSignal.timeout(15000),
-    });
-    const data = await res.json().catch(() => ({}));
-    if (!res.ok || !data.id || (Array.isArray(data.errors) && data.errors.length))
-      throw new Error(`OneSignal HTTP ${res.status} ${JSON.stringify(data.errors || "sem id").slice(0, 120)}`);
-    if (!testMode) {
-      state.deals_posted = [...posted, cand.key].slice(-500);
-      state.sent_at = [...(state.sent_at || []), new Date().toISOString()].slice(-50);
-      fs.writeFileSync(statePath, JSON.stringify(state, null, 2) + "\n");
-    }
-    console.log("Push promoções: disparado:", cand.heading, "|", cand.text.slice(0, 80));
-  } catch (e) {
-    console.log(`Push promoções: FALHOU (${e.message}) — tenta de novo na próxima rodada.`);
-  }
+  return items.slice(0, 16);
 }
 
 async function main() {
@@ -749,7 +663,28 @@ async function main() {
   updateHistory(history, paidDeals, todayLabel);
   applyHistory(history, paidDeals);
   fs.writeFileSync(path.join(outDir, "price-history.json"), JSON.stringify(history, null, 1) + "\n");
-  const payload = { generated_at: generated, steam_br: steam, nuuvem_br: nuuvem, ig_br: ig, gog_br: gog, xbox_br: xbox, playstation_br: playstation, nintendo_br: nintendo, free_games: { epic_current: epic.current, epic_upcoming: epic.upcoming, steam_f2p: f2p } };
+
+  /* Acumula promoções: mantém as da rodada anterior que não voltaram na
+     busca, por até 7 dias — só sai quando vence (pedido do Wagner). */
+  function accumulate(list, prevList){
+    const nowMs = Date.now();
+    for (const d of list) if (!d.first_seen) d.first_seen = nowMs;
+    const keys = new Set(list.map(d => (d.title||'').toLowerCase()));
+    for (const d of (prevList || [])) {
+      const k = (d.title||'').toLowerCase();
+      if (keys.has(k)) continue;
+      const seen = d.first_seen || nowMs;
+      if (nowMs - seen > 7*24*3600000) continue;
+      list.push({ ...d, first_seen: seen });
+      keys.add(k);
+    }
+    return list.slice(0, 80);
+  }
+  const steamA = accumulate(steam, prev.steam_br), nuuvemA = accumulate(nuuvem, prev.nuuvem_br),
+        igA = accumulate(ig, prev.ig_br), gogA = accumulate(gog, prev.gog_br),
+        xboxA = accumulate(xbox, prev.xbox_br), psA = accumulate(playstation, prev.playstation_br),
+        ninA = accumulate(nintendo, prev.nintendo_br);
+  const payload = { generated_at: generated, steam_br: steamA, nuuvem_br: nuuvemA, ig_br: igA, gog_br: gogA, xbox_br: xboxA, playstation_br: psA, nintendo_br: ninA, free_games: { epic_current: epic.current, epic_upcoming: epic.upcoming, steam_f2p: f2p } };
   fs.writeFileSync(path.join(outDir, "deals.js"), "window.VEX_DEALS = " + JSON.stringify(payload, null, 1) + ";\n");
   const allDeals = [
     ...steam,
@@ -764,7 +699,6 @@ async function main() {
     ...f2p,
   ];
   await writeSharePages(fs, path, outDir, allDeals);
-  await sendPushDeals(fs, path, outDir, payload);
   console.log(`deals.js (tudo em R$): Steam BRL ${steam.length} | Nuuvem BRL ${nuuvem.length} | IG BRL ${ig.length} | GOG BRL ${gog.length} | Xbox BRL ${xbox.length} | PlayStation BRL ${playstation.length} | Nintendo BRL ${nintendo.length} | Epic grátis agora ${epic.current.length} | Epic em breve ${epic.upcoming.length} | Steam F2P ${f2p.length} | gerado ${generated}`);
   console.log("Epic grátis:", epic.current.map((d) => `${d.title} até ${d.untilLabel}`).join(" | ") || "(nenhum no momento)");
   console.log("Steam:", steam.slice(0, 5).map((d) => `${d.title} -${d.discount}% ${d.saleLabel}`).join(" | "));
