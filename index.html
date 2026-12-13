@@ -1171,7 +1171,6 @@ img{max-width:100%}
     <div id="destaque"></div>
     <div id="epic-countdown"></div>
     <div id="next-rel"></div>
-    <div id="vex-video"></div>
     <div class="grid" id="grid"></div>
     <div id="load-more-wrap" style="text-align:center;margin:18px 0 6px"><button class="btn" id="load-more-btn" type="button" onclick="loadMoreNews()">Carregar mais notícias ↓</button></div>
     <p style="color:var(--muted);font-size:13px;padding-bottom:20px">Mostrando <span id="count"></span> matérias desta atualização.</p>
@@ -2324,11 +2323,7 @@ function openVexYt(vid){
   document.getElementById('player').classList.add('open');
 }
 /* Último vídeo do canal na home (substitui a antiga seção do TikTok). */
-function renderVexHome(){
-  const el=document.getElementById('vex-video'); if(!el) return;
-  const v=VEX_CANAL[0]; if(!v){ el.innerHTML=''; return; }
-  el.innerHTML=`<div class="vex-video"><img class="vex-video-avatar" src="vex-avatar.webp" alt="Vex, apresentador do VEXGAME NEWS" onerror="this.style.display='none'"><div class="vex-video-info"><span class="vex-video-kicker">📺 ÚLTIMO VÍDEO DO VEX</span><h3>${esc(v.title)}</h3><p>No YouTube @VEXGAMENEWS • ${relTime(v.published_at)}</p><button class="btn" type="button" onclick="openVexYt('${v.video_id}')">▶ Assistir agora</button> <button class="btn ghost" type="button" onclick="showTab('vexyt');window.scrollTo({top:0,behavior:'smooth'})">Ver todos</button></div></div>`;
-}
+function renderVexHome(){ /* seção removida da home a pedido do Wagner em 13/12/2026 */ }
 
 /* 🎧 NOSTALGIA — canal parceiro Nostalgia Remaster BR (Jonsrn),
    aprovado pelo Wagner em 13/12/2026. Lista de nostalgia-canal.js,
