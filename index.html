@@ -2145,21 +2145,21 @@ function shareVexYt(vid){
 }
 function vexYtCard(v){
   return `<article class="card" onclick="openVexYt('${v.video_id}')">
-    <div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg" alt="Capa do vídeo ${esc(v.title)}" loading="lazy" decoding="async"><span class="play">▶</span>${v.duration?`<span class="vexyt-dur">${esc(v.duration)}</span>`:''}</div>
+    <div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg'" alt="Capa do vídeo ${esc(v.title)}" loading="lazy" decoding="async"><span class="play">▶</span>${v.duration?`<span class="vexyt-dur">${esc(v.duration)}</span>`:''}</div>
     ${vexMeta(v)}
     <h3>${esc(v.title)}</h3>
   </article>`;
 }
 function vexHeroCard(v){
   return `<article class="vexyt-hero" onclick="openVexYt('${v.video_id}')">
-    <div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg" alt="Capa do vídeo ${esc(v.title)}" loading="eager" decoding="async"><span class="vexyt-badge">🔥 MAIS NOVO</span><span class="play">▶</span>${v.duration?`<span class="vexyt-dur">${esc(v.duration)}</span>`:''}</div>
+    <div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg'" alt="Capa do vídeo ${esc(v.title)}" loading="eager" decoding="async"><span class="vexyt-badge">🔥 MAIS NOVO</span><span class="play">▶</span>${v.duration?`<span class="vexyt-dur">${esc(v.duration)}</span>`:''}</div>
     <h3>${esc(v.title)}</h3>
     ${vexMeta(v)}
   </article>`;
 }
 function vexShortCard(v){
   return `<article class="vexyt-short" onclick="openVexYt('${v.video_id}')">
-    <div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg" alt="Capa do Short ${esc(v.title)}" loading="lazy" decoding="async"><span class="play">▶</span></div>
+    <div class="vthumb"><img src="https://i.ytimg.com/vi/${v.video_id}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg'" alt="Capa do Short ${esc(v.title)}" loading="lazy" decoding="async"><span class="play">▶</span></div>
     <h3>${esc(v.title)}</h3>
     <div class="meta"><span class="src">SHORT</span>${v.views?`<span>${esc(v.views)}</span>`:''}<span>${relTime(v.published_at)}</span></div>
   </article>`;
