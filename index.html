@@ -1210,7 +1210,7 @@ img{max-width:100%}
     <button id="tab-videos" onclick="showTab('videos')">🎬 Gameplay &amp; Trailers</button>
     <button id="tab-vexyt" onclick="showTab('vexyt')">📺 Vídeos do Vex</button>
     <button id="tab-nostalgia" onclick="showTab('nostalgia')">🎧 Nostalgia</button>
-    <button id="tab-parcerias" onclick="showTab('parcerias')">🤝 Parcerias</button>
+    
     <button id="tab-deals" onclick="showTab('deals')">🏷️ Promoções</button>
     <button id="tab-reviews" onclick="showTab('reviews')">⭐ Reviews</button>
     <button id="tab-tga" onclick="showTab('tga')">🏆 TGA 2026</button>
@@ -1250,17 +1250,7 @@ img{max-width:100%}
     <h3 class="vexyt-sec">📱 Shorts verticais</h3>
     <div class="vexyt-shorts" id="vexyt-shorts"></div>
   </div>
-  <div id="parcerias-view" style="display:none">
-<div class="deals-head"><h2>🤝 NOSSOS PARCEIROS</h2><p>Lojas oficiais e canais parceiros do VEXGAME NEWS</p></div>
-<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:16px 0">
-<div style="background:#fff;border:3px solid #ffe600;border-radius:20px;padding:22px;color:#14141e"><div style="font-size:34px;font-weight:900;color:#2d3277">mercado<span style="color:#3483fa">livre</span></div><h3>Mercado Livre</h3><p>Games, consoles e acessórios</p><a href="https://www.mercadolivre.com.br/" target="_blank" rel="noopener" style="display:block;text-align:center;background:#3483fa;color:#fff;padding:12px;border-radius:12px;font-weight:800;text-decoration:none">Ver ofertas →</a></div>
-<div style="background:#fff;border:3px solid #ee4d2d;border-radius:20px;padding:22px;color:#14141e"><div style="background:#ee4d2d;color:#fff;font-size:30px;font-weight:900;border-radius:14px;padding:14px;text-align:center">Shopee</div><h3>Shopee</h3><p>Games e periféricos com cupom</p><a href="https://shopee.com.br/" target="_blank" rel="noopener" style="display:block;text-align:center;background:#ee4d2d;color:#fff;padding:12px;border-radius:12px;font-weight:800;text-decoration:none">Ver ofertas →</a></div>
-<div style="background:#fff;border:3px solid #7b2ff7;border-radius:20px;padding:22px;color:#14141e"><div style="font-size:40px">🎧</div><h3>Nostalgia Remaster BR</h3><p>Aberturas clássicas remasterizadas</p><a href="https://www.youtube.com/@nostalgiaremasterbr" target="_blank" rel="noopener" style="display:block;text-align:center;background:#7b2ff7;color:#fff;padding:12px;border-radius:12px;font-weight:800;text-decoration:none">Conhecer →</a></div>
-<div style="background:#fff;border:3px solid #00c8ff;border-radius:20px;padding:22px;color:#14141e"><div style="font-size:40px">🎮</div><h3>WAGNAOPLAY</h3><p>Lives e gameplays todo dia</p><a href="https://www.youtube.com/@wagnaoplay" target="_blank" rel="noopener" style="display:block;text-align:center;background:#00a8d8;color:#fff;padding:12px;border-radius:12px;font-weight:800;text-decoration:none">Conhecer →</a></div>
-</div>
-<div style="border:2px solid #ffd400;border-radius:18px;padding:20px;margin:16px 0"><h3>Quer sua loja aqui?</h3><p>Parceria oficial VEXGAME NEWS: <a href="mailto:contato@vexgamenews.com.br">contato@vexgamenews.com.br</a></p></div>
-</div>
-<div id="nostalgia-view" style="display:none">
+  <div id="nostalgia-view" style="display:none">
     <div class="deals-head">
       <div class="kicker" style="color:#ffd76a;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase">🎧 Parceria VEXGAME NEWS × Nostalgia Remaster BR</div>
       <h2>NOSTALGIA</h2>
@@ -3414,5 +3404,7 @@ if(VEX_ONESIGNAL_APP_ID) vexPushInit();
 <script>
 
 </script>
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" style="position:fixed;right:18px;bottom:90px;z-index:50;background:linear-gradient(90deg,#b3121f,#7b2ff7);color:#fff;border:1px solid #ffd400;border-radius:999px;padding:12px 18px;font-weight:800;cursor:pointer;display:none">⬆ Topo</button>
+<script>window.addEventListener('scroll',()=>{document.getElementById('back-top').style.display=window.scrollY>600?'block':'none'},{passive:true});</script>
 </body>
 </html>
