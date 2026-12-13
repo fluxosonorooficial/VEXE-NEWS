@@ -650,7 +650,8 @@ async function sendPushDeals(fs, path, outDir, payloadDeals) {
     return;
   }
   if (!appId || !apiKey) { console.log("Push promoções: OneSignal não configurado — nada disparado."); return; }
-  const testMode = process.env.PUSH_DEALS_TEST === "1"; // disparo manual de teste: ignora janela/teto/intervalo e não marca como enviado
+  const testMode = ["1","promo"].includes(process.env.PUSH_DEALS_TEST);
+  const testPromo = process.env.PUSH_DEALS_TEST === "promo"; // disparo manual de teste: ignora janela/teto/intervalo e não marca como enviado
   const parts = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", hour12: false }).formatToParts(new Date());
   const get = (t) => parts.find((x) => x.type === t)?.value;
   const day = `${get("year")}-${get("month")}-${get("day")}`, hour = Number(get("hour")) % 24;
@@ -664,15 +665,15 @@ async function sendPushDeals(fs, path, outDir, payloadDeals) {
     console.log("Push promoções: intervalo mínimo de 4 h — nada disparado."); return;
   }
   const posted = new Set(state.deals_posted.map(String));
-  const newFree = freeNow.find((d) => !posted.has(freeKey(d))) || (testMode ? freeNow[0] : null);
+  const newFree = testPromo ? null : (freeNow.find((d) => !posted.has(freeKey(d))) || (testMode ? freeNow[0] : null));
   let cand = null;
   if (newFree) cand = { key: freeKey(newFree), heading: "🎮 Jogo GRÁTIS na Epic Games!",
     text: `${newFree.title} — resgate grátis${newFree.untilLabel ? " até " + newFree.untilLabel : ""}. Fica pra sempre na biblioteca!`,
     slug: slugify(newFree.title), image: newFree.image };
-  else if (topPromo && (testMode || !posted.has(promoKey(topPromo)))) cand = { key: promoKey(topPromo),
-    heading: `🔥 Promoção top: ${topPromo.discount}% OFF!`,
-    text: `${topPromo.title} de ${topPromo.normalLabel} por ${topPromo.saleLabel} na ${topPromo.store}. Corre que é por tempo limitado!`,
-    slug: slugify(topPromo.title), image: topPromo.image };
+  else if ((topPromo || (testPromo ? paid.slice().sort((a,b)=>(b.discount||0)-(a.discount||0))[0] : null)) && (testMode || !posted.has(promoKey(topPromo)))) { const tp = topPromo || paid.slice().sort((a,b)=>(b.discount||0)-(a.discount||0))[0]; cand = { key: promoKey(tp),
+    heading: `🔥 Promoção top: ${tp.discount}% OFF!`,
+    text: `${tp.title} de ${tp.normalLabel} por ${tp.saleLabel} na ${tp.store}. Corre que é por tempo limitado!`,
+    slug: slugify(tp.title), image: tp.image }; }
   if (!cand) { console.log("Push promoções: nenhum jogo grátis/promoção top novo — nada disparado."); return; }
   if (process.env.PUSH_DEALS_DRY === "1") { console.log("Push promoções (teste): avisaria:", cand.heading, "|", cand.text); return; }
   try {
