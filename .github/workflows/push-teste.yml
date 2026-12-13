@@ -32,7 +32,7 @@ jobs:
               return re.sub(r"[\s\u200b-\u200d\ufeff]+", "", v).strip(chr(34) + chr(39))
           app_id = clean(app_id_raw)
           api_key = clean(api_key_raw)
-          print(f"app_id: {len(app_id)} caracteres (esperado 36)")
+          print(f"app_id: {app_id} ({len(app_id)} caracteres, esperado 36) — ID publico")
           print(f"api_key: {len(api_key)} caracteres, {len(api_key_raw) - len(api_key)} removidos na limpeza")
           if not re.fullmatch(r"[0-9a-fA-F-]{36}", app_id or ""):
               print("ERRO: ONESIGNAL_APP_ID nao parece um UUID de 36 caracteres — conferir o segredo no GitHub.")
@@ -46,7 +46,8 @@ jobs:
 
           payload = {
               "app_id": app_id,
-              "included_segments": ["Subscribed Users"],
+              "included_segments": ["Total Subscriptions"],
+              "target_channel": "push",
               "headings": {"pt": "⚡ VEXGAME NEWS", "en": "⚡ VEXGAME NEWS"},
               "contents": {
                   "pt": "Teste de notificação: só as notícias mais top chegam aqui. 🔔",
