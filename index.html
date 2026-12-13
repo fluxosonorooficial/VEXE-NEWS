@@ -974,6 +974,9 @@ header .top{padding-top:6px;padding-bottom:6px}
 .also-sources a{color:#8fd3ff}
 .related-video{margin:18px 0}
 .related-video iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:14px}
+
+.new-article-toast{position:fixed;left:50%;transform:translateX(-50%) translateY(20px);bottom:84px;z-index:9999;background:linear-gradient(90deg,#b3121f,#7b2ff7);color:#fff;border:1px solid #ffd400;border-radius:999px;padding:12px 20px;font-weight:800;box-shadow:0 10px 30px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:.35s;max-width:92vw;text-align:center;cursor:pointer}
+.new-article-toast.show{opacity:1;transform:translateX(-50%) translateY(0);pointer-events:auto}
 </style>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV07VTCQ5S"></script>
@@ -1382,7 +1385,7 @@ img{max-width:100%}
 </div></div>
 
 <script>
-const ARTICLES = window.VEX_ARTICLES || [];
+let ARTICLES = window.VEX_ARTICLES || [];
 const FULL = window.VEX_FULL || {};
 const VIDEOS = window.VEX_VIDEOS || [];
 let activeCat = 'Todas';
@@ -3349,5 +3352,38 @@ if(VEX_ONESIGNAL_APP_ID) vexPushInit();
     <button class="push-invite-no" type="button" onclick="dismissPushInvite()">Agora não</button>
   </div>
 </div>
+<script>
+/* Site sempre atualizado: confere matéria nova a cada 60s, atualiza a
+   grade sozinho (sem recarregar) e avisa com toast tocável. */
+(function(){
+  let maxId = ARTICLES.reduce((m,a)=>Math.max(m,a.id||0),0);
+  async function checkNew(){
+    if(document.hidden) return;
+    try{
+      const r = await fetch('articles.json?ts='+Date.now(), {cache:'no-store'});
+      if(!r.ok) return;
+      const data = await r.json();
+      const items = Array.isArray(data) ? data : (data.articles||[]);
+      if(!items.length) return;
+      const newMax = items.reduce((m,a)=>Math.max(m,a.id||0),0);
+      if(newMax > maxId){
+        const fresh = items.filter(a=>a.id>maxId).sort((a,b)=>b.id-a.id);
+        maxId = newMax;
+        ARTICLES = items;
+        const y = window.scrollY;
+        try{ render(); }catch(e){}
+        window.scrollTo(0,y);
+        let toast = document.getElementById('new-article-toast');
+        if(!toast){ toast=document.createElement('button'); toast.id='new-article-toast'; toast.className='new-article-toast'; document.body.appendChild(toast); }
+        toast.textContent = '🔴 Matéria nova: ' + (fresh[0].title||'').slice(0,60) + ' — tocar pra ler';
+        toast.onclick = ()=>{ toast.classList.remove('show'); openArticle(fresh[0].id); };
+        toast.classList.add('show');
+        setTimeout(()=>toast.classList.remove('show'), 12000);
+      }
+    }catch(e){}
+  }
+  setInterval(checkNew, 60000);
+})();
+</script>
 </body>
 </html>
