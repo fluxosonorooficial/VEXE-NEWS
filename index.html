@@ -908,6 +908,26 @@ video,iframe{height:auto}
 .vfeat-dot{width:11px;height:11px;border-radius:50%;border:2px solid #ffd60a;background:transparent;cursor:pointer;padding:0}
 .vfeat-dot.on{background:#ffd60a}
 @media(max-width:640px){.vfeat-arrow{width:36px;height:36px;font-size:22px}.vfeat-dots{bottom:10px;right:12px}}
+/* Ajuste de textos do carrossel (Wagner, 13/12/2026): nada em cima das setas */
+.vfeat-carousel .vfeat-info{padding:18px 68px 16px 64px}
+.vfeat-carousel .vfeat-play{top:36%}
+.vfeat-carousel .vfeat-arrow{top:36%}
+@media(max-width:640px){
+.vfeat-carousel .vfeat-info{padding:10px 52px 12px 50px}
+.vfeat-carousel .vfeat-title{font-size:21px;line-height:1.15;margin-bottom:4px}
+.vfeat-carousel .vfeat-desc{font-size:12.5px;line-height:1.4;margin-bottom:8px}
+.vfeat-carousel .vfeat-play{width:46px;height:46px;font-size:20px;top:32%}
+.vfeat-carousel .vfeat-arrow{top:32%;width:32px;height:32px;font-size:20px}
+.vfeat-carousel .vfeat-arrow.left{left:8px}.vfeat-carousel .vfeat-arrow.right{right:8px}
+.vfeat-carousel .vfeat-btn{font-size:12px;padding:7px 12px}
+}
+/* Texto fluido: cresce/encolhe com a tela, perfeito em qualquer aparelho */
+.vfeat-carousel .vfeat-title{font-size:clamp(19px,5.2vw,44px)}
+.vfeat-carousel .vfeat-desc{font-size:clamp(12px,2.6vw,15px)}
+.vfeat-more-title{font-size:clamp(17px,4.5vw,24px)}
+.vexyt-sec{font-size:clamp(16px,4.2vw,20px)}
+img,iframe,video{max-width:100%}
+h1,h2,h3,p{overflow-wrap:break-word}
 </style>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV07VTCQ5S"></script>
