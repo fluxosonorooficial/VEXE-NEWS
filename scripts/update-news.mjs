@@ -2183,7 +2183,7 @@ async function main() {
   const manualById = new Map(manualArticles.map((a) => [String(a.id), a]));
   // Na lista de artigos vão só os campos do card; corpo/resumo/pontos
   // vivem no full-articles.js (montado a partir do manualById).
-  manualArticles = manualArticles.map(({ body, summary, key_points, vex_opinion, ...card }) => card);
+  manualArticles = manualArticles.map(({ body, summary, key_points, vex_opinion, gallery, ...card }) => card);
   const seenLinks = new Set(existing.map((a) => normalizeLink(a.link)));
   for (const a of manualArticles) seenLinks.add(normalizeLink(a.link));
   let maxId = existing.reduce((m, a) => Math.max(m, a.id || 0), 0);
@@ -2567,7 +2567,7 @@ async function main() {
     const prev = existingFull[id];
     const manual = manualById.get(id);
     if (manual && manual.body) {
-      full[id] = { body: manual.body, summary: manual.summary || a.excerpt, key_points: manual.key_points || [], vex_opinion: manual.vex_opinion || "" };
+      full[id] = { body: manual.body, summary: manual.summary || a.excerpt, key_points: manual.key_points || [], vex_opinion: manual.vex_opinion || "", gallery: Array.isArray(manual.gallery) ? manual.gallery : [] };
     } else if (br && br.body) {
       // Texto completo conseguido nesta rodada (novo ou backfill).
       full[id] = { body: br.body, summary: (prev && prev.summary) || a.excerpt, key_points: br.key_points };
