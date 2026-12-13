@@ -1,0 +1,83 @@
+# .github/workflows/push-teste.yml
+# Disparo MANUAL de UMA notificação de teste do VEXGAME NEWS.
+# Usa os segredos ONESIGNAL_APP_ID + ONESIGNAL_REST_API_KEY.
+# Não roda sozinho: só em Actions > "Push de teste do VEXGAME NEWS" > Run workflow.
+
+name: Push de teste do VEXGAME NEWS
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  push-teste:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Enviar notificação de teste (OneSignal)
+        env:
+          ONESIGNAL_APP_ID: ${{ secrets.ONESIGNAL_APP_ID }}
+          ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.request, urllib.error
+
+          app_id = os.environ.get("ONESIGNAL_APP_ID", "").strip()
+          api_key = os.environ.get("ONESIGNAL_REST_API_KEY", "").strip()
+          if not app_id or not api_key:
+              print("ERRO: segredos ONESIGNAL_APP_ID / ONESIGNAL_REST_API_KEY ausentes.")
+              sys.exit(1)
+
+          payload = {
+              "app_id": app_id,
+              "included_segments": ["Subscribed Users"],
+              "headings": {"pt": "⚡ VEXGAME NEWS", "en": "⚡ VEXGAME NEWS"},
+              "contents": {
+                  "pt": "Teste de notificação: só as notícias mais top chegam aqui. 🔔",
+                  "en": "Teste de notificação: só as notícias mais top chegam aqui. 🔔",
+              },
+              "url": "https://vexgamenews.com.br/",
+              "chrome_web_icon": "https://vexgamenews.com.br/icon-192-v3.png",
+          }
+          req = urllib.request.Request(
+              "https://api.onesignal.com/notifications",
+              data=json.dumps(payload).encode("utf-8"),
+              method="POST",
+              headers={
+                  "Content-Type": "application/json",
+                  "Authorization": f"Key {api_key}",
+              },
+          )
+          try:
+              with urllib.request.urlopen(req, timeout=30) as res:
+                  body = res.read().decode("utf-8", "replace")
+                  status = res.status
+          except urllib.error.HTTPError as e:
+              body = e.read().decode("utf-8", "replace")
+              status = e.code
+          except Exception as e:
+              print(f"ERRO de rede ao chamar o OneSignal: {e}")
+              sys.exit(1)
+
+          print(f"OneSignal HTTP {status}")
+          try:
+              data = json.loads(body) if body else {}
+          except Exception:
+              data = {}
+              print("Resposta não-JSON do OneSignal (conteúdo omitido).")
+          notif_id = data.get("id") or ""
+          recipients = data.get("recipients")
+          errors = data.get("errors")
+          print(f"notification_id: {notif_id or '(vazio)'}")
+          print(f"recipients: {recipients}")
+          if errors:
+              print(f"errors: {json.dumps(errors, ensure_ascii=False)[:500]}")
+          if status >= 300 or errors or not notif_id:
+              print("RESULTADO: FALHOU — notificação de teste não aceita pelo OneSignal.")
+              sys.exit(1)
+          if recipients == 0:
+              print("RESULTADO: aceita, mas 0 destinatários — ninguém inscrito ainda.")
+              sys.exit(1)
+          print("RESULTADO: OK — notificação de teste enviada.")
+          PY
