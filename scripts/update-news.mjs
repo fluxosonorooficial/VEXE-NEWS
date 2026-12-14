@@ -1702,6 +1702,8 @@ function buildSharePage(a, fullEntry, related) {
   const opinionHtml = f.vex_opinion ? "<section class=\"opinion\"><h2>🎙️ O que o Vex acha?</h2>" + paras(f.vex_opinion) + "</section>" : "";
   const sourceHtml = a.link ? "<p class=\"source\">Fonte: <a href=\"" + esc(a.link) + "\" target=\"_blank\" rel=\"noopener\">" + esc(a.source || "fonte original") + "</a></p>" : "";
   const badgesHtml = (a.category ? "<span class=\"badge\">" + esc(a.category) + "</span>" : "") + (exclusive ? "<span class=\"badge exclusive\">⭐ Exclusiva VEXGAME NEWS</span>" : "");
+  const reviewedSealCss = exclusive ? '.reviewed-seal{display:inline-flex;align-items:center;gap:8px;max-width:100%;flex-wrap:wrap;margin:0 0 18px;padding:9px 14px;border:1px solid #2ee66b;border-radius:999px;background:rgba(46,230,107,.13);color:#b9ffd2;font-size:14px;font-weight:800;line-height:1.35;box-shadow:0 0 0 1px rgba(46,230,107,.12),0 8px 24px rgba(0,0,0,.22)}@media(max-width:560px){.reviewed-seal{width:100%;justify-content:center;text-align:center;font-size:13px;padding:9px 10px;border-radius:14px}}' : '';
+  const reviewedSealHtml = exclusive ? '<p class="reviewed-seal">✅ Matéria revisada • prova e fonte linkadas</p>' : '';
   const relatedHtml = Array.isArray(related) && related.length ? "<section class=\"related\"><h2>Leia também</h2>" + related.map((r) => "<a class=\"rel\" href=\"" + SITE_URL + "/noticia/" + r.id + "/\">" + esc(r.title) + "</a>").join("") + "</section>" : "";
   const shareUrl = encodeURIComponent(pageUrl);
   const shareTitle = encodeURIComponent(title);
@@ -1733,7 +1735,7 @@ function buildSharePage(a, fullEntry, related) {
 <meta name="twitter:image" content="${twImg}">
 <meta name="twitter:image:alt" content="${t}">
 <script type="application/ld+json">${buildJsonLd(a, image, pageUrl)}</script>
-<style>*{box-sizing:border-box}body{margin:0;background:#0b0b14;color:#f2f2f5;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;border-bottom:1px solid #23233a;background:#0b0b14}.logo{color:#fff;text-decoration:none;font-weight:900;letter-spacing:.5px;font-size:20px}.logo span{color:#ffd21f}.home{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border:1px solid #33334d;border-radius:12px;color:#fff;text-decoration:none;font-weight:700}main{max-width:760px;margin:0 auto;padding:20px 18px 8px}.badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.badge{background:#1c1c2e;border:1px solid #33334d;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700}.badge.exclusive{background:#ffd21f;color:#191900;border-color:#ffd21f}h1{font-size:clamp(28px,6vw,42px);line-height:1.12;margin:0 0 12px}.byline{color:#b9b9c9;margin:0 0 16px}.cover{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:14px;display:block;margin-bottom:20px}.summary{font-size:18px;line-height:1.6;background:#141424;border-left:4px solid #ffd21f;padding:14px 16px;border-radius:0 12px 12px 0}.keypoints,.opinion{background:#141424;border-radius:14px;padding:16px 20px;margin:20px 0}.keypoints li{margin:8px 0;line-height:1.6}.body p,.opinion p{font-size:17.5px;line-height:1.78;margin:0 0 18px}.body a,.opinion a,.source a{color:#ffd21f;overflow-wrap:anywhere}.actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0}.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;background:#1c1c2e;color:#fff;text-decoration:none;font-weight:800}.btn.share{background:#25d366;color:#06281a}.related{margin:30px 0 10px}.rel{display:flex;align-items:center;min-height:48px;padding:14px 16px;margin:10px 0;background:#141424;border:1px solid #23233a;border-radius:12px;color:#fff;text-decoration:none;font-weight:700;line-height:1.4}footer{text-align:center;color:#8a8aa0;padding:28px 18px 40px}</style>
+<style>*{box-sizing:border-box}body{margin:0;background:#0b0b14;color:#f2f2f5;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;border-bottom:1px solid #23233a;background:#0b0b14}.logo{color:#fff;text-decoration:none;font-weight:900;letter-spacing:.5px;font-size:20px}.logo span{color:#ffd21f}.home{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border:1px solid #33334d;border-radius:12px;color:#fff;text-decoration:none;font-weight:700}main{max-width:760px;margin:0 auto;padding:20px 18px 8px}.badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.badge{background:#1c1c2e;border:1px solid #33334d;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700}.badge.exclusive{background:#ffd21f;color:#191900;border-color:#ffd21f}${reviewedSealCss}h1{font-size:clamp(28px,6vw,42px);line-height:1.12;margin:0 0 12px}.byline{color:#b9b9c9;margin:0 0 16px}.cover{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:14px;display:block;margin-bottom:20px}.summary{font-size:18px;line-height:1.6;background:#141424;border-left:4px solid #ffd21f;padding:14px 16px;border-radius:0 12px 12px 0}.keypoints,.opinion{background:#141424;border-radius:14px;padding:16px 20px;margin:20px 0}.keypoints li{margin:8px 0;line-height:1.6}.body p,.opinion p{font-size:17.5px;line-height:1.78;margin:0 0 18px}.body a,.opinion a,.source a{color:#ffd21f;overflow-wrap:anywhere}.actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0}.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;background:#1c1c2e;color:#fff;text-decoration:none;font-weight:800}.btn.share{background:#25d366;color:#06281a}.related{margin:30px 0 10px}.rel{display:flex;align-items:center;min-height:48px;padding:14px 16px;margin:10px 0;background:#141424;border:1px solid #23233a;border-radius:12px;color:#fff;text-decoration:none;font-weight:700;line-height:1.4}footer{text-align:center;color:#8a8aa0;padding:28px 18px 40px}</style>
 <!-- pagina de materia completa: sem redirect -->
 
 </head>
@@ -1742,7 +1744,7 @@ function buildSharePage(a, fullEntry, related) {
 <main><article>
 <div class="badges">${badgesHtml}</div>
 <h1>${t}</h1>
-<p class="byline">Por <strong>Redação VEXGAME NEWS</strong> • ${dateBrt} (Brasília)</p>
+<p class="byline">Por <strong>Redação VEXGAME NEWS</strong> • ${dateBrt} (Brasília)</p>${reviewedSealHtml}
 <img class="cover" src="${img}" alt="${t}" width="1200" height="630"${coverOnError}>
 ${summaryHtml}
 ${keyHtml}
@@ -2790,4 +2792,15 @@ async function main() {
   await sendPushTopNews(merged, full);
 }
 
-main().catch((e) => { console.error("ERRO FATAL:", e); process.exit(1); });
+if (process.argv.includes("--share-pages-only")) {
+  // Regenera somente noticia/*/index.html a partir de articles.json + full-articles.js
+  // ja publicados. Nao busca fontes, nao envia push e nao posta no Discord.
+  const articles = JSON.parse(readFileSync("articles.json", "utf8"));
+  const fullSrc = readFileSync("full-articles.js", "utf8");
+  const fullJson = fullSrc.slice(fullSrc.indexOf("{"), fullSrc.lastIndexOf("}") + 1);
+  const full = JSON.parse(fullJson);
+  const r = writeSharePages(articles, full);
+  console.log("share-pages-only:", r);
+} else {
+  main().catch((e) => { console.error("ERRO FATAL:", e); process.exit(1); });
+}
