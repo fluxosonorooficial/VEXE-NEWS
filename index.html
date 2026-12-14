@@ -1687,7 +1687,7 @@ function renderDeals(){
   const fg = DEALS.free_games || { epic_current: [], epic_upcoming: [], steam_f2p: [] };
   DEAL_GROUPS = {};
   for(const d of br){ const k = normTitle(d.title); (DEAL_GROUPS[k] = DEAL_GROUPS[k] || []).push(d); }
-  document.getElementById('deals-date').textContent = DEALS.generated_at || ''; const _dt=document.getElementById('deals-total'); if(_dt)_dt.textContent=(DEALS.deals?DEALS.deals.length:0)+' ofertas';
+  document.getElementById('deals-date').textContent = DEALS.generated_at || ''; const _dt=document.getElementById('deals-total'); if(_dt)_dt.textContent=['steam_br','nuuvem_br','ig_br','gog_br','xbox_br','playstation_br','nintendo_br'].reduce((a,k)=>a+((DEALS[k]||[]).length),0)+' ofertas';
   const freeCount = (fg.epic_current||[]).length + (fg.epic_upcoming||[]).length + (fg.steam_f2p||[]).length;
   const platCount = p => p==='Todas' ? br.length + freeCount : byPlatform[p].length + (p==='PC' ? freeCount : 0);
   document.getElementById('deal-platforms').innerHTML = DEAL_PLATFORMS.map(p=>
