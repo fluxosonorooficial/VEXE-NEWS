@@ -2042,8 +2042,14 @@ async function sendPushTopNews(merged, full){
     contents: { pt: discordText(article.title).slice(0, 140), en: discordText(article.title).slice(0, 140) },
     url,
     chrome_web_icon: `${DISCORD_SITE_URL}/icon-192-v3.png`,
-    /* Sem foto grande: no Poco/HyperOS notificação com imagem grande
-       era entregue mas não aparecia (testado em 12/12/2026). Só o ícone. */
+    /* Foto grande da notícia (teste autorizado pelo Wagner em 14/12/2026,
+       igual ao exemplo da Amazon): em 12/12, no Poco/HyperOS, push com
+       imagem grande era entregue mas não aparecia; se não aparecer no
+       celular dele desta vez, volta para só ícone. Sem imagem válida,
+       o payload fica igual ao de antes (só ícone). */
+    ...(/^https?:\/\//i.test(article.image || "")
+      ? { chrome_web_image: article.image }
+      : {}),
   };
   try {
     const res = await fetch("https://api.onesignal.com/notifications", {
