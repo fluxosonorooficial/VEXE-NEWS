@@ -351,20 +351,6 @@ window.VEX_ARTICLES = [
   "has_gallery": false
  },
  {
-  "id": 3208,
-  "title": "8 Animes de Samurai Para Assistir Enquanto Ghost of Tsushima Ganha Anime",
-  "excerpt": "Enquanto a adaptação em anime de Ghost of Tsushima: Legends, prevista para 2028, não chega, oito animes de samurai oferecem histórias de guerra, honra, vingança e sobrevivência. A seleção reúne desde aventuras históricas",
-  "source": "Critical Hits",
-  "source_br": true,
-  "category": "Animes",
-  "published_at": "2026-12-14T21:15:26.000Z",
-  "link": "https://criticalhits.com.br/anime/8-animes-de-samurai-para-assistir-enquanto-ghost-of-tsushima-ganha-anime",
-  "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/8-animes-de-samurai-para-assistir-enquanto-ghost-of-tsushima-ganha-anime-featured.png",
-  "has_body": true,
-  "has_summary": true,
-  "has_gallery": false
- },
- {
   "id": 3209,
   "title": "Control Resonant não vai ser base para próximos jogos da Remedy",
   "excerpt": "A Remedy acredita que Control Resonant só funcionou porque tem uma identidade própria",

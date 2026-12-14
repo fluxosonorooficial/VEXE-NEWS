@@ -1291,6 +1291,7 @@ function isGenericListicle(a) {
   const cat = a.category || (typeof categorize === 'function' ? categorize(a.title, a.excerpt, a.source, a.link) : '');
   if (!['Filmes', 'Séries', 'Animes'].includes(cat)) return false; // games intacto
   const t = normText(a.title);
+  if(/^\d+ (animes|filmes|series|personagens)\b[^.]*\bpara assistir\b/.test(t)) return true;
   const legit = /\b(estreia|estreiam|estreou|data de estreia|trailer|anuncia|anunciado|anunciada|anunciou|confirma|confirmado|confirmada|recorde|bilheteria|renovad[ao]|cancelad[ao]|elenco|adaptacao|nova temporada|ganhou|ganham|ganha|chega em|chegam em|lancamento|producao|filmagens|gravacoes|morreu|morte de|homenagem|oscar|emmy|globo de ouro|venceu|premio|atrasad[ao]|adiad[ao]|retorna|volta em|retorno de|sequencia|reboot|remake|spin-off|live-action|segunda temporada|terceira temporada|quarta temporada|quinta temporada|temporada final|episodio final|final da serie|chegou ao|chegou a|estreia em|disponivel em|entra para o catalogo|sai do catalogo|deixa o catalogo)\b/.test(t);
   if (legit) return false;
   const pats = [
