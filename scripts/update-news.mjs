@@ -1926,16 +1926,24 @@ async function postTopNewsToDiscord(newArticles, merged, full, { onlyForced = fa
 // (portal de 20 pts + texto + capa + 2 temas = 79), então quase nunca
 // chegava alerta de outro portal. Com 70, IGN precisa de 1 tema forte e
 // portal de 20 pts precisa de 2 — continua seletivo, sem floodar.
-// Teto de 2 por dia (horário de Brasília), intervalo mínimo de 4 h entre
-// disparos e janela respeitosa 08h–22h (nada de madrugada; candidata fora
-// da janela espera a próxima rodada dentro do horário, se ainda tiver
-// menos de 6 h). Cada matéria dispara no máximo 1 vez (push-posted.json).
+// Regra nova (Wagner, 13/12/2026 à noite; teste em 14/12 às 8h):
+// matéria NOSSA (exclusiva VEXGAME NEWS) SEMPRE notifica — fura o teto
+// de 2/dia e o intervalo de 4 h, com idade máxima de 18 h pra matéria
+// da noite entrar na fila das 8h. Bombástica de outro portal mantém
+// teto de 2/dia, intervalo mínimo de 4 h e idade máxima de 6 h.
+// Janela respeitosa 08h–22h pra todo mundo (nada de madrugada).
+// No máximo 1 disparo por rodada do robô: se houver mais de uma
+// exclusiva na fila, a mais nova sai primeiro e as outras nas rodadas
+// seguintes, espaçadas — sem rajada. Cada matéria dispara no máximo
+// 1 vez (push-posted.json).
 // Segredos só via ambiente (GitHub Secrets): ONESIGNAL_APP_ID (público)
 // e ONESIGNAL_REST_API_KEY (secreta — nunca no código nem no chat).
 // Sem segredos, registra e segue: o site e o Discord não são afetados.
-const PUSH_MAX_PER_DAY = 2;
-const PUSH_MIN_INTERVAL_MIN = 240;
+const PUSH_MAX_PER_DAY = 2; // só pra bombástica de outro portal (exclusiva nossa fura)
+const PUSH_MIN_INTERVAL_MIN = 240; // idem: exclusiva nossa fura o intervalo
 const PUSH_BOMB_SCORE = 70;
+const PUSH_EXCLUSIVE_MAX_AGE_H = 18; // exclusiva da noite espera a janela das 8h
+const PUSH_BOMB_MAX_AGE_H = 6;
 const PUSH_WINDOW = { start: 8, end: 22 }; // horas em America/Sao_Paulo
 const PUSH_POSTED_FILE = "push-posted.json";
 function brtParts(date = new Date()){
@@ -1960,27 +1968,39 @@ async function sendPushTopNews(merged, full){
     try { state = { ...state, ...JSON.parse(readFileSync(statePath, "utf8")) }; } catch { /* estado ilegível: começa limpo */ }
   }
   const sentToday = (state.sent_at || []).filter((iso) => brtParts(new Date(iso)).day === day);
-  const forced = merged.find((a) => a.push_force && !(state.posted||[]).map(String).includes(String(a.id)));
-  if (!forced && sentToday.length >= PUSH_MAX_PER_DAY) {
-    console.log(`  Push: teto de ${PUSH_MAX_PER_DAY}/dia já atingido — nada disparado.`);
-    return;
-  }
   const lastSent = (state.sent_at || []).map((iso) => new Date(iso).getTime()).sort((a, b) => b - a)[0] || 0;
-  if (!forced && Date.now() - lastSent < PUSH_MIN_INTERVAL_MIN * 60000) {
-    console.log("  Push: intervalo mínimo de 4 h desde o último disparo — nada disparado.");
-    return;
-  }
   const postedSet = new Set((state.posted || []).map(String));
+  const forced = merged.find((a) => a.push_force && !postedSet.has(String(a.id)));
   const candidates = (forced ? [forced] : merged)
     .filter((a) => !postedSet.has(String(a.id))
-      && (Date.now() - new Date(a.published_at).getTime()) <= 6 * 3600000
       && full[String(a.id)] && full[String(a.id)].body && full[String(a.id)].body.length > 700)
     .map((a) => ({ article: a, exclusive: a.source === "VEXGAME NEWS",
-      score: discordScore(a, full[String(a.id)].body.length) }))
-    .filter((d) => d.exclusive || d.score >= PUSH_BOMB_SCORE)
-    .sort((x, y) => (Number(y.exclusive) - Number(x.exclusive)) || (y.score - x.score));
+      score: discordScore(a, full[String(a.id)].body.length),
+      ageH: (Date.now() - new Date(a.published_at).getTime()) / 3600000 }))
+    .filter((d) => (d.exclusive || forced)
+      ? d.ageH <= PUSH_EXCLUSIVE_MAX_AGE_H
+      : (d.score >= PUSH_BOMB_SCORE && d.ageH <= PUSH_BOMB_MAX_AGE_H))
+    /* Exclusiva primeiro, a mais nova na frente (a da manhã não espera
+       atrás da fila da noite); as demais saem nas rodadas seguintes,
+       1 por rodada. Bombástica ordena por pontuação. */
+    .sort((x, y) => (Number(y.exclusive) - Number(x.exclusive))
+      || (x.exclusive && y.exclusive
+        ? (new Date(y.article.published_at) - new Date(x.article.published_at)) || (y.score - x.score)
+        : y.score - x.score));
   if (!candidates.length) { console.log("  Push: nenhuma notícia top nova — nada disparado."); return; }
   const { article, exclusive, score } = candidates[0];
+  /* Teto e intervalo só seguram bombástica de outro portal: matéria
+     nossa (e push_force) sempre notifica dentro da janela. */
+  if (!exclusive && !forced) {
+    if (sentToday.length >= PUSH_MAX_PER_DAY) {
+      console.log(`  Push: teto de ${PUSH_MAX_PER_DAY}/dia já atingido (bombástica espera) — nada disparado.`);
+      return;
+    }
+    if (Date.now() - lastSent < PUSH_MIN_INTERVAL_MIN * 60000) {
+      console.log("  Push: intervalo mínimo de 4 h desde o último disparo (bombástica espera) — nada disparado.");
+      return;
+    }
+  }
   const url = `${DISCORD_SITE_URL}/noticia/${article.id}/`;
   const payload = {
     app_id: appId,
