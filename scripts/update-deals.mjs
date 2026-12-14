@@ -684,6 +684,32 @@ async function main() {
         igA = accumulate(ig, prev.ig_br), gogA = accumulate(gog, prev.gog_br),
         xboxA = accumulate(xbox, prev.xbox_br), psA = accumulate(playstation, prev.playstation_br),
         ninA = accumulate(nintendo, prev.nintendo_br);
+  // Prazo real das ofertas Steam: texto "Termina em D de Mes" da pagina oficial da loja.
+  // Sem esse texto, nao inventa prazo. Concorrencia limitada para nao martelar a loja.
+  const MESES = { janeiro:0, fevereiro:1, marco:2, abril:3, maio:4, junho:5, julho:6, agosto:7, setembro:8, outubro:9, novembro:10, dezembro:11 };
+  const normMes = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  let steamIdx = 0;
+  async function steamDeadlineWorker() {
+    while (steamIdx < steamA.length) {
+      const d = steamA[steamIdx++];
+      const m = String(d.link || "").match(/\/app\/(\d+)/);
+      if (!m) continue;
+      try {
+        const res = await fetch("https://store.steampowered.com/app/" + m[1] + "/?cc=br&l=portuguese", { headers: { "User-Agent": "Mozilla/5.0 VEXGAME-NEWS deals bot", "Cookie": "birthtime=0; mature_content=1" } });
+        const html = await res.text();
+        const mm = html.match(/discount_countdown[^>]*>[^<]*Termina em (\d{1,2}) de ([A-Za-zÀ-ÿ]+)/i) || html.match(/Termina em (\d{1,2}) de ([A-Za-zÀ-ÿ]+)/i);
+        if (mm && MESES[normMes(mm[2])] !== undefined) {
+          const now = new Date();
+          let dt = new Date(Date.UTC(now.getUTCFullYear(), MESES[normMes(mm[2])], Number(mm[1]), 16, 0, 0));
+          if (dt < now) dt = new Date(Date.UTC(now.getUTCFullYear() + 1, MESES[normMes(mm[2])], Number(mm[1]), 16, 0, 0));
+          d.until = dt.toISOString();
+          d.untilLabel = String(mm[1]).padStart(2, "0") + "/" + String(MESES[normMes(mm[2])] + 1).padStart(2, "0");
+        }
+      } catch (e) { /* sem prazo: nao inventa */ }
+    }
+  }
+  await Promise.all(Array.from({ length: 5 }, steamDeadlineWorker));
+  console.log("Steam com prazo real:", steamA.filter(d => d.until).length, "/", steamA.length);
   const payload = { generated_at: generated, steam_br: steamA, nuuvem_br: nuuvemA, ig_br: igA, gog_br: gogA, xbox_br: xboxA, playstation_br: psA, nintendo_br: ninA, free_games: { epic_current: epic.current, epic_upcoming: epic.upcoming, steam_f2p: f2p } };
   fs.writeFileSync(path.join(outDir, "deals.js"), "window.VEX_DEALS = " + JSON.stringify(payload, null, 1) + ";\n");
   const allDeals = [
