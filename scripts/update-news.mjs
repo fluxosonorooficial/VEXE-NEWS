@@ -96,7 +96,7 @@
 // Sem dependências: só Node 20+ (fetch embutido). Não precisa npm install.
 
 
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
+import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -737,6 +737,7 @@ function parseFeed(xml, source, opts = {}) {
     // caracteres, enquanto o content:encoded tem 17 parágrafos.
     const rawBodyHtml = tag(b, "content:encoded") || rawDesc;
     const excerpt = stripHtml(rawDesc).slice(0, 220);
+    if (isGamblingSpam({ title, excerpt, link, source })) { spamDropped++; continue; }
     const pubRaw = tag(b, "pubDate") || tag(b, "updated") || tag(b, "dc:date") || "";
     const parsed = pubRaw ? new Date(pubRaw) : new Date();
     if (Number.isNaN(parsed.getTime())) continue;
@@ -792,6 +793,15 @@ function stripGoogleNewsSourceSuffix(title) {
 // propósito: título PT-BR com "The Game Awards" ou "trailer" NÃO pode ser
 // descartado — só barra quando há stopwords EN e nenhum marcador PT.
 // Teste em 09/12: 0 títulos realmente em inglês nos 6 feeds.
+// Anti-spam cassino/apostas (Wagner, 14/12/2026): feed comprometido injetou propaganda em inglês; o site não quer nenhuma. Termo forte de cassino/aposta/bônus (PT e EN) no título ou no link bloqueia; no excerpt exige 2 termos distintos, para não derrubar notícia legítima que só mencione o tema de passagem. Matéria própria (VEXGAME NEWS) nunca é bloqueada.
+const GAMBLING_SPAM_RE = /(^|[^a-zà-ÿ0-9])(casino|casinos|cassino|cassinos|aposta|apostas|apostar|betting|bookmaker|bookmakers|slots|slot games|slot machine|slot machines|jackpot|roulette|roleta online|poker online|blackjack|baccarat|free spins|welcome bonus|bonus code|promo code|sign[- ]?up bonus|no deposit|wagering|odds boost|bet365|1xbet|betano|betfair|pixbet|sportingbet|bwin|unibet|pinnacle|tigrinho|fortune tiger|jogo do bicho|caça[- ]?níquel|caca[- ]?niquel)([^a-zà-ÿ0-9]|$)/i;
+let spamDropped = 0;
+function isGamblingSpam(a) {
+  if (!a || a.source === "VEXGAME NEWS") return false;
+  if (GAMBLING_SPAM_RE.test(String(a.title || "")) || GAMBLING_SPAM_RE.test(String(a.link || a.url || ""))) return true;
+  const hits = new Set((String(a.excerpt || "").match(new RegExp(GAMBLING_SPAM_RE.source, "gi")) || []).map((s) => s.toLowerCase()));
+  return hits.size >= 2;
+}
 function looksEnglishTitle(title) {
   const t = ` ${title.toLowerCase()} `;
   const hasPt = /[àáâãéêíóôõúç]| de | que | os | as | para | com | não | uma? | dos | das | no | na | por | jogo/i.test(t);
@@ -2268,6 +2278,21 @@ async function main() {
   // e as capas corrigidas nunca seriam gravadas.
   const existingBefore = JSON.stringify(existing);
   console.log(`Existentes no site: ${existing.length} matérias (maior id: ${maxId})`);
+  // Anti-spam cassino/apostas: tira da publicação o que já entrou (home,
+  // letreiro, página gerada, og e texto completo). A foto existingBefore
+  // acima garante que a remoção seja gravada nesta rodada.
+  const spamExisting = existing.filter((a) => isGamblingSpam(a));
+  if (spamExisting.length) {
+    existing = existing.filter((a) => !isGamblingSpam(a));
+    for (const a of spamExisting) {
+      delete existingFull[String(a.id)];
+      if (!DRY_RUN) {
+        rmSync(join(ROOT, "noticia", String(a.id)), { recursive: true, force: true });
+        rmSync(join(ROOT, "og", `${a.id}.jpg`), { force: true });
+      }
+    }
+    console.log(`  Anti-spam cassino/apostas: ${spamExisting.length} item(ns) já publicado(s) removido(s): ${spamExisting.map((a) => a.id).join(", ")}`);
+  }
 
   // 2. Baixar os feeds — só brasileiros (gringos removidos em 09/12/2026).
   const stats = {};
@@ -2610,8 +2635,12 @@ async function main() {
   // pela data normalmente. Total = 200 + próprias. As próprias antigas
   // que já tinham sido empurradas para fora voltam do manual-articles.json.
   const isOwnArticle = (a) => manualById.has(String(a.id)) || a.source === "VEXGAME NEWS";
+  if (spamDropped) console.log(`  Anti-spam cassino/apostas: ${spamDropped} item(ns) de feed descartado(s) na entrada.`);
+  const spamNew = translated.filter((a) => isGamblingSpam(a));
+  if (spamNew.length) console.log(`  Anti-spam cassino/apostas: ${spamNew.length} item(ns) novo(s) descartado(s) antes de publicar.`);
+  const translatedClean = translated.filter((a) => !isGamblingSpam(a));
   const byIdFinal = new Map();
-  for (const a of [...translated, ...manualArticles, ...existing.filter((x) => !manualById.has(String(x.id)))]) {
+  for (const a of [...translatedClean, ...manualArticles, ...existing.filter((x) => !manualById.has(String(x.id)))]) {
     if (!byIdFinal.has(String(a.id))) byIdFinal.set(String(a.id), a); // sem duplicar id
   }
   const allFinal = [...byIdFinal.values()];
