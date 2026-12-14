@@ -12,7 +12,7 @@
  * e publique o sw.js novo junto com os arquivos alterados.
  */
 
-const CACHE_NAME = 'vexgame-v43';
+const CACHE_NAME = 'vexgame-v44';
 
 // Shell do app: arquivos estáticos que mudam raramente.
 const SHELL_FILES = [
