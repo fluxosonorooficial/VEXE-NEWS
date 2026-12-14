@@ -1920,17 +1920,17 @@ async function postTopNewsToDiscord(newArticles, merged, full, { onlyForced = fa
 
 
 // ------------------------------------------------- Push: só notícia TOP
-// Regra (Wagner, 12/12/2026; ajuste 13/12/2026): notificação no celular
+// Regra (Wagner, 12/12/2026; ajustes 13 e 14/12/2026): notificação no celular
 // SÓ do que é top — exclusiva VEXGAME NEWS ou bombástica de outro portal
 // (70+ pts). A régua antiga de 80 era quase inalcançável fora da IGN
 // (portal de 20 pts + texto + capa + 2 temas = 79), então quase nunca
 // chegava alerta de outro portal. Com 70, IGN precisa de 1 tema forte e
 // portal de 20 pts precisa de 2 — continua seletivo, sem floodar.
-// Regra nova (Wagner, 13/12/2026 à noite; teste em 14/12 às 8h):
-// matéria NOSSA (exclusiva VEXGAME NEWS) SEMPRE notifica — fura o teto
-// de 2/dia e o intervalo de 4 h, com idade máxima de 18 h pra matéria
-// da noite entrar na fila das 8h. Bombástica de outro portal mantém
-// teto de 2/dia, intervalo mínimo de 4 h e idade máxima de 6 h.
+// Regra nova (Wagner, 14/12/2026): máximo 3 notificações por dia
+// NO TOTAL, somando exclusiva/bombástica + promoção top + jogo grátis,
+// só notícia top, sem floodar. Exclusiva nossa tem prioridade (idade
+// máx. 18 h, intervalo mínimo de 2 h), sem furar o teto de 3/dia;
+// bombástica 70+ mantém intervalo de 4 h e idade máx. 6 h.
 // Janela respeitosa 08h–22h pra todo mundo (nada de madrugada).
 // No máximo 1 disparo por rodada do robô: se houver mais de uma
 // exclusiva na fila, a mais nova sai primeiro e as outras nas rodadas
@@ -1939,8 +1939,9 @@ async function postTopNewsToDiscord(newArticles, merged, full, { onlyForced = fa
 // Segredos só via ambiente (GitHub Secrets): ONESIGNAL_APP_ID (público)
 // e ONESIGNAL_REST_API_KEY (secreta — nunca no código nem no chat).
 // Sem segredos, registra e segue: o site e o Discord não são afetados.
-const PUSH_MAX_PER_DAY = 2; // só pra bombástica de outro portal (exclusiva nossa fura)
-const PUSH_MIN_INTERVAL_MIN = 240; // idem: exclusiva nossa fura o intervalo
+const PUSH_MAX_PER_DAY = 3; // teto TOTAL do dia (sent_at compartilhado): exclusiva não fura
+const PUSH_MIN_INTERVAL_MIN = 240; // bombástica de outro portal: intervalo mínimo de 4 h
+const PUSH_EXCLUSIVE_MIN_INTERVAL_MIN = 120; // exclusiva nossa: intervalo mínimo de 2 h
 const PUSH_BOMB_SCORE = 70;
 const PUSH_EXCLUSIVE_MAX_AGE_H = 18; // exclusiva da noite espera a janela das 8h
 const PUSH_BOMB_MAX_AGE_H = 6;
@@ -1989,15 +1990,16 @@ async function sendPushTopNews(merged, full){
         : y.score - x.score));
   if (!candidates.length) { console.log("  Push: nenhuma notícia top nova — nada disparado."); return; }
   const { article, exclusive, score } = candidates[0];
-  /* Teto e intervalo só seguram bombástica de outro portal: matéria
-     nossa (e push_force) sempre notifica dentro da janela. */
-  if (!exclusive && !forced) {
+  /* Teto de 3/dia vale pra todo mundo (só push_force manual fura):
+     exclusiva espera 2 h desde o último disparo; bombástica, 4 h. */
+  if (!forced) {
     if (sentToday.length >= PUSH_MAX_PER_DAY) {
-      console.log(`  Push: teto de ${PUSH_MAX_PER_DAY}/dia já atingido (bombástica espera) — nada disparado.`);
+      console.log(`  Push: teto TOTAL de ${PUSH_MAX_PER_DAY}/dia já atingido (exclusiva/bombástica esperam) — nada disparado.`);
       return;
     }
-    if (Date.now() - lastSent < PUSH_MIN_INTERVAL_MIN * 60000) {
-      console.log("  Push: intervalo mínimo de 4 h desde o último disparo (bombástica espera) — nada disparado.");
+    const minIntervalMin = exclusive ? PUSH_EXCLUSIVE_MIN_INTERVAL_MIN : PUSH_MIN_INTERVAL_MIN;
+    if (Date.now() - lastSent < minIntervalMin * 60000) {
+      console.log("  Push: intervalo mínimo de " + (minIntervalMin / 60) + " h desde o último disparo (" + (exclusive ? "exclusiva" : "bombástica") + " espera) — nada disparado.");
       return;
     }
   }
