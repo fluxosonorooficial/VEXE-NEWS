@@ -52,12 +52,10 @@
 <link rel="preconnect" href="https://i.ytimg.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://images.weserv.nl" crossorigin>
 <script src="articles.js"></script>
-<script src="full-articles.js"></script>
-<script src="videos.js"></script>
 <script src="vex-canal.js"></script>
 <script src="nostalgia-canal.js"></script>
-<script src="deals.js"></script>
 <style>
 :root{--bg:#0b0b14;--card:#171724;--card2:#1f1f30;--text:#f2f2f8;--muted:#a9a9c0;--red:#e63946;--purple:#7b2ff7;--line:#2a2a40}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -1475,6 +1473,14 @@ function renderVexVideo(){
 }
 function fmtDur(s){if(!s)return '';const m=Math.floor(s/60),r=s%60;return m+':'+String(r).padStart(2,'0')}
 const DEALS = window.VEX_DEALS || { steam_br: [] };
+/* Velocidade: full/videos/deals fora do caminho critico. Carregam sob demanda
+   (aba/artigo) ou em tempo ocioso apos o load, com prioridade baixa. */
+const __lazyData={};
+function loadDataScript(name,src,apply){if(__lazyData[name])return __lazyData[name];__lazyData[name]=new Promise(res=>{const sc=document.createElement('script');sc.src=src;sc.async=true;try{sc.fetchPriority='low'}catch(e){}sc.onload=()=>{try{apply()}catch(e){}res(true)};sc.onerror=()=>{delete __lazyData[name];res(false)};document.head.appendChild(sc)});return __lazyData[name]}
+function ensureFull(){return Object.keys(FULL).length?Promise.resolve(true):loadDataScript('full','full-articles.js',()=>Object.assign(FULL,window.VEX_FULL||{}))}
+function ensureVideos(){return VIDEOS.length?Promise.resolve(true):loadDataScript('videos','videos.js',()=>{VIDEOS.length=0;VIDEOS.push(...(window.VEX_VIDEOS||[]))})}
+function ensureDeals(){return Object.keys(DEALS).some(k=>Array.isArray(DEALS[k])&&DEALS[k].length)?Promise.resolve(true):loadDataScript('deals','deals.js',()=>Object.assign(DEALS,window.VEX_DEALS||{}))}
+window.addEventListener('load',()=>{const idle=cb=>('requestIdleCallback' in window)?requestIdleCallback(cb,{timeout:4000}):setTimeout(cb,1500);idle(()=>{ensureDeals().then(()=>{try{renderTicker()}catch(e){}});ensureVideos()});idle(()=>setTimeout(()=>ensureFull(),600))});
 /* 🎬 VÍDEO DO VEX NA HOME — para trocar o vídeo, edite SÓ este objeto:
    - videoUrl: link DIRETO do vídeo no TikTok, ex.: https://www.tiktok.com/@vexnewsbr/video/1234567890123456789
      (cole o link de "Compartilhar > Copiar link" do vídeo no TikTok). Com videoUrl preenchido,
@@ -1966,7 +1972,8 @@ function cardCover(a){
   const saved=isSaved(a.id);
   return `<div class="cover">${inner}<span class="cat-badge" style="background:${th.color}">${esc(th.label)}</span><button class="save-star${saved?' saved':''}" type="button" aria-label="${saved?'Remover dos salvos':'Salvar matéria'}" title="${saved?'Salvo':'Salvar'}" onclick="event.stopPropagation();toggleSave(${a.id},event)">${saved?'★':'☆'}</button></div>`;
 }
-function coverHtml(img,eager){return img?`<div class="cover"><img src="${esc(img)}" alt="" ${eager?'loading="eager" fetchpriority="high"':'loading="lazy"'} decoding="async" width="640" height="360" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:`<div class="cover"><span class="fallback-label">VEXGAME NEWS</span></div>`;}
+function imgProxy(u,w){if(!u||!/^https?:\/\//.test(u)||u.includes('images.weserv.nl'))return u;return 'https://images.weserv.nl/?url='+encodeURIComponent(u.replace(/^https?:\/\//,''))+'&w='+w+'&h='+Math.round(w*9/16)+'&fit=cover&output=webp&q=72'}
+function coverHtml(img,eager){const fb=img?"this.onerror=null;if(this.dataset.fb){this.style.display='none'}else{this.dataset.fb=1;this.removeAttribute('srcset');this.src='"+img.replace(/'/g,"\\\\'")+"'}":"this.style.display='none'";return '<div class="cover">'+(img?'<img src="'+esc(imgProxy(img,800))+'" srcset="'+esc(imgProxy(img,480))+' 480w, '+esc(imgProxy(img,800))+' 800w, '+esc(imgProxy(img,1200))+' 1200w" sizes="'+(eager?'(max-width:900px) 100vw, 900px':'(max-width:640px) 100vw, (max-width:1100px) 50vw, 400px')+'" alt="" '+(eager?'loading="eager" fetchpriority="high"':'loading="lazy"')+' decoding="async" width="640" height="360" referrerpolicy="no-referrer" onerror="'+fb+'">':'')+'<span class="cover-fallback" aria-hidden="true">VEXGAME NEWS</span></div>'}
 /* 🎮 CONTAGEM DO JOGO GRÁTIS (Epic) na home — lê o jogo grátis atual de
    deals.js (DEALS.free_games.epic_current) e mostra quanto falta para
    acabar, atualizando a cada segundo. Some sozinho quando não há jogo
@@ -2154,6 +2161,7 @@ function renderGalerias(){
 }
 function openArticle(id){
   const a=ARTICLES.find(x=>x.id===id); if(!a)return;
+  if(!FULL[id]) ensureFull().then(()=>{if(FULL[id]&&document.getElementById('reader').classList.contains('open'))openArticle(id)});
   regClick(id); // 🔥 Mais lidas: conta o clique neste aparelho
   renderMaisLidas();
   const f=FULL[id]||null;
