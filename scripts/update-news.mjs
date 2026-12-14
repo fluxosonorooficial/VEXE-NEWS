@@ -1662,7 +1662,7 @@ function buildJsonLd(a, image, pageUrl) {
   return JSON.stringify(ld).replace(/</g, "\\u003c");
 }
 
-function buildSharePage(a) {
+function buildSharePage(a, fullEntry, related) {
   const esc = (s) =>
     String(s ?? "")
       .replace(/&/g, "&amp;")
@@ -1676,6 +1676,20 @@ function buildSharePage(a) {
   const pageUrl = `${SITE_URL}/noticia/${a.id}/`;
   const target = `${SITE_URL}/?noticia=${a.id}`;
   const t = esc(title), d = esc(desc), img = esc(image), twImg = esc(shareTwitterImage(a));
+  const f = fullEntry || {};
+  const exclusive = a.source === "VEXGAME NEWS";
+  const dateBrt = new Date(a.published_at).toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" });
+  const NL = String.fromCharCode(10);
+  const paras = (txt) => String(txt || "").split(NL + NL).map((p) => p.trim()).filter(Boolean).map((p) => "<p>" + esc(p).split(NL).join("<br>") + "</p>").join("");
+  const summaryHtml = f.summary ? "<p class=\"summary\"><strong>Resumo em português:</strong> " + esc(f.summary) + "</p>" : "";
+  const keyHtml = Array.isArray(f.key_points) && f.key_points.length ? "<section class=\"keypoints\"><h2>Pontos principais</h2><ul>" + f.key_points.map((k) => "<li>" + esc(k) + "</li>").join("") + "</ul></section>" : "";
+  const bodyHtml = f.body ? paras(f.body) : paras(desc);
+  const opinionHtml = f.vex_opinion ? "<section class=\"opinion\"><h2>🎙️ O que o Vex acha?</h2>" + paras(f.vex_opinion) + "</section>" : "";
+  const sourceHtml = a.link ? "<p class=\"source\">Fonte: <a href=\"" + esc(a.link) + "\" target=\"_blank\" rel=\"noopener\">" + esc(a.source || "fonte original") + "</a></p>" : "";
+  const badgesHtml = (a.category ? "<span class=\"badge\">" + esc(a.category) + "</span>" : "") + (exclusive ? "<span class=\"badge exclusive\">⭐ Exclusiva VEXGAME NEWS</span>" : "");
+  const relatedHtml = Array.isArray(related) && related.length ? "<section class=\"related\"><h2>Leia também</h2>" + related.map((r) => "<a class=\"rel\" href=\"" + SITE_URL + "/noticia/" + r.id + "/\">" + esc(r.title) + "</a>").join("") + "</section>" : "";
+  const shareUrl = encodeURIComponent(pageUrl);
+  const shareTitle = encodeURIComponent(title);
   return `<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -1704,13 +1718,26 @@ function buildSharePage(a) {
 <meta name="twitter:image" content="${twImg}">
 <meta name="twitter:image:alt" content="${t}">
 <script type="application/ld+json">${buildJsonLd(a, image, pageUrl)}</script>
-<meta http-equiv="refresh" content="0; url=${target}">
-<script>window.location.replace(${JSON.stringify(target)});</script>
-<style>body{background:#0b0b14;color:#f2f2f8;font-family:system-ui,sans-serif;text-align:center;padding:40px 16px}a{color:#ff8fa3}</style>
+<style>*{box-sizing:border-box}body{margin:0;background:#0b0b14;color:#f2f2f5;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;border-bottom:1px solid #23233a;background:#0b0b14}.logo{color:#fff;text-decoration:none;font-weight:900;letter-spacing:.5px;font-size:20px}.logo span{color:#ffd21f}.home{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border:1px solid #33334d;border-radius:12px;color:#fff;text-decoration:none;font-weight:700}main{max-width:760px;margin:0 auto;padding:20px 18px 8px}.badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.badge{background:#1c1c2e;border:1px solid #33334d;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700}.badge.exclusive{background:#ffd21f;color:#191900;border-color:#ffd21f}h1{font-size:clamp(28px,6vw,42px);line-height:1.12;margin:0 0 12px}.byline{color:#b9b9c9;margin:0 0 16px}.cover{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:14px;display:block;margin-bottom:20px}.summary{font-size:18px;line-height:1.6;background:#141424;border-left:4px solid #ffd21f;padding:14px 16px;border-radius:0 12px 12px 0}.keypoints,.opinion{background:#141424;border-radius:14px;padding:16px 20px;margin:20px 0}.keypoints li{margin:8px 0;line-height:1.6}.body p,.opinion p{font-size:17.5px;line-height:1.78;margin:0 0 18px}.source a{color:#ffd21f}.actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0}.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;background:#1c1c2e;color:#fff;text-decoration:none;font-weight:800}.btn.share{background:#25d366;color:#06281a}.related{margin:30px 0 10px}.rel{display:flex;align-items:center;min-height:48px;padding:14px 16px;margin:10px 0;background:#141424;border:1px solid #23233a;border-radius:12px;color:#fff;text-decoration:none;font-weight:700;line-height:1.4}footer{text-align:center;color:#8a8aa0;padding:28px 18px 40px}</style>
+<!-- pagina de materia completa: sem redirect -->
+
 </head>
 <body>
-<p>Você está sendo levado para a matéria…</p>
-<p><a href="${target}">Ler matéria: ${t} →</a></p>
+<header class="top"><a class="logo" href="${SITE_URL}/">VEXGAME <span>NEWS</span></a><a class="home" href="${SITE_URL}/">🏠 Início</a></header>
+<main><article>
+<div class="badges">${badgesHtml}</div>
+<h1>${t}</h1>
+<p class="byline">Por <strong>Redação VEXGAME NEWS</strong> • ${dateBrt} (Brasília)</p>
+<img class="cover" src="${img}" alt="${t}" width="1200" height="630">
+${summaryHtml}
+${keyHtml}
+<div class="body">${bodyHtml}</div>
+${opinionHtml}
+${sourceHtml}
+<div class="actions"><a class="btn share" href="https://wa.me/?text=${shareTitle}%20${shareUrl}" target="_blank" rel="noopener">📣 Compartilhar</a><a class="btn" href="${SITE_URL}/">← Voltar</a></div>
+${relatedHtml}
+</article></main>
+<footer>VEXGAME NEWS — notícias de games em português, apresentadas por Vex.</footer>
 </body>
 </html>
 `;
@@ -1738,13 +1765,13 @@ async function ensureOgImages(articles) {
   }
   if (done) console.log(`  Capas de prévia hospedadas: ${done} novas em og/`);
 }
-function writeSharePages(articles) {
+function writeSharePages(articles, full) {
   let created = 0, updated = 0, unchanged = 0;
   for (const a of articles) {
     if (!a || a.id == null || !a.title) continue;
     const dir = join(ROOT, "noticia", String(a.id));
     const file = join(dir, "index.html");
-    const html = buildSharePage(a);
+    const idx = articles.indexOf(a); const related = articles.slice(idx + 1, idx + 4); const html = buildSharePage(a, (full || {})[String(a.id)], related);
     let prev = null;
     try {
       if (existsSync(file)) prev = readFileSync(file, "utf-8");
@@ -2683,6 +2710,8 @@ async function main() {
     if (merged.some((a) => a.discord_force === true)) {
       await postTopNewsToDiscord(translated, merged, full, { onlyForced: true });
     }
+    await ensureOgImages(mergedPublic);
+    writeSharePages(mergedPublic, full);
     await sendPushTopNews(merged, full);
     return;
   }
@@ -2699,7 +2728,7 @@ async function main() {
   // og:image real — sem elas, Discord/WhatsApp abrem 404 e a prévia
   // sai sem imagem. Só reescreve o que mudou.
   await ensureOgImages(mergedPublic);
-  const share = writeSharePages(mergedPublic);
+  const share = writeSharePages(mergedPublic, full);
   console.log("  Arquivos gravados: articles.js, articles.json, full-articles.js, sitemap.xml, feed.xml");
   console.log(`  Páginas de compartilhamento: ${share.created} novas, ${share.updated} atualizadas, ${share.unchanged} sem mudança (lista: ${merged.length})`);
 
