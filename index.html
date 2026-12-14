@@ -1012,6 +1012,7 @@ header{background:radial-gradient(900px 240px at 16% -70px,rgba(255,45,45,.22),t
 .brand-sub2{color:#8f89b8}
 #q:focus{outline:none;border-color:#ff4d4d;box-shadow:0 0 0 3px rgba(255,45,45,.22)}
 @media(max-width:640px){.brand-sub2{display:none}.top{padding:10px 0 8px}.top img.avatar{width:46px;height:46px}.top h1{font-size:24px}}
+.offers-wrap{overflow-x:auto;margin:16px 0}.offers-table{width:100%;border-collapse:collapse;font-size:15px}.offers-table th{text-align:left;padding:10px 12px;background:rgba(255,45,45,.14);border-bottom:2px solid rgba(255,45,45,.5)}.offers-table td{padding:9px 12px;border-bottom:1px solid rgba(255,255,255,.09)}.offers-table tr:nth-child(even) td{background:rgba(255,255,255,.03)}.offers-price{white-space:nowrap;font-weight:800;color:#7dffab;text-align:right}.offers-table th:last-child{text-align:right}@media(max-width:640px){.offers-table{font-size:13.5px}.offers-table td,.offers-table th{padding:8px}}
 </style>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV07VTCQ5S"></script>
@@ -2169,13 +2170,42 @@ function renderGalerias(){
     </article>`;
   }).join('') || '<p class="empty">Nenhuma galeria publicada ainda. Volta já já que vem galeria nova por aí! 🖼️</p>';
 }
+function parseOffers(paragraph) {
+  const text = String(paragraph || '').replace(/^(?:JOGOS[^A-Z]*?(?:OFERTA|PROMO[CÇ][AÃ]O)[^A-Z]*?)?(?:NOME DO JOGO\s*VALOR COM DESCONTO\s*)?/i, '').trim();
+  const re = /(.+?)\s*R\$\s*([0-9]{1,3}(?:\.[0-9]{3})*,[0-9]{2})/g;
+  const rows = []; let m;
+  while ((m = re.exec(text)) !== null) {
+    const name = m[1].replace(/^(?:NOME DO JOGO|VALOR COM DESCONTO)\s*/i, '').replace(/\s+/g, ' ').trim();
+    if (name && name.length > 1 && name.length < 120) rows.push([name, 'R$ ' + m[2]]);
+  }
+  return rows.length >= 3 ? rows : null;
+}
+function bodyToHtml(body, escFn) {
+  const esc = escFn || ((s) => String(s || ''));
+  return String(body || '').split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean).map((p) => {
+    const rows = parseOffers(p);
+    if (rows) return '<div class="offers-wrap"><table class="offers-table"><thead><tr><th>Jogo</th><th>Preço</th></tr></thead><tbody>' + rows.map((r) => '<tr><td>' + esc(r[0]) + '</td><td class="offers-price">' + esc(r[1]) + '</td></tr>').join('') + '</tbody></table></div>';
+    if (p.startsWith('• ')) return '<p style="margin:4px 0 4px 14px">' + esc(p) + '</p>'; return '<p>' + esc(p).replace(/\n/g, '<br>') + '</p>';
+  }).join('');
+}
+function originalSourceName(link) {
+  try {
+    const host = new URL(link).hostname.replace(/^www\./, '');
+    const map = { 'eurogamer.net': 'Eurogamer', 'ign.com': 'IGN', 'kotaku.com': 'Kotaku', 'gamespot.com': 'GameSpot', 'pcgamer.com': 'PC Gamer', 'gamesradar.com': 'GamesRadar+', 'criticalhits.com.br': 'Critical Hits', 'adrenaline.com.br': 'Adrenaline', 'canaltech.com.br': 'Canaltech', 'gamevicio.com': 'GameVicio', 'theenemy.com.br': 'The Enemy', 'omelete.com.br': 'Omelete', 'jovemnerd.com.br': 'Jovem Nerd', 'polygon.com': 'Polygon', 'vg247.com': 'VG247', 'pushsquare.com': 'Push Square', 'nintendolife.com': 'Nintendo Life', 'purexbox.com': 'Pure Xbox', 'rockpapershotgun.com': 'Rock Paper Shotgun', 'eurogamer.pt': 'Eurogamer Portugal' };
+    if (map[host]) return map[host];
+    const base = host.split('.')[0];
+    return base.charAt(0).toUpperCase() + base.slice(1);
+  } catch { return ''; }
+}
+
+
 function openArticle(id){
   const a=ARTICLES.find(x=>x.id===id); if(!a)return;
   if(!FULL[id]) ensureFull().then(()=>{if(FULL[id]&&document.getElementById('reader').classList.contains('open'))openArticle(id)});
   regClick(id); // 🔥 Mais lidas: conta o clique neste aparelho
   renderMaisLidas();
   const f=FULL[id]||null;
-  const body=f&&f.body?f.body.split('\n\n').map(p=>p.startsWith('• ')?`<p style="margin:4px 0 4px 14px">${esc(p)}</p>`:`<p>${esc(p)}</p>`).join(''):'';
+  const body=f&&f.body?bodyToHtml(f.body,esc):'';
   const kps=f&&f.key_points&&f.key_points.length?`<div class="kp"><b>Pontos principais</b><ul>${f.key_points.map(k=>`<li>${esc(k)}</li>`).join('')}</ul></div>`:'';
   const summary=f&&f.summary?`<p><b>Resumo:</b> ${esc(f.summary)}</p>`:`<p><b>Resumo:</b> ${esc(a.excerpt)}</p>`;
   document.getElementById('reader-content').innerHTML=`
@@ -2186,7 +2216,7 @@ function openArticle(id){
     ${summary}${kps}${body}${galleryHtml(f)}${vexOpinion(a,f)}${relatedVexVideo(a)}
     ${!body?'<p style="color:var(--muted)">Esta matéria está em resumo aqui no VEXGAME NEWS. Para ler o texto completo, toque no botão da fonte original abaixo.</p>':''}
     <div class="share-block"><b>📣 Compartilhar esta matéria com seus amigos:</b><div class="share-row">${shareRow(a.id, false)}</div><p class="share-note">No Instagram, toque no botão e escolha: mandar no Direct ou postar nos Stories 📸</p></div>
-    <a class="btn" href="${esc(a.link)}" target="_blank" rel="noopener">Abrir matéria original (${esc(a.source)}) ↗</a>
+    <a class="btn" href="${esc(a.link)}" target="_blank" rel="noopener">Abrir matéria original (${esc(a.source==='VEXGAME NEWS'&&originalSourceName(a.link)?originalSourceName(a.link):a.source)}) ↗</a>
     <button class="btn ghost" onclick="closeModal('reader')">← Voltar</button>`;
   document.getElementById('reader').classList.add('open');
   try{ history.pushState({reader:id}, '', articleUrl(id)); }catch(e){}

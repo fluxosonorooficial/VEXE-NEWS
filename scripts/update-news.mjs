@@ -1284,6 +1284,112 @@ const GENERIC_SUMMARY =
 //      o adiamento fica guardado em body_retry_after na entrada da
 //      matéria em full-articles.js (o leitor ignora esse campo).
 
+/* Qualidade Filmes/Séries/Animes + limpeza de boilerplate (anti-lista-genérica) */
+const normText = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+function isGenericListicle(a) {
+  if (!a || a.source === 'VEXGAME NEWS') return false; // nunca barrar a nossa
+  const cat = a.category || (typeof categorize === 'function' ? categorize(a.title, a.excerpt, a.source, a.link) : '');
+  if (!['Filmes', 'Séries', 'Animes'].includes(cat)) return false; // games intacto
+  const t = normText(a.title);
+  const legit = /\b(estreia|estreiam|estreou|data de estreia|trailer|anuncia|anunciado|anunciada|anunciou|confirma|confirmado|confirmada|recorde|bilheteria|renovad[ao]|cancelad[ao]|elenco|adaptacao|nova temporada|ganhou|ganham|ganha|chega em|chegam em|lancamento|producao|filmagens|gravacoes|morreu|morte de|homenagem|oscar|emmy|globo de ouro|venceu|premio|atrasad[ao]|adiad[ao]|retorna|volta em|retorno de|sequencia|reboot|remake|spin-off|live-action|segunda temporada|terceira temporada|quarta temporada|quinta temporada|temporada final|episodio final|final da serie|chegou ao|chegou a|estreia em|disponivel em|entra para o catalogo|sai do catalogo|deixa o catalogo)\b/.test(t);
+  if (legit) return false;
+  const pats = [
+    /^(os|as)?\s*\d{1,2}\s+(animes?|filmes?|series?|personagens?|episodios?|magos?|versoes|momentos?|cenas?|viloes|herois|protagonistas?|casais|mortes?|finais|temporadas?)\b/,
+    /\b\d{1,2}\s+(animes?|filmes?|series?)\s+(para|pra)\s+(assistir|maratonar|ver)\b/,
+    /\benvelheceram (mal|bem)\b/, /\bmerecem nota\b/, /\bnota maxima\b/,
+    /\bpersonagens? que (podem|poderiam|conseguem) derrotar\b/,
+    /\bexplicad[oa]:?\s+a trajetoria\b/, /\ba trajetoria de\b.*\bexplicad/,
+    /\b\d{1,2}\b[^:]{0,60}\bmais (poderos\w+|inteligentes|fortes|rapidos|perigosos|assustadores|engracados|tristes|emocionantes|amados|queridos|populares|famosos|pirateados)\b/,
+    /\b(melhores|piores) (animes?|filmes?|series?|episodios?)\b.*\b(de todos os tempos|da historia|do ano|para assistir)\b/,
+    /\bvale a pena assistir\b/, /\bordem (correta )?para assistir\b/, /\bpor onde comecar a assistir\b/,
+    /\branking\b.*\b(animes?|filmes?|series?|personagens?)\b/,
+    /\bepisodios?\b.*\bmelhores que a maioria\b/,
+    /^(os|as)\s+\d{1,2}\b.*\b(melhores|piores)\b/,
+  ];
+  return pats.some((r) => r.test(t));
+}
+const BOILERPLATE_RES = [
+  /\bAdicion(?:ar|e)\s+\S+(?:\s+\S+)?\s+no Google(?:\s+Not[ií]cias)?\b/gi,
+  /\bSiga(?:-nos| o| a)?\s+[^.!?]{0,40}?\bno Google(?:\s+Not[ií]cias)?\b/gi,
+  /\bReceba as melhores ofertas.*?WhatsApp\s*Telegram\b/gi,
+  /\bReceba[^.!?]{0,80}?no seu celular\b(?:\s*WhatsApp\s*Telegram)?/gi,
+  /\bWhatsApp\s*Telegram\b/gi,
+  /\b(?:Leia|Confira|Veja) tamb[eé]m\s*:[^\n]*/gi,
+  /\bClique aqui[^.!?\n]*/gi,
+  /\b(?:Saiba mais|Continue lendo|Mat[eé]ria relacionada|Publicidade|An[uú]ncio)\s*:?\s*/gi,
+  /\b(?:Inscreva-se|Assine|Compartilhe)(?:\s+no|\s+o|\s+a)?\s+[^.!?\n]{0,60}/gi,
+  /\bEntre para o (?:grupo|canal)[^.!?\n]*/gi,
+  /\bParticipe (?:nos coment[aá]rios|do grupo|do canal)[^\n]*/gi,
+  /\bem Games, Informática e Tecnologia no seu celular\b/gi,
+];
+const BOILERPLATE_PARA_RES = [
+  /nuuvem|gift\s*cards?/i,
+  /^pr[eé]-venda\s*\|/i,
+  /participe nos coment[aá]rios/i,
+  /^(?:por|fonte|via|com informa[cç][oõ]es de)\s*:[^\n]{0,80}$/i,
+  /^(?:leia|confira|veja) tamb[eé]m\b/i,
+];
+function cleanBoilerplate(text) {
+  if (!text) return '';
+  const paras = String(text).split(/\n\s*\n/).map((p) => {
+    let x = p;
+    for (const re of BOILERPLATE_RES) x = x.replace(re, ' ');
+    x = x.replace(/\s+/g, ' ').replace(/\s+([.,;:!?])/g, '$1').trim();
+    return x;
+  }).filter((p) => p && p.length > 2 && !BOILERPLATE_PARA_RES.some((re) => re.test(p)));
+  return paras.join('\n\n');
+}
+function cleanFullEntry(f) {
+  if (!f) return f;
+  const before = JSON.stringify(f);
+  f.summary = cleanBoilerplate(f.summary || '');
+  const sumN = normText(f.summary);
+  const seen = new Set();
+  f.key_points = (Array.isArray(f.key_points) ? f.key_points : []).map((k) => cleanBoilerplate(k)).filter((k) => {
+    const n = normText(k); if (!k || seen.has(n)) return false; seen.add(n);
+    if (sumN && (sumN.includes(n) || n.includes(sumN))) return false;
+    return true;
+  });
+  const seenP = new Set();
+  const paras = cleanBoilerplate(f.body || '').split(/\n\s*\n/).filter((p) => {
+    const n = normText(p); if (!n || seenP.has(n)) return false; seenP.add(n);
+    if (sumN && (n === sumN || n.startsWith(sumN.slice(0, 120)) || sumN.startsWith(n.slice(0, 120)))) return false;
+    return true;
+  });
+  f.body = paras.join('\n\n');
+  if (f.body.replace(/\s/g, '').length < 240) f.body = ''; // curto demais: só resumo + fonte
+  f._cleanChanged = JSON.stringify(f) !== before;
+  return f;
+}
+function parseOffers(paragraph) {
+  const text = String(paragraph || '').replace(/^(?:JOGOS[^A-Z]*?(?:OFERTA|PROMO[CÇ][AÃ]O)[^A-Z]*?)?(?:NOME DO JOGO\s*VALOR COM DESCONTO\s*)?/i, '').trim();
+  const re = /(.+?)\s*R\$\s*([0-9]{1,3}(?:\.[0-9]{3})*,[0-9]{2})/g;
+  const rows = []; let m;
+  while ((m = re.exec(text)) !== null) {
+    const name = m[1].replace(/^(?:NOME DO JOGO|VALOR COM DESCONTO)\s*/i, '').replace(/\s+/g, ' ').trim();
+    if (name && name.length > 1 && name.length < 120) rows.push([name, 'R$ ' + m[2]]);
+  }
+  return rows.length >= 3 ? rows : null;
+}
+function bodyToHtml(body, escFn) {
+  const esc = escFn || ((s) => String(s || ''));
+  return String(body || '').split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean).map((p) => {
+    const rows = parseOffers(p);
+    if (rows) return '<div class="offers-wrap"><table class="offers-table"><thead><tr><th>Jogo</th><th>Preço</th></tr></thead><tbody>' + rows.map((r) => '<tr><td>' + esc(r[0]) + '</td><td class="offers-price">' + esc(r[1]) + '</td></tr>').join('') + '</tbody></table></div>';
+    if (p.startsWith('• ')) return '<p style="margin:4px 0 4px 14px">' + esc(p) + '</p>'; return '<p>' + esc(p).replace(/\n/g, '<br>') + '</p>';
+  }).join('');
+}
+function originalSourceName(link) {
+  try {
+    const host = new URL(link).hostname.replace(/^www\./, '');
+    const map = { 'eurogamer.net': 'Eurogamer', 'ign.com': 'IGN', 'kotaku.com': 'Kotaku', 'gamespot.com': 'GameSpot', 'pcgamer.com': 'PC Gamer', 'gamesradar.com': 'GamesRadar+', 'criticalhits.com.br': 'Critical Hits', 'adrenaline.com.br': 'Adrenaline', 'canaltech.com.br': 'Canaltech', 'gamevicio.com': 'GameVicio', 'theenemy.com.br': 'The Enemy', 'omelete.com.br': 'Omelete', 'jovemnerd.com.br': 'Jovem Nerd', 'polygon.com': 'Polygon', 'vg247.com': 'VG247', 'pushsquare.com': 'Push Square', 'nintendolife.com': 'Nintendo Life', 'purexbox.com': 'Pure Xbox', 'rockpapershotgun.com': 'Rock Paper Shotgun', 'eurogamer.pt': 'Eurogamer Portugal' };
+    if (map[host]) return map[host];
+    const base = host.split('.')[0];
+    return base.charAt(0).toUpperCase() + base.slice(1);
+  } catch { return ''; }
+}
+
+
 const BODY_JUNK_PATTERNS = [
   /image credit/i,
   /^image:/i,
@@ -1698,9 +1804,9 @@ function buildSharePage(a, fullEntry, related) {
   const paras = (txt) => String(txt || "").split(NL + NL).map((p) => p.trim()).filter(Boolean).map((p) => "<p>" + esc(p).split(NL).map(linkify).join("<br>") + "</p>").join("");
   const summaryHtml = f.summary ? "<p class=\"summary\"><strong>Resumo:</strong> " + esc(f.summary) + "</p>" : "";
   const keyHtml = Array.isArray(f.key_points) && f.key_points.length ? "<section class=\"keypoints\"><h2>Pontos principais</h2><ul>" + f.key_points.map((k) => "<li>" + esc(k) + "</li>").join("") + "</ul></section>" : "";
-  const bodyHtml = f.body ? paras(f.body) : paras(desc);
+  const bodyHtml = bodyToHtml(f.body || desc || '', esc);
   const opinionHtml = f.vex_opinion ? "<section class=\"opinion\"><h2>🎙️ O que o Vex acha?</h2>" + paras(f.vex_opinion) + "</section>" : "";
-  const sourceHtml = a.link ? "<p class=\"source\">Fonte: <a href=\"" + esc(a.link) + "\" target=\"_blank\" rel=\"noopener\">" + esc(a.source || "fonte original") + "</a></p>" : "";
+  const origName = exclusive ? originalSourceName(a.link) : ''; const sourceHtml = a.link ? (exclusive && origName ? '<p class="source">Fonte: VEXGAME NEWS &middot; Fonte original: <a href="' + esc(a.link) + '" target="_blank" rel="noopener">' + esc(origName) + '</a></p>' : '<p class="source">Fonte: <a href="' + esc(a.link) + '" target="_blank" rel="noopener">' + esc(a.source || 'fonte original') + '</a></p>') : '';
   const badgesHtml = (a.category ? "<span class=\"badge\">" + esc(a.category) + "</span>" : "") + (exclusive ? "<span class=\"badge exclusive\">⭐ Exclusiva VEXGAME NEWS</span>" : "");
   const reviewedSealCss = exclusive ? '.reviewed-seal{display:inline-flex;align-items:center;gap:8px;max-width:100%;flex-wrap:wrap;margin:0 0 18px;padding:9px 14px;border:1px solid #2ee66b;border-radius:999px;background:rgba(46,230,107,.13);color:#b9ffd2;font-size:14px;font-weight:800;line-height:1.35;box-shadow:0 0 0 1px rgba(46,230,107,.12),0 8px 24px rgba(0,0,0,.22)}@media(max-width:560px){.reviewed-seal{width:100%;justify-content:center;text-align:center;font-size:13px;padding:9px 10px;border-radius:14px}}' : '';
   const reviewedSealHtml = exclusive ? '<p class="reviewed-seal">✅ Matéria revisada • prova e fonte linkadas</p>' : '';
@@ -1735,7 +1841,7 @@ function buildSharePage(a, fullEntry, related) {
 <meta name="twitter:image" content="${twImg}">
 <meta name="twitter:image:alt" content="${t}">
 <script type="application/ld+json">${buildJsonLd(a, image, pageUrl)}</script>
-<style>*{box-sizing:border-box}body{margin:0;background:#0b0b14;color:#f2f2f5;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;border-bottom:1px solid #23233a;background:#0b0b14}.logo{color:#fff;text-decoration:none;font-weight:900;letter-spacing:.5px;font-size:20px}.logo span{color:#ffd21f}.home{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border:1px solid #33334d;border-radius:12px;color:#fff;text-decoration:none;font-weight:700}main{max-width:760px;margin:0 auto;padding:20px 18px 8px}.badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.badge{background:#1c1c2e;border:1px solid #33334d;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700}.badge.exclusive{background:#ffd21f;color:#191900;border-color:#ffd21f}${reviewedSealCss}h1{font-size:clamp(28px,6vw,42px);line-height:1.12;margin:0 0 12px}.byline{color:#b9b9c9;margin:0 0 16px}.cover{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:14px;display:block;margin-bottom:20px}.summary{font-size:18px;line-height:1.6;background:#141424;border-left:4px solid #ffd21f;padding:14px 16px;border-radius:0 12px 12px 0}.keypoints,.opinion{background:#141424;border-radius:14px;padding:16px 20px;margin:20px 0}.keypoints li{margin:8px 0;line-height:1.6}.body p,.opinion p{font-size:17.5px;line-height:1.78;margin:0 0 18px}.body a,.opinion a,.source a{color:#ffd21f;overflow-wrap:anywhere}.actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0}.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;background:#1c1c2e;color:#fff;text-decoration:none;font-weight:800}.btn.share{background:#25d366;color:#06281a}.related{margin:30px 0 10px}.rel{display:flex;align-items:center;min-height:48px;padding:14px 16px;margin:10px 0;background:#141424;border:1px solid #23233a;border-radius:12px;color:#fff;text-decoration:none;font-weight:700;line-height:1.4}footer{text-align:center;color:#8a8aa0;padding:28px 18px 40px}</style>
+<style>*{box-sizing:border-box}body{margin:0;background:#0b0b14;color:#f2f2f5;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;border-bottom:1px solid #23233a;background:#0b0b14}.logo{color:#fff;text-decoration:none;font-weight:900;letter-spacing:.5px;font-size:20px}.logo span{color:#ffd21f}.home{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border:1px solid #33334d;border-radius:12px;color:#fff;text-decoration:none;font-weight:700}main{max-width:760px;margin:0 auto;padding:20px 18px 8px}.badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.badge{background:#1c1c2e;border:1px solid #33334d;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700}.badge.exclusive{background:#ffd21f;color:#191900;border-color:#ffd21f}${reviewedSealCss}.offers-wrap{overflow-x:auto;margin:18px 0}.offers-table{width:100%;border-collapse:collapse;font-size:15px}.offers-table th{text-align:left;padding:10px 12px;background:rgba(255,45,45,.14);border-bottom:2px solid rgba(255,45,45,.5)}.offers-table td{padding:9px 12px;border-bottom:1px solid rgba(255,255,255,.09)}.offers-table tr:nth-child(even) td{background:rgba(255,255,255,.03)}.offers-price{white-space:nowrap;font-weight:800;color:#7dffab;text-align:right}.offers-table th:last-child{text-align:right}@media(max-width:560px){.offers-table{font-size:13.5px}.offers-table td,.offers-table th{padding:8px}}h1{font-size:clamp(28px,6vw,42px);line-height:1.12;margin:0 0 12px}.byline{color:#b9b9c9;margin:0 0 16px}.cover{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:14px;display:block;margin-bottom:20px}.summary{font-size:18px;line-height:1.6;background:#141424;border-left:4px solid #ffd21f;padding:14px 16px;border-radius:0 12px 12px 0}.keypoints,.opinion{background:#141424;border-radius:14px;padding:16px 20px;margin:20px 0}.keypoints li{margin:8px 0;line-height:1.6}.body p,.opinion p{font-size:17.5px;line-height:1.78;margin:0 0 18px}.body a,.opinion a,.source a{color:#ffd21f;overflow-wrap:anywhere}.actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0}.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;background:#1c1c2e;color:#fff;text-decoration:none;font-weight:800}.btn.share{background:#25d366;color:#06281a}.related{margin:30px 0 10px}.rel{display:flex;align-items:center;min-height:48px;padding:14px 16px;margin:10px 0;background:#141424;border:1px solid #23233a;border-radius:12px;color:#fff;text-decoration:none;font-weight:700;line-height:1.4}footer{text-align:center;color:#8a8aa0;padding:28px 18px 40px}</style>
 <!-- pagina de materia completa: sem redirect -->
 
 </head>
@@ -2284,6 +2390,9 @@ async function main() {
   // letreiro, página gerada, og e texto completo). A foto existingBefore
   // acima garante que a remoção seja gravada nesta rodada.
   const spamExisting = existing.filter((a) => isGamblingSpam(a));
+  const genericRemoved = existing.filter((a) => isGenericListicle(a) && !manualById.has(String(a.id)));
+  if (genericRemoved.length) console.log(`Listas genericas removidas (Filmes/Series/Animes): ${genericRemoved.length} - ` + genericRemoved.map((a) => a.title).join(' | '));
+  existing = existing.filter((a) => !genericRemoved.includes(a)); for (const a of genericRemoved) { delete existingFull[String(a.id)]; if (!DRY_RUN) rmSync(join(ROOT, 'noticia', String(a.id)), { recursive: true, force: true }); }
   if (spamExisting.length) {
     existing = existing.filter((a) => !isGamblingSpam(a));
     for (const a of spamExisting) {
@@ -2640,7 +2749,7 @@ async function main() {
   if (spamDropped) console.log(`  Anti-spam cassino/apostas: ${spamDropped} item(ns) de feed descartado(s) na entrada.`);
   const spamNew = translated.filter((a) => isGamblingSpam(a));
   if (spamNew.length) console.log(`  Anti-spam cassino/apostas: ${spamNew.length} item(ns) novo(s) descartado(s) antes de publicar.`);
-  const translatedClean = translated.filter((a) => !isGamblingSpam(a));
+  const translatedClean = translated.filter((a) => !isGamblingSpam(a) && !isGenericListicle(a));
   const byIdFinal = new Map();
   for (const a of [...translatedClean, ...manualArticles, ...existing.filter((x) => !manualById.has(String(x.id)))]) {
     if (!byIdFinal.has(String(a.id))) byIdFinal.set(String(a.id), a); // sem duplicar id
@@ -2700,6 +2809,11 @@ async function main() {
   // não vai para os arquivos públicos do site. A lista com a flag
   // (merged) segue para a postagem no Discord no fim da rodada.
   const mergedPublic = merged.map(({ discord_force, push_force, ...a }) => a);
+  let cleanedCount = 0;
+  for (const a of mergedPublic) { const e0 = a.excerpt; a.excerpt = cleanBoilerplate(a.excerpt || ''); if (a.excerpt !== e0) cleanedCount++; }
+  for (const id of Object.keys(full)) { cleanFullEntry(full[id]); if (full[id]._cleanChanged) cleanedCount++; delete full[id]._cleanChanged; }
+  if (cleanedCount) console.log(`Limpeza boilerplate/dedupe: ${cleanedCount} materia(s) limpas.`);
+  
   const stamp = new Date().toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo" });
   const articlesJs =
     `// ${merged.length} notícias em PT-BR — atualizado automaticamente em ${stamp} (Brasília) pelo GitHub Actions.\n` +
