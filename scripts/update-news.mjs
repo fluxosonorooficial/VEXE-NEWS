@@ -2045,14 +2045,14 @@ async function sendPushTopNews(merged, full){
     contents: { pt: discordText(article.title).slice(0, 140), en: discordText(article.title).slice(0, 140) },
     url,
     chrome_web_icon: `${DISCORD_SITE_URL}/icon-192-v3.png`,
-    /* Foto grande da notícia (teste autorizado pelo Wagner em 14/12/2026,
-       igual ao exemplo da Amazon): em 12/12, no Poco/HyperOS, push com
-       imagem grande era entregue mas não aparecia; se não aparecer no
-       celular dele desta vez, volta para só ícone. Sem imagem válida,
-       o payload fica igual ao de antes (só ícone). */
-    ...(/^https?:\/\//i.test(article.image || "")
-      ? { chrome_web_image: article.image }
-      : {}),
+    /* Sem foto grande: o teste de 14/12/2026 (notificação das 12:29,
+       Nioh 4, com imagem grande) não chegou no celular do Wagner
+       (Poco/HyperOS), igual ao de 12/12. Voltou para só ícone, que
+       chegava (08:20 e 10:21). Não reativar imagem grande sem novo
+       teste aprovado por ele. */
+    
+      
+      
   };
   try {
     const res = await fetch("https://api.onesignal.com/notifications", {
