@@ -1347,7 +1347,7 @@ function cleanFullEntry(f) {
   const sumN = normText(f.summary);
   const seen = new Set();
   f.key_points = (Array.isArray(f.key_points) ? f.key_points : []).map((k) => cleanBoilerplate(k)).filter((k) => {
-    const n = normText(k); if (!k || seen.has(n)) return false; seen.add(n);
+    const n = normText(k); if (/NOME DO JOGO|VALOR COM DESCONTO/i.test(k) || (k.match(/R\$/g)||[]).length>=3) return false; if (!k || seen.has(n)) return false; seen.add(n);
     if (sumN && (sumN.includes(n) || n.includes(sumN))) return false;
     return true;
   });
@@ -1367,7 +1367,7 @@ function parseOffers(paragraph) {
   const re = /(.+?)\s*R\$\s*([0-9]{1,3}(?:\.[0-9]{3})*,[0-9]{2})/g;
   const rows = []; let m;
   while ((m = re.exec(text)) !== null) {
-    const name = m[1].replace(/^(?:NOME DO JOGO|VALOR COM DESCONTO)\s*/i, '').replace(/\s+/g, ' ').trim();
+    const name = m[1].replace(/^.*(?:NOME DO JOGO|VALOR COM DESCONTO)\s*/i, '').replace(/\s+/g, ' ').trim();
     if (name && name.length > 1 && name.length < 120) rows.push([name, 'R$ ' + m[2]]);
   }
   return rows.length >= 3 ? rows : null;
