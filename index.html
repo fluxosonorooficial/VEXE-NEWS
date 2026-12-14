@@ -1539,11 +1539,11 @@ function showTab(t){ window.scrollTo(0,0); try{ localStorage.setItem('vex-tab',t
   document.getElementById('tab-rel').classList.toggle('active',t==='rel');
   document.getElementById('tab-reviews').classList.toggle('active',t==='reviews');
   document.getElementById('tab-tga').classList.toggle('active',t==='tga');
-  if(t==='videos')renderVideos();
+  if(t==='videos'){renderVideos();ensureVideos().then(()=>{try{renderVideos()}catch(e){}})}
   if(t==='vexyt')renderVexYt();
   if(t==='nostalgia')renderNostalgia();
   if(t==='galerias')renderGalerias();
-  if(t==='deals')renderDeals();
+  if(t==='deals'){renderDeals();ensureDeals().then(()=>{try{renderDeals();renderTicker()}catch(e){}})}
   if(t==='rel')renderRel();
   if(t==='reviews')renderReviews();
   if(t==='tga')renderTgaTab();
