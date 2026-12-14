@@ -12,7 +12,7 @@
  * e publique o sw.js novo junto com os arquivos alterados.
  */
 
-const CACHE_NAME = 'vexgame-v29';
+const CACHE_NAME = 'vexgame-v30';
 
 // Shell do app: arquivos estáticos que mudam raramente.
 const SHELL_FILES = [
@@ -39,7 +39,8 @@ const NETWORK_FIRST = [
 
 function isNetworkFirst(url) {
   // A home (/) é o index.html — também network-first.
-  if (url.pathname === '/' || url.pathname === '/index.html') return true;
+  if (url.pathname === '/' || url.pathname === '/index.html') return true; 
+  if (url.pathname.startsWith('/noticia/') || url.pathname.startsWith('/promocao/')) return true;
   // Ícones do app/splash: network-first (12/12/2026). Com cache-first o
   // celular guardava o ícone antigo e a splash velha voltava mesmo
   // reinstalando o app, porque o manifest/ícone vinham do cache do SW.
