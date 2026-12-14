@@ -1013,6 +1013,19 @@ header{background:radial-gradient(900px 240px at 16% -70px,rgba(255,45,45,.22),t
 #q:focus{outline:none;border-color:#ff4d4d;box-shadow:0 0 0 3px rgba(255,45,45,.22)}
 @media(max-width:640px){.brand-sub2{display:none}.top{padding:10px 0 8px}.top img.avatar{width:46px;height:46px}.top h1{font-size:24px}}
 .offers-wrap{overflow-x:auto;margin:16px 0}.offers-table{width:100%;border-collapse:collapse;font-size:15px}.offers-table th{text-align:left;padding:10px 12px;background:rgba(255,45,45,.14);border-bottom:2px solid rgba(255,45,45,.5)}.offers-table td{padding:9px 12px;border-bottom:1px solid rgba(255,255,255,.09)}.offers-table tr:nth-child(even) td{background:rgba(255,255,255,.03)}.offers-price{white-space:nowrap;font-weight:800;color:#7dffab;text-align:right}.offers-table th:last-child{text-align:right}@media(max-width:640px){.offers-table{font-size:13.5px}.offers-table td,.offers-table th{padding:8px}}
+/* Promoções modelo aprovado: chips, cards limpos, toque mobile */
+.deal-badge{background:#dc2626!important;font-size:14px!important;padding:6px 10px!important;box-shadow:0 2px 10px #0009}
+.deal-free-badge{font-size:14px!important;padding:6px 10px!important}
+.deal-new{font-size:23px!important;color:#4ade80!important}
+.deal-old{font-size:14px!important;color:#b8b3c7!important}
+.deal-name{font-size:16px!important;line-height:1.35!important}
+.deal-store{font-size:13.5px!important;color:#cfc9dd!important}
+.deal-btn{min-height:48px;display:flex;align-items:center;justify-content:center;font-size:15px!important}
+.plat-card{min-height:60px}
+.store-chip,.filter-chip{min-height:44px;padding:10px 16px!important;font-size:14.5px!important}
+.deal-search input{min-height:52px;font-size:16px!important}
+.deal-sec{font-size:clamp(20px,3vw,26px)!important;margin-top:30px!important}
+@media(max-width:640px){.plat-row{grid-template-columns:repeat(3,1fr)!important}.plat-card{min-height:64px;padding:12px 6px!important}.plat-name{font-size:15px!important}.plat-count{font-size:13px!important}.deal-new{font-size:21px!important}.deal-btn{min-height:50px}}
 </style>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV07VTCQ5S"></script>
@@ -1326,8 +1339,8 @@ img{max-width:100%}
   </div>
   <div id="deals-view" style="display:none">
     <div class="deals-head">
-      <div class="kicker" style="color:#bbf7d0;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.9)">🏷️ Ofertas verificadas • Atualizado <span id="deals-date"></span></div>
-      <h2>PROMOÇÕES DE GAMES</h2>
+      <div class="kicker" style="color:#bbf7d0;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.9)">🏷️ Ofertas verificadas • <span id="deals-total">carregando ofertas…</span> • Atualizado <span id="deals-date"></span></div>
+      <h2>🏷️ Promoções de games</h2>
       <p>Os melhores descontos do momento — tudo em reais (R$). O preço é o da loja na hora da conferência e pode mudar.</p>
     </div>
     <div id="deal-alerts"></div>
@@ -1336,7 +1349,7 @@ img{max-width:100%}
     <div id="my-alerts"></div>
     <div class="filters" id="deal-filters"></div>
     <div id="free-sec">
-    <h3 class="deal-sec">🎮 JOGOS GRÁTIS AGORA</h3>
+    <h3 class="deal-sec">🎁 Jogos grátis</h3>
     <p class="deal-sec-sub">Jogos gratuitos por tempo limitado na Epic Games Store — resgate antes do prazo acabar.</p>
     <div class="deal-grid" id="free-grid"></div>
     </div>
@@ -1345,11 +1358,11 @@ img{max-width:100%}
     <p class="deal-sec-sub">Os jogos gratuitos mais jogados na Steam — sempre grátis, sem prazo.</p>
     <div class="deal-grid" id="f2p-grid"></div>
     </div>
-    <h3 class="deal-sec">🔥 MELHORES OFERTAS</h3>
-    <p class="deal-sec-sub" id="deal-top-sub">Os 5 maiores descontos do momento — atualiza sozinho a cada rodada de promoções.</p>
+    <h3 class="deal-sec">🔥 Maiores quedas</h3>
+    <p class="deal-sec-sub" id="deal-top-sub">As 5 maiores quedas de preço do momento — atualiza sozinho a cada rodada de promoções.</p>
     <div id="deal-hero"></div>
     <div class="deal-grid" id="deal-top5" style="margin-top:12px"></div>
-    <h3 class="deal-sec">💰 OFERTAS COM DESCONTO</h3>
+    <h3 class="deal-sec">🏷️ Todas as ofertas — do maior desconto para o menor</h3>
     <p class="deal-sec-sub" id="deal-grid-sub">Preços direto da Steam Brasil, Nuuvem, Instant Gaming, GOG e das lojas de console — Xbox, PlayStation e Nintendo — conferidos na data acima. Use o filtro de loja para ver só uma delas.</p>
     <div class="filters" id="deal-subfilters"></div>
     <div class="deal-grid" id="deal-grid-br"></div>
@@ -1674,7 +1687,7 @@ function renderDeals(){
   const fg = DEALS.free_games || { epic_current: [], epic_upcoming: [], steam_f2p: [] };
   DEAL_GROUPS = {};
   for(const d of br){ const k = normTitle(d.title); (DEAL_GROUPS[k] = DEAL_GROUPS[k] || []).push(d); }
-  document.getElementById('deals-date').textContent = DEALS.generated_at || '';
+  document.getElementById('deals-date').textContent = DEALS.generated_at || ''; const _dt=document.getElementById('deals-total'); if(_dt)_dt.textContent=(DEALS.deals?DEALS.deals.length:0)+' ofertas';
   const freeCount = (fg.epic_current||[]).length + (fg.epic_upcoming||[]).length + (fg.steam_f2p||[]).length;
   const platCount = p => p==='Todas' ? br.length + freeCount : byPlatform[p].length + (p==='PC' ? freeCount : 0);
   document.getElementById('deal-platforms').innerHTML = DEAL_PLATFORMS.map(p=>
