@@ -1034,6 +1034,20 @@ header{background:radial-gradient(900px 240px at 16% -70px,rgba(255,45,45,.22),t
 .deal-deadline.soon{color:#fbbf24}
 .deal-deadline.urgent{color:#fff;background:#dc2626;border-radius:8px;padding:4px 8px;display:inline-block}
 @media(max-width:640px){.price-chip{flex:1 1 42%;min-height:52px}}
+/* Gratis sem buraco + contagem; cards alinhados */
+#free-grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))!important;align-items:stretch}
+.free-countdown{align-items:center;justify-content:center;text-align:center;padding:28px 20px;background:linear-gradient(160deg,#3a0a12,#17121f 65%)!important;border:1px solid #f5c54255!important}
+.fc-icon{font-size:44px;line-height:1}
+.free-countdown h3{margin:10px 0 4px;font-size:22px}
+.fc-sub{margin:0;color:#cfc9dd;font-size:15px}
+.fc-time{margin:12px 0 6px;font-size:clamp(34px,4vw,46px);font-weight:900;color:#4ade80;font-variant-numeric:tabular-nums;letter-spacing:1px}
+.fc-date{margin:0;color:#b8b3c7;font-size:14px}
+.deal-grid{align-items:stretch!important}
+.deal-card{height:100%}
+.deal-body{flex:1}
+.deal-body h3{min-height:44px}
+.deal-body .deal-link{margin-top:auto}
+@media(max-width:640px){#free-grid{grid-template-columns:1fr!important}.deal-body h3{min-height:44px}}
 </style>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV07VTCQ5S"></script>
@@ -1545,6 +1559,9 @@ const DEAL_PLATFORMS = [
 ];
 function setDealPlatform(p){ activeDealPlatform = p; activeDealStore = 'Todas'; renderDeals(); }
 function setDealPrice(v){activeMaxPrice=v;renderDeals()}
+function freeCountdownHtml(fg){const up=(fg&&fg.epic_upcoming&&fg.epic_upcoming[0])||null;const cur=(fg&&fg.epic_current&&fg.epic_current[0])||null;const target=(up&&(up.from||up.start))||(cur&&cur.until);if(!target)return '';const t=Date.parse(target);if(isNaN(t)||t<=Date.now())return '';const label=up&&up.title&&!/misterioso/i.test(up.title)?esc(up.title):'o próximo jogo misterioso';return '<article class="deal-card free-countdown"><div class="fc-icon">🎁</div><h3>Próximo grátis da Epic</h3><p class="fc-sub">'+label+' libera em</p><p class="fc-time" id="free-countdown-time" data-target="'+t+'">--:--:--</p><p class="fc-date">'+new Date(t).toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})+' (Brasília)</p></article>'}
+function tickFreeCountdown(){const el=document.getElementById('free-countdown-time');if(!el)return;let ms=Number(el.dataset.target)-Date.now();if(ms<0)ms=0;const seg=Math.floor(ms/1000),d=Math.floor(seg/86400),h=Math.floor(seg%86400/3600),m=Math.floor(seg%3600/60),ss=seg%60;const pad=n=>String(n).padStart(2,'0');el.textContent=(d>0?d+'d ':'')+pad(h)+':'+pad(m)+':'+pad(ss)}
+function startFreeCountdown(){if(window._freeCd)clearInterval(window._freeCd);tickFreeCountdown();window._freeCd=setInterval(tickFreeCountdown,1000)}
 function dealDeadline(d){const raw=d&&(d.until||d.endDate||d.expiry);if(!raw)return '';const end=new Date(raw);if(isNaN(end))return '';const fmt=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'});const today=fmt.format(new Date()),endDay=fmt.format(end);const ddmm=endDay.slice(8,10)+'/'+endDay.slice(5,7);const diff=Math.round((Date.parse(endDay)-Date.parse(today))/86400000);if(diff<0)return '';if(diff===0)return '<p class="deal-deadline urgent">⏰ Termina hoje</p>';if(diff===1)return '<p class="deal-deadline soon">⏰ Termina amanhã</p>';return '<p class="deal-deadline">⏰ Até '+ddmm+'</p>'}
 let activeMinDisc = 0, activeMaxPrice = 0, activeDealSort = 'discount';
 let activeDealQuery = '';
@@ -1703,7 +1720,7 @@ function renderDeals(){
   const fg = DEALS.free_games || { epic_current: [], epic_upcoming: [], steam_f2p: [] };
   DEAL_GROUPS = {};
   for(const d of br){ const k = normTitle(d.title); (DEAL_GROUPS[k] = DEAL_GROUPS[k] || []).push(d); }
-  document.getElementById('deals-date').textContent = DEALS.generated_at || ''; document.querySelectorAll('#price-row .price-chip').forEach(b=>b.classList.toggle('active',Number(b.dataset.price)===activeMaxPrice)); const _dt=document.getElementById('deals-total'); if(_dt)_dt.textContent=['steam_br','nuuvem_br','ig_br','gog_br','xbox_br','playstation_br','nintendo_br'].reduce((a,k)=>a+((DEALS[k]||[]).length),0)+['epic_current','epic_upcoming','steam_f2p'].reduce((a,k)=>a+(((DEALS.free_games||{})[k]||[]).length),0)+' ofertas';
+  document.getElementById('deals-date').textContent = DEALS.generated_at || ''; startFreeCountdown(); document.querySelectorAll('#price-row .price-chip').forEach(b=>b.classList.toggle('active',Number(b.dataset.price)===activeMaxPrice)); const _dt=document.getElementById('deals-total'); if(_dt)_dt.textContent=['steam_br','nuuvem_br','ig_br','gog_br','xbox_br','playstation_br','nintendo_br'].reduce((a,k)=>a+((DEALS[k]||[]).length),0)+['epic_current','epic_upcoming','steam_f2p'].reduce((a,k)=>a+(((DEALS.free_games||{})[k]||[]).length),0)+' ofertas';
   const freeCount = (fg.epic_current||[]).length + (fg.epic_upcoming||[]).length + (fg.steam_f2p||[]).length;
   const platCount = p => p==='Todas' ? br.length + freeCount : byPlatform[p].length + (p==='PC' ? freeCount : 0);
   document.getElementById('deal-platforms').innerHTML = DEAL_PLATFORMS.map(p=>
@@ -1745,7 +1762,7 @@ function renderDeals(){
   document.getElementById('deal-grid-br').innerHTML = grid.map(dealCard).join('') || ('<p class="empty">' + (qn ? '😕 Nenhuma oferta de "'+esc(activeDealQuery)+'" neste filtro. Tente outro nome ou limpe a busca. <button class="btn ghost" type="button" onclick="clearDealSearch()">Limpar busca</button>' : 'Nenhuma oferta neste filtro.') + '</p>');
   const freeNow = [...(fg.epic_current||[]), ...(fg.epic_upcoming||[]).map(d=>({...d, _soon:true}))];
   document.getElementById('free-grid').innerHTML = freeNow.length
-    ? freeNow.map(d=>freeCard(d, d._soon)).join('')
+    ? freeNow.map(d=>freeCard(d, d._soon)).join('') + freeCountdownHtml(fg)
     : '<p class="empty">Nenhum jogo grátis por tempo limitado no momento — volte na próxima atualização.</p>';
   document.getElementById('f2p-grid').innerHTML = (fg.steam_f2p||[]).map(d=>`
     <article class="deal-card" data-deal="${slugify(d.title)}">
