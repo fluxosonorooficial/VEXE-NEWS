@@ -1233,7 +1233,7 @@ img{max-width:100%}
     <img class="avatar" src="avatar-natal.webp" width="56" height="56" fetchpriority="high" decoding="async" alt="Vex, apresentador do VEXGAME NEWS" onerror="this.onerror=null;this.src='vex-avatar.webp'">
     <div class="brand"><h1><span class="logo-vex">VEXGAME</span> <span class="logo-news">NEWS</span></h1>
     <small>Apresentado por Vex — notícias de games em português</small></div>
-    <div class="search head-search" id="search-bar"><input id="q" type="search" placeholder="Buscar notícia, jogo..." aria-label="Buscar notícia ou jogo" oninput="headerSearch()"></div>
+    <div class="search head-search" id="search-bar"><input id="q" type="search" placeholder="Buscar notícia, jogo..." aria-label="Buscar notícia ou jogo" oninput="headerSearch()" onkeydown="if(event.key==='Enter'){event.preventDefault();headerSearchNow()}" autocomplete="off"></div>
     <div class="top-actions"><button onclick="showTab('news');window.scrollTo({top:0,behavior:'smooth'})" style="background:linear-gradient(90deg,#b3121f,#7b2ff7);color:#fff;border:1px solid #ffd400;border-radius:999px;padding:8px 16px;font-weight:800;cursor:pointer;white-space:nowrap">🏠 Início</button>
       <span class="install-wrap" id="install-wrap"><button class="install-btn" id="install-btn" type="button" onclick="installApp()" aria-label="Instalar o app do VEXGAME NEWS">📱 Instalar o app</button><button class="install-x" type="button" onclick="dismissInstall()" aria-label="Dispensar sugestão de instalar o app">✕</button></span>
       <span class="lang-group" role="group" aria-label="Idioma do site / Site language / Idioma del sitio"><button class="lang-btn" id="lang-pt" type="button" onclick="setLang('pt')" aria-label="Português">🇧🇷 PT</button><button class="lang-btn" id="lang-en" type="button" onclick="setLang('en')" aria-label="English">🇺🇸 EN</button><button class="lang-btn" id="lang-es" type="button" onclick="setLang('es')" aria-label="Español">🇪🇸 ES</button></span><span id="google_translate_element" aria-hidden="true"></span>
@@ -2023,12 +2023,12 @@ function scrollToGridTop(){
 }
 function render(){
   syncHeaderH();
-  const q=(document.getElementById('q').value||'').toLowerCase();
+  const __rawQ=(document.getElementById('q').value||'').trim();const q=__rawQ.length>=2?normSearch(__rawQ):'';
   const CAT_LABEL={'Games':'🎮 Games','Filmes':'🎬 Filmes','Séries':'📺 Séries','Animes':'🌸 Animes'};
   const present=new Set(ARTICLES.map(a=>a.category));
   const cats=['Todas',...['Games','Filmes','Séries','Animes'].filter(c=>present.has(c)),...['Ofertas','Trailers','Lançamentos','Reviews'].filter(c=>present.has(c))];
   document.getElementById('filters').innerHTML=cats.map(c=>`<button class="${c===activeCat?'active':''}" onclick="activeCat='${c}';render();if(window.innerWidth>720)scrollToGridTop()">${esc(CAT_LABEL[c]||c)}</button>`).join('')+`<button class="${savedOnly?'active':''}" onclick="savedOnly=!savedOnly;render();scrollToGridTop()">⭐ Salvos (${getSaved().length})</button>`+`<select id="source-filter" aria-label="Filtrar por portal" onchange="activeSource=this.value;render();scrollToGridTop()">${['Todas as fontes',...new Set(ARTICLES.map(a=>a.source))].map(s=>`<option value="${esc(s)}"${s===activeSource?' selected':''}>${esc(s)}</option>`).join('')}</select>`;
-  let list=ARTICLES.filter(a=>(activeCat==='Todas'||a.category===activeCat)&&(activeSource==='Todas as fontes'||a.source===activeSource)&&(!q||(a.title+' '+a.excerpt+' '+a.source).toLowerCase().includes(q))&&(!savedOnly||isSaved(a.id)));
+  let list=ARTICLES.filter(a=>(activeCat==='Todas'||a.category===activeCat)&&(activeSource==='Todas as fontes'||a.source===activeSource)&&(!q||(a._q||(a._q=normSearch(a.title+' '+a.excerpt+' '+a.source+' '+(a.category||'')))).includes(q))&&(!savedOnly||isSaved(a.id)));
   // Exclusivas da redação com menos de 48h ficam nos primeiros cards da
   // grade (máx. 2), só na visão geral — busca/filtro mantêm ordem normal.
   if(activeCat==='Todas'&&activeSource==='Todas as fontes'&&!q&&!savedOnly){
@@ -2670,9 +2670,14 @@ document.getElementById('about').addEventListener('click',e=>{if(e.target.id==='
 document.getElementById('game').addEventListener('click',e=>{if(e.target.id==='game')closeGame()});
 
 /* ===== NOVO CABEÇALHO: data, busca e letreiro de manchetes ===== */
+let __searchTimer=null;
+function normSearch(x){return (x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function headerSearchNow(){clearTimeout(__searchTimer);if(document.getElementById('news-view').style.display==='none')showTab('news');render()}
 function headerSearch(){
-  if(document.getElementById('news-view').style.display==='none') showTab('news');
-  render();
+  const v=(document.getElementById('q').value||'').trim();
+  clearTimeout(__searchTimer);
+  if(v.length===0){headerSearchNow();return}
+  __searchTimer=setTimeout(headerSearchNow,120);
 }
 function renderTopbarDate(){
   const el=document.getElementById('topbar-date'); if(!el) return;
