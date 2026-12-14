@@ -1491,7 +1491,7 @@ function loadDataScript(name,src,apply){if(__lazyData[name])return __lazyData[na
 function ensureFull(){return Object.keys(FULL).length?Promise.resolve(true):loadDataScript('full','full-articles.js',()=>Object.assign(FULL,window.VEX_FULL||{}))}
 function ensureVideos(){return VIDEOS.length?Promise.resolve(true):loadDataScript('videos','videos.js',()=>{VIDEOS.length=0;VIDEOS.push(...(window.VEX_VIDEOS||[]))})}
 function ensureDeals(){return Object.keys(DEALS).some(k=>Array.isArray(DEALS[k])&&DEALS[k].length)?Promise.resolve(true):loadDataScript('deals','deals.js',()=>Object.assign(DEALS,window.VEX_DEALS||{}))}
-window.addEventListener('load',()=>{const idle=cb=>('requestIdleCallback' in window)?requestIdleCallback(cb,{timeout:4000}):setTimeout(cb,1500);idle(()=>{ensureDeals().then(()=>{try{renderTicker()}catch(e){}});ensureVideos()});idle(()=>setTimeout(()=>ensureFull(),600))});
+window.addEventListener('load',()=>{const idle=cb=>('requestIdleCallback' in window)?requestIdleCallback(cb,{timeout:4000}):setTimeout(cb,1500);idle(()=>{ensureDeals().then(()=>{try{renderTicker();renderDeals()}catch(e){}});ensureVideos()});idle(()=>setTimeout(()=>ensureFull(),600))});
 /* 🎬 VÍDEO DO VEX NA HOME — para trocar o vídeo, edite SÓ este objeto:
    - videoUrl: link DIRETO do vídeo no TikTok, ex.: https://www.tiktok.com/@vexnewsbr/video/1234567890123456789
      (cole o link de "Compartilhar > Copiar link" do vídeo no TikTok). Com videoUrl preenchido,
