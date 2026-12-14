@@ -1560,12 +1560,12 @@ function buildRss(articles) {
   lines.push("  <channel>");
   lines.push("    <title>VEXGAME NEWS</title>");
   lines.push(`    <link>${SITE_URL}/</link>`);
-  lines.push("    <description>Notícias de games em português, atualizadas a cada 5 minutos — lançamentos, trailers, ofertas e reviews.</description>");
+  lines.push("    <description>Notícias de games, atualizadas a cada 5 minutos — lançamentos, trailers, ofertas e reviews.</description>");
   lines.push("    <language>pt-BR</language>");
   lines.push(`    <lastBuildDate>${rfc822(newest)}</lastBuildDate>`);
   for (const a of valid) {
     const link = `${SITE_URL}/noticia/${a.id}/`;
-    const desc = (a.excerpt || "").trim() || "Notícia de games em português no VEXGAME NEWS.";
+    const desc = (a.excerpt || "").trim() || "Notícia de games no VEXGAME NEWS.";
     const image = shareOgImage(a);
     lines.push("    <item>");
     lines.push(`      <title>${esc(a.title || "VEXGAME NEWS")}</title>`);
@@ -1681,7 +1681,7 @@ function buildSharePage(a, fullEntry, related) {
       .replace(/"/g, "&quot;")
       .replace(/'/g, "&#39;");
   const title = a.title || "VEXGAME NEWS";
-  const desc = (a.excerpt || "").trim() || "Notícia de games em português no VEXGAME NEWS.";
+  const desc = (a.excerpt || "").trim() || "Notícia de games no VEXGAME NEWS.";
   const image = shareOgImage(a);
   const pageUrl = `${SITE_URL}/noticia/${a.id}/`;
   const target = `${SITE_URL}/?noticia=${a.id}`;
@@ -1696,7 +1696,7 @@ function buildSharePage(a, fullEntry, related) {
   // aqui so viram <a> URLs http(s) e enderecos legiveis tipo steamdb.info/... bem formados.
   const linkify = (s) => s.replace(/(https?:[/][/][^<>"' ]+|(?:[a-z0-9-]+[.])+(?:com[.]br|com|net|org|info|io|gg|br)(?:[/][^<>"' ]*)?)/gi, (m) => { let url = m, suffix = ""; const entities = ["&quot;", "&#39;", "&lt;", "&gt;"]; let changed = true; while (changed) { changed = false; for (const e of entities) { if (url.endsWith(e)) { suffix = e + suffix; url = url.slice(0, -e.length); changed = true; } } if (url && ".,;:!?".includes(url.slice(-1))) { suffix = url.slice(-1) + suffix; url = url.slice(0, -1); changed = true; } if (url.endsWith(")") && !url.includes("(")) { suffix = ")" + suffix; url = url.slice(0, -1); changed = true; } } if (!url) return m; const href = /^https?:/i.test(url) ? url : "https://" + url; return '<a href="' + href + '" target="_blank" rel="noopener">' + url + "</a>" + suffix; });
   const paras = (txt) => String(txt || "").split(NL + NL).map((p) => p.trim()).filter(Boolean).map((p) => "<p>" + esc(p).split(NL).map(linkify).join("<br>") + "</p>").join("");
-  const summaryHtml = f.summary ? "<p class=\"summary\"><strong>Resumo em português:</strong> " + esc(f.summary) + "</p>" : "";
+  const summaryHtml = f.summary ? "<p class=\"summary\"><strong>Resumo:</strong> " + esc(f.summary) + "</p>" : "";
   const keyHtml = Array.isArray(f.key_points) && f.key_points.length ? "<section class=\"keypoints\"><h2>Pontos principais</h2><ul>" + f.key_points.map((k) => "<li>" + esc(k) + "</li>").join("") + "</ul></section>" : "";
   const bodyHtml = f.body ? paras(f.body) : paras(desc);
   const opinionHtml = f.vex_opinion ? "<section class=\"opinion\"><h2>🎙️ O que o Vex acha?</h2>" + paras(f.vex_opinion) + "</section>" : "";
@@ -1754,7 +1754,7 @@ ${sourceHtml}
 <div class="actions"><a class="btn share" href="https://wa.me/?text=${shareTitle}%20${shareUrl}" target="_blank" rel="noopener">📣 Compartilhar</a><a class="btn" href="${SITE_URL}/">← Voltar</a></div>
 ${relatedHtml}
 </article></main>
-<footer>VEXGAME NEWS — notícias de games em português, apresentadas por Vex.</footer>
+<footer>VEXGAME NEWS — notícias de games, apresentadas por Vex.</footer>
 </body>
 </html>
 `;
