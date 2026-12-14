@@ -1,5 +1,33 @@
 [
   {
+    "id": 2885,
+    "title": "Fountains – Review",
+    "excerpt": "Fountains é um soulslike em pixel art, visão de cima e elementos de metroidvania. Isto é: espere gerenciamento de energia, punição pela morte e progressão baseada no ganho de habilidades. Pela primeira impressão, pareceu",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Reviews",
+    "published_at": "2026-12-14T03:49:38.000Z",
+    "link": "https://psxbrasil.com.br/fountains-review",
+    "image": "https://i.ytimg.com/vi/RYYJsutLNvY/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 2886,
+    "title": "Os 5 Maiores Animes de Aventura de Todos os Tempos",
+    "excerpt": "Cinco animes de aventura mostram que explorar um mundo desconhecido pode ser tão importante quanto chegar ao destino. De jornadas por versões fantásticas da Terra a viagens entre ilhas cheias de culturas próprias, essas ",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-14T03:12:48.000Z",
+    "link": "https://criticalhits.com.br/anime/os-5-maiores-animes-de-aventura-de-todos-os-tempos",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-5-maiores-animes-de-aventura-de-todos-os-tempos-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 2883,
     "title": "Os 10 Pokémon Mais Marcados Pela Comunidade",
     "excerpt": "Alguns Pokémon ficaram conhecidos não apenas por seus jogos ou aparições no anime, mas também pela forma como os fãs passaram a falar deles. Entre memes, fanarts e estratégias competitivas, dez criaturas ganharam uma rep",
@@ -2921,34 +2949,6 @@
     "published_at": "2026-12-13T09:11:56.000Z",
     "link": "https://criticalhits.com.br/anime/10-animes-de-fantasia-sombria-para-assistir",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-animes-de-fantasia-sombria-para-assistir-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 2673,
-    "title": "No estilo Total War: atualmente em acesso antecipado, jogo de estratégia clássico ganha data de lançamento",
-    "excerpt": "Versão completa de Strategos chegará em 20 janeiro Os criadores deste RTS único cumpriram sua promessa aos jogadores com uma precisão verdadeiramente diabólica.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Lançamentos",
-    "published_at": "2026-12-13T09:03:22.000Z",
-    "link": "https://br.ign.com/strategos/158299/no-estilo-total-war-atualmente-em-acesso-antecipado-jogo-de-estrategia-classico-ganha-data-de-lancam",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_rbkz.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 2674,
-    "title": "10 Atividades de GTA VI Para Fazer Depois de Zerar",
-    "excerpt": "Depois da campanha, as atividades de GTA VI continuam espalhadas por Leonida, com missões opcionais, desafios, colecionáveis e encontros que podem passar despercebidos. Quem terminou a história principal ainda pode volta",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-13T08:52:13.000Z",
-    "link": "https://criticalhits.com.br/games/10-atividades-de-gta-vi-para-fazer-depois-de-zerar",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-atividades-de-gta-vi-para-fazer-depois-de-zerar-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
