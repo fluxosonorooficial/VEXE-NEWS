@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="max-image-preview:large">
 <!-- PWA: VEXGAME NEWS -->
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#0b0b14">
@@ -1177,6 +1178,7 @@ img{max-width:100%}
   .destaque-media{flex-basis:min(52%,520px)}
 }
 </style>
+<style id="mobile-pacote-20261214">/* Mobile 14/12/2026: filtro sólido grudado abaixo do cabeçalho/letreiro (top dinâmico via --header-h), toque 44px+, destaque compacto, leitura confortável. Desktop intacto. */@media(max-width:720px){body header{background:#0b0b14!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}body .filters{position:sticky!important;top:var(--header-h,0px)!important;background:#0b0b14!important;opacity:1!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;z-index:40!important;padding-top:8px!important;padding-bottom:8px!important}body .filters button,body .filters select,body nav.tabs button,body .lang-btn{min-height:44px!important}body .share-ico,body .save-star{width:44px!important;height:44px!important}body .bottom-nav{background:#0d0d1a!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}body .bottom-nav button{min-height:52px!important}body .destaque{padding:14px!important}body .destaque h2{font-size:23px!important;line-height:1.15!important}body .destaque .cover img,body .car-slide .cover img{width:100%!important;height:190px!important;aspect-ratio:auto!important;object-fit:cover!important}body #reader-content p{font-size:17.5px!important;line-height:1.78!important}body #reader .share-btn,body #reader .btn{min-height:48px!important}}@media(min-width:721px) and (max-width:1024px){body .filters{position:sticky!important;top:var(--header-h,0px)!important;background:#0b0b14!important;opacity:1!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;z-index:40!important}body .filters button,body .filters select{min-height:44px!important}}</style>
 </head>
 <body>
 <div id="abertura" aria-hidden="true">
@@ -1971,8 +1973,8 @@ function renderNextRel(overview){
   if(!upcoming.length){ el.innerHTML=''; return; }
   el.innerHTML=`<div class="next-rel"><h2>🗓️ PRÓXIMOS LANÇAMENTOS</h2><div class="next-rel-grid">${upcoming.map(function(g){ return `<article class="next-rel-card soon" onclick="openRel('${g.id}')">${g.cover?`<img src="${esc(g.cover)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">`:''}<span class="nr-body"><h4>${esc(g.title)}</h4><span class="nr-meta">📅 ${esc(g.date)} • ${esc(g.genre)}</span><br><span class="count-badge">🔥 ${esc(relDaysLeft(g))}</span></span></article>`; }).join('')}</div><button class="btn ghost next-rel-more" type="button" onclick="showTab('rel')">Ver todos os lançamentos →</button></div>`;
 }
-function syncHeaderH(){var hd=document.querySelector('header');if(hd)document.documentElement.style.setProperty('--header-h',hd.offsetHeight+'px');}
-window.addEventListener('resize',syncHeaderH);
+var lastHeaderH=0;function syncHeaderH(){var hd=document.querySelector('header');if(!hd)return;var h=hd.offsetHeight;if(h!==lastHeaderH){lastHeaderH=h;document.documentElement.style.setProperty('--header-h',h+'px');}}
+window.addEventListener('resize',syncHeaderH);window.addEventListener('scroll',syncHeaderH,{passive:true});
 
 function scrollToGridTop(){
   var grid=document.getElementById('grid'); if(!grid) return;
@@ -1987,7 +1989,7 @@ function render(){
   const CAT_LABEL={'Games':'🎮 Games','Filmes':'🎬 Filmes','Séries':'📺 Séries','Animes':'🌸 Animes'};
   const present=new Set(ARTICLES.map(a=>a.category));
   const cats=['Todas',...['Games','Filmes','Séries','Animes'].filter(c=>present.has(c)),...['Ofertas','Trailers','Lançamentos','Reviews'].filter(c=>present.has(c))];
-  document.getElementById('filters').innerHTML=cats.map(c=>`<button class="${c===activeCat?'active':''}" onclick="activeCat='${c}';render();scrollToGridTop()">${esc(CAT_LABEL[c]||c)}</button>`).join('')+`<button class="${savedOnly?'active':''}" onclick="savedOnly=!savedOnly;render();scrollToGridTop()">⭐ Salvos (${getSaved().length})</button>`+`<select id="source-filter" aria-label="Filtrar por portal" onchange="activeSource=this.value;render();scrollToGridTop()">${['Todas as fontes',...new Set(ARTICLES.map(a=>a.source))].map(s=>`<option value="${esc(s)}"${s===activeSource?' selected':''}>${esc(s)}</option>`).join('')}</select>`;
+  document.getElementById('filters').innerHTML=cats.map(c=>`<button class="${c===activeCat?'active':''}" onclick="activeCat='${c}';render();if(window.innerWidth>720)scrollToGridTop()">${esc(CAT_LABEL[c]||c)}</button>`).join('')+`<button class="${savedOnly?'active':''}" onclick="savedOnly=!savedOnly;render();scrollToGridTop()">⭐ Salvos (${getSaved().length})</button>`+`<select id="source-filter" aria-label="Filtrar por portal" onchange="activeSource=this.value;render();scrollToGridTop()">${['Todas as fontes',...new Set(ARTICLES.map(a=>a.source))].map(s=>`<option value="${esc(s)}"${s===activeSource?' selected':''}>${esc(s)}</option>`).join('')}</select>`;
   let list=ARTICLES.filter(a=>(activeCat==='Todas'||a.category===activeCat)&&(activeSource==='Todas as fontes'||a.source===activeSource)&&(!q||(a.title+' '+a.excerpt+' '+a.source).toLowerCase().includes(q))&&(!savedOnly||isSaved(a.id)));
   // Exclusivas da redação com menos de 48h ficam nos primeiros cards da
   // grade (máx. 2), só na visão geral — busca/filtro mantêm ordem normal.
