@@ -3,13 +3,19 @@
     "2699",
     "2702",
     "2780",
-    "2914"
+    "2914",
+    "2878",
+    "2879"
   ],
   "sent_at": [
     "2026-12-13T11:17:25.278Z",
     "2026-12-13T15:17:25.746Z",
     "2026-12-13T16:26:31.288Z",
     "2026-12-14T11:20:21.172Z"
+  ],
+  "skipped": [
+    {"id": 2878, "skipped": true, "skipped_reason": "exclusiva da noite anterior pulada por decisao do Wagner em 2026-12-14 para guardar vagas de push para noticia nova"},
+    {"id": 2879, "skipped": true, "skipped_reason": "exclusiva da noite anterior pulada por decisao do Wagner em 2026-12-14 para guardar vagas de push para noticia nova"}
   ],
   "deals_posted": [
     "free:skull and bones deluxe edition",
