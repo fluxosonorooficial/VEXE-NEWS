@@ -547,5 +547,27 @@
     "has_body": true,
     "has_summary": true,
     "vex_opinion": "Código de criador é pra apoiar quem você gosta, não isca pra item que nem foi anunciado. A Epic fez o mínimo: derrubou o vídeo e avisou que enganar a galera não rola."
+  },
+  {
+    "id": 2914,
+    "title": "Xbox baniu jogadores por conquista de GTA 6 — e a Microsoft admitiu o erro da moderação por IA",
+    "excerpt": "Quem completava o Capítulo 2 de GTA 6 no Xbox podia levar suspensão de 2 dias por causa do nome da conquista compartilhada no perfil. A Microsoft reconheceu a falha e começou a remover as punições.",
+    "body": "Terminar um capítulo da história de GTA 6 virou motivo de punição para parte dos jogadores de Xbox. A conquista liberada ao concluir todas as missões principais do Capítulo 2 tem um nome cheio de palavrões — “T**s Ass Drug Money” — e, por padrão, ela era compartilhada automaticamente no feed de atividades público do perfil. Foi aí que o problema começou.\n\nCom a conquista visível, outros usuários passaram a denunciar os perfis, alguns aparentemente só pela zoeira de testar se o sistema reagia. A moderação automatizada da Microsoft leu os termos ofensivos, não distinguiu uma denúncia legítima de palavrão de um simples desbloqueio de conquista e aplicou suspensões de dois dias. Segundo relatos de afetados, não havia como recorrer de uma punição tão curta, e ela ainda contava como strike na conta — acúmulo que pode levar a banimento permanente.\n\nA revolta se espalhou rápido: jogadores correram para trancar os perfis e apagar a conquista do feed para não virar alvo. Um dos relatos mais compartilhados resumia o absurdo de ser suspenso por dois dias apenas por completar uma missão do jogo, depois de passar mais de uma hora tentando entender o motivo da punição.\n\nAgora a Microsoft reconheceu publicamente o erro. Em comunicado, a empresa afirmou que algumas contas do Xbox foram suspensas incorretamente depois que conquistas contendo palavrões foram compartilhadas automaticamente e denunciadas por outros jogadores, e que já lançou uma correção e começou a remover as suspensões aplicadas por esse motivo.\n\nO caso reacendeu a discussão sobre moderação feita só por IA, sem revisão humana — e também sobre o próprio feed de atividades do Xbox, que já tinha colocado jogadores de Baldur's Gate 3 em encrenca por compartilhar capturas de cenas de sexo. Para quem joga GTA 6 no Xbox, a lição prática continua valendo: vale revisar o que o perfil compartilha publicamente.\n\nFonte de origem: IGN.",
+    "summary": "A moderação por IA do Xbox suspendeu por dois dias jogadores que desbloquearam a conquista do Capítulo 2 de GTA 6, cujo nome tem palavrões e era compartilhado automaticamente no perfil público. Após denúncias em massa e revolta da comunidade, a Microsoft admitiu o erro, lançou uma correção e começou a remover as suspensões.",
+    "key_points": [
+      "A conquista “T**s Ass Drug Money”, do Capítulo 2 de GTA 6, era compartilhada automaticamente no feed público do Xbox",
+      "Denúncias de outros usuários acionaram a moderação por IA, que aplicou suspensões de 2 dias sem apelação",
+      "A punição ainda contava como strike na conta, segundo relatos de jogadores afetados",
+      "A Microsoft admitiu o erro, lançou correção e começou a remover as suspensões indevidas"
+    ],
+    "image": "https://assets-prd.ignimgs.com/2023/12/07/gta6-trailer-4k-00-00-38-29-still001-1701962524689.png",
+    "link": "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "category": "Games",
+    "published_at": "2026-12-14T08:11:17.000Z",
+    "has_body": true,
+    "has_summary": true,
+    "vex_opinion": "O jogador desbloqueia a conquista que a própria plataforma aprovou e ainda leva strike por isso? Moderação por IA sem humano revisando é receita pra injustiça — pelo menos a Microsoft admitiu e corrigiu rápido."
   }
 ]
