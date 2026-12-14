@@ -3281,14 +3281,14 @@ function pushBoxHtml(){
     : on ? 'Desativar notificações'
     : 'Ativar notificações';
   const state = soon ? 'Estamos preparando. Já já dá pra ativar aqui.'
-    : on ? 'Ativado neste aparelho: matéria exclusiva nossa sempre avisa; notícia top, jogo grátis e promoção top também, sem floodar e nada de madrugada. Toque no botão acima para desativar quando quiser.'
+    : on ? 'Ativado neste aparelho: só notícia top, no máximo 3 por dia no total: matéria exclusiva nossa, notícia top, jogo grátis e promoção top, sem floodar e nada de madrugada. Toque no botão acima para desativar quando quiser.'
     : vexPushState === 'blocked' ? 'Libere as notificações nas configurações do navegador/app e volte aqui para ativar.'
     : vexPushState === 'checking' || vexPushState === 'busy' ? 'Um instante…'
     : vexPushState === 'error' ? 'A conexão com o serviço de notificações falhou. Confira a internet e toque em Tentar de novo.'
     : 'Desativado neste aparelho. Toque no botão acima para ativar — dá pra desligar aqui mesmo, quando quiser.';
   const disabled = (soon || vexPushState === 'checking' || vexPushState === 'busy' || vexPushState === 'blocked' || vexPushState === 'unsupported') ? ' disabled' : '';
   return '<div class="push-box"><b>⚡ Só o que é top de verdade</b>'
-    + '<p>Matéria exclusiva nossa sempre avisa. Notícia bombástica, jogo grátis e promoção top também — sem flood e nada de madrugada.</p>'
+    + '<p>Só notícia top, no máximo 3 por dia no total: matéria exclusiva nossa, notícia bombástica, jogo grátis e promoção top — sem flood e nada de madrugada.</p>'
     + status
     + '<button type="button" class="push-toggle' + (on ? ' on' : '') + '" aria-pressed="' + on + '"' + disabled
     + ' onclick="togglePushNotifications()">' + label + '</button>'
@@ -3420,7 +3420,7 @@ if(VEX_ONESIGNAL_APP_ID) vexPushInit();
 <div class="push-invite" id="push-invite" role="dialog" aria-label="Ativar notificações do VEXGAME NEWS">
   <button class="push-invite-x" type="button" onclick="dismissPushInvite()" aria-label="Dispensar convite de notificações">✕</button>
   <h3>🔔 Ative as notificações!</h3>
-  <p>Matéria exclusiva nossa sempre avisa; notícia top, jogo grátis e promoção top também. Sem flood, sem madrugada — e dá pra desligar quando quiser, no sino.</p>
+  <p>Só notícia top, no máximo 3 por dia no total: matéria exclusiva nossa, notícia top, jogo grátis e promoção top também. Sem flood, sem madrugada — e dá pra desligar quando quiser, no sino.</p>
   <div class="push-invite-btns">
     <button class="push-invite-yes" type="button" onclick="acceptPushInvite()">Ativar agora</button>
     <button class="push-invite-no" type="button" onclick="dismissPushInvite()">Agora não</button>
