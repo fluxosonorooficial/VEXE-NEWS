@@ -1179,6 +1179,32 @@ img{max-width:100%}
 }
 </style>
 <style id="mobile-pacote-20261214">/* Mobile 14/12/2026: filtro sólido grudado abaixo do cabeçalho/letreiro (top dinâmico via --header-h), toque 44px+, destaque compacto, leitura confortável. Desktop intacto. */@media(max-width:720px){body header{background:#0b0b14!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}body .filters{position:sticky!important;top:var(--header-h,0px)!important;background:#0b0b14!important;opacity:1!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;z-index:40!important;padding-top:8px!important;padding-bottom:8px!important}body .filters button,body .filters select,body nav.tabs button,body .lang-btn{min-height:44px!important}body .share-ico,body .save-star{width:44px!important;height:44px!important}body .bottom-nav{background:#0d0d1a!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}body .bottom-nav button{min-height:52px!important}body .destaque{padding:14px!important}body .destaque h2{font-size:23px!important;line-height:1.15!important}body .destaque .cover img,body .car-slide .cover img{width:100%!important;height:190px!important;aspect-ratio:auto!important;object-fit:cover!important}body #reader-content p{font-size:17.5px!important;line-height:1.78!important}body #reader .share-btn,body #reader .btn{min-height:48px!important}}@media(min-width:721px) and (max-width:1024px){body .filters{position:sticky!important;top:var(--header-h,0px)!important;background:#0b0b14!important;opacity:1!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;z-index:40!important}body .filters button,body .filters select{min-height:44px!important}}</style>
+<style id="mobile-qualquer-celular-20261214">
+/* ===== QUALQUER CELULAR (14/12/2026, 17:57) =====
+   Complemento ao pacote mobile de hoje cedo, sem desfazer nada dele e sem
+   tocar no desktop (acima de 1024px): larguras reais 320/360-390/430 sem
+   vazar, fonte que escala com a tela (clamp), area segura e toque 44px.
+   Ja existia e foi mantido: viewport-fit=cover, safe-area no topbar, na
+   barra inferior e nos modais, overflow-x contido, lazy+decoding capas. */
+@media (max-width:1024px){
+  img,video,iframe,table,pre{max-width:100%}
+  .grid>*,.deal-grid>*,.destaque>*{min-width:0}
+  .card h3,.destaque h2,.deal-card h3{overflow-wrap:break-word}
+  body .destaque h2{font-size:clamp(20px,6vw,26px)!important;line-height:1.15!important}
+  body .card h3{font-size:clamp(15px,4.4vw,18px);line-height:1.3}
+  body .bottom-nav{padding-bottom:calc(6px + env(safe-area-inset-bottom,0px))!important}
+  body .wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+  body .car-dot{width:44px!important;height:44px!important;background:transparent!important;position:relative;flex:none}
+  body .car-dot::after{content:"";position:absolute;inset:16px;border-radius:50%;background:#555}
+  body .car-dot.on::after{background:#ffd60a}
+  body .car-arrow{min-width:44px;min-height:44px}
+}
+@media (max-width:360px){
+  body .destaque{padding:12px}
+  body .top h1{font-size:20px}
+  body .filters button,body .filters select{padding:10px 12px}
+}
+</style>
 </head>
 <body>
 <div id="abertura" aria-hidden="true">
