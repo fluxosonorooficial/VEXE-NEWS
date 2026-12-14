@@ -794,7 +794,7 @@ function stripGoogleNewsSourceSuffix(title) {
 // descartado — só barra quando há stopwords EN e nenhum marcador PT.
 // Teste em 09/12: 0 títulos realmente em inglês nos 6 feeds.
 // Anti-spam cassino/apostas (Wagner, 14/12/2026): feed comprometido injetou propaganda em inglês; o site não quer nenhuma. Termo forte de cassino/aposta/bônus (PT e EN) no título ou no link bloqueia; no excerpt exige 2 termos distintos, para não derrubar notícia legítima que só mencione o tema de passagem. Matéria própria (VEXGAME NEWS) nunca é bloqueada.
-const GAMBLING_SPAM_RE = /(^|[^a-zà-ÿ0-9])(casino|casinos|cassino|cassinos|aposta|apostas|apostar|betting|bookmaker|bookmakers|slots|slot games|slot machine|slot machines|jackpot|roulette|roleta online|poker online|blackjack|baccarat|free spins|welcome bonus|bonus code|promo code|sign[- ]?up bonus|no deposit|wagering|odds boost|bet365|1xbet|betano|betfair|pixbet|sportingbet|bwin|unibet|pinnacle|tigrinho|fortune tiger|jogo do bicho|caça[- ]?níquel|caca[- ]?niquel)([^a-zà-ÿ0-9]|$)/i;
+const GAMBLING_SPAM_RE = /(^|[^a-zà-ÿ0-9])(casino|casinos|cassino|cassinos|aposta|apostas|apostar|betting|bookmaker|bookmakers|slots|slot games|slot machine|slot machines|jackpot|roulette|roleta online|poker online|blackjack|baccarat|free spins|welcome bonus|bonus code|promo code|sign[- ]?up bonus|no deposit|wagering|odds boost|bet365|1xbet|betano|betfair|pixbet|sportingbet|bwin|unibet|pinnacle|tigrinho|fortune tiger|jogo do bicho|caça[- ]?níquel|caca[- ]?niquel|slot online|online slot|sic bo|tembak ikan|real money|house edge|rtp|gambling|gamble)([^a-zà-ÿ0-9]|$)/i;
 let spamDropped = 0;
 function isGamblingSpam(a) {
   if (!a || a.source === "VEXGAME NEWS") return false;
