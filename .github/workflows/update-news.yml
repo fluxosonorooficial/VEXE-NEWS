@@ -85,6 +85,56 @@ jobs:
             echo "Nenhuma matéria nova. Nada para publicar."
           else
             git commit -m "Atualização automática das notícias — $(date -u +'%Y-%m-%d %H:%M UTC')"
-            git push
+            ok=0
+            for i in 1 2 3; do
+              if git push; then ok=1; break; fi
+              echo "push rejeitado (commit concorrente?) - rebase e tenta de novo ($i/3)"
+              git pull --rebase origin main || { git rebase --abort || true; break; }
+            done
+            [ "$ok" = 1 ]
             echo "Site atualizado. O GitHub Pages reconstrói em 1 a 3 minutos."
           fi
+
+      # Anti-repostagem: se a rodada falhar DEPOIS de postar no Discord/push
+      # (ex.: push rejeitado em 14/12/2026 18:36), o estado ja gravado no
+      # arquivo pelo script e commitado aqui, mesclado com o da main.
+      # Sem isso a rodada seguinte reposta o mesmo resumo (slot nao gravado).
+      - name: Salvar estado Discord/push (se a rodada falhar)
+        if: failure()
+        run: |
+          git config user.name "vexgame-bot"
+          git config user.email "bot@vexgamenews.com.br"
+          mkdir -p /tmp/estado-local
+          for f in discord-posted.json push-posted.json; do [ -f "$f" ] && cp "$f" "/tmp/estado-local/$f" || true; done
+          git fetch origin main
+          git checkout -B resgate-estado origin/main
+          python3 - <<'PYEOF'
+          import json, os
+          for f in ['discord-posted.json','push-posted.json']:
+              local_path='/tmp/estado-local/'+f
+              if not os.path.exists(local_path): continue
+              try: local=json.load(open(local_path))
+              except Exception: continue
+              try: atual=json.load(open(f))
+              except Exception: atual={}
+              if not isinstance(local,dict) or not isinstance(atual,dict): continue
+              for k,v in local.items():
+                  if isinstance(v,list):
+                      base=atual.get(k) if isinstance(atual.get(k),list) else []
+                      atual[k]=base+[x for x in v if x not in base]
+                  elif isinstance(v,dict):
+                      base=atual.get(k) if isinstance(atual.get(k),dict) else {}
+                      base.update(v); atual[k]=base
+                  elif v:
+                      atual[k]=v
+              json.dump(atual,open(f,'w'),ensure_ascii=False,indent=2)
+              open(f,'a').write(chr(10))
+          PYEOF
+          git add discord-posted.json push-posted.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Estado ja estava gravado na main."; exit 0; fi
+          git commit -m "chore(discord): grava estado apos falha da rodada (anti-repostagem)"
+          for i in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            git pull --rebase origin main || { git rebase --abort || true; break; }
+          done
+          exit 1
