@@ -1909,7 +1909,12 @@ function destaqueWhy(d){
   if (hit) reasons.push('grande tema: ' + hit);
   if (d.body > 700) reasons.push('matéria completa em português');
   if (d.ageH < 24) reasons.push('publicada hoje');
-  return 'Por que é destaque: ' + reasons.join(' • ') + '.';
+  // 14/12/2026 (Wagner): no lugar do "Por que é destaque", mostrar a data/hora de publicação.
+  const dt = new Date(a.published_at);
+  if (isNaN(dt)) return '';
+  const partes = new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/Sao_Paulo', day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(dt);
+  const p = {}; partes.forEach(x => { p[x.type] = x.value; });
+  return 'Publicada em ' + p.day + '/' + p.month + '/' + p.year + ' às ' + p.hour + ':' + p.minute + ' (Brasília)';
 }
 
 /* Tema/cor do selo de categoria do card (por categoria e palavras do título) */
