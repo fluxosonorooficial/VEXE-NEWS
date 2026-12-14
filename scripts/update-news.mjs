@@ -1676,6 +1676,8 @@ function buildSharePage(a, fullEntry, related) {
   const pageUrl = `${SITE_URL}/noticia/${a.id}/`;
   const target = `${SITE_URL}/?noticia=${a.id}`;
   const t = esc(title), d = esc(desc), img = esc(image), twImg = esc(shareTwitterImage(a));
+  const rawImg = /^https?:[/][/]/i.test(String(a.image || "")) ? esc(String(a.image).replace(/'/g, "%27")) : ""; // fallback: se o proxy weserv falhar, a capa troca para a URL original
+  const coverOnError = rawImg && rawImg !== img ? " onerror=\"this.onerror=null;this.src='" + rawImg + "'\"" : "";
   const f = fullEntry || {};
   const exclusive = a.source === "VEXGAME NEWS";
   const dateBrt = new Date(a.published_at).toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" });
@@ -1731,7 +1733,7 @@ function buildSharePage(a, fullEntry, related) {
 <div class="badges">${badgesHtml}</div>
 <h1>${t}</h1>
 <p class="byline">Por <strong>Redação VEXGAME NEWS</strong> • ${dateBrt} (Brasília)</p>
-<img class="cover" src="${img}" alt="${t}" width="1200" height="630">
+<img class="cover" src="${img}" alt="${t}" width="1200" height="630"${coverOnError}>
 ${summaryHtml}
 ${keyHtml}
 <div class="body">${bodyHtml}</div>
@@ -1757,7 +1759,17 @@ async function ensureOgImages(articles) {
     const url = shareOgImage(a);
     if (!url || url.includes("/og/")) continue;
     try {
-      const res = await fetch(url, { signal: AbortSignal.timeout(10000) });
+      const res = await fetch(url, { signal: AbortSignal.timeout(10000) }).catch(() => null);
+      if (!res || !res.ok) { // weserv pode bloquear o host (ex.: Nintendo Life, 14/12/2026): baixa a original e hospeda aqui
+        const raw = String(a.image || "");
+        if (!/^https?:[/][/]/i.test(raw)) continue;
+        const r2 = await fetch(raw, { signal: AbortSignal.timeout(10000) }).catch(() => null);
+        if (!r2 || !r2.ok) continue;
+        const buf2 = Buffer.from(await r2.arrayBuffer());
+        if (buf2.length < 3000 || buf2[0] !== 0xff || buf2[1] !== 0xd8) continue;
+        mkdirSync(join(ROOT, "og"), { recursive: true });
+        writeFileSync(file, buf2); done++; continue;
+      }
       if (!res.ok) continue;
       const buf = Buffer.from(await res.arrayBuffer());
       if (buf.length < 3000 || buf[0] !== 0xff || buf[1] !== 0xd8) continue;
