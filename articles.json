@@ -1,5 +1,117 @@
 [
   {
+    "category": "Games",
+    "excerpt": "O julgamento terminou na véspera do lançamento de GTA 6 e ainda não tem decisão. Um advogado trabalhista ouvido pela Eurogamer estima veredito possivelmente antes do Natal, mas considera janeiro mais provável.",
+    "has_body": true,
+    "has_summary": true,
+    "image": "https://assetsio.gnwcdn.com/iwgb-rockstar-tribunal.jpg?width=1200&quality=85&format=jpg",
+    "link": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "Tribunal dos demitidos de GTA 6 segue sem veredito e decisão pode ficar para janeiro",
+    "id": 3689,
+    "published_at": "2026-12-15T20:15:53.000Z",
+    "has_gallery": false
+  },
+  {
+    "category": "Games",
+    "excerpt": "Taylor Kurosaki, veterano da Naughty Dog e da Infinity Ward, afirmou que o estúdio That's No Moon não tem nada a perder com Crossfire, jogo tático single-player previsto para 2027 no PS5, Xbox Series e PC.",
+    "has_body": true,
+    "has_summary": true,
+    "image": "https://assets-prd.ignimgs.com/2026/12/11/crossfire-1796974864341.jpg",
+    "link": "https://www.ign.com/articles/ex-naughty-dog-infinity-ward-director-says-we-have-nothing-to-lose-as-his-new-game-crossfire-aims-to-reinvent-the-third-person-cover-based-shooter",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "Diretor de Uncharted e Call of Duty diz que Crossfire quer reinventar o shooter de cobertura",
+    "id": 3690,
+    "published_at": "2026-12-15T20:15:53.000Z",
+    "has_gallery": false
+  },
+  {
+    "id": 3691,
+    "title": "Netflix prepara documentário de quatro episódios sobre Johnny Depp",
+    "excerpt": "Johnny Depp vai abrir seu arquivo pessoal para um documentário sobre sua vida e carreira, ainda sem título e previsto para chegar à Netflix em 2027.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Séries",
+    "published_at": "2026-12-15T20:13:09.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/netflix-prepara-documentario-de-quatro-episodios-sobre-johnny-depp",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/netflix-prepara-documentario-de-quatro-episodios-sobre-johnny-depp-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3692,
+    "title": "DC revela novo visual de Diana adolescente em série ambientada no século 31",
+    "excerpt": "A DC apresentou uma nova versão de Diana adolescente para a série em quadrinhos Wonder Woman and the Pantheon of Super-Heroes, uma história Elseworlds ambientada no século 31.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-15T20:12:10.000Z",
+    "link": "https://criticalhits.com.br/quadrinhos/dc-revela-novo-visual-de-diana-adolescente-em-serie-ambientada-no-seculo-31",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dc-revela-novo-visual-de-diana-adolescente-em-serie-ambientada-no-seculo-31-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3693,
+    "title": "The Duskbloods já roda no PC em 4K a 60 FPS por emulação",
+    "excerpt": "The Duskbloods já pode ser executado no PC em 4K a 60 FPS, apesar de ser anunciado como exclusivo do Nintendo Switch 2.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T20:10:12.000Z",
+    "link": "https://criticalhits.com.br/games/the-duskbloods-ja-roda-no-pc-em-4k-a-60-fps-por-emulacao",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-duskbloods-ja-roda-no-pc-em-4k-a-60-fps-por-emulacao-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3694,
+    "title": "Marvel já filmou cenas de Vingadores: Guerras Secretas, embora produção só comece no início de 2027",
+    "excerpt": "O chefe da Marvel Studios, Kevin Feige, confirmou que o trabalho em Guerras Secretas já começou",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T20:01:01.000Z",
+    "link": "https://br.ign.com/avengers-secret-wars/158556/marvel-ja-filmou-cenas-de-vingadores-guerras-secretas-embora-producao-so-comece-no-inicio-de-2027",
+    "image": "https://sm.ign.com/ign_br/news/m/marvel-has/marvel-has-already-shot-scenes-from-avengers-secret-wars-des_zycr.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3697,
+    "title": "Oscar 2027 deixa Feito Pipa fora da pré-lista de Filme Internacional",
+    "excerpt": "Oscar 2027 não terá o brasileiro Feito Pipa na pré-lista de Melhor Filme Internacional. O longa ficou de fora dos 15 títulos que seguem na disputa pela indicação, anunciados junto às listas prévias de outras 11.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-15T19:51:47.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/oscar-2027-deixa-feito-pipa-fora-da-pre-lista-de-filme-internacional",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/oscar-2027-deixa-feito-pipa-fora-da-pre-lista-de-filme-internacional-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3698,
+    "title": "Vingadores: Doutor Destino terá orçamento de US$ 400 milhões",
+    "excerpt": "O orçamento de US$ 400 milhões coloca Vingadores: Doutor Destino entre as produções mais caras da Marvel Studios. O valor foi informado pela Variety, enquanto a estreia do filme está marcada para 16 de dezembro de 2026.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-15T19:50:31.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/vingadores-doutor-destino-tera-orcamento-de-us-400-milhoes",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-doutor-destino-tera-orcamento-de-us-400-milhoes-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 3677,
     "title": "Epic Games libera Skull and Bones de graça por tempo limitado",
     "excerpt": "Skull and Bones pode ser resgatado de graça na Epic Games Store até quinta-feira (17), às 13h. A oferta inclui a Deluxe Edition e, depois de adicionado à conta dentro do prazo, o jogo permanece na biblioteca.",
@@ -23,34 +135,6 @@
     "published_at": "2026-12-15T19:40:33.000Z",
     "link": "https://criticalhits.com.br/games/vampire-crawlers-ganha-desconto-de-20-na-steam-por-tempo-limitado",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vampire-crawlers-ganha-desconto-de-20-na-steam-por-tempo-limitado-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3679,
-    "title": "World of Warcraft: Forever recebe evento Véu de Inverno até janeiro",
-    "excerpt": "O evento Véu de Inverno começou em World of Warcraft: Forever nesta terça-feira, 15 de dezembro, e ficará disponível até 2 de janeiro de 2027.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T19:38:46.000Z",
-    "link": "https://criticalhits.com.br/games/world-of-warcraft-forever-recebe-evento-veu-de-inverno-ate-janeiro",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/world-of-warcraft-forever-recebe-evento-veu-de-inverno-ate-janeiro-featured-scaled.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3680,
-    "title": "Os 15 Jogos da Square Enix para PC com Até 82% de Desconto",
-    "excerpt": "Os jogos da Square Enix estão com descontos de até 82% na GOG, incluindo RPGs como Octopath Traveler II, Trials of Mana e títulos da franquia Final Fantasy.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-15T19:24:34.000Z",
-    "link": "https://criticalhits.com.br/games/os-15-jogos-da-square-enix-para-pc-com-ate-82-de-desconto",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2023/03/octopath-traveler-2-cover.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -262,6 +346,20 @@
     "link": "https://criticalhits.com.br/games/ps5-recebe-cast-n-chill-em-21-de-dezembro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ps5-recebe-cast-n-chill-em-21-de-dezembro-featured.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3702,
+    "title": "Until Dawn 2 State of Play June 2026 Reveal Trailer - Screenshots",
+    "excerpt": "Confira a matéria completa na fonte original — o link está no final desta página.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Trailers",
+    "published_at": "2026-12-15T18:35:38.000Z",
+    "link": "https://br.ign.com/until-dawn-2/158550/until-dawn-2-state-of-play-june-2026-reveal-trailer-screenshots",
+    "image": "https://sm.ign.com/ign_br/gallery/u/until-dawn/until-dawn-2-state-of-play-june-2026-reveal-trailer-screensh_wee5.jpg",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -501,7 +599,13 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2025/02/spider-man-2-chamada-640x400.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/os-15-jogos-da-square-enix-para-pc-com-ate-82-de-desconto"
+      }
+    ]
   },
   {
     "id": 3647,
@@ -2302,6 +2406,10 @@
       {
         "source": "Critical Hits",
         "url": "https://criticalhits.com.br/games/world-of-warcraft-forever-encontra-sua-primeira-arma-lendaria"
+      },
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/world-of-warcraft-forever-recebe-evento-veu-de-inverno-ate-janeiro"
       }
     ]
   },
@@ -3077,82 +3185,6 @@
     "published_at": "2026-12-14T22:07:58.000Z",
     "link": "https://criticalhits.com.br/games/frostpunk-2-recebe-dlc-the-surge-ambientado-no-vale-de-tesla",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/frostpunk-2-recebe-dlc-the-surge-ambientado-no-vale-de-tesla-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3224,
-    "title": "Final Fantasy VII Rebirth agora tem clima dinâmico e ciclo de dia e noite graças a mod gratuito",
-    "excerpt": "Chuvas e tempestades de areia podem alterar em 20% o dano de determinadas magias.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-14T22:01:45.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/mod-final-fantasy-vii-rebirth-clima-dinamico",
-    "image": "https://i.ytimg.com/vi/826FQYM-Dzs/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3225,
-    "title": "Veja o trailer de lançamento do DLC The Surge de Frostpunk 2; já disponível",
-    "excerpt": "A 11 bit studios u que o DLC The Surge de Frostpunk 2 está disponível. Veja o trailer de lançamento e os detalhes a seguir. [PS Store BR] Frostpunk 2: The Surge – R$ 73,90 Descrição: Domina a energia elétrica. Nav",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-14T22:01:36.000Z",
-    "link": "https://psxbrasil.com.br/veja-o-trailer-de-lancamento-do-dlc-the-surge-de-frostpunk-2-ja-disponivel",
-    "image": "https://i.ytimg.com/vi/6CrZkw6XRbQ/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "PSX Brasil",
-        "url": "https://psxbrasil.com.br/veja-o-trailer-de-lancamento-de-stardust-wish-of-witch-ja-disponivel"
-      }
-    ]
-  },
-  {
-    "id": 3228,
-    "title": "Larian define data para mostrar 90 minutos do gameplay de Divinity",
-    "excerpt": "Uma apresentação extensa de Divinity vai acontecer durante o evento PAX East",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T21:54:36.000Z",
-    "link": "https://www.adrenaline.com.br/games/larian-define-data-para-mostrar-90-minutos-do-gameplay-de-divinity",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Larian-Data-Gameplay-Divinity-640x400.jpeg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3229,
-    "title": "Fãs de Zelda questionam performance de Pedro Eustache no The Game Awards",
-    "excerpt": "A performance de Pedro Eustache com uma ocarina durante o medley de The Game Awards 2026 dividiu fãs de Zelda. Conhecido como “Flute Guy”, o músico tocou o instrumento azul enquanto a orquestra apresentava uma música de",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T21:53:11.000Z",
-    "link": "https://criticalhits.com.br/games/fas-de-zelda-questionam-performance-de-pedro-eustache-no-the-game-awards",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/fas-de-zelda-questionam-performance-de-pedro-eustache-no-the-game-awards-featured-scaled.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3230,
-    "title": "Votação do TOTY de EA Sports FC 27 está disponível",
-    "excerpt": "A EA Sports u que a votação da Seleção do Ano (TOTY) de EA Sports FC 27 está disponível, convidando a comunidade do futebol a votar nos atletas que, em sua opinião, mais impressionaram nos últimos 12 meses. A prem",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T21:51:50.000Z",
-    "link": "https://psxbrasil.com.br/votacao-do-toty-de-ea-sports-fc-27-esta-disponivel",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/EA-Sports-FC-27-TOTY.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
