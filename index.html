@@ -1633,7 +1633,7 @@ function dealShareLine(d){
   if(d.saleLabel==='GRÁTIS' || d.discount>=100) return d.title + ', GRÁTIS! Resgate no VEXGAME NEWS';
   return d.title + ', grátis para jogar';
 }
-function dealShareRow(d){
+function dealShareRow(d,compact){
   const slug = slugify(d.title);
   const url = dealUrl(slug);
   const text = dealShareLine(d) + ': VEXGAME NEWS';
