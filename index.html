@@ -2289,7 +2289,7 @@ function openArticle(id){
     <div class="meta">${a.source==='VEXGAME NEWS'?'<span class="src-own">⭐ EXCLUSIVO VEXGAME NEWS</span><span class="rev-mini" title="Matéria revisada • prova e fonte linkadas">✅ Revisada</span>':`<span class="src">${esc(a.source.toUpperCase())}</span>`}<span>${esc(a.category)}</span><span>${relTime(a.published_at)}</span>${a.source==='VEXGAME NEWS'?'<span>Por <b>Redação VEXGAME NEWS</b></span>':''}</div>
     <h2>${esc(a.title)}</h2>
     <button class="save-btn big${isSaved(a.id)?' saved':''}" id="reader-save-btn" type="button" onclick="toggleSave(${a.id})">${isSaved(a.id)?'★ Salvo':'☆ Salvar'}</button>
-    ${a.image?`<div class="cover reader-cover"><img src="${esc(a.image)}" alt="" loading="lazy" decoding="async" width="640" height="360" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>`:''}
+    ${a.image?`<div class="cover reader-cover"><img src="${imgProxy(a.image,1200)}" data-orig="${esc(a.image)}" alt="" loading="lazy" decoding="async" width="640" height="360" referrerpolicy="no-referrer" onerror="coverFallback(this,${a.id},this.dataset.orig)"></div>`:''}
     ${summary}${kps}${body}${galleryHtml(f)}${vexOpinion(a,f)}${relatedVexVideo(a)}
     ${!body?'<p style="color:var(--muted)">Esta matéria está em resumo aqui no VEXGAME NEWS. Para ler o texto completo, toque no botão da fonte original abaixo.</p>':''}
     <div class="share-block"><b>📣 Compartilhar esta matéria com seus amigos:</b><div class="share-row">${shareRow(a.id, false)}</div><p class="share-note">No Instagram, toque no botão e escolha: mandar no Direct ou postar nos Stories 📸</p></div>
