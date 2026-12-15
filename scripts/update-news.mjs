@@ -736,7 +736,7 @@ function parseFeed(xml, source, opts = {}) {
     // — o description do Adrenaline, por exemplo, é só um teaser de 119
     // caracteres, enquanto o content:encoded tem 17 parágrafos.
     const rawBodyHtml = tag(b, "content:encoded") || rawDesc;
-    const excerpt = stripHtml(rawDesc).slice(0, 220);
+    const excerpt = trimToSentence(stripHtml(rawDesc), 220);
     if (isGamblingSpam({ title, excerpt, link, source })) { spamDropped++; continue; }
     const pubRaw = tag(b, "pubDate") || tag(b, "updated") || tag(b, "dc:date") || "";
     const parsed = pubRaw ? new Date(pubRaw) : new Date();
@@ -1093,7 +1093,7 @@ function parseYoutubeFeed(xml, source, opts = {}) {
     items.push({
       video_id: videoId,
       title,
-      excerpt: clean.slice(0, 220),
+      excerpt: trimToSentence(clean, 220),
       source,
       source_br: Boolean(opts.br),
       // Link curto: o id vai no CAMINHO e sobrevive ao normalizeLink()
@@ -1310,6 +1310,9 @@ function isGenericListicle(a) {
   return pats.some((r) => r.test(t));
 }
 const BOILERPLATE_RES = [
+  /MeuPlayStation\s*\|\s*Tudo sobre PS5 e PS4 no Brasil/gi,
+  /\b[^|\n]{2,40}\|\s*Tudo sobre[^.\n]{0,80}/gi,
+  /O post .{0,160}?apareceu primeiro em [^.\n]+\.?/gi,
   /\bAdicion(?:ar|e)\s+\S+(?:\s+\S+)?\s+no Google(?:\s+Not[ií]cias)?\b/gi,
   /\bSiga(?:-nos| o| a)?\s+[^.!?]{0,40}?\bno Google(?:\s+Not[ií]cias)?\b/gi,
   /\bReceba as melhores ofertas.*?WhatsApp\s*Telegram\b/gi,
@@ -1340,19 +1343,23 @@ function cleanBoilerplate(text) {
   }).filter((p) => p && p.length > 2 && !BOILERPLATE_PARA_RES.some((re) => re.test(p)));
   return paras.join('\n\n');
 }
+function trimToSentence(text,max){const t=String(text||'').replace(/\s+/g,' ').trim();if(t.length<=max)return t;const cut=t.slice(0,max);const end=Math.max(cut.lastIndexOf('. '),cut.lastIndexOf('! '),cut.lastIndexOf('? '));if(end>max*0.45)return cut.slice(0,end+1);const sp=cut.lastIndexOf(' ');return (sp>0?cut.slice(0,sp):cut).replace(/[,;:]$/,'')+'.'}
+function completeSentence(text){let t=String(text||'').trim().replace(/(\.\.\.|…)+$/,'').trim();if(!t)return '';if(/[.!?]$/.test(t))return t;const end=Math.max(t.lastIndexOf('. '),t.lastIndexOf('! '),t.lastIndexOf('? '));if(end>40)return t.slice(0,end+1);return t}
+function titleBigrams(title){const w=normText(title).split(' ').filter(Boolean);const out=new Set();for(let i=0;i<w.length-1;i++)out.add(w[i]+' '+w[i+1]);return out}
+function duplicatesExclusiveTopic(article,pool,manualById){if(!article||article.source==='VEXGAME NEWS'||(manualById&&manualById.has(String(article.id))))return false;const mine=titleBigrams(article.title);if(mine.size<2)return false;const now=Date.now();for(const ex of pool||[]){const isEx=ex.source==='VEXGAME NEWS'||(manualById&&manualById.has(String(ex.id)));if(!isEx||String(ex.id)===String(article.id))continue;const when=Date.parse(ex.published_at||ex.date||'');if(!isNaN(when)&&now-when>7*86400000)continue;const theirs=titleBigrams(ex.title);let shared=0;for(const b of mine)if(theirs.has(b))shared++;if(shared>=2)return true}return false}
 function cleanFullEntry(f) {
   if (!f) return f;
   const before = JSON.stringify(f);
-  f.summary = cleanBoilerplate(f.summary || '');
+  f.summary = completeSentence(cleanBoilerplate(f.summary || ''));
   const sumN = normText(f.summary);
   const seen = new Set();
-  f.key_points = (Array.isArray(f.key_points) ? f.key_points : []).map((k) => cleanBoilerplate(k)).filter((k) => {
+  f.key_points = (Array.isArray(f.key_points) ? f.key_points : []).map((k) => completeSentence(cleanBoilerplate(k))).filter((k) => {
     const n = normText(k); if (/NOME DO JOGO|VALOR COM DESCONTO/i.test(k) || (k.match(/R\$/g)||[]).length>=3) return false; if (!k || seen.has(n)) return false; seen.add(n);
     if (sumN && (sumN.includes(n) || n.includes(sumN))) return false;
     return true;
   });
   const seenP = new Set();
-  const paras = cleanBoilerplate(f.body || '').split(/\n\s*\n/).filter((p) => {
+  const seenUrls = new Set(); const paras = cleanBoilerplate(f.body || '').split(/\n\s*\n/).filter((p) => { const t = p.trim(); if (/^https?:\/\/\S+$/.test(t)) return false; const urls = t.match(/https?:\/\/[^\s)]+/g) || []; if (urls.length && urls.every((u) => seenUrls.has(u)) && t.length < 220) return false; urls.forEach((u) => seenUrls.add(u));
     const n = normText(p); if (!n || seenP.has(n)) return false; seenP.add(n);
     if (sumN && (n === sumN || n.startsWith(sumN.slice(0, 120)) || sumN.startsWith(n.slice(0, 120)))) return false;
     return true;
@@ -2394,6 +2401,9 @@ async function main() {
   // acima garante que a remoção seja gravada nesta rodada.
   const spamExisting = existing.filter((a) => isGamblingSpam(a));
   const genericRemoved = existing.filter((a) => isGenericListicle(a) && !manualById.has(String(a.id)));
+    const topicDupRemoved = existing.filter((a) => !genericRemoved.includes(a) && duplicatesExclusiveTopic(a, existing, manualById));
+    if (topicDupRemoved.length) console.log('Duplicada de exclusiva recente removida: ' + topicDupRemoved.map((a) => a.id + ' ' + a.title).join(' | '));
+    existing = existing.filter((a) => !topicDupRemoved.includes(a)); for (const a of topicDupRemoved) { delete existingFull[String(a.id)]; if (!DRY_RUN) rmSync(join(ROOT, 'noticia', String(a.id)), { recursive: true, force: true }); }
   if (genericRemoved.length) console.log(`Listas genericas removidas (Filmes/Series/Animes): ${genericRemoved.length} - ` + genericRemoved.map((a) => a.title).join(' | '));
   existing = existing.filter((a) => !genericRemoved.includes(a)); for (const a of genericRemoved) { delete existingFull[String(a.id)]; if (!DRY_RUN) rmSync(join(ROOT, 'noticia', String(a.id)), { recursive: true, force: true }); }
   if (spamExisting.length) {
@@ -2752,7 +2762,7 @@ async function main() {
   if (spamDropped) console.log(`  Anti-spam cassino/apostas: ${spamDropped} item(ns) de feed descartado(s) na entrada.`);
   const spamNew = translated.filter((a) => isGamblingSpam(a));
   if (spamNew.length) console.log(`  Anti-spam cassino/apostas: ${spamNew.length} item(ns) novo(s) descartado(s) antes de publicar.`);
-  const translatedClean = translated.filter((a) => !isGamblingSpam(a) && !isGenericListicle(a));
+  const translatedClean = translated.filter((a) => !isGamblingSpam(a) && !isGenericListicle(a) && !duplicatesExclusiveTopic(a, [...existing, ...manualArticles], manualById));
   const byIdFinal = new Map();
   for (const a of [...translatedClean, ...manualArticles, ...existing.filter((x) => !manualById.has(String(x.id)))]) {
     if (!byIdFinal.has(String(a.id))) byIdFinal.set(String(a.id), a); // sem duplicar id
