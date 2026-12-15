@@ -139,6 +139,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://vexgamenews.com.br/noticia/3761/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://vexgamenews.com.br/noticia/3703/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
@@ -337,6 +343,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://vexgamenews.com.br/noticia/3767/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://vexgamenews.com.br/noticia/3702/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
@@ -344,6 +356,18 @@
   </url>
   <url>
     <loc>https://vexgamenews.com.br/noticia/3757/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vexgamenews.com.br/noticia/3768/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vexgamenews.com.br/noticia/3769/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1280,30 +1304,6 @@
   </url>
   <url>
     <loc>https://vexgamenews.com.br/noticia/3289/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://vexgamenews.com.br/noticia/3290/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://vexgamenews.com.br/noticia/3291/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://vexgamenews.com.br/noticia/3277/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://vexgamenews.com.br/noticia/3278/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
