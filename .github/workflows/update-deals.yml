@@ -1,7 +1,7 @@
 # .github/workflows/update-deals.yml
-# Atualização automática das PROMOÇÕES do VEXGAME NEWS — 2 vezes por dia.
+# Atualização automática das PROMOÇÕES do VEXGAME NEWS — a cada 30 minutos.
 #
-# O que acontece em cada rodada (09:00 e 13:30 de Brasília, 12:00 e 16:30 UTC):
+# O que acontece em cada rodada (a cada 30 minutos, minutos 02 e 32):
 #   1. Roda scripts/update-deals.mjs, que busca ofertas reais na hora:
 #      Steam Brasil (preços em R$), Nuuvem (preços em R$), Instant Gaming
 #      (preços em EUR convertidos pela taxa BRL da própria loja), jogos
@@ -13,9 +13,7 @@
 # Tudo em reais (R$): não há seção em dólar nem conversão de câmbio — a
 # única conversão é EUR→BRL na Instant Gaming, pela taxa publicada pela
 # própria loja e conferida a cada rodada.
-# A rodada das 13:30 existe porque a Epic revela o jogo grátis novo toda
-# quinta às 13:00 — depois da rodada das 9h. O workflow de notícias
-# continua separado, a cada 15 minutos.
+# Rodando a cada 30 minutos, o grátis novo da Epic (quinta às 13:00) entra na rodada seguinte, e oferta que expira sai logo. O workflow de notícias continua separado, a cada 15 minutos.
 #
 # Observações honestas:
 #   - O cron do GitHub Actions não é um relógio exato: em horários de pico
@@ -29,9 +27,8 @@ name: Atualizar promoções do VEXGAME NEWS
 
 on:
   schedule:
-    # 2 vezes por dia: às 09:00 de Brasília (12:00 UTC) e às 13:30 (16:30 UTC).
-    - cron: "0 12 * * *"
-    - cron: "30 16 * * *"
+    # A cada 30 minutos (minutos 02 e 32, fora do pico do minuto 00).
+    - cron: "2,32 * * * *"
   workflow_dispatch: # permite rodar manualmente em Actions > Run workflow
     inputs:
       teste_push:
