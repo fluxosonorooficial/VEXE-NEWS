@@ -1,5 +1,33 @@
 [
   {
+    "id": 3418,
+    "title": "Kevin Feige coloca X-Men no início da Saga dos Mutantes",
+    "excerpt": "Kevin Feige confirmou que X-Men será o ponto de partida da Saga dos Mutantes no MCU, com estreia marcada para 5 de maio de 2028.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-15T06:18:22.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/kevin-feige-coloca-x-men-no-inicio-da-saga-dos-mutantes",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/cena-pos-creditos-de-spider-man-brand-new-day-sugere-trama-dos-x-men-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3419,
+    "title": "Mina the Hollower desafia expectativas de fãs de Zelda, diz estúdio",
+    "excerpt": "Mina the Hollower tem visual inspirado em The Legend of Zelda: Link’s Awakening, mas suas mecânicas seguem outro caminho.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T06:17:12.000Z",
+    "link": "https://criticalhits.com.br/games/mina-the-hollower-desafia-expectativas-de-fas-de-zelda-diz-estudio",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/nuuvem-reduz-preco-de-mina-the-hollower-apos-premio-no-tga-2026-2.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "category": "Games",
     "excerpt": "Jack O'Hara contou que o estúdio pensou em deixar o mapa clássico de fora para abrir espaço a ideias novas, mas temeu dividir os jogadores.",
     "has_body": true,
@@ -28,6 +56,20 @@
     "has_gallery": false
   },
   {
+    "id": 3421,
+    "title": "Fortnite Infinite – Como resolver o enigma da cachoeira secreta",
+    "excerpt": "Para resolver o enigma da cachoeira secreta em Fortnite Infinite, vá até a queda-d’água perto do ponto de interesse Rifted Relics.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T06:15:32.000Z",
+    "link": "https://criticalhits.com.br/dicas/fortnite-infinite-como-resolver-o-enigma-da-cachoeira-secreta",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/fortnite-infinite-como-resolver-o-enigma-da-cachoeira-secreta-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 3405,
     "title": "Fortnite Infinite – Como Resolver o Quebra-cabeça Secreto do Alvo",
     "excerpt": "Para resolver o quebra-cabeça do alvo em Fortnite Infinite, você precisa sair da Plataforma de Lançamento (Launch Pad) no alto da muralha de Wallside Watch e planar até o alvo no chão, perto de Rifted Relics.",
@@ -39,21 +81,13 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/fortnite-infinite-como-resolver-o-quebra-cabeca-secreto-do-alvo-featured.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3406,
-    "title": "Fortnite Infinite – Como Resolver o Enigma do Peixe em Rifted Relics",
-    "excerpt": "Para resolver o enigma do peixe em Fortnite Infinite, encontre o peixe empalhado no prédio principal de Rifted Relics e use um gesto diante dele.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T06:14:03.000Z",
-    "link": "https://criticalhits.com.br/dicas/fortnite-infinite-como-resolver-o-enigma-do-peixe-em-rifted-relics",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/fortnite-infinite-como-resolver-o-enigma-do-peixe-em-rifted-relics-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/dicas/fortnite-infinite-como-resolver-o-enigma-do-peixe-em-rifted-relics"
+      }
+    ]
   },
   {
     "id": 3407,
@@ -123,21 +157,13 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gta-6-como-encontrar-e-cacar-o-snapmatic-buck-featured-scaled.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3414,
-    "title": "GTA 6 – Como encontrar e caçar o urso-negro Snapmatic",
-    "excerpt": "Para encontrar o urso-negro Snapmatic em GTA 6, procure na parte sul do distrito de Hamlet, no condado de South Vice Dale.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T06:12:40.000Z",
-    "link": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-cacar-o-urso-negro-snapmatic",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gta-6-como-encontrar-e-cacar-o-urso-negro-snapmatic-featured-scaled.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-cacar-o-urso-negro-snapmatic"
+      }
+    ]
   },
   {
     "id": 3415,
@@ -163,6 +189,20 @@
     "published_at": "2026-12-15T06:08:38.000Z",
     "link": "https://criticalhits.com.br/games/10-million-pixels-desafia-jogadores-a-encontrar-um-pixel-dourado-entre-10-milhoes",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-million-pixels-desafia-jogadores-a-encontrar-um-pixel-dourado-entre-10-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3424,
+    "title": "World of Warcraft: Forever – Como usar o Warcraft Logs em raids",
+    "excerpt": "Para entender por que uma raid terminou em wipe e descobrir onde melhorar, você pode analisar os registros de combate de World of Warcraft: Forever no Warcraft Logs em raids.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T06:07:59.000Z",
+    "link": "https://criticalhits.com.br/dicas/world-of-warcraft-forever-como-usar-o-warcraft-logs-em-raids",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/world-of-warcraft-forever-como-usar-o-warcraft-logs-em-raids-featured.png",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -387,6 +427,20 @@
     "published_at": "2026-12-15T01:54:47.000Z",
     "link": "https://psxbrasil.com.br/onimusha-way-of-the-sword-recebe-traje-gratuito-para-celebrar-vendas",
     "image": "https://i.ytimg.com/vi/fEwTdfLvBSw/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3425,
+    "title": "Jogos da Capcom para PC em oferta com até 84% de desconto",
+    "excerpt": "Os interessados podem aproveitar as ofertas da GOG por tempo limitado, até que novos jogos entrem em promoção",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-15T01:43:02.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/resident-evil-e-outros-jogos-para-pc-em-oferta-com-ate-84-de-desconto",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/devil-may-cry-4-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
