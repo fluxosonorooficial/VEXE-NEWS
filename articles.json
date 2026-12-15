@@ -1,5 +1,19 @@
 [
   {
+    "id": 3462,
+    "title": "Os 15 Jogos Encerrados pela Electronic Arts em 2026",
+    "excerpt": "A Electronic Arts encerrou 15 jogos em 2026, incluindo títulos que perderam todos os recursos online e outros afetados apenas em consoles específicos.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T08:00:29.000Z",
+    "link": "https://criticalhits.com.br/games/os-15-jogos-encerrados-pela-electronic-arts-em-2026",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-15-jogos-encerrados-pela-electronic-arts-em-2026-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 3418,
     "title": "Kevin Feige coloca X-Men no início da Saga dos Mutantes",
     "excerpt": "Kevin Feige confirmou que X-Men será o ponto de partida da Saga dos Mutantes no MCU, com estreia marcada para 5 de maio de 2028.",
@@ -56,20 +70,6 @@
     "has_gallery": false
   },
   {
-    "id": 3458,
-    "title": "Fortnite Infinite – Como resolver o enigma da cachoeira secreta",
-    "excerpt": "Para resolver o enigma da cachoeira secreta em Fortnite Infinite, vá até a queda-d’água perto do ponto de interesse Rifted Relics.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T06:15:32.000Z",
-    "link": "https://criticalhits.com.br/dicas/fortnite-infinite-como-resolver-o-enigma-da-cachoeira-secreta",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/fortnite-infinite-como-resolver-o-enigma-da-cachoeira-secreta-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 3405,
     "title": "Fortnite Infinite – Como Resolver o Quebra-cabeça Secreto do Alvo",
     "excerpt": "Para resolver o quebra-cabeça do alvo em Fortnite Infinite, você precisa sair da Plataforma de Lançamento (Launch Pad) no alto da muralha de Wallside Watch e planar até o alvo no chão, perto de Rifted Relics.",
@@ -92,6 +92,20 @@
         "url": "https://criticalhits.com.br/dicas/fortnite-infinite-como-resolver-o-enigma-da-cachoeira-secreta"
       }
     ]
+  },
+  {
+    "id": 3467,
+    "title": "Fortnite Infinite – Como Resolver o Enigma do Peixe em Rifted Relics",
+    "excerpt": "Para resolver o enigma do peixe em Fortnite Infinite, encontre o peixe empalhado no prédio principal de Rifted Relics e use um gesto diante dele.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T06:14:03.000Z",
+    "link": "https://criticalhits.com.br/dicas/fortnite-infinite-como-resolver-o-enigma-do-peixe-em-rifted-relics",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/fortnite-infinite-como-resolver-o-enigma-do-peixe-em-rifted-relics-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 3407,
@@ -168,6 +182,20 @@
         "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-cacar-o-urso-negro-snapmatic"
       }
     ]
+  },
+  {
+    "id": 3470,
+    "title": "GTA 6 – Como encontrar e caçar o urso-negro Snapmatic",
+    "excerpt": "Para encontrar o urso-negro Snapmatic em GTA 6, procure na parte sul do distrito de Hamlet, no condado de South Vice Dale.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T06:12:40.000Z",
+    "link": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-cacar-o-urso-negro-snapmatic",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gta-6-como-encontrar-e-cacar-o-urso-negro-snapmatic-featured-scaled.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 3415,
@@ -437,20 +465,6 @@
     "published_at": "2026-12-15T01:54:47.000Z",
     "link": "https://psxbrasil.com.br/onimusha-way-of-the-sword-recebe-traje-gratuito-para-celebrar-vendas",
     "image": "https://i.ytimg.com/vi/fEwTdfLvBSw/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3461,
-    "title": "Jogos da Capcom para PC em oferta com até 84% de desconto",
-    "excerpt": "Os interessados podem aproveitar as ofertas da GOG por tempo limitado, até que novos jogos entrem em promoção",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-15T01:43:02.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/resident-evil-e-outros-jogos-para-pc-em-oferta-com-ate-84-de-desconto",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/devil-may-cry-4-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
