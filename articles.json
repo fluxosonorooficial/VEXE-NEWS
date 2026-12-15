@@ -1,5 +1,19 @@
 [
   {
+    "id": 3304,
+    "title": "Os 6 Duos Mais Eficazes dos Touros Negros em Black Clover",
+    "excerpt": "Asta e Noelle lideram a lista dos duos dos Touros Negros que melhor combinam suas habilidades em Black Clover.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-15T03:15:35.000Z",
+    "link": "https://criticalhits.com.br/anime/os-6-duos-mais-eficazes-dos-touros-negros-em-black-clover",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-6-duos-mais-eficazes-dos-touros-negros-em-black-clover-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 3298,
     "title": "As 4 Habilidades de Naruto Que Alteram a Realidade",
     "excerpt": "Entre as técnicas mais poderosas de Naruto, algumas vão além de causar dano: elas conseguem distorcer a realidade, mudar lembranças ou até dar vida a criações.",
@@ -149,20 +163,6 @@
     "published_at": "2026-12-15T01:54:47.000Z",
     "link": "https://psxbrasil.com.br/onimusha-way-of-the-sword-recebe-traje-gratuito-para-celebrar-vendas",
     "image": "https://i.ytimg.com/vi/fEwTdfLvBSw/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3303,
-    "title": "Jogos da Capcom para PC em oferta com até 84% de desconto",
-    "excerpt": "Os interessados podem aproveitar as ofertas da GOG por tempo limitado, até que novos jogos entrem em promoção",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-15T01:43:02.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/resident-evil-e-outros-jogos-para-pc-em-oferta-com-ate-84-de-desconto",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/devil-may-cry-4-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -524,6 +524,20 @@
     "has_gallery": false
   },
   {
+    "id": 3312,
+    "title": "Spyro: A Realm Beyond foi desenvolvido sem uso de IA generativa em apenas dois anos",
+    "excerpt": "Segundo o diretor da Toys for Bob, os anos de trabalho em conjunto ajudaram a acelerar a produção.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-14T22:36:35.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/spyro-realm-beyond-sem-ia",
+    "image": "https://i.ytimg.com/vi/3gd_HdcQMy4/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 3262,
     "title": "IA poderia recriar GTA 6 em poucos meses, afirma COO da Epic Games",
     "excerpt": "Segundo Daniel Vogel, um jogo com qualidade semelhante à de GTA 6 poderá ter sua criação quase totalmente automatizada",
@@ -768,6 +782,20 @@
         "url": "https://psxbrasil.com.br/veja-o-trailer-de-lancamento-de-stardust-wish-of-witch-ja-disponivel"
       }
     ]
+  },
+  {
+    "id": 3314,
+    "title": "Marvel Tōkon: Fighting Souls recebe atualização com lobby de fim de ano e mais",
+    "excerpt": "A Arc System Works u que uma nova atualização está disponível para Marvel Tōkon: Fighting Souls.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-14T21:56:59.000Z",
+    "link": "https://psxbrasil.com.br/marvel-tokon-fighting-souls-recebe-atualizacao-com-lobby-de-fim-de-ano-e-mais",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/HZgTaBYW0AEClSM.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 3228,
