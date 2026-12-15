@@ -1833,7 +1833,7 @@ function buildSharePage(a, fullEntry, related) {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="max-image-preview:large">
-<title>${t} — VEXGAME NEWS</title>
+<title>${t}: VEXGAME NEWS</title>
 <meta name="description" content="${d}">
 <link rel="canonical" href="${pageUrl}">
 <meta property="og:type" content="article">
@@ -1875,7 +1875,7 @@ ${sourceHtml}
 <p class="social-footer">📲 Receba as notícias do VEXGAME NEWS e compartilhe no WhatsApp e no Telegram.</p><div class="actions"><a class="btn share" href="https://wa.me/?text=${shareTitle}%20${shareUrl}" target="_blank" rel="noopener">📣 Compartilhar no WhatsApp</a> <a class="btn" href="https://t.me/share/url?url=${encodeURIComponent(shareUrl)}&text=${encodeURIComponent(shareTitle)}" target="_blank" rel="noopener">✈️ Compartilhar no Telegram</a><a class="btn" href="${SITE_URL}/">← Voltar</a></div>
 ${relatedHtml}
 </article></main>
-<footer>VEXGAME NEWS — notícias de games, apresentadas por Vex.</footer>
+<footer>VEXGAME NEWS, notícias de games, apresentadas por Vex.</footer>
 </body>
 </html>
 `;
