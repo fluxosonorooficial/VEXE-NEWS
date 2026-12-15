@@ -11,23 +11,23 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="VEXGAME NEWS">
-<title>VEXGAME NEWS — Notícias de games</title>
+<title>VEXGAME NEWS: Notícias de games</title>
 <meta name="description" content="VEXGAME NEWS: notícias de games das maiores fontes gringas, traduzidas para o português. Apresentado por Vex.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="VEXGAME NEWS">
-<meta property="og:title" content="VEXGAME NEWS — Notícias de games">
+<meta property="og:title" content="VEXGAME NEWS: Notícias de games">
 <meta property="og:description" content="Notícias de games das maiores fontes gringas, traduzidas para o português. Lançamentos, trailers e promoções, apresentados por Vex.">
 <meta property="og:image" content="https://vexgamenews.com.br/capa-site.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="600">
-<meta property="og:image:alt" content="VEXGAME NEWS — notícias de games">
+<meta property="og:image:alt" content="VEXGAME NEWS: notícias de games">
 <meta property="og:url" content="https://vexgamenews.com.br/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="VEXGAME NEWS — Notícias de games">
+<meta name="twitter:title" content="VEXGAME NEWS: Notícias de games">
 <meta name="twitter:description" content="Notícias de games das maiores fontes gringas, traduzidas para o português. Lançamentos, trailers e promoções, apresentados por Vex.">
 <meta name="twitter:image" content="https://vexgamenews.com.br/capa-site.jpg">
-<meta name="twitter:image:alt" content="VEXGAME NEWS — notícias de games">
+<meta name="twitter:image:alt" content="VEXGAME NEWS: notícias de games">
 <!-- Dados estruturados: WebSite + Organization (JSON-LD) -->
 <script type="application/ld+json">
 {
@@ -71,7 +71,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(11,11,20,.95);backdrop-f
 .top img.avatar{width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid var(--red);flex:none}
 .top h1{font-family:Anton,Impact,sans-serif;font-size:26px;letter-spacing:1px;line-height:1}
 .top h1 span{color:var(--red)}
-/* Nome do site animado (pedido do Wagner em 10/12/2026 — "dá mais vida"):
+/* Nome do site animado (pedido do Wagner em 10/12/2026, "dá mais vida"):
    brilho que atravessa o nome de tempos em tempos (gradiente branco →
    vermelho → roxo) + leve brilho neon. Só CSS, sem JavaScript. O
    prefers-reduced-motion do fim do arquivo já desliga a animação. */
@@ -100,7 +100,7 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
 .filters button.active{background:var(--purple);color:#fff;border-color:var(--purple)}
 .filters select{background:var(--card2);color:var(--muted);border:1px solid var(--line);border-radius:16px;padding:6px 12px;cursor:pointer;font-size:13px;font-family:inherit}
 .filters select:focus{outline:2px solid var(--purple)}
-/* 🎮 PROMOÇÕES POR PLATAFORMA — fileira de cartões no topo da aba Promoções */
+/* 🎮 PROMOÇÕES POR PLATAFORMA, fileira de cartões no topo da aba Promoções */
 .plat-row{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding:14px 0 2px}
 .plat-btn{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--pc,#a855f7);border-radius:14px;padding:14px 6px 12px;cursor:pointer;color:var(--text);font-family:inherit;display:flex;flex-direction:column;align-items:center;gap:3px;min-height:96px;transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease}
 .plat-btn:hover{transform:translateY(-2px);border-color:var(--pc,#a855f7)}
@@ -112,7 +112,7 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
 .plat-btn.active{background:linear-gradient(160deg,var(--pc,#a855f7),rgba(0,0,0,.45));border-color:var(--pc,#a855f7);box-shadow:0 6px 22px rgba(0,0,0,.5),0 0 0 1px var(--pc,#a855f7)}
 .plat-btn.active .plat-count{color:#fff}
 @media(max-width:600px){.plat-row{gap:6px}.plat-btn{min-height:82px;padding:10px 2px 8px;border-radius:12px}.plat-btn .plat-ico svg{width:26px;height:26px}.plat-btn .plat-name{font-size:11px;letter-spacing:-.2px;white-space:nowrap}.plat-btn .plat-count{font-size:11px}}
-/* 🎮 CONTAGEM DO JOGO GRÁTIS (Epic) na home — lê o jogo grátis atual de
+/* 🎮 CONTAGEM DO JOGO GRÁTIS (Epic) na home, lê o jogo grátis atual de
    deals.js e mostra quanto falta para acabar. */
 .epic-cd{display:flex;gap:14px;align-items:center;background:linear-gradient(135deg,#3a0a12,#2a0a4a);border:2px solid #f5b301;border-radius:16px;padding:14px 18px;margin:16px 0;cursor:pointer}
 .epic-cd img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:10px;flex:0 0 auto}
@@ -122,7 +122,7 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
 .epic-cd-timer{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums;color:#fff}
 .epic-cd-timer small{font-size:12px;color:var(--muted);font-weight:700}
 .epic-cd .btn{flex:0 0 auto}
-/* 🗓️ PRÓXIMOS LANÇAMENTOS na home — os 3 próximos jogos com data. */
+/* 🗓️ PRÓXIMOS LANÇAMENTOS na home, os 3 próximos jogos com data. */
 .next-rel{margin:16px 0}
 .next-rel h2{font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:1px;text-shadow:0 2px 8px rgba(0,0,0,.7);margin-bottom:10px}
 .next-rel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
@@ -142,7 +142,7 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;cursor:pointer;transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease}
 .card:hover{border-color:var(--red);transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.45)}
 /* CARDS NOVOS (12/12/2026): categoria sobre a capa, estrela salvar,
-   compartilhar em ícones oficiais e TEXTO CONTIDO — nunca sai do card */
+   compartilhar em ícones oficiais e TEXTO CONTIDO, nunca sai do card */
 .card{display:flex;flex-direction:column;overflow:hidden;min-width:0}
 .card:hover{border-color:#b537f2;transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,0,0,.55),0 0 0 1px rgba(181,55,242,.35),0 0 22px rgba(181,55,242,.18)}
 /* CARD ANIMADO estilo portal gringo (12/12/2026): levanta, capa com zoom
@@ -211,7 +211,7 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
 .cover img{width:100%;height:100%;object-fit:cover;display:block}
 .cover .fallback-label{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:2px;color:#ff8fa3;opacity:.9}
 .hero .cover{margin:0 0 14px;border-radius:10px}
-/* DESTAQUE DO DIA — a melhor notícia, escolhida automaticamente (ver pickDestaque).
+/* DESTAQUE DO DIA, a melhor notícia, escolhida automaticamente (ver pickDestaque).
    Visual distinto dos cards comuns: borda dourada, selo DESTAQUE e scrim mais
    escuro + sombra forte, para o título branco ficar nítido (o usuário já
    reclamou que o título da manchete ficava apagado). */
@@ -226,12 +226,12 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
 .destaque .auto-note{color:var(--muted);font-size:11px;margin-top:12px;text-shadow:none}
 /* DESTAQUE HORIZONTAL (desktop): imagem à esquerda, texto à direita.
    Coluna da imagem mais larga (600px) para a arte não ficar tão cortada
-   nas laterais — pedido do Wagner em 10/12/2026 ("aumentar o tamanho do
+   nas laterais, pedido do Wagner em 10/12/2026 ("aumentar o tamanho do
    lado pra ficar certinho"). A imagem preenche TODA a altura do card,
    de borda a borda (sem espaço vazio embaixo). O texto fica mais enxuto:
    título um pouco menor, resumo em no máximo 2 linhas e sem a nota
    explicativa no desktop. No celular continua empilhado.
-   Atenção: a regra .cover tem aspect-ratio:16/9 — sem aspect-ratio:auto
+   Atenção: a regra .cover tem aspect-ratio:16/9, sem aspect-ratio:auto
    aqui, a altura 100% faz a largura ser calculada pela proporção e a
    imagem estoura a coluna e cobre o título (bug visto em 10/12/2026). */
 @media(min-width:901px){
@@ -275,7 +275,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
 footer b{color:var(--text)}
 .empty{padding:30px;text-align:center;color:var(--muted)}
 @media(max-width:600px){.hero h2{font-size:24px}.destaque h2{font-size:26px}.destaque{padding:18px}.top h1{font-size:22px}}
-/* ===== RESPONSIVO — celular e desktop fluidos =====
+/* ===== RESPONSIVO, celular e desktop fluidos =====
    Grade: 1 coluna no celular, 2 no tablet, 3–4 no desktop (auto-fill com
    min(100%,280px) já garante isso sem estourar telas de 320px). */
 @media(min-width:1200px){.wrap{max-width:1200px}}
@@ -347,7 +347,7 @@ footer b{color:var(--text)}
 .lang-group{display:inline-flex;align-items:center;gap:2px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:3px}
 .lang-btn{background:transparent;border:none;color:var(--muted);font-weight:800;font-size:12px;padding:7px 9px;border-radius:16px;cursor:pointer;font-family:inherit;white-space:nowrap}
 .lang-btn.active{background:var(--purple);color:#fff}
-/* 🔔 SINO DE ALERTAS — discreto, sem animação chamativa */
+/* 🔔 SINO DE ALERTAS, discreto, sem animação chamativa */
 .bell-wrap{position:relative;flex:none}
 .bell-btn{position:relative;background:transparent;border:1px solid var(--line);color:var(--text);width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:17px;line-height:1;display:inline-flex;align-items:center;justify-content:center;font-family:inherit}
 .bell-btn:hover{border-color:var(--muted)}
@@ -408,15 +408,15 @@ body{top:0!important}
   *{transition:none!important;animation-duration:.01ms!important}
 }
 
-/* CARROSSEL DE DESTAQUES — vários destaques passando sozinhos (6s) + setas
+/* CARROSSEL DE DESTAQUES, vários destaques passando sozinhos (6s) + setas
    grandes e bolinhas. As setas são grandes e óbvias no desktop e no celular.
    O avanço automático pausa enquanto o visitante interage (mouse, toque ou
    setas) e volta sozinho depois de alguns segundos sem interação.
    Layout horizontal e compacto no desktop (ver .destaque abaixo): imagem do
-   lado, texto do lado — o card fica bem menor sem cortar a capa.
+   lado, texto do lado, o card fica bem menor sem cortar a capa.
    Extras: barra de progresso estilo stories, miniaturas clicáveis abaixo
    das bolinhas, zoom suave na imagem + fade no texto a cada troca de slide
-   e selo com a categoria da matéria — pedidos do Wagner em 10/12/2026. */
+   e selo com a categoria da matéria, pedidos do Wagner em 10/12/2026. */
 .carrossel{position:relative;margin:16px 0}
 .car-slides{position:relative;overflow:hidden;border-radius:16px;touch-action:pan-y}
 .car-slide{display:none}
@@ -460,7 +460,7 @@ body{top:0!important}
 .tga-more{color:var(--muted);font-size:13px;line-height:1.6;margin:4px 0 0}
 .tga-more b{color:#fff}
 @media(max-width:640px){.tga-sec{padding:14px}.tga-sec h2{font-size:20px}}
-/* Destaque exagerado — aba Gameplay & Trailers */
+/* Destaque exagerado, aba Gameplay & Trailers */
 .vfeat{position:relative;border-radius:18px;overflow:hidden;cursor:pointer;margin:6px 0 18px;border:3px solid #ffd60a;animation:vfeatGlow 2.2s ease-in-out infinite}
 @keyframes vfeatGlow{0%,100%{box-shadow:0 0 28px #ffd60a55,0 0 60px #ff3b3033}50%{box-shadow:0 0 46px #ffd60acc,0 0 90px #ff3b3066}}
 .vfeat img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
@@ -474,7 +474,7 @@ body{top:0!important}
 .vfeat-desc{margin:0 0 12px;color:#fff;font-size:15px;line-height:1.5;max-width:720px;text-shadow:0 2px 4px #000}
 .vfeat-btn{display:inline-block;background:linear-gradient(90deg,#ffd60a,#ff7a00);color:#000;font-weight:900;font-size:16px;padding:10px 18px;border-radius:999px}
 @media(max-width:640px){.vfeat{margin:4px 0 14px;border-width:2px}.vfeat-play{width:56px;height:56px;font-size:24px}.vfeat-badge{font-size:12px;padding:5px 9px;top:10px;left:10px}.vfeat-info{padding:10px 12px}.vfeat-title{font-size:24px}.vfeat-desc{font-size:13px;margin-bottom:8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.vfeat-btn{font-size:13px;padding:8px 14px}}
-/* Mais destaques — os trailers mais top */
+/* Mais destaques, os trailers mais top */
 .vfeat-more-title{color:#ffd60a;font-size:20px;margin:2px 0 10px;text-shadow:0 2px 0 #000}
 .vfeat-row{display:flex;gap:12px;overflow-x:auto;padding:2px 2px 10px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
 .vfeat-mini{flex:0 0 240px;scroll-snap-align:start}
@@ -483,7 +483,7 @@ body{top:0!important}
 /* Selo de categoria do destaque, ao lado do selo "DESTAQUE DO DIA". */
 .destaque-cat{display:inline-block;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:5px 9px;border-radius:20px;background:rgba(245,179,1,.14);border:1px solid #f5b301;color:#ffd76a;margin-left:8px;vertical-align:middle}
 @media(max-width:600px){.car-thumb{width:60px;height:34px}}
-/* COMPARTILHAR — botões nas matérias e nos cards */
+/* COMPARTILHAR, botões nas matérias e nos cards */
 .share-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
 .share-row.compact{margin-top:12px}
 .share-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 14px;min-height:44px;border-radius:20px;font-weight:800;font-size:13px;text-decoration:none;color:#fff;border:0;cursor:pointer;line-height:1.2}
@@ -518,10 +518,10 @@ body{top:0!important}
 .social-footer a{display:inline-flex;align-items:center;gap:6px;background:var(--card2);border:1px solid var(--line);color:var(--text);text-decoration:none;font-weight:800;font-size:13px;padding:8px 14px;border-radius:20px}
 .social-footer a:hover{border-color:var(--red)}
 @media(max-width:600px){.car-arrow{width:48px;height:48px;font-size:28px}.car-arrow.prev{left:6px}.car-arrow.next{right:6px}}
-/* SOBRE O SITE — link no menu, bloco no rodapé e janela com a história do
+/* SOBRE O SITE, link no menu, bloco no rodapé e janela com a história do
    VEXGAME NEWS e do Vex. Reaproveita .modal/.box/.btn do leitor. */
 .tab-about{border-color:#f5b301 !important;color:#ffd76a !important}
-/* ABA LANÇAMENTOS — faixa de próximos lançamentos (rolagem horizontal),
+/* ABA LANÇAMENTOS, faixa de próximos lançamentos (rolagem horizontal),
    cabeçalho da aba e selo de data dos cards. */
 .lanc-head{margin:4px 0 4px}
 .lanc-head h2{font-family:Anton,Impact,sans-serif;font-size:30px;letter-spacing:1px;margin:2px 0;text-shadow:0 2px 10px rgba(0,0,0,.8)}
@@ -556,7 +556,7 @@ body{top:0!important}
 .about-block p{margin:6px 0}
 @media(max-width:600px){.about-hero img{width:72px;height:72px}}
 /* ===== NOVAS FEATURES ===== */
-/* 🔥 MAIS LIDAS DA SEMANA — ranking local por cliques (localStorage) */
+/* 🔥 MAIS LIDAS DA SEMANA, ranking local por cliques (localStorage) */
 .mais-lidas{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}
 .mais-lidas h2{font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:1px;text-shadow:0 2px 8px rgba(0,0,0,.7)}
 .ml-item{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line);cursor:pointer}
@@ -567,9 +567,9 @@ body{top:0!important}
 .ml-item .meta{margin-top:4px}
 .ml-note{color:var(--muted);font-size:12px;margin-top:10px}
 .hot-badge{display:inline-block;background:var(--red);color:#fff;font-size:11px;font-weight:800;padding:2px 8px;border-radius:20px;margin-left:8px;vertical-align:middle}
-/* 🔴 SELO AGORA — matéria publicada há menos de 60 minutos */
+/* 🔴 SELO AGORA, matéria publicada há menos de 60 minutos */
 .badge-agora{display:inline-block;background:#e63946;color:#fff;font-size:11px;font-weight:800;letter-spacing:1px;padding:2px 8px;border-radius:20px;margin-left:6px;vertical-align:middle}
-/* 🎬 ÚLTIMO VÍDEO DO VEX — seção na home, abaixo do Destaque */
+/* 🎬 ÚLTIMO VÍDEO DO VEX, seção na home, abaixo do Destaque */
 .vex-video{display:flex;gap:16px;align-items:center;background:linear-gradient(135deg,#3a0a12,#2a0a4a);border:2px solid #f5b301;border-radius:16px;padding:18px 20px;margin:16px 0}
 .vex-video-avatar{width:84px;height:84px;border-radius:50%;border:3px solid #f5b301;object-fit:cover;flex:none}
 .vex-video-kicker{color:#ffd76a;font-size:12px;font-weight:800;letter-spacing:2px}
@@ -582,7 +582,7 @@ body{top:0!important}
 .save-btn.saved{background:#f5b301;border-color:#f5b301;color:#1a1200}
 .save-btn.big{margin:10px 0 4px;padding:10px 16px;font-size:14px}
 .save-row{margin-top:12px}
-/* ⭐ REVIEWS — notas da crítica (Metacritic) */
+/* ⭐ REVIEWS, notas da crítica (Metacritic) */
 .review-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:8px}
 .review-card h3{font-size:18px;line-height:1.3}
 .review-score{font-family:Anton,Impact,sans-serif;font-size:44px;line-height:1;color:#4ade80}
@@ -832,7 +832,7 @@ nav.tabs button{padding:7px 15px;min-height:36px;font-size:13px}
 
 /* ===== RESPONSIVO TOTAL (pedido do Wagner em 12/12/2026) =====
    Qualquer tamanho de celular: pequeno (320px), comum, grande,
-   dobravel, tablet e deitado — nada cortando, nada vazando. */
+   dobravel, tablet e deitado, nada cortando, nada vazando. */
 html,body{max-width:100%;overflow-x:clip}
 img,video,iframe,svg{max-width:100%}
 video,iframe{height:auto}
@@ -976,7 +976,7 @@ header .top{padding-top:6px;padding-bottom:6px}
 .vex-gallery figcaption{padding:14px 16px}
 .vex-gallery figcaption b{display:block;font-size:18px;margin-bottom:4px}
 .vex-gallery figcaption span{color:var(--muted,#b8b8cc);font-size:15px;line-height:1.55}
-/* 🖼️ ABA GALERIAS (13/12/2026) — botão destacado + selo nos cards da aba */
+/* 🖼️ ABA GALERIAS (13/12/2026), botão destacado + selo nos cards da aba */
 #tab-galerias{border-color:#ffd400 !important;color:#ffd76a !important;box-shadow:0 0 0 1px rgba(255,212,0,.35),0 4px 16px rgba(255,140,0,.25)}
 #tab-galerias.active{background:linear-gradient(90deg,#b3121f,#7b2ff7) !important;color:#fff !important;border-color:#ffd400 !important}
 .gal-tag{display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:bottom;background:linear-gradient(90deg,#7b2ff7,#e91e63);color:#fff;font-size:11px;font-weight:800;padding:2px 8px;border-radius:5px}
@@ -1147,7 +1147,7 @@ html.natal .top img.avatar{border-color:#d4a017;box-shadow:0 0 0 2px rgba(212,16
     var deals=document.getElementById('deals-view');
     if(deals && !deals.querySelector('.natal-selo')){
       var selo=document.createElement('span'); selo.className='natal-selo';
-      selo.textContent='🎄 Especial de Natal — promoções pra presentear';
+      selo.textContent='🎄 Especial de Natal, promoções pra presentear';
       deals.insertBefore(selo,deals.firstChild);
     }
   }
@@ -1339,8 +1339,8 @@ img{max-width:100%}
   </div>
   <div id="videos-view" style="display:none">
     <div id="vfeat"></div>
-    <h3 class="deal-sec">🏆 THE GAME AWARDS 2026 — OS TRAILERS DA NOITE</h3>
-    <p class="deal-sec-sub">Os 12 maiores anúncios da TGA 2026 com trailer oficial — toque para assistir. O resumo completo, os vencedores e as notícias estão na aba 🏆 TGA 2026.</p>
+    <h3 class="deal-sec">🏆 THE GAME AWARDS 2026, OS TRAILERS DA NOITE</h3>
+    <p class="deal-sec-sub">Os 12 maiores anúncios da TGA 2026 com trailer oficial, toque para assistir. O resumo completo, os vencedores e as notícias estão na aba 🏆 TGA 2026.</p>
     <div class="grid" id="vgrid" style="padding-top:16px"></div>
   </div>
   <div id="vexyt-view" style="display:none">
@@ -1369,11 +1369,11 @@ img{max-width:100%}
     <div class="deals-head">
       <div class="kicker" style="color:#ffd76a;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase">🎧 Parceria VEXGAME NEWS × Nostalgia Remaster BR</div>
       <h2>NOSTALGIA</h2>
-      <p>Aberturas clássicas de desenhos restauradas em 4K, com cover em português — Jetix, Cartoon Network, TV Globinho e Nickelodeon. Resgatar a magia da infância com a qualidade que ela merece.</p>
+      <p>Aberturas clássicas de desenhos restauradas em 4K, com cover em português, Jetix, Cartoon Network, TV Globinho e Nickelodeon. Resgatar a magia da infância com a qualidade que ela merece.</p>
       <p style="margin-top:10px"><a class="btn" href="https://www.youtube.com/@nostalgiaremasterbr?sub_confirmation=1" target="_blank" rel="noopener">▶ Inscrever-se no Nostalgia Remaster BR</a></p>
     </div>
     <div id="nostalgia-hero"></div>
-    <h3 class="vexyt-sec">🎬 Vídeos horizontais — aberturas completas</h3>
+    <h3 class="vexyt-sec">🎬 Vídeos horizontais, aberturas completas</h3>
     <div class="grid" id="nostalgia-grid" style="padding-top:8px"></div>
     <h3 class="vexyt-sec">📱 Shorts de nostalgia</h3>
     <div class="vexyt-shorts" id="nostalgia-shorts"></div>
@@ -1383,7 +1383,7 @@ img{max-width:100%}
     <div class="deals-head">
       <div class="kicker" style="color:#bbf7d0;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.9)">🏷️ Ofertas verificadas • <span id="deals-total">carregando ofertas…</span> • Atualizado <span id="deals-date"></span></div>
       <h2>🏷️ Promoções de games</h2>
-      <p>Os melhores descontos do momento — tudo em reais (R$). O preço é o da loja na hora da conferência e pode mudar.</p>
+      <p>Os melhores descontos do momento, tudo em reais (R$). O preço é o da loja na hora da conferência e pode mudar.</p>
     </div>
     <div id="deal-alerts"></div>
     <div class="plat-row" id="deal-platforms" role="tablist" aria-label="Promoções por plataforma"></div>
@@ -1398,32 +1398,32 @@ img{max-width:100%}
     <div class="filters" id="deal-filters"></div>
     <div id="free-sec">
     <h3 class="deal-sec">🎁 Jogos grátis</h3>
-    <p class="deal-sec-sub">Jogos gratuitos por tempo limitado na Epic Games Store — resgate antes do prazo acabar.</p>
+    <p class="deal-sec-sub">Jogos gratuitos por tempo limitado na Epic Games Store, resgate antes do prazo acabar.</p>
     <div class="deal-grid" id="free-grid"></div>
     </div>
     <div id="f2p-sec">
     <h3 class="deal-sec">🆓 GRÁTIS PARA JOGAR NA STEAM</h3>
-    <p class="deal-sec-sub">Os jogos gratuitos mais jogados na Steam — sempre grátis, sem prazo.</p>
+    <p class="deal-sec-sub">Os jogos gratuitos mais jogados na Steam, sempre grátis, sem prazo.</p>
     <div class="deal-grid" id="f2p-grid"></div>
     </div>
     <h3 class="deal-sec">🔥 Maiores quedas</h3>
-    <p class="deal-sec-sub" id="deal-top-sub">As 5 maiores quedas de preço do momento — atualiza sozinho a cada rodada de promoções.</p>
+    <p class="deal-sec-sub" id="deal-top-sub">As 5 maiores quedas de preço do momento, atualiza sozinho a cada rodada de promoções.</p>
     <div id="deal-hero"></div>
     <div class="deal-grid" id="deal-top5" style="margin-top:12px"></div>
-    <h3 class="deal-sec">🏷️ Todas as ofertas — do maior desconto para o menor</h3>
-    <p class="deal-sec-sub" id="deal-grid-sub">Preços direto da Steam Brasil, Nuuvem, Instant Gaming, GOG e das lojas de console — Xbox, PlayStation e Nintendo — conferidos na data acima. Use o filtro de loja para ver só uma delas.</p>
+    <h3 class="deal-sec">🏷️ Todas as ofertas, do maior desconto para o menor</h3>
+    <p class="deal-sec-sub" id="deal-grid-sub">Preços direto da Steam Brasil, Nuuvem, Instant Gaming, GOG e das lojas de console, Xbox, PlayStation e Nintendo, conferidos na data acima. Use o filtro de loja para ver só uma delas.</p>
     <div class="filters" id="deal-subfilters"></div>
     <div class="deal-grid" id="deal-grid-br"></div>
-    <p class="deal-note">Fontes: Steam Brasil, Nuuvem, Instant Gaming, GOG, Epic Games Store e as lojas oficiais de console Xbox, PlayStation e Nintendo — tudo em reais (R$), preço de console direto da loja brasileira de cada plataforma. Preços da Instant Gaming em euro convertidos pela taxa da própria loja e os da GOG em dólar pela taxa do dia, conferidas a cada rodada. O selo de menor preço compara com o histórico do site. Ofertas por tempo limitado: o desconto pode acabar a qualquer momento. O VEXGAME NEWS não vende os jogos — o botão leva direto para a loja oficial.</p>
+    <p class="deal-note">Fontes: Steam Brasil, Nuuvem, Instant Gaming, GOG, Epic Games Store e as lojas oficiais de console Xbox, PlayStation e Nintendo, tudo em reais (R$), preço de console direto da loja brasileira de cada plataforma. Preços da Instant Gaming em euro convertidos pela taxa da própria loja e os da GOG em dólar pela taxa do dia, conferidas a cada rodada. O selo de menor preço compara com o histórico do site. Ofertas por tempo limitado: o desconto pode acabar a qualquer momento. O VEXGAME NEWS não vende os jogos, o botão leva direto para a loja oficial.</p>
   </div>
   <div id="rel-view" style="display:none">
     <div class="lanc-head">
       <div class="kicker" style="color:#ffd76a;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.9)">📅 Calendário de lançamentos</div>
       <h2>LANÇAMENTOS</h2>
-      <p>Os próximos jogos com data confirmada, mês a mês — toque num jogo para ver a ficha completa e o trailer oficial.</p>
+      <p>Os próximos jogos com data confirmada, mês a mês, toque num jogo para ver a ficha completa e o trailer oficial.</p>
     </div>
     <h3 class="deal-sec">🔥 PRÓXIMOS LANÇAMENTOS</h3>
-    <p class="deal-sec-sub">Os jogos mais próximos de chegar — toque para ver a ficha.</p>
+    <p class="deal-sec-sub">Os jogos mais próximos de chegar, toque para ver a ficha.</p>
     <div class="rel-strip" id="rel-strip"></div>
     <div class="search" style="margin-top:6px"><input id="rq" type="search" placeholder="Buscar jogo... (ex.: Elta, Fable, Persona)" oninput="renderRel()"></div>
     <div class="filters" id="rel-filters"></div>
@@ -1434,7 +1434,7 @@ img{max-width:100%}
     <div class="lanc-head">
       <div class="kicker" style="color:#ffd76a;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.9)">⭐ Análises da crítica</div>
       <h2>REVIEWS</h2>
-      <p>As notas da crítica especializada para os grandes lançamentos — com o resumo do que a imprensa achou de cada jogo.</p>
+      <p>As notas da crítica especializada para os grandes lançamentos, com o resumo do que a imprensa achou de cada jogo.</p>
     </div>
     <div class="search" style="margin-top:6px"><input id="rvq" type="search" placeholder="Buscar jogo... (ex.: Silksong, Clair Obscur)" oninput="renderReviews()"></div>
     <div class="grid" id="rvgrid" style="padding-top:8px"></div>
@@ -1444,16 +1444,16 @@ img{max-width:100%}
     <div class="lanc-head">
       <div class="kicker" style="color:#ffd76a;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.9)">🏆 Cobertura especial</div>
       <h2>THE GAME AWARDS 2026</h2>
-      <p>Os vencedores, os 12 trailers da noite e as notícias da maior premiação dos games — tudo num lugar só.</p>
+      <p>Os vencedores, os 12 trailers da noite e as notícias da maior premiação dos games, tudo num lugar só.</p>
     </div>
     <section class="tga-sec" id="tga2026">
       <h2>🏆 THE GAME AWARDS 2026</h2>
-      <p class="tga-sub"><b>GTA 6 é o Jogo do Ano!</b> A cerimônia terminou na madrugada desta sexta (11/12) e estes são os 12 maiores momentos da noite — os trailers oficiais estão logo abaixo, é só tocar na capa para assistir aqui no site.</p>
+      <p class="tga-sub"><b>GTA 6 é o Jogo do Ano!</b> A cerimônia terminou na madrugada desta sexta (11/12) e estes são os 12 maiores momentos da noite, os trailers oficiais estão logo abaixo, é só tocar na capa para assistir aqui no site.</p>
       <div class="tga-win">🏆 <b>PRINCIPAIS VENCEDORES:</b> Jogo do Ano, Direção, Narrativa, Trilha Sonora, Áudio, Atuação (Manni L. Perez, como Lucia) e Ação/Aventura: <b>GTA 6</b> (8 prêmios) • Direção de Arte: <b>Zelda: Ocarina of Time</b> • Ação: <b>Phantom Blade Zero</b> • RPG: <b>The Blood of Dawnwalker</b> • Indie: <b>Mina the Hollower</b> • Multiplayer e Impacto: <b>Big Walk</b> • Luta: <b>Marvel Tōkon: Fighting Souls</b> • Esporte/Corrida: <b>Star Wars: Galactic Racer</b> • Simulação/Estratégia: <b>Pokémon Pokopia</b> • Jogo Mais Aguardado: <b>The Witcher 4</b></div>
       <p class="tga-more"><b>E mais:</b> Final Fantasy VII Revelation, Spyro: A Realm Beyond, Metro 2039, Tomb Raider: Legacy of Atlantis, The Simpsons: Hit &amp; Run (remaster), Dead Rising: Wreckoning (2028), It Takes Another Two, EXODUS (com demo), Until Dawn 2, The Lord of the Rings: Legolas, Cyberpunk: Night City Stories e a DLC Echoes of Spencer de Resident Evil Requiem. As notícias da cobertura da TGA estão no fim desta aba. 👇</p>
     </section>
     <h3 class="deal-sec">🎬 OS 12 TRAILERS DA NOITE</h3>
-    <p class="deal-sec-sub">Os maiores anúncios da TGA 2026 com trailer oficial — toque para assistir aqui no site.</p>
+    <p class="deal-sec-sub">Os maiores anúncios da TGA 2026 com trailer oficial, toque para assistir aqui no site.</p>
     <div class="grid" id="tga-grid" style="padding-top:16px"></div>
     <h3 class="deal-sec">📰 NOTÍCIAS DA TGA 2026</h3>
     <p class="deal-sec-sub">A cobertura da premiação e dos jogos anunciados na noite, direto da grade de notícias do site.</p>
@@ -1465,7 +1465,7 @@ img{max-width:100%}
 <footer><div class="wrap">
   <div class="about-block">
     <h2>ℹ️ SOBRE O VEXGAME NEWS</h2>
-    <p>O <b>VEXGAME NEWS</b> é um site de notícias de games, apresentado por <b>Vex</b>, apresentador virtual de notícias gamer — no TikTok como <b>@vexnewsbr</b>, no Instagram como <b>@vexgamenewsbr</b> e no YouTube como <b>@VEXGAMENEWS</b>. As notícias chegam traduzidas das maiores fontes do mundo e do Brasil, são lidas completas dentro do próprio site e o site se atualiza sozinho a cada 15 minutos.</p>
+    <p>O <b>VEXGAME NEWS</b> é um site de notícias de games, apresentado por <b>Vex</b>, apresentador virtual de notícias gamer, no TikTok como <b>@vexnewsbr</b>, no Instagram como <b>@vexgamenewsbr</b> e no YouTube como <b>@VEXGAMENEWS</b>. As notícias chegam traduzidas das maiores fontes do mundo e do Brasil, são lidas completas dentro do próprio site e o site se atualiza sozinho a cada 15 minutos.</p>
     <p style="margin-top:8px">Editor responsável: <b>Wagner</b> • Contato: <a href="mailto:contato@vexgamenews.com.br" style="color:#ff8fa3">contato@vexgamenews.com.br</a> • <a href="/sobre/" style="color:#ff8fa3">Sobre</a> • <a href="/contato/" style="color:#ff8fa3">Contato</a> • <a href="/privacidade/" style="color:#ff8fa3">Privacidade</a> • <a href="/termos/" style="color:#ff8fa3">Termos</a></p>
     <button class="btn" type="button" onclick="openAbout()">Ler mais sobre o site →</button>
   </div>
@@ -1491,14 +1491,14 @@ img{max-width:100%}
   <div class="about-hero">
     <img src="vex-avatar.webp" width="96" height="96" loading="lazy" decoding="async" alt="Vex, apresentador do VEXGAME NEWS" onerror="this.style.display='none'">
     <div><h2>SOBRE O SITE</h2>
-    <p>VEXGAME NEWS — notícias de games, apresentadas por Vex.</p></div>
+    <p>VEXGAME NEWS: notícias de games, apresentadas por Vex.</p></div>
   </div>
   <h3 class="about-sec">🎮 QUEM É O VEX?</h3>
-  <p>O Vex é um apresentador virtual de notícias gamer. Ele apresenta as notícias de games no TikTok <b>@vexnewsbr</b> e no Instagram <b>@vexgamenewsbr</b>, e no canal do YouTube <b>@VEXGAMENEWS</b> — e é ele quem apresenta o VEXGAME NEWS aqui no site.</p>
+  <p>O Vex é um apresentador virtual de notícias gamer. Ele apresenta as notícias de games no TikTok <b>@vexnewsbr</b> e no Instagram <b>@vexgamenewsbr</b>, e no canal do YouTube <b>@VEXGAMENEWS</b>, e é ele quem apresenta o VEXGAME NEWS aqui no site.</p>
   <h3 class="about-sec">📰 O QUE É O VEXGAME NEWS?</h3>
-  <p>O VEXGAME NEWS é um site de notícias de games: lançamentos, trailers, gameplays, anúncios e promoções. As matérias chegam das maiores fontes do mundo e do Brasil, já traduzidas, e são lidas completas dentro do próprio site — sem precisar sair daqui para ler a notícia.</p>
+  <p>O VEXGAME NEWS é um site de notícias de games: lançamentos, trailers, gameplays, anúncios e promoções. As matérias chegam das maiores fontes do mundo e do Brasil, já traduzidas, e são lidas completas dentro do próprio site, sem precisar sair daqui para ler a notícia.</p>
   <h3 class="about-sec">🌍 DE ONDE VÊM AS NOTÍCIAS?</h3>
-  <p>Das maiores fontes gringas — IGN, Eurogamer, VG247, Rock Paper Shotgun, GameSpot, PC Gamer, GamesRadar+, Kotaku e Polygon — e das fontes brasileiras IGN Brasil, Adrenaline, Eurogamer PT, Canaltech, Flow Games e EiNerd. Toda matéria traz o link da fonte original, para conferir.</p>
+  <p>Das maiores fontes gringas, IGN, Eurogamer, VG247, Rock Paper Shotgun, GameSpot, PC Gamer, GamesRadar+, Kotaku e Polygon, e das fontes brasileiras IGN Brasil, Adrenaline, Eurogamer PT, Canaltech, Flow Games e EiNerd. Toda matéria traz o link da fonte original, para conferir.</p>
   <h3 class="about-sec">🔄 COMO O SITE SE ATUALIZA?</h3>
   <ul class="about-list">
     <li><b>Notícias:</b> atualização automática a cada 15 minutos.</li>
@@ -1507,7 +1507,7 @@ img{max-width:100%}
     <li><b>Lançamentos:</b> calendário com as datas confirmadas dos próximos jogos, mês a mês, na aba Lançamentos.</li>
   </ul>
   <h3 class="about-sec">✍️ EXPEDIENTE</h3>
-  <p><b>Editor responsável:</b> Wagner.<br><b>Redação:</b> equipe VEXGAME NEWS — as matérias assinadas como VEXGAME NEWS são apuradas e escritas pela nossa redação, com a fonte de origem creditada no fim de cada texto.<br><b>Correções:</b> errou, a gente corrige — escreva para <a href="mailto:contato@vexgamenews.com.br" style="color:#ff8fa3">contato@vexgamenews.com.br</a> ou fale com a gente pelos canais oficiais abaixo.<br><a href="/sobre/" style="color:#ff8fa3">Página completa: Sobre e Expediente →</a></p>
+  <p><b>Editor responsável:</b> Wagner.<br><b>Redação:</b> equipe VEXGAME NEWS: as matérias assinadas como VEXGAME NEWS são apuradas e escritas pela nossa redação, com a fonte de origem creditada no fim de cada texto.<br><b>Correções:</b> errou, a gente corrige, escreva para <a href="mailto:contato@vexgamenews.com.br" style="color:#ff8fa3">contato@vexgamenews.com.br</a> ou fale com a gente pelos canais oficiais abaixo.<br><a href="/sobre/" style="color:#ff8fa3">Página completa: Sobre e Expediente →</a></p>
   <h3 class="about-sec">📱 SIGA O VEX</h3>
   <p>TikTok: <b>@vexnewsbr</b> • Instagram: <b>@vexgamenewsbr</b> • YouTube: <b>@VEXGAMENEWS</b></p>
   <div class="share-row">
@@ -1530,13 +1530,13 @@ let lastNewsKey = '';
 function loadMoreNews(){ newsShown += 40; render(); }
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
 function relTime(iso){const d=new Date(iso);const h=Math.floor((Date.now()-d)/1000/3600);if(h<1)return 'agora mesmo';if(h<24)return 'há '+h+'h';return d.toLocaleDateString('pt-BR')}
-/* 🔴 SELO AGORA — matéria publicada há menos de 60 minutos (e não no futuro). */
+/* 🔴 SELO AGORA, matéria publicada há menos de 60 minutos (e não no futuro). */
 function isFresh(iso){const t=new Date(iso).getTime();if(isNaN(t))return false;const age=Date.now()-t;return age>=0&&age<60*60*1000}
 function agoraBadge(iso){return isFresh(iso)?'<span class="badge-agora">🔴 AGORA</span>':''}
-/* 📖 TEMPO DE LEITURA — minutos estimados (200 palavras por minuto) a
+/* 📖 TEMPO DE LEITURA, minutos estimados (200 palavras por minuto) a
    partir do texto completo; sem texto completo, usa o resumo. */
 function readMins(a){ const t=(FULL[a.id]&&FULL[a.id].body)||a.excerpt||''; const w=t.split(/\s+/).filter(Boolean).length; return Math.max(1,Math.round(w/200)); }
-/* 🎬 ÚLTIMO VÍDEO DO VEX — avatar + título + botão para o TikTok. */
+/* 🎬 ÚLTIMO VÍDEO DO VEX, avatar + título + botão para o TikTok. */
 function renderVexVideo(){
   const el=document.getElementById('vex-video');if(!el)return;
   const v=VEX_VIDEO;const url=v.videoUrl||v.profileUrl;
@@ -1553,7 +1553,7 @@ function ensureFull(){return Object.keys(FULL).length?Promise.resolve(true):load
 function ensureVideos(){return VIDEOS.length?Promise.resolve(true):loadDataScript('videos','videos.js',()=>{VIDEOS.length=0;VIDEOS.push(...(window.VEX_VIDEOS||[]))})}
 function ensureDeals(){return Object.keys(DEALS).some(k=>Array.isArray(DEALS[k])&&DEALS[k].length)?Promise.resolve(true):loadDataScript('deals','deals.js',()=>Object.assign(DEALS,window.VEX_DEALS||{}))}
 window.addEventListener('load',()=>{const idle=cb=>('requestIdleCallback' in window)?requestIdleCallback(cb,{timeout:4000}):setTimeout(cb,1500);idle(()=>{ensureDeals().then(()=>{try{renderTicker();renderDeals()}catch(e){}});ensureVideos()});idle(()=>setTimeout(()=>ensureFull(),600))});
-/* 🎬 VÍDEO DO VEX NA HOME — para trocar o vídeo, edite SÓ este objeto:
+/* 🎬 VÍDEO DO VEX NA HOME, para trocar o vídeo, edite SÓ este objeto:
    - videoUrl: link DIRETO do vídeo no TikTok, ex.: https://www.tiktok.com/@vexnewsbr/video/1234567890123456789
      (cole o link de "Compartilhar > Copiar link" do vídeo no TikTok). Com videoUrl preenchido,
      o botão leva direto ao vídeo; para embutir o player na página, use o bloco blockquote do TikTok.
@@ -1568,7 +1568,7 @@ const VEX_VIDEO = {
 let activeDealStore = 'Todas';
 let activeDealPlatform = 'Todas';
 /* Logos oficiais das plataformas em SVG inline (pedido do Wagner:
-   "vamos usar ícones oficiais") — Xbox, PlayStation e Nintendo Switch
+   "vamos usar ícones oficiais"), Xbox, PlayStation e Nintendo Switch
    fiéis aos logos, Windows no PC e controle genérico em Todas. */
 const DEAL_PLATFORMS = [
   { id:'Todas',       icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.2 5h9.6c2.9 0 5.2 2.3 5.2 5.2v3.1c0 2-1.6 3.7-3.6 3.7-1 0-1.9-.4-2.6-1.1l-.7-.7H8.9l-.7.7c-.7.7-1.6 1.1-2.6 1.1-2 0-3.6-1.7-3.6-3.7v-3.1C2 7.3 4.3 5 7.2 5Zm.3 3.2H6v1.6H4.4v1.7H6v1.6h1.5v-1.6h1.6V9.8H7.5V8.2Zm7.7.4a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5Zm2.6 2.4a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5Z"/></svg>', color:'#a855f7' },
@@ -1615,25 +1615,25 @@ function showTab(t){ window.scrollTo(0,0); try{ localStorage.setItem('vex-tab',t
   if(t==='reviews')renderReviews();
   if(t==='tga')renderTgaTab();
 }
-/* COMPARTILHAR PROMOÇÕES — igual às notícias, mas para ofertas: cada card tem
+/* COMPARTILHAR PROMOÇÕES, igual às notícias, mas para ofertas: cada card tem
    botão Compartilhar (WhatsApp, Facebook, X, Telegram, Discord via copiar link
    e Copiar link). O link levado é a página promocao/<slug>/, que tem OG tags
-   com a capa do jogo — por isso a prévia sempre mostra a imagem, em qualquer
+   com a capa do jogo, por isso a prévia sempre mostra a imagem, em qualquer
    plataforma (WhatsApp, Telegram, Discord, Facebook e X). O slug é gerado do
    título (mesma regra do robô de promoções), então o link do card sempre
    bate com a página estática gerada a cada rodada. */
 function slugify(t){ return (t||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,80) || 'jogo'; }
 function dealUrl(slug){ return SITE_URL + '/promocao/' + slug + '/'; }
 function dealShareLine(d){
-  if(d.store==='Epic Games' && d.untilLabel) return d.title + ' — GRÁTIS na Epic Games até ' + d.untilLabel;
-  if(d.discount) return d.title + ' — ' + d.discount + '% OFF, de ' + d.normalLabel + ' por ' + d.saleLabel + ' na ' + d.store;
-  if(d.saleLabel==='GRÁTIS' || d.discount>=100) return d.title + ' — GRÁTIS! Resgate no VEXGAME NEWS';
-  return d.title + ' — grátis para jogar';
+  if(d.store==='Epic Games' && d.untilLabel) return d.title + ', GRÁTIS na Epic Games até ' + d.untilLabel;
+  if(d.discount) return d.title + ', ' + d.discount + '% OFF, de ' + d.normalLabel + ' por ' + d.saleLabel + ' na ' + d.store;
+  if(d.saleLabel==='GRÁTIS' || d.discount>=100) return d.title + ', GRÁTIS! Resgate no VEXGAME NEWS';
+  return d.title + ', grátis para jogar';
 }
 function dealShareRow(d){
   const slug = slugify(d.title);
   const url = dealUrl(slug);
-  const text = dealShareLine(d) + ' — VEXGAME NEWS';
+  const text = dealShareLine(d) + ': VEXGAME NEWS';
   const eu = encodeURIComponent(url), et = encodeURIComponent(text);
   const wa = `<a class="share-btn wa" href="https://wa.me/?text=${et}%20${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path fill="#06281a" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> WhatsApp</a>`;
   const fb = `<a class="share-btn fb" href="https://www.facebook.com/sharer/sharer.php?u=${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path fill="#fff" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg> Facebook</a>`;
@@ -1659,7 +1659,7 @@ function toggleDealShare(slug, btn){
   document.querySelectorAll('.share-toggle.open').forEach(el=>el.classList.remove('open'));
   if(willOpen){ box.classList.add('open'); if(btn) btn.classList.add('open'); }
 }
-/* COMPARAÇÃO ENTRE LOJAS + HISTÓRICO DE PREÇO — mesma normalização de
+/* COMPARAÇÃO ENTRE LOJAS + HISTÓRICO DE PREÇO, mesma normalização de
    título do robô (scripts/update-deals.mjs): sem acento, sem pontuação,
    sem sufixo entre parênteses no fim. */
 function normTitle(t){ return (t||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/\s*\([^)]*\)\s*$/,'').replace(/[^a-z0-9]+/g,''); }
@@ -1754,10 +1754,10 @@ function renderDeals(){
   document.getElementById('free-sec').style.display = showFree ? '' : 'none';
   document.getElementById('f2p-sec').style.display = showFree ? '' : 'none';
   document.getElementById('deal-top-sub').textContent = activeDealPlatform==='Todas'
-    ? 'Os 5 maiores descontos do momento — atualiza sozinho a cada rodada de promoções.'
-    : `Os 5 maiores descontos de ${activeDealPlatform} agora — atualiza sozinho a cada rodada de promoções.`;
+    ? 'Os 5 maiores descontos do momento, atualiza sozinho a cada rodada de promoções.'
+    : `Os 5 maiores descontos de ${activeDealPlatform} agora, atualiza sozinho a cada rodada de promoções.`;
   document.getElementById('deal-grid-sub').textContent = activeDealPlatform==='Todas'
-    ? 'Preços direto da Steam Brasil, Nuuvem, Instant Gaming, GOG e das lojas de console — Xbox, PlayStation e Nintendo — conferidos na data acima. Toque numa plataforma acima para ver só as ofertas dela.'
+    ? 'Preços direto da Steam Brasil, Nuuvem, Instant Gaming, GOG e das lojas de console, Xbox, PlayStation e Nintendo, conferidos na data acima. Toque numa plataforma acima para ver só as ofertas dela.'
     : activeDealPlatform==='PC'
       ? 'Ofertas de PC direto da Steam Brasil, Nuuvem, Instant Gaming e GOG, conferidas na data acima. Use o filtro de loja para ver só uma delas.'
       : `Ofertas direto da loja oficial ${activeDealPlatform} no Brasil, em reais, conferidas na data acima.`;
@@ -1768,7 +1768,7 @@ function renderDeals(){
   updateBell();
   const top5 = [...all].sort((a,b)=>b.discount-a.discount).slice(0,5);
   const best = top5[0];
-  document.getElementById('deal-hero').innerHTML = best ? `<div class="hero" style="margin-top:0" onclick="window.open('${esc(best.link)}','_blank','noopener')"><div class="kicker">🏆 Melhor desconto • ${esc(best.store)} • -${best.discount}%</div><h2>${esc(best.title)}</h2><p>De <s>${esc(best.normalLabel)}</s> por <b style="color:#4ade80">${esc(best.saleLabel)}</b> — clique para abrir a oferta na loja oficial.</p><button class="share-toggle" type="button" onclick="event.stopPropagation();toggleDealShare('${slugify(best.title)}',this)">📤 Compartilhar</button><div class="deal-share" id="deal-share-${slugify(best.title)}">${dealShareRow(best)}</div></div>` : '';
+  document.getElementById('deal-hero').innerHTML = best ? `<div class="hero" style="margin-top:0" onclick="window.open('${esc(best.link)}','_blank','noopener')"><div class="kicker">🏆 Melhor desconto • ${esc(best.store)} • -${best.discount}%</div><h2>${esc(best.title)}</h2><p>De <s>${esc(best.normalLabel)}</s> por <b style="color:#4ade80">${esc(best.saleLabel)}</b>, clique para abrir a oferta na loja oficial.</p><button class="share-toggle" type="button" onclick="event.stopPropagation();toggleDealShare('${slugify(best.title)}',this)">📤 Compartilhar</button><div class="deal-share" id="deal-share-${slugify(best.title)}">${dealShareRow(best)}</div></div>` : '';
   document.getElementById('deal-top5').innerHTML = top5.slice(1).map((d,i)=>topDealCard(d,i+2)).join('');
   document.getElementById('deal-subfilters').innerHTML =
     `<select onchange="activeMinDisc=+this.value;renderDeals()" aria-label="Desconto mínimo"><option value="0"${activeMinDisc===0?' selected':''}>Desconto: todos</option><option value="50"${activeMinDisc===50?' selected':''}>50% OFF ou mais</option><option value="70"${activeMinDisc===70?' selected':''}>70% OFF ou mais</option><option value="90"${activeMinDisc===90?' selected':''}>90% OFF ou mais</option></select>` +
@@ -1784,7 +1784,7 @@ function renderDeals(){
   const freeNow = [...(fg.epic_current||[]), ...(fg.epic_upcoming||[]).map(d=>({...d, _soon:true}))];
   document.getElementById('free-grid').innerHTML = freeNow.length
     ? freeNow.map(d=>freeCard(d, d._soon)).join('') + freeCountdownHtml(fg)
-    : '<p class="empty">Nenhum jogo grátis por tempo limitado no momento — volte na próxima atualização.</p>';
+    : '<p class="empty">Nenhum jogo grátis por tempo limitado no momento, volte na próxima atualização.</p>';
   document.getElementById('f2p-grid').innerHTML = (fg.steam_f2p||[]).map(d=>`
     <article class="deal-card" data-deal="${slugify(d.title)}">
       <div class="deal-cover">${d.image?`<img src="${esc(d.image)}" alt="Capa de ${esc(d.title)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<span class="deal-badge free">GRÁTIS</span></div>
@@ -1798,7 +1798,7 @@ function renderDeals(){
       </div>
     </article>`).join('') || '<p class="empty">Sem destaques grátis no momento.</p>';
 }
-/* DESTAQUE DO DIA — regra de escolha automática (nada é fixo por id, para não
+/* DESTAQUE DO DIA, regra de escolha automática (nada é fixo por id, para não
    ficar desatualizado quando entrarem notícias novas):
    - só entram matérias COM capa e COM texto completo (>700 caracteres);
    - pontos: fonte principal (IGN, GameSpot, Polygon, IGN Brasil) = 30; fontes
@@ -1806,7 +1806,7 @@ function renderDeals(){
      Adrenaline) = 20; demais = 10; +25 por ter texto completo; +10 por ter capa;
      +8 por cada tema grande no título/resumo (GTA, lançamento, trailer, anúncio,
      revela, exclusivo, The Game Awards, vazamento, remake, grátis, expansão,
-     DLC, Star Wars — no máximo +24); −0,3 ponto por hora de idade (teto 14,4).
+     DLC, Star Wars, no máximo +24); −0,3 ponto por hora de idade (teto 14,4).
    - desempate: mais recente primeiro, depois texto maior, depois menor id.
    Se nenhuma matéria tiver capa + texto completo, usa a mais recente com capa. */
 const DESTAQUE_MAJOR = { 'VEXGAME NEWS': 35, 'IGN': 30, 'GameSpot': 30, 'Polygon': 30, 'IGN Brasil': 30,
@@ -1827,11 +1827,11 @@ function destaqueScore(a){
     ageH
   };
 }
-/* COMPARTILHAR — botões em cada matéria (leitor) e nos cards.
+/* COMPARTILHAR, botões em cada matéria (leitor) e nos cards.
    WhatsApp, Facebook, X e Telegram usam a URL oficial de compartilhar de
    cada rede, com o link real da matéria: https://vexgamenews.com.br/?noticia=<id>
-   (o site abre a matéria direto quando chega com ?noticia= — ver o final do
-   script). O Instagram NÃO tem URL de compartilhar na web — por isso o botão
+   (o site abre a matéria direto quando chega com ?noticia=, ver o final do
+   script). O Instagram NÃO tem URL de compartilhar na web, por isso o botão
    do Instagram só copia o link, para colar nos stories ou na bio. */
 const SITE_URL = 'https://vexgamenews.com.br';
 function articleUrl(id){ return SITE_URL + '/noticia/' + id + '/'; }
@@ -1839,7 +1839,7 @@ function shareRow(id, compact){
   const a = ARTICLES.find(x=>x.id===id);
   if(!a) return '';
   const url = articleUrl(id);
-  const text = a.title + ' — VEXGAME NEWS';
+  const text = a.title + ': VEXGAME NEWS';
   const eu = encodeURIComponent(url), et = encodeURIComponent(text);
   const wa = `<a class="share-btn wa" href="https://wa.me/?text=${et}%20${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path fill="#06281a" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Compartilhar no WhatsApp</a>`;
   const fb = `<a class="share-btn fb" href="https://www.facebook.com/sharer/sharer.php?u=${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path fill="#fff" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg> Compartilhar no Facebook</a>`;
@@ -1881,7 +1881,7 @@ function igMenu(id){
 }
 function igMenuRel(id){
   const g=(typeof REL!=='undefined')?REL.find(x=>x.id===id):null;
-  igCurrent={title:g?g.title+' — lançamento '+g.date:'VEXGAME NEWS',url:relUrl(id),image:g?(g.cover||''):''};
+  igCurrent={title:g?g.title+', lançamento '+g.date:'VEXGAME NEWS',url:relUrl(id),image:g?(g.cover||''):''};
   igShowMenu();
 }
 function igShowMenu(){
@@ -1910,7 +1910,7 @@ function igCopy(btn){
 }
 function igDirect(){
   if(!igCurrent) return;
-  const data={title:'VEXGAME NEWS',text:igCurrent.title+' — VEXGAME NEWS',url:igCurrent.url};
+  const data={title:'VEXGAME NEWS',text:igCurrent.title+': VEXGAME NEWS',url:igCurrent.url};
   igCloseMenu();
   if(navigator.share){ navigator.share(data).catch(function(){}); }
   else { igCopyText(igCurrent.url); window.open('https://www.instagram.com/direct/inbox/','_blank','noopener'); }
@@ -1953,7 +1953,7 @@ function igStory(){
     img.onload=function(){draw(img);}; img.onerror=function(){draw(null);}; img.src=cur.image;
   } else draw(null);
 }
-/* CARROSSEL DE DESTAQUES — slide 1 é sempre a notícia mais recente (com capa
+/* CARROSSEL DE DESTAQUES, slide 1 é sempre a notícia mais recente (com capa
    e texto completo quando houver); os outros 4 são os maiores por pontuação
    (mesma regra de pickDestaque). Passa sozinho a cada 6 segundos E tem setas
    grandes e bolinhas: o visitante vê os slides passando, e se quiser voltar
@@ -2052,7 +2052,7 @@ function cardCover(a){
 }
 function imgProxy(u,w){if(!u||!/^https?:\/\//.test(u)||u.includes('images.weserv.nl'))return u;return 'https://images.weserv.nl/?url='+encodeURIComponent(u.replace(/^https?:\/\//,''))+'&w='+w+'&h='+Math.round(w*9/16)+'&fit=cover&output=webp&q=72'}
 function coverHtml(img,eager){const fb=img?"this.onerror=null;if(this.dataset.fb){this.style.display='none'}else{this.dataset.fb=1;this.removeAttribute('srcset');this.src='"+img.replace(/'/g,"\\\\'")+"'}":"this.style.display='none'";return '<div class="cover">'+(img?'<img src="'+esc(imgProxy(img,800))+'" srcset="'+esc(imgProxy(img,480))+' 480w, '+esc(imgProxy(img,800))+' 800w, '+esc(imgProxy(img,1200))+' 1200w" sizes="'+(eager?'(max-width:900px) 100vw, 900px':'(max-width:640px) 100vw, (max-width:1100px) 50vw, 400px')+'" alt="" '+(eager?'loading="eager" fetchpriority="high"':'loading="lazy"')+' decoding="async" width="640" height="360" referrerpolicy="no-referrer" onerror="'+fb+'">':'')+'<span class="cover-fallback" aria-hidden="true">VEXGAME NEWS</span></div>'}
-/* 🎮 CONTAGEM DO JOGO GRÁTIS (Epic) na home — lê o jogo grátis atual de
+/* 🎮 CONTAGEM DO JOGO GRÁTIS (Epic) na home, lê o jogo grátis atual de
    deals.js (DEALS.free_games.epic_current) e mostra quanto falta para
    acabar, atualizando a cada segundo. Some sozinho quando não há jogo
    grátis ativo ou o prazo venceu (o robô de promoções atualiza deals.js
@@ -2080,7 +2080,7 @@ function renderEpicCountdown(overview){
   </div>`;
   if(!epicCdTimer){ epicCdTimer=setInterval(function(){ var t=document.getElementById('epic-cd'); if(!t) return; var fg2=(DEALS.free_games||{}).epic_current||[]; var g2=fg2[0]; if(!g2||!g2.until){ t.textContent='encerrado'; return; } var ms=new Date(g2.until).getTime()-Date.now(); if(ms<=0){ t.textContent='encerrado'; return; } t.textContent=epicCdText(ms); },1000); }
 }
-/* 🗓️ PRÓXIMOS LANÇAMENTOS na home — os 3 próximos jogos com data
+/* 🗓️ PRÓXIMOS LANÇAMENTOS na home, os 3 próximos jogos com data
    confirmada, com a contagem de dias (reaproveita relDaysLeft). */
 function renderNextRel(overview){
   var el=document.getElementById('next-rel'); if(!el) return;
@@ -2108,7 +2108,7 @@ function render(){
   document.getElementById('filters').innerHTML=cats.map(c=>`<button class="${c===activeCat?'active':''}" onclick="activeCat='${c}';render();if(window.innerWidth>720)scrollToGridTop()">${esc(CAT_LABEL[c]||c)}</button>`).join('')+`<button class="${savedOnly?'active':''}" onclick="savedOnly=!savedOnly;render();scrollToGridTop()">⭐ Salvos (${getSaved().length})</button>`+`<select id="source-filter" aria-label="Filtrar por portal" onchange="activeSource=this.value;render();scrollToGridTop()">${['Todas as fontes',...new Set(ARTICLES.map(a=>a.source))].map(s=>`<option value="${esc(s)}"${s===activeSource?' selected':''}>${esc(s)}</option>`).join('')}</select>`;
   let list=ARTICLES.filter(a=>(activeCat==='Todas'||a.category===activeCat)&&(activeSource==='Todas as fontes'||a.source===activeSource)&&(!q||(a._q||(a._q=normSearch(a.title+' '+a.excerpt+' '+a.source+' '+(a.category||'')))).includes(q))&&(!savedOnly||isSaved(a.id)));
   // Exclusivas da redação com menos de 48h ficam nos primeiros cards da
-  // grade (máx. 2), só na visão geral — busca/filtro mantêm ordem normal.
+  // grade (máx. 2), só na visão geral, busca/filtro mantêm ordem normal.
   if(activeCat==='Todas'&&activeSource==='Todas as fontes'&&!q&&!savedOnly){
     const pin=list.filter(a=>a.source==='VEXGAME NEWS'&&(Date.now()-new Date(a.published_at).getTime())<48*3600*1000)
       .sort((a,b)=>new Date(b.published_at)-new Date(a.published_at)).slice(0,2);
@@ -2118,18 +2118,18 @@ function render(){
   var overview = activeCat==='Todas' && !q && activeSource==='Todas as fontes' && !savedOnly;
   renderEpicCountdown(overview);
   renderNextRel(overview);
-  // Último vídeo do Vex (YouTube) na home — pedido do Wagner em 12/12/2026.
+  // Último vídeo do Vex (YouTube) na home, pedido do Wagner em 12/12/2026.
   if(overview) renderVexHome(); else { const vv=document.getElementById('vex-video'); if(vv) vv.innerHTML=''; }
   document.getElementById('count').textContent=list.length;
-  // DESTAQUE DO DIA — a melhor notícia, escolhida automaticamente
+  // DESTAQUE DO DIA, a melhor notícia, escolhida automaticamente
   // (ver pickDestaque). Só aparece na visão geral (sem busca e sem filtro
   // de categoria). Layout horizontal e compacto no desktop (imagem do lado,
-  // texto do lado), para o card não ocupar a tela inteira — pedido do
+  // texto do lado), para o card não ocupar a tela inteira, pedido do
   // Wagner em 10/12/2026 ("era pra melhorar, não remover").
   const showDestaque = activeCat==='Todas' && !q && activeSource==='Todas as fontes';
   const ds = showDestaque ? pickDestaques() : [];
   const heroIds = new Set(ds.map(d=>d.article.id));
-  const slides = ds.map((d, n) => { const a = d.article; return `<div class="car-slide${n===0?' active':''}"><div class="destaque" onclick="openArticle(${a.id})"><div class="destaque-media"${a.image?' style=\"--dbg:url(\''+esc(a.image)+'\')\"':''}>${coverHtml(a.image,n===0)}</div><div class="destaque-body"><span class="destaque-badge">⭐ DESTAQUE DO DIA</span>${a.category?`<span class="destaque-cat">${esc(a.category)}</span>`:''}<div class="kicker">${a.source==='VEXGAME NEWS'?'⭐ EXCLUSIVO VEXGAME NEWS <span class="rev-mini" title="Matéria revisada • prova e fonte linkadas">✅ Revisada</span>':esc(a.source)} • ${relTime(a.published_at)} ${agoraBadge(a.published_at)}${n===0 && a.source!=='VEXGAME NEWS' ? ' • 🆕 Mais recente' : ''}</div><h2>${esc(a.title)}</h2><p>${esc(a.excerpt)}</p><p class="why">${esc(destaqueWhy(d))}</p><span class="btn">Ler agora →</span><div class="share-row" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div><p class="auto-note">Matéria exclusiva da nossa redação fica no topo do Destaque por 24 horas — os outros destaques são as maiores notícias do dia e mudam sozinhos.</p></div></div></div>`; }).join('');
+  const slides = ds.map((d, n) => { const a = d.article; return `<div class="car-slide${n===0?' active':''}"><div class="destaque" onclick="openArticle(${a.id})"><div class="destaque-media"${a.image?' style=\"--dbg:url(\''+esc(a.image)+'\')\"':''}>${coverHtml(a.image,n===0)}</div><div class="destaque-body"><span class="destaque-badge">⭐ DESTAQUE DO DIA</span>${a.category?`<span class="destaque-cat">${esc(a.category)}</span>`:''}<div class="kicker">${a.source==='VEXGAME NEWS'?'⭐ EXCLUSIVO VEXGAME NEWS <span class="rev-mini" title="Matéria revisada • prova e fonte linkadas">✅ Revisada</span>':esc(a.source)} • ${relTime(a.published_at)} ${agoraBadge(a.published_at)}${n===0 && a.source!=='VEXGAME NEWS' ? ' • 🆕 Mais recente' : ''}</div><h2>${esc(a.title)}</h2><p>${esc(a.excerpt)}</p><p class="why">${esc(destaqueWhy(d))}</p><span class="btn">Ler agora →</span><div class="share-row" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div><p class="auto-note">Matéria exclusiva da nossa redação fica no topo do Destaque por 24 horas, os outros destaques são as maiores notícias do dia e mudam sozinhos.</p></div></div></div>`; }).join('');
   carSlides = ds.map(d=>d.article.id);
   document.getElementById('destaque').innerHTML = ds.length ? `<div class="carrossel" id="carrossel" onmouseenter="carPause()" onmouseleave="carResumeSoon()"><div class="car-progress"><i id="car-progress"></i></div><div class="car-slides" id="car-slides">${slides}</div><div class="car-dots"><button class="car-arrow prev" type="button" aria-label="Destaque anterior" onclick="carGo(carIdx-1,true)">‹</button>${ds.map((d, n)=>`<button class="car-dot${n===0?' active':''}" type="button" aria-label="Ir para o destaque ${n+1}" onclick="carGo(${n},true)"></button>`).join('')}<span class="car-count" id="car-count">1 / ${ds.length}</span><button class="car-arrow next" type="button" aria-label="Próximo destaque" onclick="carGo(carIdx+1,true)">›</button></div><div class="car-thumbs">${ds.map((d, n)=>`<button class="car-thumb${n===0?' active':''}" type="button" aria-label="Ir para o destaque ${n+1}" onclick="carGo(${n},true)">${d.article.image?`<img src="${esc(d.article.image)}" alt="" loading="lazy" decoding="async">`:'<span class="car-thumb-fb">VEXGAME NEWS</span>'}</button>`).join('')}</div></div>` : '';
   // Lembra o destaque que o visitante estava vendo: ao recarregar a página
@@ -2209,11 +2209,11 @@ function relatedVexVideo(a){
 function galleryHtml(f){
   const g=(f&&Array.isArray(f.gallery))?f.gallery.filter(x=>x&&typeof x.image==='string'&&x.image.startsWith('https://')):[];
   if(!g.length) return '';
-  return `<div class="vex-gallery"><h3>🖼️ Galeria — ${g.length} imagens</h3>${g.map((x,i)=>`<figure><div class="gal-media"><img src="${esc(x.image)}" alt="${esc(x.title||'')}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"><span class="gal-num">${i+1}/${g.length}</span></div><figcaption><b>${esc(x.title||'')}</b><span>${esc(x.caption||'')}</span></figcaption></figure>`).join('')}</div>`;
+  return `<div class="vex-gallery"><h3>🖼️ Galeria, ${g.length} imagens</h3>${g.map((x,i)=>`<figure><div class="gal-media"><img src="${esc(x.image)}" alt="${esc(x.title||'')}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"><span class="gal-num">${i+1}/${g.length}</span></div><figcaption><b>${esc(x.title||'')}</b><span>${esc(x.caption||'')}</span></figcaption></figure>`).join('')}</div>`;
 }
-/* 🖼️ ABA GALERIAS — lista as matérias que têm galeria de imagens.
+/* 🖼️ ABA GALERIAS, lista as matérias que têm galeria de imagens.
    Quem tem galeria: marcador leve has_gallery no card (robô de notícias)
-   OU gallery no full-articles.js (FULL) — os dois caminhos, para a aba
+   OU gallery no full-articles.js (FULL), os dois caminhos, para a aba
    funcionar mesmo antes da primeira rodada do robô com o marcador. */
 function galleryCount(a){
   const f=FULL[a.id];
@@ -2242,12 +2242,17 @@ function parseOffers(paragraph) {
   const re = /(.+?)\s*R\$\s*([0-9]{1,3}(?:\.[0-9]{3})*,[0-9]{2})/g;
   const rows = []; let m;
   while ((m = re.exec(text)) !== null) {
-    const name = m[1].replace(/^.*(?:NOME DO JOGO|VALOR COM DESCONTO)\s*/i, '').replace(/\s+/g, ' ').trim();
-    if (name && name.length > 1 && name.length < 120) rows.push([name, 'R$ ' + m[2]]);
+    let name = m[1].replace(/^.*(?:NOME DO JOGO|VALOR COM DESCONTO)\s*/i, '').replace(/\s+/g, ' ').trim();
+    const um=name.match(/\((https?:\/\/[^)\s]+)\)/)||name.match(/(https?:\/\/\S+)/); const ourl=um?um[1]:''; if(ourl)name=name.replace(um[0],'').trim(); if (name && name.length > 1 && name.length < 120) rows.push([name, 'R$ ' + m[2], ourl]);
   }
   return rows.length >= 3 ? rows : null;
 }
-function linkifyUrls(escaped){return String(escaped).replace(/https?:\/\/[^\s<>"']+/g,(m)=>{let trail='';while(/[.,;:!?]$/.test(m)){trail=m.slice(-1)+trail;m=m.slice(0,-1)}while(m.endsWith(')')&&!m.includes('(')){trail=')'+trail;m=m.slice(0,-1)}return '<a class="body-link" href="'+m+'" target="_blank" rel="noopener">'+m+'</a>'+trail})}
+// REGRAS DE CONFIANCA (Wagner, 14/12/2026): titulo sem clickbait mentiroso, so afirma o que a materia prova; data e hora sempre visiveis; noticia que mudar ganha Atualizado em... no topo sem apagar o dito (updated_at); rumor marcado no titulo e selo, nunca como fato; capa sempre do tema, nunca generica nem de outro jogo. Ofertas em tabela Jogo | Preco com hiperlink no nome; afiliado Amazon/Mercado Livre so com links do Wagner, nunca inventar.
+// REVISAO ORTOGRAFICA: toda materia passa por applyTextRules, sem travessao, fonte so com hiperlink no nome, divulgacao social so no rodape, ortografia automatizavel corrigida. Nas proprias, quem escreve/revisa confere a ortografia antes do manual-articles.json.
+function applyTextRules(t){if(!t)return t;let s=String(t);s=s.split(/\n{2,}/).filter(p=>!((/whatsapp|telegram|instagram|tiktok|discord/i.test(p))&&(/siga|entre|participe|canal|grupo|receba|acompanhe|inscreva|assine|clique/i.test(p)))).join('\n\n');s=s.replace(/[^.!?\n]*(whatsapp|telegram|instagram|tiktok|discord)[^.!?\n]*(siga|entre|participe|canal|grupo|receba|acompanhe|inscreva|assine|clique)[^.!?\n]*[.!?]/gi,'');s=s.replace(/\s+—\s+/g,', ').replace(/—/g,', ');s=s.replace(/(desenvolvedora|empresa|estúdio|estudio|publicadora) u que/gi,'$1 afirmou que');s=s.replace(/\b(\w+) \1\b/gi,'$1');s=s.replace(/\s+([,.!?;:])/g,'$1').replace(/([.!?])([A-ZÁÉÍÓÚÂÊÔÃÕÇ])/g,'$1 $2').replace(/([,;:])([A-Za-zÁ-ú])/g,'$1 $2').replace(/ {2,}/g,' ').replace(/,,/g,',').replace(/,\./g,'.');return s.trim();}
+const PROOF_DOMAINS=['steamdb.info','nbcuniversal.com','steamcharts.com','twitchtracker.com','escharts.com','boxofficemojo.com','the-numbers.com'];
+function isProofUrl(u){try{const h=new URL(u).hostname;return PROOF_DOMAINS.some(d=>h===d||h.endsWith('.'+d));}catch(e){return false;}}
+function linkifyUrls(escaped){let t=String(escaped).replace(/Fonte de origem:\s*([^(]+?)\s*\((https?:\/\/[^)\s]+)\)/g,(m,name,url)=>'Fonte de origem: <a class="body-link" href="'+url+'" target="_blank" rel="noopener">'+name.trim()+'</a>');t=t.replace(/(?<!href=")(https?:\/\/[^\s<]+)/g,(m)=>{let trail='';while(/[,.;:!?]$/.test(m)){trail=m.slice(-1)+trail;m=m.slice(0,-1);}if(m.endsWith(')')&&!m.includes('(')){trail=')'+trail;m=m.slice(0,-1);}if(isProofUrl(m))return '<a class="body-link" href="'+m+'" target="_blank" rel="noopener">'+m+'</a>'+trail;return trail;});return t.replace(/\(\s*\)/g,'').replace(/ {2,}/g,' ');}
 function bodyToHtml(body, escFn) {
   const esc = escFn || ((s) => String(s || ''));
   return String(body || '').split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean).map((p) => {
@@ -2291,7 +2296,7 @@ function openArticle(id){
 }
 
 /* ===== NOVAS FEATURES ===== */
-/* 🔥 MAIS LIDAS DA SEMANA — contagem por clique, só neste aparelho
+/* 🔥 MAIS LIDAS DA SEMANA, contagem por clique, só neste aparelho
    (localStorage 'vex_clicks', formato {id: n}). Sem cliques ainda, mostra
    as 5 mais recentes com o selo "Em alta". Nenhum número global é
    inventado: tudo que aparece aqui foi registrado neste aparelho. */
@@ -2316,9 +2321,9 @@ function renderMaisLidas(){
   }
   el.innerHTML=`<div class="mais-lidas"><h2>🔥 MAIS LIDAS${hasClicks?'':'<span class="hot-badge">EM ALTA</span>'}</h2>
   ${top.map((a,i)=>`<div class="ml-item" onclick="openArticle(${a.id})"><span class="ml-rank">${i+1}</span><div><h3>${esc(a.title)}</h3><div class="meta"><span class="src">${esc(a.source.toUpperCase())}</span><span>${relTime(a.published_at)}</span>${hasClicks&&clicks[a.id]?`<span>• ${clicks[a.id]} ${clicks[a.id]===1?'clique':'cliques'}</span>`:''}</div></div></div>`).join('')}
-  <p class="ml-note">${hasClicks?'Contagem registrada neste aparelho — toque numa matéria para ler.':'Ainda não há cliques registrados neste aparelho — mostrando as 5 mais recentes. Contagem registrada neste aparelho.'}</p></div>`;
+  <p class="ml-note">${hasClicks?'Contagem registrada neste aparelho, toque numa matéria para ler.':'Ainda não há cliques registrados neste aparelho, mostrando as 5 mais recentes. Contagem registrada neste aparelho.'}</p></div>`;
 }
-/* ⭐ SALVAR PRA LER DEPOIS — ids em localStorage ('vex_saved', array).
+/* ⭐ SALVAR PRA LER DEPOIS, ids em localStorage ('vex_saved', array).
    O filtro "Salvos" funciona junto com a busca e com o "Carregar mais". */
 let savedOnly=false;
 function getSaved(){ try{ return JSON.parse(localStorage.getItem('vex_saved')||'[]'); }catch(e){ return []; } }
@@ -2333,7 +2338,7 @@ function toggleSave(id, ev){
   render();
   if(typeof renderGalerias==='function') renderGalerias();
 }
-/* ⭐ REVIEWS — notas da crítica (Metacritic). Para adicionar um jogo,
+/* ⭐ REVIEWS, notas da crítica (Metacritic). Para adicionar um jogo,
    basta incluir um item no array REVIEWS abaixo, no mesmo formato. */
 const REVIEWS=[
  {title:'Stage Tour', score:79, platform:'Xbox Series X|S', date:'10/12/2026', link:'https://www.metacritic.com/game/stage-tour/', cover:'https://i.ytimg.com/vi/ay4nmFlq0Gk/maxresdefault.jpg', yt:'ay4nmFlq0Gk', summary:'Retorno dos jogos de ritmo com instrumentos de plástico pela RedOctane, com 95 músicas licenciadas de seis décadas: a crítica elogia a setlist e a volta do gênero, com ressalvas ao modo Tour e a problemas técnicos no lançamento.'},
@@ -2385,7 +2390,7 @@ function openReviewVideo(i){
   const r=REVIEWS[i]; if(!r||!r.yt)return;
   document.getElementById('player-content').innerHTML=`
     <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/${r.yt}?autoplay=1&rel=0" title="Trailer oficial de ${esc(r.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-    <h2 style="margin-top:14px">${esc(r.title)} — Trailer oficial</h2>
+    <h2 style="margin-top:14px">${esc(r.title)}, Trailer oficial</h2>
     <div class="meta"><span class="src">TRAILER OFICIAL</span><span>Nota ${r.score}/100 • ${reviewSeal(r.score)}</span><span>📅 ${esc(r.date)}</span></div>
     <p>${esc(r.summary)}</p>
     <p style="color:var(--muted)">${esc(r.platform)} • Fonte da nota: <a href="${esc(r.link)}" target="_blank" rel="noopener">Metacritic ↗</a></p>
@@ -2394,7 +2399,7 @@ function openReviewVideo(i){
   document.getElementById('player').classList.add('open');
 }
 
-/* ABA LANÇAMENTOS — calendário de lançamentos de jogos com datas
+/* ABA LANÇAMENTOS, calendário de lançamentos de jogos com datas
    CONFIRMADAS pelas publicadoras (nunca inventar data: sem dia, mostra só
    mês/ano ou o ano). "sort" ordena os jogos; "99" no fim empurra os sem dia
    para depois dos com dia no mesmo período. O leitor abre no site, com
@@ -2403,7 +2408,7 @@ const REL = [
  {id:'r1',cover:'https://i.ytimg.com/vi/H6Lj23bimEw/maxresdefault.jpg',yt:'H6Lj23bimEw', title:'Attack on Titan 3', date:'10 de dezembro de 2026', sort:'2026-12-10', month:'Dezembro 2026', day:'10', mon:'dez 2026', platforms:'PS5, Xbox Series X|S, Switch 2, PC', genre:'Ação', summary:'Ação musou da Omega Force que reconta toda a história da série, do início ao clímax, com o combate de equipamento de manobra tridimensional renovado.', source:'Koei Tecmo / Steam'},
  {id:'r2',cover:'https://i.ytimg.com/vi/rC88zya7Ozg/maxresdefault.jpg',yt:'rC88zya7Ozg', title:'Professor Layton and the New World of Steam', date:'10 de dezembro de 2026', sort:'2026-12-10', month:'Dezembro 2026', day:'10', mon:'dez 2026', platforms:'Switch, Switch 2, PS5, PC', genre:'Puzzle / Aventura', summary:'O retorno do Professor Layton com Luke em Steam Bison, cidade movida a vapor cheia de quebra-cabeças inéditos. Primeira vez da série no PS5 e no PC.', source:'Level-5'},
  {id:'r3',cover:'https://i.ytimg.com/vi/xU-qK6FyUoM/maxresdefault.jpg',yt:'xU-qK6FyUoM', title:'Stage Tour', date:'10 de dezembro de 2026', sort:'2026-12-10', month:'Dezembro 2026', day:'10', mon:'dez 2026', platforms:'PC, PS5, Xbox Series X|S, Switch 2', genre:'Ritmo', summary:'Sucessor espiritual de Guitar Hero e Rock Band, com mais de 90 músicas licenciadas, guitarras Gibson e modos para até 4 jogadores.', source:'RedOctane (site oficial)'},
- {id:'r4',cover:'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/header.jpg',yt:'BwYNNQJO-AE', title:'Path of Exile 2 — versão 1.0', date:'11 de dezembro de 2026', sort:'2026-12-11', month:'Dezembro 2026', day:'11', mon:'dez 2026', platforms:'PC, Mac, PS5, Xbox Series X|S', genre:'RPG de ação', summary:'A versão final sai do acesso antecipado e vira grátis para todos, com os atos 5 e 6, as classes Duelista e Sombra e a liga Conquerors of Wraeclast.', source:'Grinding Gear Games'},
+ {id:'r4',cover:'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/header.jpg',yt:'BwYNNQJO-AE', title:'Path of Exile 2, versão 1.0', date:'11 de dezembro de 2026', sort:'2026-12-11', month:'Dezembro 2026', day:'11', mon:'dez 2026', platforms:'PC, Mac, PS5, Xbox Series X|S', genre:'RPG de ação', summary:'A versão final sai do acesso antecipado e vira grátis para todos, com os atos 5 e 6, as classes Duelista e Sombra e a liga Conquerors of Wraeclast.', source:'Grinding Gear Games'},
  {id:'r5',cover:'https://i.ytimg.com/vi/7hj4g173FhM/maxresdefault.jpg',yt:'7hj4g173FhM', title:'Hollow Knight: Silksong – Sea of Sorrow', date:'11 de dezembro de 2026', sort:'2026-12-11', month:'Dezembro 2026', day:'11', mon:'dez 2026', platforms:'PC, Mac, Linux, Switch, Switch 2, PS4, PS5, Xbox One, Xbox Series X|S', genre:'Metroidvania (expansão)', summary:'Primeira expansão gratuita de Silksong: Hornet navega pelo oceano esquecido de Pharloom, com novas áreas, chefes e ferramentas.', source:'Team Cherry'},
  {id:'r6',cover:'https://i.ytimg.com/vi/kaYwJ6wq5cs/maxresdefault.jpg',yt:'kaYwJ6wq5cs', title:'Danganronpa 2x2', date:'14 de janeiro de 2027', sort:'2027-01-14', month:'Janeiro 2027', day:'14', mon:'jan 2027', platforms:'Switch 2, Switch, PS5, Xbox Series X|S, PC', genre:'Aventura / Visual novel', summary:'Nova versão do clássico de mistério e julgamento da Spike Chunsoft, com a história de Danganronpa 2 revisitada.', source:'Spike Chunsoft'},
  {id:'r7',cover:'https://i.ytimg.com/vi/FWZwa6CC_YA/maxresdefault.jpg',yt:'FWZwa6CC_YA', title:'Stranger Than Heaven', date:'15 de janeiro de 2027', sort:'2027-01-15', month:'Janeiro 2027', day:'15', mon:'jan 2027', platforms:'PS5, Xbox Series X|S, PC', genre:'Ação / Aventura', summary:'O novo drama de ação do RGG Studio, estúdio de Yakuza, ambientado no Japão dos anos 1940.', source:'SEGA / RGG Studio'},
@@ -2464,7 +2469,7 @@ function shareRowRel(id){
   const g = REL.find(x=>x.id===id);
   if(!g) return '';
   const url = relUrl(id);
-  const text = g.title + ' — lançamento ' + g.date + ' — VEXGAME NEWS';
+  const text = g.title + ', lançamento ' + g.date + ': VEXGAME NEWS';
   const eu = encodeURIComponent(url), et = encodeURIComponent(text);
   const nativeBtn = `<button class="share-native" type="button" onclick="event.stopPropagation();shareRelNative('${id}')">📤 Compartilhar</button>`;
   return nativeBtn + `<a class="share-btn wa" href="https://wa.me/?text=${et}%20${eu}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path fill="#06281a" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Compartilhar no WhatsApp</a>`
@@ -2492,7 +2497,7 @@ function openRel(id){
     <p><b>Plataformas:</b> ${esc(g.platforms)}</p>
     <p><b>Gênero:</b> ${esc(g.genre)}</p>
     <p>${esc(g.summary)}</p>
-    <p style="color:var(--muted)">Data confirmada por: ${esc(g.source)}. As datas podem mudar — a publicadora pode adiar.</p>
+    <p style="color:var(--muted)">Data confirmada por: ${esc(g.source)}. As datas podem mudar, a publicadora pode adiar.</p>
     <div class="share-block"><b>📣 Compartilhar este lançamento com seus amigos:</b><div class="share-row">${shareRowRel(g.id)}</div><p class="share-note">No Instagram, toque no botão e escolha: mandar no Direct ou postar nos Stories 📸</p></div>
     <button class="btn ghost" onclick="closeModal('reader')">← Voltar</button>`;
   document.getElementById('reader').classList.add('open');
@@ -2501,7 +2506,7 @@ function openRelVideo(id){
   const g=REL.find(x=>x.id===id); if(!g||!g.yt)return;
   document.getElementById('player-content').innerHTML=`
     <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/${g.yt}?autoplay=1&rel=0" title="Trailer oficial de ${esc(g.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-    <h2 style="margin-top:14px">${esc(g.title)} — Trailer oficial</h2>
+    <h2 style="margin-top:14px">${esc(g.title)}, Trailer oficial</h2>
     <div class="meta"><span class="src">TRAILER OFICIAL</span><span>📅 ${esc(g.date)}</span></div>
     <p>${esc(g.summary)}</p>
     <p style="color:var(--muted)">${esc(g.genre)} • ${esc(g.platforms)}</p>
@@ -2573,7 +2578,7 @@ function openTgaVideo(yt){const t=TGA.find(x=>x.yt===yt);if(!t)return;
   document.getElementById('player').classList.add('open');}
 /* Destaque exagerado da aba de trailers: o maior trailer do momento (TGA[0] = GTA VI). */
 /* Carrossel de trailers em destaque (Wagner, 13/12/2026): igual ao
-   Destaque de notícia — gira sozinho a cada 6 s, setas, pontinhos,
+   Destaque de notícia, gira sozinho a cada 6 s, setas, pontinhos,
    pausa no mouse/toque e desliza no dedo. GTA VI abre o carrossel. */
 let vfeatIdx=0, vfeatTimer=null;
 function vfeatGo(i){
@@ -2614,7 +2619,7 @@ function renderFeat(){
       <span class="vfeat-count" id="vfeat-count">1/${feats.length}</span>
       <div class="vfeat-progress-wrap"><div class="vfeat-progress run" id="vfeat-progress"></div></div>
     </div>
-    <div class="vfeat-thumbs">${feats.map((x,i)=>`<button class="vfeat-thumb${i===0?' on':''}" type="button" aria-label="Ver destaque: ${esc(x.title)}" onclick="vfeatGo(${i});vfeatAuto()"><img src="https://i.ytimg.com/vi/${x.yt}/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span>${esc(x.title.split(' — ')[0])}</span></button>`).join('')}</div>
+    <div class="vfeat-thumbs">${feats.map((x,i)=>`<button class="vfeat-thumb${i===0?' on':''}" type="button" aria-label="Ver destaque: ${esc(x.title)}" onclick="vfeatGo(${i});vfeatAuto()"><img src="https://i.ytimg.com/vi/${x.yt}/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span>${esc(x.title.split(', ')[0])}</span></button>`).join('')}</div>
   <h3 class="vfeat-more-title">🏆 TOP TRAILERS DO ANO</h3>
   <div class="vfeat-row">`+tops.map((x,i)=>`<article class="card vfeat-mini" onclick="openTgaVideo('${x.yt}')" onmouseenter="vexPreview(this,'${x.yt}')" onmouseleave="vexPreviewOff(this)">
       <div class="vthumb"><img src="https://i.ytimg.com/vi/${x.yt}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${x.yt}/hqdefault.jpg'" alt="Trailer oficial de ${esc(x.title)}" loading="lazy" decoding="async"><span class="vexyt-badge">#${i+2}</span><span class="play">▶</span></div>
@@ -2637,7 +2642,7 @@ function renderFeat(){
   }
 }
 
-/* 📺 VÍDEOS DO VEX (YouTube @VEXGAMENEWS) — aba própria + último vídeo na
+/* 📺 VÍDEOS DO VEX (YouTube @VEXGAMENEWS), aba própria + último vídeo na
    home. Lista vem de vex-canal.js, atualizado sozinho pelo robô de
    notícias a cada rodada. Pedido do Wagner em 12/12/2026. */
 const VEX_CANAL = window.VEX_CANAL_VIDEOS || [];
@@ -2715,7 +2720,7 @@ function openVexYt(vid){
 /* Último vídeo do canal na home (substitui a antiga seção do TikTok). */
 function renderVexHome(){ /* seção removida da home a pedido do Wagner em 13/12/2026 */ }
 
-/* 🎧 NOSTALGIA — canal parceiro Nostalgia Remaster BR (Jonsrn),
+/* 🎧 NOSTALGIA, canal parceiro Nostalgia Remaster BR (Jonsrn),
    aprovado pelo Wagner em 13/12/2026. Lista de nostalgia-canal.js,
    atualizada pelo robô. */
 const NOSTALGIA = window.NOSTALGIA_VIDEOS || [];
@@ -2850,7 +2855,7 @@ function fmtBRL(n){ return 'R$ ' + Number(n||0).toFixed(2).replace('.', ','); }
 function alertBtnHtml(d){
   const slug = slugify(d.title);
   const on = !!getAlerts()[slug];
-  return `<button class="alert-btn${on?' on':''}" type="button" aria-pressed="${on}" aria-label="${on?'Remover alerta de preço de':'Avisar quando o preço baixar:'} ${esc(d.title)}" onclick="event.stopPropagation();togglePriceAlert('${slug}')">${on?'🔔 Alerta ativo — tocar para remover':'🔔 Avisar quando baixar'}</button>`;
+  return `<button class="alert-btn${on?' on':''}" type="button" aria-pressed="${on}" aria-label="${on?'Remover alerta de preço de':'Avisar quando o preço baixar:'} ${esc(d.title)}" onclick="event.stopPropagation();togglePriceAlert('${slug}')">${on?'🔔 Alerta ativo, tocar para remover':'🔔 Avisar quando baixar'}</button>`;
 }
 function togglePriceAlert(slug){
   const alerts = getAlerts();
@@ -2900,9 +2905,9 @@ function renderPriceAlerts(br){
       `</div>`
     : '';
   mine.innerHTML = `<section class="my-alerts" aria-label="Meus alertas de preço"><h3>🔔 Meus alertas (${slugs.length})</h3>
-    <p class="note">Guardados só neste aparelho, sem e-mail e sem cadastro — o aviso aparece aqui quando você abrir o site e o preço tiver baixado.</p>` +
+    <p class="note">Guardados só neste aparelho, sem e-mail e sem cadastro, o aviso aparece aqui quando você abrir o site e o preço tiver baixado.</p>` +
     rows.map(r=>`<div class="my-alert-row"><span><b class="game-link" onclick="openGame('${r.slug}')" title="Ver página do jogo">${esc(r.a.title)}</b><br><small style="color:var(--muted)">Você marcou em ${esc(r.a.label)}${r.a.store?' na '+esc(r.a.store):''}</small></span>
-      <span>${r.best?`Agora: <span class="price">${esc(r.best.saleLabel||fmtBRL(r.now))}</span> <small style="color:var(--muted)">na ${esc(r.best.store)}</small>`:'<small style="color:var(--muted)">Sem oferta agora — avisamos quando voltar</small>'}
+      <span>${r.best?`Agora: <span class="price">${esc(r.best.saleLabel||fmtBRL(r.now))}</span> <small style="color:var(--muted)">na ${esc(r.best.store)}</small>`:'<small style="color:var(--muted)">Sem oferta agora, avisamos quando voltar</small>'}
       <button type="button" onclick="removePriceAlert('${r.slug}')" aria-label="Remover alerta de ${esc(r.a.title)}">Remover</button></span></div>`).join('') +
     `</section>`;
 }
@@ -3058,9 +3063,9 @@ function installApp(){
     deferredInstall.prompt();
     if(deferredInstall.userChoice) deferredInstall.userChoice.then(()=>{ deferredInstall=null; showInstallBtn(); }).catch(()=>{});
   } else if(isIOS()){
-    alert('Para instalar no iPhone/iPad:\n1) Toque em Compartilhar (o quadradinho com a seta)\n2) Toque em "Adicionar à Tela de Início"\nPronto — o VEXGAME NEWS vira um app na sua tela! 📱');
+    alert('Para instalar no iPhone/iPad:\n1) Toque em Compartilhar (o quadradinho com a seta)\n2) Toque em "Adicionar à Tela de Início"\nPronto, o VEXGAME NEWS vira um app na sua tela! 📱');
   } else {
-    alert('Para instalar o app:\n1) Toque nos três pontinhos ⋮ do navegador\n2) Toque em "Instalar app" ou "Adicionar à tela inicial"\nPronto — o VEXGAME NEWS vira um app na sua tela! 📱');
+    alert('Para instalar o app:\n1) Toque nos três pontinhos ⋮ do navegador\n2) Toque em "Instalar app" ou "Adicionar à tela inicial"\nPronto, o VEXGAME NEWS vira um app na sua tela! 📱');
   }
 }
 
@@ -3117,7 +3122,7 @@ function renderGamePage(slug){
       ${deals.length>1?`<p style="color:var(--muted);font-size:13px;margin:4px 0">Também: ${deals.slice(1).map(x=>esc(x.store)+' '+esc(x.saleLabel||fmtBRL(dealSaleNum(x)))).join(' • ')}</p>`:''}
       <a class="deal-link" href="${esc(best.link)}" target="_blank" rel="noopener">Ver oferta na ${esc(best.store)} ↗</a>
       <div style="margin-top:8px">${alertBtnHtml(best)}</div></div>`
-    : `<p style="color:var(--muted)">Sem promoção deste jogo no momento — toque em 🔔 numa oferta futura ou confira a aba Promoções.</p>`}
+    : `<p style="color:var(--muted)">Sem promoção deste jogo no momento, toque em 🔔 numa oferta futura ou confira a aba Promoções.</p>`}
     ${rev?`<h3 style="margin-top:16px">⭐ Review da crítica</h3>
       <div style="display:flex;align-items:center;gap:12px;margin:6px 0"><div class="review-score">${rev.score}<small>/100</small></div><span class="review-seal${rev.score>=90?'':' otimo'}">${reviewSeal(rev.score)}</span></div>
       <p>${esc(rev.summary)}</p>
@@ -3293,7 +3298,7 @@ function nativeShare(title, text, url){
 }
 function shareArticleNative(id){
   var a = ARTICLES.find(function(x){ return x.id===id; }); if(!a) return;
-  nativeShare(a.title, a.title + ' — VEXGAME NEWS', articleUrl(id));
+  nativeShare(a.title, a.title + ': VEXGAME NEWS', articleUrl(id));
 }
 function shareDealNative(slug){
   var pools = ['steam_br','nuuvem_br','ig_br','gog_br','xbox_br','playstation_br','nintendo_br'];
@@ -3305,11 +3310,11 @@ function shareDealNative(slug){
     });
   }
   if(!d) return;
-  nativeShare(d.title, dealShareLine(d) + ' — VEXGAME NEWS', dealUrl(slug));
+  nativeShare(d.title, dealShareLine(d) + ': VEXGAME NEWS', dealUrl(slug));
 }
 function shareRelNative(id){
   var g = REL.find(function(x){ return x.id===id; }); if(!g) return;
-  nativeShare(g.title, g.title + ' — lançamento ' + g.date + ' — VEXGAME NEWS', relUrl(id));
+  nativeShare(g.title, g.title + ', lançamento ' + g.date + ': VEXGAME NEWS', relUrl(id));
 }
 
 /* Puxar pra atualizar: gesto no topo da página, indicador discreto e
@@ -3408,13 +3413,13 @@ function shareRelNative(id){
 </script>
 
 <script>
-/* ===== NOTIFICAÇÕES PUSH — só notícias TOP (12/12/2026) =====
+/* ===== NOTIFICAÇÕES PUSH, só notícias TOP (12/12/2026) =====
    OneSignal (gratuito): o site é estático (GitHub Pages) e não guarda
    inscrições; quem guarda e dispara é o OneSignal. O App ID é PÚBLICO
    (pode ficar no código). A chave secreta de disparo NUNCA fica aqui:
    ela vive nos GitHub Secrets e só o robô de notícias usa.
    Enquanto o App ID estiver vazio, nada carrega e o botão mostra
-   "em breve" — sem erro e sem peso extra na página. */
+   "em breve", sem erro e sem peso extra na página. */
 const VEX_ONESIGNAL_APP_ID = 'ef013a1f-f71b-4f89-8707-71362c1f07d2'; /* App ID público do OneSignal (12/12/2026) */
 let vexPushState = 'checking'; /* checking | off | on | blocked | unsupported | busy | error */
 let vexOneSignal = null;        /* SDK pronto (init concluído) ou null */
@@ -3441,10 +3446,10 @@ function pushBoxHtml(){
     : vexPushState === 'blocked' ? 'Libere as notificações nas configurações do navegador/app e volte aqui para ativar.'
     : vexPushState === 'checking' || vexPushState === 'busy' ? 'Um instante…'
     : vexPushState === 'error' ? 'A conexão com o serviço de notificações falhou. Confira a internet e toque em Tentar de novo.'
-    : 'Desativado neste aparelho. Toque no botão acima para ativar — dá pra desligar aqui mesmo, quando quiser.';
+    : 'Desativado neste aparelho. Toque no botão acima para ativar, dá pra desligar aqui mesmo, quando quiser.';
   const disabled = (soon || vexPushState === 'checking' || vexPushState === 'busy' || vexPushState === 'blocked' || vexPushState === 'unsupported') ? ' disabled' : '';
   return '<div class="push-box"><b>⚡ Só o que é top de verdade</b>'
-    + '<p>Só notícia top, no máximo 4 por dia no total: matéria exclusiva nossa, notícia bombástica, jogo grátis e promoção top — sem flood, nada de madrugada nem noite tarde.</p>'
+    + '<p>Só notícia top, no máximo 4 por dia no total: matéria exclusiva nossa, notícia bombástica, jogo grátis e promoção top, sem flood, nada de madrugada nem noite tarde.</p>'
     + status
     + '<button type="button" class="push-toggle' + (on ? ' on' : '') + '" aria-pressed="' + on + '"' + disabled
     + ' onclick="togglePushNotifications()">' + label + '</button>'
@@ -3501,7 +3506,7 @@ function acceptPushInvite(){
 }
 /* Inicializa UMA vez por tentativa, com teto de tempo: se o SDK não
    carregar ou o init travar/falhar, cai em 'error' com botão de tentar
-   de novo — nunca fica em Aguarde eterno. */
+   de novo, nunca fica em Aguarde eterno. */
 function vexPushInit(){
   if(vexOneSignal) return Promise.resolve(vexOneSignal);
   if(vexPushInitPromise) return vexPushInitPromise;
@@ -3576,7 +3581,7 @@ if(VEX_ONESIGNAL_APP_ID) vexPushInit();
 <div class="push-invite" id="push-invite" role="dialog" aria-label="Ativar notificações do VEXGAME NEWS">
   <button class="push-invite-x" type="button" onclick="dismissPushInvite()" aria-label="Dispensar convite de notificações">✕</button>
   <h3>🔔 Ative as notificações!</h3>
-  <p>Só notícia top, no máximo 4 por dia no total: matéria exclusiva nossa, notícia top, jogo grátis e promoção top também. Sem flood, sem madrugada nem noite tarde — e dá pra desligar quando quiser, no sino.</p>
+  <p>Só notícia top, no máximo 4 por dia no total: matéria exclusiva nossa, notícia top, jogo grátis e promoção top também. Sem flood, sem madrugada nem noite tarde, e dá pra desligar quando quiser, no sino.</p>
   <div class="push-invite-btns">
     <button class="push-invite-yes" type="button" onclick="acceptPushInvite()">Ativar agora</button>
     <button class="push-invite-no" type="button" onclick="dismissPushInvite()">Agora não</button>
@@ -3605,7 +3610,7 @@ if(VEX_ONESIGNAL_APP_ID) vexPushInit();
         window.scrollTo(0,y);
         let toast = document.getElementById('new-article-toast');
         if(!toast){ toast=document.createElement('button'); toast.id='new-article-toast'; toast.className='new-article-toast'; document.body.appendChild(toast); }
-        toast.textContent = '🔴 Matéria nova: ' + (fresh[0].title||'').slice(0,60) + ' — tocar pra ler';
+        toast.textContent = '🔴 Matéria nova: ' + (fresh[0].title||'').slice(0,60) + ', tocar pra ler';
         toast.onclick = ()=>{ toast.classList.remove('show'); openArticle(fresh[0].id); };
         toast.classList.add('show');
         setTimeout(()=>toast.classList.remove('show'), 12000);
