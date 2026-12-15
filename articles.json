@@ -1,5 +1,131 @@
 [
   {
+    "id": 3703,
+    "title": "Steam divulga os jogos mais vendidos da semana no PC; veja o ranking",
+    "excerpt": "Red Dead Redemption, EA Sports FC 27 e Grand Theft Auto V Enhanced são alguns jogos entre os mais vendidos da semana na Steam",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T21:03:39.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/steam-divulga-os-jogos-mais-vendidos-da-semana-no-pc-veja-o-ranking",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/red-dead-redemption-640x400.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3705,
+    "title": "Duna: Parte 4 não deve continuar a história com o elenco atual",
+    "excerpt": "A possibilidade de Duna: Parte 4 existe, mas uma continuação não deve contar com Denis Villeneuve, Timothée Chalamet e Zendaya.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-15T20:57:31.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/duna-parte-4-nao-deve-continuar-a-historia-com-o-elenco-atual",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/duna-parte-4-nao-deve-continuar-a-historia-com-o-elenco-atual-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3706,
+    "title": "Robert Downey Jr. ganha estrela na Calçada da Fama e homenageia colegas da Marvel",
+    "excerpt": "Robert Downey Jr. recebeu uma estrela na Calçada da Fama de Hollywood e aproveitou a cerimônia para agradecer a colegas que marcaram sua trajetória na Marvel.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-15T20:56:47.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/robert-downey-jr-ganha-estrela-na-calcada-da-fama-e-homenageia-colegas-da-marvel",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/robert-downey-jr-ganha-estrela-na-calcada-da-fama-e-homenageia-colegas-da-marvel-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3707,
+    "title": "Aliens: Fireteam Elite 2 chega ao Switch 2 em 9 de março de 2027",
+    "excerpt": "A versão de Aliens: Fireteam Elite 2 para Nintendo Switch 2 será lançada em 9 de março de 2027. Na mesma data, o jogo também ganhará edições físicas para PlayStation 5 e Xbox Series.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T20:56:11.000Z",
+    "link": "https://criticalhits.com.br/games/aliens-fireteam-elite-2-chega-ao-switch-2-em-9-de-marco-de-2027",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/aliens-fireteam-elite-2-chega-ao-switch-2-em-9-de-marco-de-2027-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3708,
+    "title": "Harry Potter regrava cena após Dominic McLaughlin crescer durante as filmagens",
+    "excerpt": "Dominic McLaughlin cresceu tanto durante as gravações da primeira temporada de Harry Potter que a produção precisou refilmar uma cena do episódio de estreia.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Séries",
+    "published_at": "2026-12-15T20:55:12.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/harry-potter-regrava-cena-apos-dominic-mclaughlin-crescer-durante-as-filmagens",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/harry-potter-regrava-cena-apos-dominic-mclaughlin-crescer-durante-as-filmagens-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3709,
+    "title": "Vazamento aponta novo Uncharted com Cassie Drake após Intergalactic",
+    "excerpt": "Um vazamento sobre os próximos projetos da Naughty Dog aponta que o estúdio planeja lançar um novo Uncharted protagonizado por Cassie Drake, filha de Nathan e Elena.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T20:53:10.000Z",
+    "link": "https://criticalhits.com.br/games/vazamento-aponta-novo-uncharted-com-cassie-drake-apos-intergalactic",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vazamento-aponta-novo-uncharted-com-cassie-drake-apos-intergalactic-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3710,
+    "title": "THEA1200 resgata o Amiga 1200 com 25 jogos clássicos",
+    "excerpt": "A Plaion Replai iniciou em 15 de dezembro as vendas do THEA1200, uma nova versão do Amiga 1200 que mantém o visual do computador clássico e chega com 25 jogos instalados.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T20:27:14.000Z",
+    "link": "https://criticalhits.com.br/tech/thea1200-resgata-o-amiga-1200-com-25-jogos-classicos",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/thea1200-resgata-o-amiga-1200-com-25-jogos-classicos-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3711,
+    "title": "Adolpho Veloso entra na pré-lista do Oscar 2027 por Rainha ao Mar",
+    "excerpt": "O brasileiro Adolpho Veloso está na pré-lista do Oscar 2027 na categoria de Melhor Fotografia pelo trabalho em Rainha ao Mar, filme dirigido por Lance Hammer.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-15T20:26:12.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/adolpho-veloso-entra-na-pre-lista-do-oscar-2027-por-rainha-ao-mar",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/adolpho-veloso-entra-na-pre-lista-do-oscar-2027-por-rainha-ao-mar-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3712,
+    "title": "As 10 Transformações de Anime Que Mudaram a Personalidade dos Heróis",
+    "excerpt": "Em diferentes séries, transformações de anime vão além de mudanças visuais ou aumentos de poder: elas também revelam lados inesperados dos personagens.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-15T20:24:35.000Z",
+    "link": "https://criticalhits.com.br/anime/as-10-transformacoes-de-anime-que-mudaram-a-personalidade-dos-herois",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-10-transformacoes-de-anime-que-mudaram-a-personalidade-dos-herois-4.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "category": "Games",
     "excerpt": "O julgamento terminou na véspera do lançamento de GTA 6 e ainda não tem decisão. Um advogado trabalhista ouvido pela Eurogamer estima veredito possivelmente antes do Natal, mas considera janeiro mais provável.",
     "has_body": true,
@@ -93,20 +219,6 @@
     "published_at": "2026-12-15T19:51:47.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/oscar-2027-deixa-feito-pipa-fora-da-pre-lista-de-filme-internacional",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/oscar-2027-deixa-feito-pipa-fora-da-pre-lista-de-filme-internacional-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3698,
-    "title": "Vingadores: Doutor Destino terá orçamento de US$ 400 milhões",
-    "excerpt": "O orçamento de US$ 400 milhões coloca Vingadores: Doutor Destino entre as produções mais caras da Marvel Studios. O valor foi informado pela Variety, enquanto a estreia do filme está marcada para 16 de dezembro de 2026.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-15T19:50:31.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/vingadores-doutor-destino-tera-orcamento-de-us-400-milhoes",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-doutor-destino-tera-orcamento-de-us-400-milhoes-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -319,7 +431,13 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-doutor-destino-tera-cena-extra-exclusiva-em-salas-infinity-vision-featured.webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/cinema-e-tv/vingadores-doutor-destino-tera-orcamento-de-us-400-milhoes"
+      }
+    ]
   },
   {
     "id": 3687,
@@ -3040,34 +3158,6 @@
     "has_gallery": false
   },
   {
-    "id": 3250,
-    "title": "Autor de Orb diz que serialização limita a imaginação dos mangás",
-    "excerpt": "Uoto, criador de Orb: On the Movements of the Earth, afirma que a serialização limita a imaginação no mangá ao concentrar a publicação em poucos formatos. O autor desenvolve essa crítica em The Anti-Serialization Hypothe",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-14T22:22:33.000Z",
-    "link": "https://criticalhits.com.br/anime/autor-de-orb-diz-que-serializacao-limita-a-imaginacao-dos-mangas",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/autor-de-orb-diz-que-serializacao-limita-a-imaginacao-dos-mangas-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3272,
-    "title": "Rocket League recebe Temporada 25; trailer e detalhes",
-    "excerpt": "O texto abaixo foi publicado no site oficial do jogo. Temporada 25 do Rocket League celebra as lendas A Temporada 25 celebra as Lendas: os jogadores, as jogadas e a comunidade que construiu o Rocket League. O Rocket Pass",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-14T22:21:55.000Z",
-    "link": "https://psxbrasil.com.br/rocket-league-recebe-temporada-25-trailer-e-detalhes",
-    "image": "https://i.ytimg.com/vi/ijMXf5XlQcg/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Games",
     "excerpt": "A atualização Eclipse, que traz a Season 3 de World of Warcraft: Midnight, sai do fim de janeiro e passa a mirar meados de fevereiro. Segundo a Blizzard, o tempo extra é para polimento, não para adicionar conteúdo.",
     "has_body": true,
@@ -3082,20 +3172,6 @@
     "has_gallery": false
   },
   {
-    "id": 3273,
-    "title": "Falha em GTA 6 facilita a coleta de cartas raras",
-    "excerpt": "Uma falha em GTA 6 permite recolher cartas raras repetidamente em um único ponto de Vice City. O truque envolve uma caixa na agência Fleeca Bank de Peacock Bay, que reaparece após a passagem de um dia no jogo. A estratég",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T22:20:05.000Z",
-    "link": "https://criticalhits.com.br/games/falha-em-gta-6-facilita-a-coleta-de-cartas-raras",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/falha-em-gta-6-facilita-a-coleta-de-cartas-raras-featured.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Games",
     "excerpt": "Alyson Court, voz da Claire Redfield entre 1998 e 2012, criticou a personagem mostrada no trailer de Resident Evil Veronica. Parte dos fãs reagiu contra a publicação, e a Capcom ainda não confirmou quem interpreta Claire no novo jogo.",
     "has_body": true,
@@ -3107,86 +3183,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Voz original da Claire critica nova versão em Resident Evil Veronica e recebe resposta de fãs",
-    "has_gallery": false
-  },
-  {
-    "id": 3216,
-    "title": "Rahul Kohli cogita deixar a atuação em jogos após ataques tóxicos",
-    "excerpt": "Rahul Kohli, protagonista de Saros, afirmou que a hostilidade de parte do público pode afastá-lo da atuação em jogos. O ator disse que não está com vontade de voltar a trabalhar em outro game e criticou a forma como mino",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T22:14:50.000Z",
-    "link": "https://criticalhits.com.br/games/rahul-kohli-cogita-deixar-a-atuacao-em-jogos-apos-ataques-toxicos",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/rahul-kohli-cogita-deixar-a-atuacao-em-jogos-apos-ataques-toxicos-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3217,
-    "title": "Marvel Tōkon: Fighting Souls ganha lobby de fim de ano em nova atualização",
-    "excerpt": "O lobby de fim de ano já está disponível em Marvel Tōkon: Fighting Souls, como parte de uma atualização lançada para PS5 e PC. O pacote também adiciona opções de personalização, trajes pagos e ajustes de gameplay. Por te",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T22:14:14.000Z",
-    "link": "https://criticalhits.com.br/games/marvel-tokon-fighting-souls-ganha-lobby-de-fim-de-ano-em-nova-atualizacao",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/marvel-tokon-fighting-souls-ganha-lobby-de-fim-de-ano-em-nova-atualizacao-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "PSX Brasil",
-        "url": "https://psxbrasil.com.br/marvel-tokon-fighting-souls-recebe-atualizacao-com-lobby-de-fim-de-ano-e-mais"
-      },
-      {
-        "source": "MeuPS",
-        "url": "https://meups.com.br/promocoes/marvel-tokon-fighting-souls-ganha-200-desconto-amazon"
-      }
-    ]
-  },
-  {
-    "id": 3218,
-    "title": "EA Sports FC 27 abre votação do TOTY até 8 de janeiro",
-    "excerpt": "A votação do TOTY de EA Sports FC 27 já está aberta e permite que fãs escolham os jogadores que mais se destacaram em 2026. A participação online vai até 8 de janeiro, às 14h59, no horário de Brasília; a votação dentro d",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T22:12:36.000Z",
-    "link": "https://criticalhits.com.br/games/ea-sports-fc-27-abre-votacao-do-toty-ate-8-de-janeiro",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ea-sports-fc-27-abre-votacao-do-toty-ate-8-de-janeiro-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3221,
-    "title": "Ryan Gosling deve iniciar as filmagens de Ghost Rider no fim de 2027",
-    "excerpt": "As filmagens de Ghost Rider, estrelado por Ryan Gosling, devem começar no fim de 2027, de acordo com a previsão atual para o projeto. Linus Sandgren, diretor de fotografia do longa, afirmou que sua agenda está apertada a",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-14T22:11:14.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/ryan-gosling-deve-iniciar-as-filmagens-de-ghost-rider-no-fim-de-2027",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ryan-gosling-deve-iniciar-as-filmagens-de-ghost-rider-no-fim-de-2027-featured-scaled.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3223,
-    "title": "Frostpunk 2 recebe DLC The Surge, ambientado no Vale de Tesla",
-    "excerpt": "A 11 bit studios lançou o DLC The Surge de Frostpunk 2, que leva os jogadores ao Vale de Tesla para uma campanha sobre energia, disputas políticas e os limites da sobrevivência. A expansão já está disponível e custa R$ 7",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T22:07:58.000Z",
-    "link": "https://criticalhits.com.br/games/frostpunk-2-recebe-dlc-the-surge-ambientado-no-vale-de-tesla",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/frostpunk-2-recebe-dlc-the-surge-ambientado-no-vale-de-tesla-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
     "has_gallery": false
   },
   {
