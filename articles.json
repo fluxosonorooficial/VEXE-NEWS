@@ -1,5 +1,47 @@
 [
   {
+    "id": 3328,
+    "title": "As 15 Melhorias de GTA VI Após o Lançamento",
+    "excerpt": "Desde a estreia, em 19 de novembro de 2026, GTA VI recebeu atualizações que corrigiram falhas em missões, combates e sistemas do mundo aberto.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Lançamentos",
+    "published_at": "2026-12-15T04:15:36.000Z",
+    "link": "https://criticalhits.com.br/games/as-15-melhorias-de-gta-vi-apos-o-lancamento",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-15-melhorias-de-gta-vi-apos-o-lancamento-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "category": "Games",
+    "excerpt": "O embargo das primeiras impressões cai às 3h desta terça (15), no horário de Brasília, e as críticas completas podem ser publicadas a partir das 20h do mesmo dia.",
+    "image": "https://assets-prd.ignimgs.com/2026/12/13/avengers-doomsday-magneto-1797196638696.png",
+    "link": "https://www.ign.com/articles/heres-when-avengers-doomsday-reviews-will-go-live",
+    "title": "Vingadores: Doutor Destino: primeiras reações saem nesta madrugada e críticas completas chegam às 20h",
+    "id": 3326,
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-15T04:14:56.000Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "category": "Games",
+    "excerpt": "A Spike Chunsoft explicou como funcionam os eventos de relacionamento com os estudantes e o modo bônus que imagina a viagem escolar sem a interferência de Monokuma.",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751230/library_hero.jpg",
+    "link": "https://www.gematsu.com/2026/12/danganronpa-2x2-details-free-time-events-island-mode",
+    "title": "Danganronpa 2×2 detalha eventos de tempo livre e o retorno do Island Mode",
+    "id": 3327,
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-15T04:14:56.000Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 3304,
     "title": "Os 6 Duos Mais Eficazes dos Touros Negros em Black Clover",
     "excerpt": "Asta e Noelle lideram a lista dos duos dos Touros Negros que melhor combinam suas habilidades em Black Clover.",
@@ -163,20 +205,6 @@
     "published_at": "2026-12-15T01:54:47.000Z",
     "link": "https://psxbrasil.com.br/onimusha-way-of-the-sword-recebe-traje-gratuito-para-celebrar-vendas",
     "image": "https://i.ytimg.com/vi/fEwTdfLvBSw/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3315,
-    "title": "Jogos da Capcom para PC em oferta com até 84% de desconto",
-    "excerpt": "Os interessados podem aproveitar as ofertas da GOG por tempo limitado, até que novos jogos entrem em promoção",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-15T01:43:02.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/resident-evil-e-outros-jogos-para-pc-em-oferta-com-ate-84-de-desconto",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/devil-may-cry-4-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -538,6 +566,20 @@
     "has_gallery": false
   },
   {
+    "id": 3336,
+    "title": "Spyro: A Realm Beyond foi desenvolvido sem uso de IA generativa em apenas dois anos",
+    "excerpt": "Segundo o diretor da Toys for Bob, os anos de trabalho em conjunto ajudaram a acelerar a produção.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-14T22:36:35.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/spyro-realm-beyond-sem-ia",
+    "image": "https://i.ytimg.com/vi/3gd_HdcQMy4/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 3262,
     "title": "IA poderia recriar GTA 6 em poucos meses, afirma COO da Epic Games",
     "excerpt": "Segundo Daniel Vogel, um jogo com qualidade semelhante à de GTA 6 poderá ter sua criação quase totalmente automatizada",
@@ -784,6 +826,20 @@
     ]
   },
   {
+    "id": 3338,
+    "title": "Marvel Tōkon: Fighting Souls recebe atualização com lobby de fim de ano e mais",
+    "excerpt": "A Arc System Works u que uma nova atualização está disponível para Marvel Tōkon: Fighting Souls.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-14T21:56:59.000Z",
+    "link": "https://psxbrasil.com.br/marvel-tokon-fighting-souls-recebe-atualizacao-com-lobby-de-fim-de-ano-e-mais",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/HZgTaBYW0AEClSM.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 3228,
     "title": "Larian define data para mostrar 90 minutos do gameplay de Divinity",
     "excerpt": "Uma apresentação extensa de Divinity vai acontecer durante o evento PAX East",
@@ -961,20 +1017,6 @@
     "published_at": "2026-12-14T21:13:23.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/warner-bros-mostra-anya-taylor-joy-como-seren-em-the-hunt-for-gollum",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/warner-bros-mostra-anya-taylor-joy-como-seren-em-the-hunt-for-gollum-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3325,
-    "title": "Jogos de Terror para PlayStation em oferta com até 90% de desconto",
-    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Fim de Ano na PS Store, válida até 22 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-14T21:00:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-terror-para-playstation-em-oferta-com-ate-90-de-desconto-2",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/03/fatal-frame-II-crimson-butterfly-remake-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
