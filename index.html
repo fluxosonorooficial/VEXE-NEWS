@@ -1270,7 +1270,7 @@ img{max-width:100%}
 }
 </style>
 <style id="share-clean-css">
-.share-clean svg{width:24px;height:24px;display:block;flex:none}.share-clean svg path{fill:currentColor}.share-net{color:#e8ecf3}.share-wa{color:#fff}.share-clean{margin:30px 0 10px;text-align:left}.share-clean h3{font-size:12px;letter-spacing:.18em;color:#9a9ab0;margin:0 0 12px;font-weight:700}.share-main{display:flex;gap:10px;flex-wrap:wrap}.share-wa{flex:1 1 220px;display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;border-radius:14px;background:linear-gradient(135deg,#25d366,#128c7e);color:#fff!important;font-weight:800;font-size:16px;text-decoration:none;box-shadow:0 6px 22px rgba(37,211,102,.35),inset 0 1px 0 rgba(255,255,255,.35)}.share-wa svg{width:24px;height:24px;fill:#fff}.share-copy{display:flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 18px;border-radius:14px;background:#171724;border:1px solid #2c2c40;color:#e8e8f2;font-weight:700;cursor:pointer;font-size:15px;font-family:inherit}.share-copy svg{width:20px;height:20px;fill:#cfcfe0}.share-nets{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px}.share-net{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:56px;min-height:56px;color:#cfcfe0;text-decoration:none;font-size:12px;background:none;border:0;cursor:pointer;padding:0;font-family:inherit}.share-net .circ{width:52px;height:52px;border-radius:50%;background:#14141f;border:1px solid #2c2c40;display:flex;align-items:center;justify-content:center}.share-net svg{width:24px;height:24px;fill:#f2f2f8}.also-in{color:#b8b8c8;font-size:14px;margin:14px 0}.also-in a{color:#ffd60a}
+.share-compact{margin:12px 0 4px}.share-compact h3{font-size:10px;margin:0 0 6px}.share-compact .share-main{gap:8px}.share-compact .share-wa{flex:1 1 150px;min-height:46px;border-radius:12px;font-size:14px}.share-compact .share-copy{min-height:46px;padding:0 14px;border-radius:12px;font-size:13px}.share-compact .share-nets{gap:10px;margin-top:10px}.share-compact .share-net{min-width:46px;min-height:46px;font-size:10px}.share-compact .share-net span{width:42px;height:42px}.share-compact svg{width:20px;height:20px}.share-clean svg{width:24px;height:24px;display:block;flex:none}.share-clean svg path{fill:currentColor}.share-net{color:#e8ecf3}.share-wa{color:#fff}.share-clean{margin:30px 0 10px;text-align:left}.share-clean h3{font-size:12px;letter-spacing:.18em;color:#9a9ab0;margin:0 0 12px;font-weight:700}.share-main{display:flex;gap:10px;flex-wrap:wrap}.share-wa{flex:1 1 220px;display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;border-radius:14px;background:linear-gradient(135deg,#25d366,#128c7e);color:#fff!important;font-weight:800;font-size:16px;text-decoration:none;box-shadow:0 6px 22px rgba(37,211,102,.35),inset 0 1px 0 rgba(255,255,255,.35)}.share-wa svg{width:24px;height:24px;fill:#fff}.share-copy{display:flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 18px;border-radius:14px;background:#171724;border:1px solid #2c2c40;color:#e8e8f2;font-weight:700;cursor:pointer;font-size:15px;font-family:inherit}.share-copy svg{width:20px;height:20px;fill:#cfcfe0}.share-nets{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px}.share-net{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:56px;min-height:56px;color:#cfcfe0;text-decoration:none;font-size:12px;background:none;border:0;cursor:pointer;padding:0;font-family:inherit}.share-net .circ{width:52px;height:52px;border-radius:50%;background:#14141f;border:1px solid #2c2c40;display:flex;align-items:center;justify-content:center}.share-net svg{width:24px;height:24px;fill:#f2f2f8}.also-in{color:#b8b8c8;font-size:14px;margin:14px 0}.also-in a{color:#ffd60a}
 @media(max-width:560px){.share-nets{gap:10px}.share-net{min-width:52px}.share-net .circ{width:50px;height:50px}.share-copy{flex:1 1 140px}}
 </style></head>
 <body>
@@ -2169,7 +2169,7 @@ function render(){
       <h3>${esc(a.title)}</h3><p class="excerpt">${esc(a.excerpt)}</p>
       <p class="tag-line">${FULL[a.id]&&FULL[a.id].body?'<span class="tag-full">✓ Matéria completa</span>':'<span class="tag-resumo">Resumo</span>'}</p>
       ${(groupMap.get(a.id)||[]).length?`<p class="also-sources">Também em: ${(groupMap.get(a.id)||[]).map(o=>`<a href="${esc(o.link)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(o.source)}</a>`).join(' • ')}</p>`:''}
-      <div class="share-icons" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div>
+      <div class="share-icons" onclick="event.stopPropagation()">${shareRow(a.id,'destaque')}</div>
     </article>`).join('') || (savedOnly ? '<p class="empty">Nenhuma matéria salva ainda. Toque em "☆ Salvar" numa matéria para guardá-la aqui.</p>' : '<p class="empty">Nenhuma matéria encontrada para essa busca.</p>');
 }
 
@@ -2292,7 +2292,7 @@ function openArticle(id){
     ${a.image?`<div class="cover reader-cover"><img src="${imgProxy(a.image,1200)}" data-orig="${esc(a.image)}" alt="" loading="lazy" decoding="async" width="640" height="360" referrerpolicy="no-referrer" onerror="coverFallback(this,${a.id},this.dataset.orig)"></div>`:''}
     ${summary}${kps}${body}${galleryHtml(f)}${vexOpinion(a,f)}${relatedVexVideo(a)}
     ${!body?'<p style="color:var(--muted)">Esta matéria está em resumo aqui no VEXGAME NEWS. Para ler o texto completo, toque no botão da fonte original abaixo.</p>':''}
-    <div class="share-block"><b>📣 Compartilhar esta matéria com seus amigos:</b><div class="share-row">${shareRow(a.id, false)}</div><p class="share-note">No Instagram, toque no botão e escolha: mandar no Direct ou postar nos Stories 📸</p></div>
+    <div class="share-block"><div class="share-row">${shareRow(a.id, false)}</div><p class="share-note">No Instagram, toque no botão e escolha: mandar no Direct ou postar nos Stories 📸</p></div>
     <a class="btn" href="${esc(a.link)}" target="_blank" rel="noopener">Abrir matéria original (${esc(a.source==='VEXGAME NEWS'&&originalSourceName(a.link)?originalSourceName(a.link):a.source)}) ↗</a>
     <button class="btn ghost" onclick="closeModal('reader')">← Voltar</button>`;
   document.getElementById('reader').classList.add('open');
@@ -3236,10 +3236,10 @@ window.addEventListener('popstate', function(){ const r=document.getElementById(
 (function(){ try{ const q = new URLSearchParams(location.search); const id = parseInt(q.get('noticia') || '', 10); if(id && ARTICLES.some(a=>a.id===id)){ try{ history.replaceState(null,'',SITE_URL+'/'); }catch(e){} openArticle(id); } const aba=q.get('aba')||localStorage.getItem('vex-tab')||''; if(['videos','vexyt','nostalgia','galerias','deals','rel','reviews','tga'].includes(aba)) showTab(aba); const rid = q.get('lancamento') || ''; if(rid && REL.some(g=>g.id===rid)){ showTab('rel'); openRel(rid); } const pid = q.get('promocao') || ''; if(pid){ showTab('deals'); setTimeout(function(){ const el = document.querySelector('[data-deal="'+pid+'"]'); if(el){ el.scrollIntoView({behavior:'smooth', block:'center'}); el.classList.add('flash'); setTimeout(function(){ el.classList.remove('flash'); }, 3000); } }, 300); } }catch(e){} })();
 </script>
 <script>
-  if ('serviceWorker' in navigator) {
+  if ('serviceWorker' in navigator) { var hadController=!!navigator.serviceWorker.controller; var swReloaded=false; navigator.serviceWorker.addEventListener('controllerchange',function(){ if(hadController&&!swReloaded){swReloaded=true;location.reload();} });
     window.addEventListener('load', function () {
       navigator.serviceWorker.register('/sw.js')
-        .then(function (reg) { console.log('[VEXGAME] Service Worker registrado:', reg.scope); })
+        .then(function (reg) { reg.update(); console.log('[VEXGAME] Service Worker registrado:', reg.scope); })
         .catch(function (err) { console.warn('[VEXGAME] Falha ao registrar Service Worker:', err); });
     });
   }
