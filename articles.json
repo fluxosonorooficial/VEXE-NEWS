@@ -1,5 +1,131 @@
 [
   {
+    "id": 3553,
+    "title": "Stage Tour tem lançamento marcado por bugs e recebe correções em patch",
+    "excerpt": "RedOctane trabalha em correções de bugs para Stage Tour e já lançou o primeiro hotfix O post Stage Tour tem lançamento marcado por bugs e recebe correções em patch.",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Lançamentos",
+    "published_at": "2026-12-15T12:49:59.000Z",
+    "link": "https://meups.com.br/noticias/stage-tour-tem-lancamento-bugs-correcoes-patch",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/Stage-Tour-1.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3554,
+    "title": "Sony lança atualização 14.42 para PS5 após avanço de jailbreak",
+    "excerpt": "A atualização 14.42 do PS5 chegou em 15 de dezembro, poucos dias depois de hackers afirmarem ter conseguido desbloquear o firmware 14.40 do console.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T12:43:41.000Z",
+    "link": "https://criticalhits.com.br/games/sony-lanca-atualizacao-14-42-para-ps5-apos-avanco-de-jailbreak",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/sony-lanca-atualizacao-14-42-para-ps5-apos-avanco-de-jailbreak-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3555,
+    "title": "Assinantes do PS Plus passam de 2,5 bilhões de horas no Catálogo de Jogos em 2026",
+    "excerpt": "O Catálogo de Jogos do PS Plus acumulou mais de 2,5 bilhões de horas de partidas entre 1º de janeiro e 10 de dezembro de 2026, segundo dados divulgados pela Sony no PlayStation Blog.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T12:42:54.000Z",
+    "link": "https://criticalhits.com.br/games/assinantes-do-ps-plus-passam-de-25-bilhoes-de-horas-no-catalogo-de-jogos-em-2026",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/assinantes-do-ps-plus-passam-de-25-bilhoes-de-horas-no-catalogo-de-jogos-em-2026-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3557,
+    "title": "Marvel grava parte de Vingadores: Guerras Secretas durante produção de Doutor Destino",
+    "excerpt": "Kevin Feige confirmou que a Marvel aproveitou as gravações de Vingadores: Doutor Destino para filmar parte de Vingadores: Guerras Secretas, previsto para chegar aos cinemas em 17 de dezembro de 2027.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-15T12:34:06.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/marvel-grava-parte-de-vingadores-guerras-secretas-durante-producao-de-doutor-destino",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/marvel-grava-parte-de-vingadores-guerras-secretas-durante-producao-de-doutor-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3558,
+    "title": "Aplicativo do Xbox para PC passa a abrir em menos de 2 segundos",
+    "excerpt": "O aplicativo do Xbox para PC ganhou uma versão reformulada que pode abrir em menos de dois segundos e usar até 70% menos memória.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T12:32:12.000Z",
+    "link": "https://criticalhits.com.br/games/aplicativo-do-xbox-para-pc-passa-a-abrir-em-menos-de-2-segundos",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/aplicativo-do-xbox-para-pc-passa-a-abrir-em-menos-de-2-segundos-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3559,
+    "title": "Uru Okabe insinua jogo de Yajin que continuará o mangáem 2028",
+    "excerpt": "A artista Uru Okabe insinuou em uma publicação no X a existência de um jogo de Yajin que dará continuidade à história do mangá.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-15T12:31:12.000Z",
+    "link": "https://criticalhits.com.br/games/uru-okabe-insinua-jogo-de-yajin-que-continuara-o-manga-em-2028",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/uru-okabe-anuncia-jogo-de-yajin-que-continuara-o-manga-em-2028-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3560,
+    "title": "Saiba qual é a agenda de podcasts do Flow Games nesta semana",
+    "excerpt": "A gente conta para você quais são os programas, temas e convidados dos próximos podcasts do Flow Games – incluindo sua data e horário",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T12:30:54.000Z",
+    "link": "https://flowgames.gg/confira-agenda-podcasts-flow-games-nesta-semana",
+    "image": "https://flowgames.gg/wp-content/uploads/2023/11/image-2023-11-06T132542.181.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3561,
+    "title": "Empyreal Cabinet termina em janeiro com o capítulo 31",
+    "excerpt": "O mangá Empyreal Cabinet será encerrado em janeiro de 2027, com a publicação do capítulo 31 na Shonen Jump+.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-15T12:30:12.000Z",
+    "link": "https://criticalhits.com.br/anime/empyreal-cabinet-termina-em-janeiro-com-o-capitulo-31",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/empyreal-cabinet-termina-em-janeiro-com-o-capitulo-31-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3563,
+    "title": "Diretor da Epic Games diz que um jogo como GTA 6 pode ser feito com inteligência artificial",
+    "excerpt": "Daniel Vogel, diretor criativo da Epic Games, disse que as funcionalidades de Grand Theft Auto 6 não estão fora do alcance da inteligência artificial.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T12:28:30.000Z",
+    "link": "https://www.eurogamer.pt/diretor-da-epic-games-diz-que-um-jogo-como-gta-6-pode-ser-feito-com-inteligencia-artificial",
+    "image": "https://assetsio.gnwcdn.com/Leonida_Keys_02_MbqZDLe.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "category": "Games",
     "excerpt": "A colaboração coloca três sobreviventes de Dead by Daylight dentro do jogo de estratégia com zumbis State of Survival, com esquadrão próprio, minijogos e eventos temáticos no iOS e no Android.",
     "has_body": true,
@@ -126,20 +252,6 @@
     "has_gallery": false
   },
   {
-    "id": 3550,
-    "title": "Onimusha: Way of the Sword libera traje para Musashi após vender 2 milhões",
-    "excerpt": "Onimusha: Way of the Sword ganhou um traje para Musashi sem custo após alcançar 2 milhões de unidades vendidas.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T11:55:44.000Z",
-    "link": "https://criticalhits.com.br/games/onimusha-way-of-the-sword-libera-traje-para-musashi-apos-vender-2-milhoes",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/onimusha-way-of-the-sword-libera-traje-para-musashi-apos-vender-2-milhoes-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 3551,
     "title": "Seis jogos deixam o PS Plus Extra e Deluxe em janeiro de 2027",
     "excerpt": "Seis jogos sairão do catálogo do PS Plus Extra e Deluxe em 19 de janeiro de 2027, segundo a lista de “Última chance de jogar” exibida na PS Store pelo PS5.",
@@ -149,20 +261,6 @@
     "published_at": "2026-12-15T11:55:03.000Z",
     "link": "https://criticalhits.com.br/games/seis-jogos-deixam-o-ps-plus-extra-e-deluxe-em-janeiro-de-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/seis-jogos-deixam-o-ps-plus-extra-e-deluxe-em-janeiro-de-2027-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3552,
-    "title": "Capcom restaura modo online de Street Fighter V e retoma vendas",
-    "excerpt": "A Capcom restabeleceu o modo online de Street Fighter V em 14 de dezembro, após concluir os trabalhos de segurança nos servidores. No mesmo dia, o jogo voltou a ser vendido na PlayStation Store e na Steam.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T11:54:20.000Z",
-    "link": "https://criticalhits.com.br/games/capcom-restaura-modo-online-de-street-fighter-v-e-retoma-vendas",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/capcom-restaura-modo-online-de-street-fighter-v-e-retoma-vendas-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -935,7 +1033,13 @@
     "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/jbqKKc70HoYhd.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/capcom-restaura-modo-online-de-street-fighter-v-e-retoma-vendas"
+      }
+    ]
   },
   {
     "id": 3296,
@@ -963,7 +1067,13 @@
     "image": "https://i.ytimg.com/vi/fEwTdfLvBSw/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/onimusha-way-of-the-sword-libera-traje-para-musashi-apos-vender-2-milhoes"
+      }
+    ]
   },
   {
     "id": 3289,
@@ -3068,20 +3178,6 @@
     "has_gallery": false
   },
   {
-    "id": 3075,
-    "title": "Mangá de Oblivion Battery entra em hiato e volta em março",
-    "excerpt": "O mangá de Oblivion Battery fará uma pausa para que a autora Eco Mikawa realize pesquisas. A série deve voltar em 4 de março, conforme anunciado pelo serviço Shonen Jump+. Lançado em abril de 2018, o mangá acompanha dois",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-14T16:13:06.000Z",
-    "link": "https://criticalhits.com.br/anime/manga-de-oblivion-battery-entra-em-hiato-e-volta-em-marco",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/manga-de-oblivion-battery-entra-em-hiato-e-volta-em-marco-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Filmes",
     "excerpt": "The Super Mario Galaxy Movie somou US$ 430 milhões na bilheteria doméstica e entrou para o grupo de filmes que levou a Universal a um marco que o estúdio só tinha alcançado em 2015.",
     "has_body": true,
@@ -3107,90 +3203,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Avenged Sevenfold fora de GTA 6: vocalista diz que banda foi paga, mas a música não apareceu no jogo",
-    "has_gallery": false
-  },
-  {
-    "id": 3076,
-    "title": "Magical Buffs reforça elenco com Ryōta Takeuchi e Niina Nakabayashi",
-    "excerpt": "O anime Magical Buffs adicionou Ryōta Takeuchi e Niina Nakabayashi ao elenco antes da estreia, marcada para 4 de janeiro de 2027. Takeuchi interpretará Hans, enquanto Nakabayashi dará voz a Bettina. A escalação foi anunc",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-14T16:12:24.000Z",
-    "link": "https://criticalhits.com.br/anime/magical-buffs-reforca-elenco-com-ryota-takeuchi-e-niina-nakabayashi",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/magical-buffs-reforca-elenco-com-ryota-takeuchi-e-niina-nakabayashi-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3078,
-    "title": "STARDUST: Wish of Witch chega ao PS5, Switch 2 e PC",
-    "excerpt": "A Silver Lining Interactive e a Kniv Studio lançaram STARDUST: Wish of Witch para PS5, Nintendo Switch 2 e PC. O RPG tático também ganhou um trailer de lançamento. Com batalhas por turnos e visual em pixel art, o jogo é",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T16:10:48.000Z",
-    "link": "https://criticalhits.com.br/games/stardust-wish-of-witch-chega-ao-ps5-switch-2-e-pc",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/stardust-wish-of-witch-chega-ao-ps5-switch-2-e-pc-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3079,
-    "title": "Hitman: World of Assassination chega a 88 milhões de jogadores e 28 milhões de vendas",
-    "excerpt": "Hitman: World of Assassination alcançou 88 milhões de jogadores e superou 28 milhões de cópias vendidas, consolidando uma das fases mais bem-sucedidas da franquia. A IO Interactive já mira um novo marco: levar o Agente 4",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T16:09:46.000Z",
-    "link": "https://criticalhits.com.br/games/hitman-world-of-assassination-chega-a-88-milhoes-de-jogadores-e-28-milhoes-de-vendas",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/hitman-world-of-assassination-chega-a-88-milhoes-de-jogadores-e-28-milhoes-de-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3063,
-    "title": "Os filmes mais pirateados da semana via torrent (07 a 13/12)",
-    "excerpt": "Veja quais são os 10 filmes que mais foram pirateados durante a última semana via torrent",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-14T16:09:22.000Z",
-    "link": "https://flowgames.gg/filmes-mais-pirateados-semana-via-torrent-07-a-13-12",
-    "image": "https://i.ytimg.com/vi/Y-Dcn-qnnjs/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3064,
-    "title": "Revelação do gameplay de Divinity acontece na PAX East 2027",
-    "excerpt": "A Larian Studios anuncia que a primeira apresentação mundial de gameplay de Divinity acontecerá na PAX East, em Boston, na quinta-feira, 22 de abril de 2027, oferecendo aos fãs uma primeira visão do seu projeto mais ambi",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T16:05:03.000Z",
-    "link": "https://psxbrasil.com.br/revelacao-do-gameplay-de-divinity-acontece-na-pax-east-2027",
-    "image": "https://i.ytimg.com/vi/auLNxjs8-ME/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3081,
-    "title": "LEGO De Volta para o Futuro entra em oferta com 40% OFF e sai por menos de R$ 150 na Amazon",
-    "excerpt": "LEGO Speed Champions recria a Máquina do Tempo de Volta para o Futuro em um conjunto de montagem com detalhes inspirados no icônico DeLorean dos filmes",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-14T16:04:03.000Z",
-    "link": "https://br.ign.com/descontos/158503/lego-de-volta-para-o-futuro-entra-em-oferta-com-40-off-e-sai-por-menos-de-r-150-na-amazon",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_m1j6.jpg",
-    "has_body": false,
-    "has_summary": true,
     "has_gallery": false
   },
   {
