@@ -1,7 +1,7 @@
 # .github/workflows/update-deals.yml
 # Atualização automática das PROMOÇÕES do VEXGAME NEWS — a cada 15 minutos.
 #
-# O que acontece em cada rodada (a cada 15 minutos, minutos 04, 19, 34 e 49):
+# O que acontece em cada rodada (a cada 15 minutos, minutos 07, 22, 37 e 52):
 #   1. Roda scripts/update-deals.mjs, que busca ofertas reais na hora:
 #      Steam Brasil (preços em R$), Nuuvem (preços em R$), Instant Gaming
 #      (preços em EUR convertidos pela taxa BRL da própria loja), jogos
@@ -27,8 +27,8 @@ name: Atualizar promoções do VEXGAME NEWS
 
 on:
   schedule:
-    # A cada 15 minutos (minutos 04, 19, 34 e 49, fora do pico do minuto 00).
-    - cron: "4,19,34,49 * * * *"
+    # A cada 15 minutos (minutos 07, 22, 37 e 52, fora do pico do minuto 00).
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch: # permite rodar manualmente em Actions > Run workflow
     inputs:
       teste_push:
@@ -41,8 +41,9 @@ permissions:
   contents: write
 
 concurrency:
-  group: vexgame-news-deals
+  group: vexgame-publicar-main
   cancel-in-progress: false
+  queue: max
 
 jobs:
   update:
@@ -50,6 +51,13 @@ jobs:
     steps:
       - name: Baixar o repositório
         uses: actions/checkout@v4
+
+      - name: Sincronizar com a main mais recente
+        run: |
+          # Rodada na fila comecou com retrato antigo da main;
+          # gerar sobre a base mais recente evita colisao ao publicar.
+          git fetch origin main
+          git reset --hard origin/main
 
       - name: Instalar o Node.js 20
         uses: actions/setup-node@v4
@@ -72,6 +80,19 @@ jobs:
             echo "Nenhuma oferta nova. Nada para publicar."
           else
             git commit -m "Atualização automática das promoções — $(date -u +'%Y-%m-%d %H:%M UTC')"
-            git push
+            # Outra rodada pode ter publicado enquanto esta gerava:
+          # tenta de novo com pull --rebase antes de declarar falha.
+          ok=0
+          for i in 1 2 3 4 5; do
+            if git push origin HEAD:main; then ok=1; break; fi
+            echo "push rejeitado (tentativa $i); sincronizando..."
+            sleep $((i * 5))
+            if ! git pull --rebase origin main; then
+              git rebase --abort || true
+              # Conflito so nos gerados: reaplica esta rodada.
+              git pull --rebase -X theirs origin main || git rebase --abort || true
+            fi
+          done
+          [ "$ok" = "1" ]
             echo "Promoções atualizadas. O GitHub Pages reconstrói em 1 a 3 minutos."
           fi

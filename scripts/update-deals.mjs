@@ -619,32 +619,48 @@ async function nintendoDeals() {
   return items.slice(0, 16);
 }
 
+// Loja lenta ou fora do ar nao derruba a rodada inteira: cada fonte
+// tem prazo proprio e, se estourar ou falhar, mantemos as ofertas
+// anteriores dela e as demais lojas publicam normalmente.
+async function loja(nome, buscar, fallback = []) {
+  let timer;
+  try {
+    const resultado = await Promise.race([
+      buscar(),
+      new Promise((_, reject) => { timer = setTimeout(() => reject(new Error('prazo de 45s estourado')), 45000); }),
+    ]);
+    return resultado ?? fallback;
+  } catch (e) {
+    console.error(nome + ' falhou ou demorou demais (' + e.message + '); mantendo ' + (Array.isArray(fallback) ? fallback.length : 0) + ' oferta(s) anterior(es) e seguindo a rodada.');
+    return fallback;
+  } finally { clearTimeout(timer); }
+}
+
 async function main() {
   const outIdx = process.argv.indexOf("--out");
   const outDir = outIdx >= 0 ? process.argv[outIdx + 1] : ".";
   const fs = await import("node:fs");
   const path = await import("node:path");
   const prev = readPrevDeals(fs, path, outDir);
-  const steam = await steamDeals().catch((e) => { console.error("Steam falhou:", e.message); return []; });
-  const nuuvem = await nuuvemDeals().catch((e) => {
-    console.error("Nuuvem falhou:", e.message);
-    const fb = nuuvemFallback(prev);
-    if (fb.length) console.log(`Nuuvem: usando ${fb.length} ofertas da rodada anterior (geradas em ${prev.generated_at})`);
-    return fb;
-  });
-  const ig = await igDeals().catch((e) => { console.error("Instant Gaming falhou:", e.message); return []; });
-  const gog = await gogDeals().catch((e) => { console.error("GOG falhou:", e.message); return []; });
-  const epic = await epicFreeGames().catch((e) => { console.error("Epic grátis falhou:", e.message); return { current: [], upcoming: [] }; });
-  const f2p = await steamFreeToPlay().catch((e) => { console.error("Steam F2P falhou:", e.message); return []; });
   const consoleFallback = (key, label) => (e) => {
     console.error(label + " falhou:", e.message);
     const fb = prevFallback(prev, key);
     if (fb.length) console.log(`${label}: usando ${fb.length} ofertas da rodada anterior (geradas em ${prev.generated_at})`);
     return fb;
   };
-  const xbox = await xboxDeals().catch(consoleFallback("xbox_br", "Xbox"));
-  const playstation = await playstationDeals().catch(consoleFallback("playstation_br", "PlayStation"));
-  const nintendo = await nintendoDeals().catch(consoleFallback("nintendo_br", "Nintendo"));
+  // Todas as lojas em paralelo, cada uma isolada pela loja():
+  // uma loja lenta nao atrasa nem derruba as outras.
+  const [steam, nuuvem, ig, gog, epic, f2p, xbox, playstation, nintendo] = await Promise.all([
+    loja('Steam', () => steamDeals(), prev.steam_br || []),
+    loja('Nuuvem', () => nuuvemDeals(prev), prev.nuuvem_br || []),
+    loja('Instant Gaming', () => igDeals(), prev.ig_br || []),
+    loja('GOG', () => gogDeals(), prev.gog_br || []),
+    loja('Epic', () => epicFreeGames(), { current: [], upcoming: [] }),
+    loja('Steam gratis pra jogar', () => steamFreeToPlay(), []),
+    loja('Xbox', () => xboxDeals().catch(consoleFallback('xbox', 'Xbox')), prev.xbox_br || []),
+    loja('PlayStation', () => playstationDeals().catch(consoleFallback('playstation', 'PlayStation')), prev.playstation_br || []),
+    loja('Nintendo', () => nintendoDeals().catch(consoleFallback('nintendo', 'Nintendo')), prev.nintendo_br || []),
+  ]);
   // Mesmo jogo em duas lojas: o segundo ganha o nome da loja no título,
   // para o slug da página de compartilhamento e o id do botão não
   // colidirem (a primeira ocorrência, da Steam, fica como está — os links

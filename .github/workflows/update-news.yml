@@ -39,8 +39,9 @@ permissions:
   contents: write
 
 concurrency:
-  group: vexgame-news-update
+  group: vexgame-publicar-main
   cancel-in-progress: false
+  queue: max
 
 jobs:
   update:
@@ -48,6 +49,13 @@ jobs:
     steps:
       - name: Baixar o repositório
         uses: actions/checkout@v4
+
+      - name: Sincronizar com a main mais recente
+        run: |
+          # Rodada na fila comecou com retrato antigo da main;
+          # gerar sobre a base mais recente evita colisao ao publicar.
+          git fetch origin main
+          git reset --hard origin/main
 
       - name: Instalar o Node.js 20
         uses: actions/setup-node@v4
@@ -86,7 +94,7 @@ jobs:
           else
             git commit -m "Atualização automática das notícias — $(date -u +'%Y-%m-%d %H:%M UTC')"
             ok=0
-            for i in 1 2 3; do
+            for i in 1 2 3 4 5; do
               if git push; then ok=1; break; fi
               echo "push rejeitado (commit concorrente?) - rebase e tenta de novo ($i/3)"
               git pull --rebase origin main || { git rebase --abort || true; break; }
