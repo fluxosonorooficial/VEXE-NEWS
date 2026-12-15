@@ -84,20 +84,6 @@
     "has_gallery": false
   },
   {
-    "id": 3298,
-    "title": "Jogos da Capcom para PC em oferta com até 84% de desconto",
-    "excerpt": "Os interessados podem aproveitar as ofertas da GOG por tempo limitado, até que novos jogos entrem em promoção",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-15T01:43:02.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/resident-evil-e-outros-jogos-para-pc-em-oferta-com-ate-84-de-desconto",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/devil-may-cry-4-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 3289,
     "title": "GTA 6 esconde sala ritual secreta ligada a mistério submarino",
     "excerpt": "A sala ritual secreta de GTA 6 é o destino de uma investigação que começa em instalações abandonadas no fundo do mar e passa por monumentos espalhados por Leonida.",
@@ -403,7 +389,13 @@
     "image": "https://i.ytimg.com/vi/hSjKQdxYSFI/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Flow Games",
+        "url": "https://flowgames.gg/nao-star-wars-kotor-remake-nao-chegara-ao-game-pass"
+      }
+    ]
   },
   {
     "id": 3241,
@@ -448,20 +440,6 @@
     "has_gallery": false
   },
   {
-    "id": 3246,
-    "title": "Spyro: A Realm Beyond foi desenvolvido sem uso de IA generativa em apenas dois anos",
-    "excerpt": "Segundo o diretor da Toys for Bob, os anos de trabalho em conjunto ajudaram a acelerar a produção.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T22:36:35.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/spyro-realm-beyond-sem-ia",
-    "image": "https://i.ytimg.com/vi/3gd_HdcQMy4/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 3262,
     "title": "IA poderia recriar GTA 6 em poucos meses, afirma COO da Epic Games",
     "excerpt": "Segundo Daniel Vogel, um jogo com qualidade semelhante à de GTA 6 poderá ter sua criação quase totalmente automatizada",
@@ -473,7 +451,13 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/IA-Recriar-GTA-6-Epic-Games-640x400.jpeg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/ia-poderia-criar-um-jogo-como-gta-6-diz-executivo-da-epic-games"
+      }
+    ]
   },
   {
     "id": 3247,
@@ -613,7 +597,17 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/marvel-tokon-fighting-souls-ganha-lobby-de-fim-de-ano-em-nova-atualizacao-featured.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/marvel-tokon-fighting-souls-recebe-atualizacao-com-lobby-de-fim-de-ano-e-mais"
+      },
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/promocoes/marvel-tokon-fighting-souls-ganha-200-desconto-amazon"
+      }
+    ]
   },
   {
     "id": 3218,
@@ -639,20 +633,6 @@
     "published_at": "2026-12-14T22:11:14.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/ryan-gosling-deve-iniciar-as-filmagens-de-ghost-rider-no-fim-de-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ryan-gosling-deve-iniciar-as-filmagens-de-ghost-rider-no-fim-de-2027-featured-scaled.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3222,
-    "title": "IA poderia criar um jogo como GTA 6, diz executivo da Epic Games",
-    "excerpt": "Daniel Vogel, diretor de operações da Epic Games, afirmou que a inteligência artificial poderia produzir um jogo como GTA 6 em poucos meses. Para ele, o trabalho humano mais importante seria testar se o resultado é diver",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T22:09:37.000Z",
-    "link": "https://criticalhits.com.br/games/ia-poderia-criar-um-jogo-como-gta-6-diz-executivo-da-epic-games",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ia-poderia-criar-um-jogo-como-gta-6-diz-executivo-da-epic-games-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -697,21 +677,13 @@
     "image": "https://i.ytimg.com/vi/6CrZkw6XRbQ/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3226,
-    "title": "Marvel Tōkon: Fighting Souls recebe atualização com lobby de fim de ano e mais",
-    "excerpt": "A Arc System Works u que uma nova atualização está disponível para Marvel Tōkon: Fighting Souls. Confira um resumo das novidades: Novos trajes para Doctor Doom e Carnage (via DLC pago) Recurso de personalização de",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T21:56:59.000Z",
-    "link": "https://psxbrasil.com.br/marvel-tokon-fighting-souls-recebe-atualizacao-com-lobby-de-fim-de-ano-e-mais",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/HZgTaBYW0AEClSM.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/veja-o-trailer-de-lancamento-de-stardust-wish-of-witch-ja-disponivel"
+      }
+    ]
   },
   {
     "id": 3228,
@@ -896,20 +868,6 @@
     "has_gallery": false
   },
   {
-    "id": 3211,
-    "title": "Jogos de Terror para PlayStation em oferta com até 90% de desconto",
-    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Fim de Ano na PS Store, válida até 22 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-14T21:00:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-terror-para-playstation-em-oferta-com-ate-90-de-desconto-2",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/03/fatal-frame-II-crimson-butterfly-remake-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 3233,
     "title": "Irmãos Russo apontam a diferença entre Doutor Destino e Thanos",
     "excerpt": "A diferença entre Doutor Destino e Thanos está nas motivações de cada vilão, segundo Joe e Anthony Russo. Enquanto Thanos acreditava agir por uma causa que beneficiaria outras pessoas, Destino seria movido por interesses",
@@ -1050,20 +1008,6 @@
     "has_gallery": false
   },
   {
-    "id": 3154,
-    "title": "Free Fire leva Castelo de Gelo a Bermuda em evento de fim de ano",
-    "excerpt": "Entre 16 de dezembro de 2026 e 5 de janeiro de 2027, Free Fire promove um evento de fim de ano que cobre partes de Bermuda de neve e gelo. Chamado Fim de Ano Frifas: Nova Alvorada, o conteúdo traz mudanças temporárias no",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T20:10:33.000Z",
-    "link": "https://criticalhits.com.br/games/free-fire-leva-castelo-de-gelo-a-bermuda-em-evento-de-fim-de-ano",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/free-fire-leva-castelo-de-gelo-a-bermuda-em-evento-de-fim-de-ano-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 3155,
     "title": "Jujutsu Kaisen ganha sexta peça sobre o Incidente de Shibuya em 2027",
     "excerpt": "A sexta peça de Jujutsu Kaisen dará sequência à adaptação teatral do Incidente de Shibuya em abril de 2027, com apresentações em Osaka e Tóquio. A produção, intitulada Butai Jujutsu Kaisen -Shibuya Jihen Kōhen-, será enc",
@@ -1148,34 +1092,6 @@
     "has_gallery": false
   },
   {
-    "id": 3161,
-    "title": "Remake de Star Wars: KOTOR não usa IA: \"Amamos droides, mas não usamos IA\"",
-    "excerpt": "Estúdio afirma que a regra também vale para a programação",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T19:54:56.000Z",
-    "link": "https://meups.com.br/noticias/remake-de-star-wars-kotor-devs",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/Star-Wars-Knights-of-the-Old-Republic-Remake-6.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3162,
-    "title": "Não, Star Wars KOTOR Remake não chegará ao Game Pass",
-    "excerpt": "Pelo menos por enquanto, Star Wars KOTOR Remake não chegará ao Game Pass, contrariando o vazamento",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T19:54:13.000Z",
-    "link": "https://flowgames.gg/nao-star-wars-kotor-remake-nao-chegara-ao-game-pass",
-    "image": "https://flowgames.gg/wp-content/uploads/2026/12/image-2026-12-14T165137.004.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 3182,
     "title": "Free Fire terá evento de fim de ano com Castelo de Gelo, novo personagem e recompensas exclusivas",
     "excerpt": "Fim de Ano Frifas: Nova Alvorada acontece entre 16 de dezembro e 5 de janeiro, transforma Bermuda em um cenário congelado e inicia as comemorações pelo décimo aniversário do Battle Royale",
@@ -1187,7 +1103,13 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/unnamed-42-640x360.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/free-fire-leva-castelo-de-gelo-a-bermuda-em-evento-de-fim-de-ano"
+      }
+    ]
   },
   {
     "id": 3139,
@@ -1201,7 +1123,13 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/a-cacada-a-gollum-conecta-duas-epocas-de-o-senhor-dos-aneis-featured-scaled.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/cinema-e-tv/trailer-de-a-cacada-a-gollum-revela-novo-aragorn-e-retorno-de-frodo-e-gandalf"
+      }
+    ]
   },
   {
     "id": 3140,
@@ -1257,7 +1185,13 @@
     "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/lords-fallen-2-expansao-2028-bioma-e1797275090609.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/lords-of-the-fallen-2-tera-expansao-com-nova-area-em-2028"
+      }
+    ]
   },
   {
     "id": 3145,
@@ -1316,20 +1250,6 @@
     "has_gallery": false
   },
   {
-    "id": 3149,
-    "title": "They Are Here: Alien Abduction Horror chega em fevereiro ao PS5",
-    "excerpt": "Jogo narrativo de terror em primeira pessoa está marcado para 4 de fevereiro",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T19:11:27.000Z",
-    "link": "https://meups.com.br/noticias/they-are-here-alien-abduction-horror-chega-fev-ps5",
-    "image": "https://i.ytimg.com/vi/IePIyu_8Q48/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 3150,
     "title": "Defilade chega ao PC em 15 de dezembro",
     "excerpt": "Defilade chega ao PC em 15 de dezembro, com lançamento mundial previsto para as 14h, no horário de Brasília. O jogo independente de estratégia se passa em um cenário moderno, no qual facções rivais usam soldados e tecnol",
@@ -1339,20 +1259,6 @@
     "published_at": "2026-12-14T19:10:15.000Z",
     "link": "https://criticalhits.com.br/games/defilade-chega-ao-pc-em-15-de-dezembro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/defilade-chega-ao-pc-em-15-de-dezembro-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3163,
-    "title": "Ascendance pode adicionar 33 monstros novos a Monster Hunter Wilds",
-    "excerpt": "Uma mineração de dados do beta de Ascendance indica que a expansão de Monster Hunter Wilds pode incluir 33 monstros novos de grande porte, entre eles cerca de dez Dragões Anciões. A Capcom ainda não confirmou a lista, e",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T19:09:39.000Z",
-    "link": "https://criticalhits.com.br/games/ascendance-pode-adicionar-33-monstros-novos-a-monster-hunter-wilds",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ascendance-pode-adicionar-33-monstros-novos-a-monster-hunter-wilds-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -1383,7 +1289,13 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/12/metro-2033-redux-640x400.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/playstation/jogos-de-terror-para-playstation-em-oferta-com-ate-90-de-desconto-2"
+      }
+    ]
   },
   {
     "id": 3184,
@@ -1582,20 +1494,6 @@
     "has_gallery": false
   },
   {
-    "id": 3187,
-    "title": "Saros teria vendido apenas 556 mil cópias, aponta estimativa",
-    "excerpt": "Jogo teria gerado US$ 42,4 milhões, segundo estimativa da Alinea Analytics",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T18:39:58.000Z",
-    "link": "https://meups.com.br/noticias/saros-teria-vendido-556-mil-copias-estimativa",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/Saros-1.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 3188,
     "title": "Novo Spyro foi produzido em 2 anos sem IA",
     "excerpt": "Desde 2008 que os f&atilde; s de Spyro n&atilde; o recebem um novo jogo original na s&eacute; rie, mas isso vai mudar com a chegada de A Realm Beyond em mar&ccedil; o de 2027. Al&eacute; m de ressuscitar a s&eacute; rie, Spyro",
@@ -1634,20 +1532,6 @@
     "link": "https://www.eurogamer.pt/blue-eye-samurai-com-fim-a-vista",
     "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-11-03%2C-a%CC%80s-17.11.13.png?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3191,
-    "title": "O Senhor dos Anéis: A Caçada por Gollum tem 1º teaser revelado",
-    "excerpt": "O Senhor dos Anéis A Caçada por Gollum estreia em dezembro de 2027 nos cinemas",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T18:16:49.000Z",
-    "link": "https://flowgames.gg/o-senhor-dos-aneis-a-cacada-por-gollum-tem-1o-teaser",
-    "image": "https://i.ytimg.com/vi/ZBqToo-dz4I/maxresdefault.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -1694,34 +1578,6 @@
     "has_gallery": false
   },
   {
-    "id": 3192,
-    "title": "The Lord of the Rings: The Hunt for Gollum Official Teaser Trailer - Screenshots",
-    "excerpt": "Confira a matéria completa na fonte original, o link está no final desta página.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-14T18:11:03.000Z",
-    "link": "https://br.ign.com/lord-of-the-rings-the-hunt-for-gollum/158515/the-lord-of-the-rings-the-hunt-for-gollum-official-teaser-trailer-screenshots",
-    "image": "https://sm.ign.com/ign_br/gallery/t/the-lord-o/the-lord-of-the-rings-the-hunt-for-gollum-official-teaser-tr_4g1t.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3193,
-    "title": "Trailer de O Senhor dos Anéis: A Caçada por Gollum revela primeiras imagens de Aragorn mais jovem, Gandalf e mais",
-    "excerpt": "Embora seja mais um teaser do que qualquer outra coisa, ele nos dá alguns flashes marcantes de personagens clássicos da fantasia",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-14T18:11:03.000Z",
-    "link": "https://br.ign.com/lord-of-the-rings-the-hunt-for-gollum/158514/trailer-de-o-senhor-dos-aneis-a-cacada-por-gollum-revela-primeiras-imagens-de-aragorn-mais-jovem-gan",
-    "image": "https://sm.ign.com/ign_br/news/t/the-lord-o/the-lord-of-the-rings-the-hunt-for-gollum-trailer-reveals-fi_5s1h.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 3116,
     "title": "Demon Slayer mantém Castelo Infinito no topo da Netflix",
     "excerpt": "Demon Slayer: Kimetsu no Yaiba – Castelo Infinito manteve a liderança entre os filmes de anime mais assistidos da Netflix em novembro de 2026, após chegar ao catálogo no mês anterior. O desempenho colocou a produção à fr",
@@ -1731,20 +1587,6 @@
     "published_at": "2026-12-14T18:10:30.000Z",
     "link": "https://criticalhits.com.br/anime/demon-slayer-mantem-castelo-infinito-no-topo-da-netflix",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/demon-slayer-mantem-castelo-infinito-no-topo-da-netflix-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3117,
-    "title": "Trailer de Spyro: A Realm Beyond tem recepção mista dos fãs por estrutura de gameplay",
-    "excerpt": "Mundo aberto e combate com foco no melee divide opiniões dos fãs O post Trailer de Spyro: A Realm Beyond tem recepção mista dos fãs por estrutura de gameplay apareceu prime",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-14T18:10:27.000Z",
-    "link": "https://meups.com.br/noticias/trailer-spyro-a-realm-beyond-recepcao-mista-fas",
-    "image": "https://i.ytimg.com/vi/3gd_HdcQMy4/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -1761,7 +1603,13 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/38-ascendance-kushala-daora-640x400.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/ascendance-pode-adicionar-33-monstros-novos-a-monster-hunter-wilds"
+      }
+    ]
   },
   {
     "id": 3118,
@@ -1775,7 +1623,21 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/spyro-a-realm-beyond-nao-usou-ia-generativa-diz-toys-for-bob-featured.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "GameVicio",
+        "url": "https://www.gamevicio.com/noticias/2026/12/spyro-realm-beyond-sem-ia"
+      },
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/trailer-spyro-a-realm-beyond-recepcao-mista-fas"
+      },
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/devs-de-spyro-a-realm-beyond-nao-usaram-ia"
+      }
+    ]
   },
   {
     "id": 3119,
@@ -1803,7 +1665,13 @@
     "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/HZgYH2xXMAAO9jR.jpeg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/saros-teria-vendido-556-mil-copias-estimativa"
+      }
+    ]
   },
   {
     "id": 3120,
@@ -1862,20 +1730,6 @@
     "has_gallery": false
   },
   {
-    "id": 3104,
-    "title": "Devs de Spyro: A Realm Beyond não usaram IA generativa",
-    "excerpt": "Toys for Bob afirma que \"tudo foi feito à mão\" O post Devs de Spyro: A Realm Beyond não usaram IA generativa.",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T17:57:18.000Z",
-    "link": "https://meups.com.br/noticias/devs-de-spyro-a-realm-beyond-nao-usaram-ia",
-    "image": "https://meups.com.br/wp-content/uploads/2026/11/Spyro-A-Realm-Reyond-2.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 3106,
     "title": "Hell Let Loose recebe atualização 22 com mapa na Hungria",
     "excerpt": "A atualização 22 de Hell Let Loose já está disponível e adiciona Lake Balaton, um mapa ambientado na Hungria durante a Operação Despertar da Primavera, em março de 1945. A ofensiva alemã tentou garantir os campos de petr",
@@ -1887,7 +1741,13 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/hell-let-loose-recebe-atualizacao-22-com-mapa-na-hungria-featured.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/hell-let-loose-recebe-atualizacao-22-com-mapa-lake-balaton"
+      }
+    ]
   },
   {
     "id": 3107,
@@ -1985,35 +1845,13 @@
     "image": "https://sm.ign.com/ign_br/gallery/h/hot-toys-a/hot-toys-avengers-doomsday-figures-image-gallery_bv7x.jpg",
     "has_body": false,
     "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3124,
-    "title": "Hot Toys Avengers: Doomsday Victor von Doom Figure",
-    "excerpt": "Confira a matéria completa na fonte original, o link está no final desta página.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T17:50:50.000Z",
-    "link": "https://br.ign.com/gallery/158509/hot-toys-avengers-doomsday-victor-von-doom-figure",
-    "image": "https://sm.ign.com/ign_br/gallery/h/hot-toys-a/hot-toys-avengers-doomsday-victor-von-doom-figure_31gr.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3125,
-    "title": "Hell Let Loose recebe Atualização 22 com mapa Lake Balaton",
-    "excerpt": "A team17 e a Expression Games anunciaram que a Atualização 22 de Hell Let Loose já está disponível. Apresentando o Lake Balaton, este mapa totalmente novo se passa na Hungria durante a Operação Despertar da Primavera, a",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T17:46:32.000Z",
-    "link": "https://psxbrasil.com.br/hell-let-loose-recebe-atualizacao-22-com-mapa-lake-balaton",
-    "image": "https://i.ytimg.com/vi/wNEzXRUqpi0/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "IGN Brasil",
+        "url": "https://br.ign.com/gallery/158509/hot-toys-avengers-doomsday-victor-von-doom-figure"
+      }
+    ]
   },
   {
     "id": 3126,
@@ -2030,20 +1868,6 @@
     "has_gallery": false
   },
   {
-    "id": 3196,
-    "title": "Star Wars: KOTOR Remake manterá combate com pausa tática, mas deixará de lado as regras de D&D",
-    "excerpt": "Jogadores ainda poderão pausar as batalhas em tempo real e controlar cada integrante do grupo.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T17:31:11.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/kotor-remake-abandona-regras-dungeons-dragons",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/knights-old-republic-remake-abandona-sistema-d20.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 3197,
     "title": "Primeiro teaser de “O Senhor dos Anéis: A Caçada por Gollum”",
     "excerpt": "A Warner Bros. apresentou o primeiro olhar a &ldquo; O Senhor dos An&eacute; is: A Ca&ccedil; ada por Gollum&rdquo;, filme que chegar&aacute; aos cinemas a 16 de dezembro de 2027. Ler mais",
@@ -2055,7 +1879,17 @@
     "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-12-14%2C-a%CC%80s-17.24.44.png?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Flow Games",
+        "url": "https://flowgames.gg/o-senhor-dos-aneis-a-cacada-por-gollum-tem-1o-teaser"
+      },
+      {
+        "source": "IGN Brasil",
+        "url": "https://br.ign.com/lord-of-the-rings-the-hunt-for-gollum/158514/trailer-de-o-senhor-dos-aneis-a-cacada-por-gollum-revela-primeiras-imagens-de-aragorn-mais-jovem-gan"
+      }
+    ]
   },
   {
     "id": 3198,
@@ -2069,7 +1903,13 @@
     "image": "https://sm.ign.com/ign_br/video/t/the-lord-o/the-lord-of-the-rings-the-hunt-for-gollum-official-teaser-tr_8xct.jpg",
     "has_body": false,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "IGN Brasil",
+        "url": "https://br.ign.com/lord-of-the-rings-the-hunt-for-gollum/158515/the-lord-of-the-rings-the-hunt-for-gollum-official-teaser-trailer-screenshots"
+      }
+    ]
   },
   {
     "id": 3199,
@@ -2100,20 +1940,6 @@
     "has_gallery": false
   },
   {
-    "id": 3091,
-    "title": "Lords of the Fallen 2 terá expansão com nova área em 2028",
-    "excerpt": "Lords of the Fallen 2 já tem expansão planejada para 2028, cerca de um ano depois do lançamento do jogo, marcado para 29 de abril de 2027. O conteúdo adicional terá um bioma inédito, com novos chefes, inimigos, missões e",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T17:12:59.000Z",
-    "link": "https://criticalhits.com.br/games/lords-of-the-fallen-2-tera-expansao-com-nova-area-em-2028",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/lords-of-the-fallen-2-tera-expansao-com-nova-area-em-2028-featured.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 3092,
     "title": "nWay encerra atividades após 15 anos e fecha servidores de Power Rangers",
     "excerpt": "A nWay encerrou suas atividades após 15 anos, e os serviços online de Power Rangers: Battle for the Grid e Power Rangers: Legacy Wars foram incluídos no fechamento. O CEO Steve Kuroki u a decisão em uma publicação",
@@ -2139,7 +1965,13 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/onimusha-requiem-640x400.webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/resident-evil-e-outros-jogos-para-pc-em-oferta-com-ate-84-de-desconto"
+      }
+    ]
   },
   {
     "id": 3093,
@@ -2184,34 +2016,6 @@
     "has_gallery": false
   },
   {
-    "id": 3096,
-    "title": "Trailer de A Caçada a Gollum revela novo Aragorn e retorno de Frodo e Gandalf",
-    "excerpt": "O primeiro trailer de O Senhor dos Anéis: A Caçada a Gollum apresenta Jamie Dornan como Strider e confirma o retorno de personagens conhecidos, entre eles Frodo e Gandalf. O filme chega aos cinemas em 17 de dezembro de 2",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-14T17:08:16.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/trailer-de-a-cacada-a-gollum-revela-novo-aragorn-e-retorno-de-frodo-e-gandalf",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/trailer-de-a-cacada-a-gollum-revela-novo-aragorn-e-retorno-de-frodo-e-gandalf-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3097,
-    "title": "Forza Horizon 6: Racers Paradise ganha 15 minutos de gameplay em Okinawa",
-    "excerpt": "Muitos conteúdos novos chegarão ao game de corrida",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T17:07:09.000Z",
-    "link": "https://meups.com.br/noticias/forza-horizon-6-racers-paradise-15-minutos-gameplay",
-    "image": "https://i.ytimg.com/vi/JI0ULZRrAKM/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 3098,
     "title": "Final Fantasy VII Revelation, Square Enix divulga os requisitos oficiais para PC",
     "excerpt": "O jogo exigirá 250 GB em SSD e uma RTX 3060 para rodar a 60 FPS em Full HD.",
@@ -2251,7 +2055,17 @@
     "image": "https://meups.com.br/wp-content/uploads/2026/12/Star-Wars-Knights-of-the-Old-Republic-Remake-3.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/remake-de-star-wars-kotor-devs"
+      },
+      {
+        "source": "GameVicio",
+        "url": "https://www.gamevicio.com/noticias/2026/12/kotor-remake-abandona-regras-dungeons-dragons"
+      }
+    ]
   },
   {
     "id": 3237,
@@ -2265,21 +2079,13 @@
     "image": "https://tl.ctcdn.com.br/LfcSE5zm0RgWvRK8a7WQjoZbUpA=/1200x675/smart/filters:format(webp):quality(85)/d0da8b94-842b-416b-9e6e-781f1ded2d16.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3238,
-    "title": "Especificações de Final Fantasy 7 Revelation para PC são reveladas: jogo ocupará mais espaço que GTA 6",
-    "excerpt": "É melhor começar a liberar um pouco de espaço Final Fantasy 7 Revelation será o primeiro título da trilogia de remakes a ser lançado para PC simultaneamente à versão para consoles; e, embora os requisitos de sistema seja",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T16:51:39.000Z",
-    "link": "https://br.ign.com/final-fantasy-vii-revelation/158506/especificacoes-de-final-fantasy-7-revelation-para-pc-sao-reveladas-jogo-ocupara-mais-espaco-que-a-ve",
-    "image": "https://sm.ign.com/ign_br/news/a/at-250gb-f/at-250gb-final-fantasy-7-revelation-is-bigger-than-gta-6-pc_a7p6.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "IGN Brasil",
+        "url": "https://br.ign.com/final-fantasy-vii-revelation/158506/especificacoes-de-final-fantasy-7-revelation-para-pc-sao-reveladas-jogo-ocupara-mais-espaco-que-a-ve"
+      }
+    ]
   },
   {
     "id": 3276,
@@ -2450,20 +2256,6 @@
     "has_gallery": false
   },
   {
-    "id": 3077,
-    "title": "They Are Here chega em 4 de fevereiro de 2027 com terror alienígena",
-    "excerpt": "They Are Here: Alien Abduction Horror será lançado em 4 de fevereiro de 2027 para PS5, Xbox Series e PC, via Steam. O jogo de terror em primeira pessoa coloca os jogadores no papel de Taylor Fox, um jornalista que invest",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T16:11:27.000Z",
-    "link": "https://criticalhits.com.br/games/they-are-here-chega-em-4-de-fevereiro-de-2027-com-terror-alienigena",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/they-are-here-chega-em-4-de-fevereiro-de-2027-com-terror-alienigena-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 3078,
     "title": "STARDUST: Wish of Witch chega ao PS5, Switch 2 e PC",
     "excerpt": "A Silver Lining Interactive e a Kniv Studio lançaram STARDUST: Wish of Witch para PS5, Nintendo Switch 2 e PC. O RPG tático também ganhou um trailer de lançamento. Com batalhas por turnos e visual em pixel art, o jogo é",
@@ -2473,20 +2265,6 @@
     "published_at": "2026-12-14T16:10:48.000Z",
     "link": "https://criticalhits.com.br/games/stardust-wish-of-witch-chega-ao-ps5-switch-2-e-pc",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/stardust-wish-of-witch-chega-ao-ps5-switch-2-e-pc-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3062,
-    "title": "Marvel Tokon: Fighting Souls ganha R$ 200 de desconto na Amazon!",
-    "excerpt": "Jogo no precinho em até 4x sem juros na Amazon O post Marvel Tokon: Fighting Souls ganha R$ 200 de desconto na Amazon",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-14T16:10:21.000Z",
-    "link": "https://meups.com.br/promocoes/marvel-tokon-fighting-souls-ganha-200-desconto-amazon",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/Marvel-Tokon-Fighting-Souls.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -2515,20 +2293,6 @@
     "published_at": "2026-12-14T16:09:22.000Z",
     "link": "https://flowgames.gg/filmes-mais-pirateados-semana-via-torrent-07-a-13-12",
     "image": "https://i.ytimg.com/vi/Y-Dcn-qnnjs/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3080,
-    "title": "Diários de uma Apotecária Temporada 3 Episódio 12: data de estreia e onde assistir",
-    "excerpt": "O episódio 12 da Temporada 3 de Diários de uma Apotecária chega à Crunchyroll em 18 de dezembro, encerrando a primeira parte da temporada. A exibição está prevista para as 23h no horário do Japão, o que corresponde às 11",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-14T16:08:57.000Z",
-    "link": "https://criticalhits.com.br/anime/diarios-de-uma-apotecaria-temporada-3-episodio-12-data-de-estreia-e-onde-assistir",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/diarios-de-uma-apotecaria-temporada-3-episodio-12-data-de-estreia-e-onde-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -2587,7 +2351,17 @@
     "image": "https://i.ytimg.com/vi/IePIyu_8Q48/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/they-are-here-alien-abduction-horror-chega-fev-ps5"
+      },
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/they-are-here-chega-em-4-de-fevereiro-de-2027-com-terror-alienigena"
+      }
+    ]
   },
   {
     "id": 3067,
@@ -2627,34 +2401,6 @@
     "published_at": "2026-12-14T15:56:47.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/bel-powley-vai-revelar-o-afeto-escondido-de-tia-petunia-em-harry-potter",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/bel-powley-vai-revelar-o-afeto-escondido-de-tia-petunia-em-harry-potter-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3071,
-    "title": "Veja o trailer de lançamento de STARDUST: Wish of Witch; já disponível",
-    "excerpt": "A publisher Silver Lining Interactive e a desenvolvedora Kniv Studio anunciaram que STARDUST: Wish of Witch está disponível para PS5, Switch 2 e PC. Veja o trailer de lançamento e os detalhes a seguir. [PS Store BR] STAR",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-14T15:56:01.000Z",
-    "link": "https://psxbrasil.com.br/veja-o-trailer-de-lancamento-de-stardust-wish-of-witch-ja-disponivel",
-    "image": "https://i.ytimg.com/vi/ueYDBKHQXx4/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3072,
-    "title": "Forza Horizon 6 mostra 15 minutos da expansão Racers Paradise",
-    "excerpt": "Xbox Game Studios e Playground Games divulgaram 15 minutos de gameplay da expansão Racers Paradise, que leva Forza Horizon 6 à ilha japonesa de Okinawa. O conteúdo chega em 21 de janeiro, na mesma data da versão do jogo",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-14T15:55:52.000Z",
-    "link": "https://criticalhits.com.br/games/forza-horizon-6-mostra-15-minutos-da-expansao-racers-paradise",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/forza-horizon-6-mostra-15-minutos-da-expansao-racers-paradise-featured.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -2741,7 +2487,17 @@
     "image": "https://i.ytimg.com/vi/JI0ULZRrAKM/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/forza-horizon-6-racers-paradise-15-minutos-gameplay"
+      },
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/forza-horizon-6-mostra-15-minutos-da-expansao-racers-paradise"
+      }
+    ]
   },
   {
     "id": 3051,
@@ -2909,7 +2665,13 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/filme-de-diarios-de-uma-apotecaria-ganha-clipe-de-musica-tema-featured.png",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/anime/diarios-de-uma-apotecaria-temporada-3-episodio-12-data-de-estreia-e-onde-assistir"
+      }
+    ]
   },
   {
     "id": 3288,
