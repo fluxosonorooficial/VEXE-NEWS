@@ -8,11 +8,11 @@
  *    entra se a rede falhar. Toda vez que o site abre, o SW novo apaga
  *    os caches velhos (activate) e busca os dados frescos.
  *  - Qualquer outro recurso: rede com fallback para o cache.
- * Para atualizar o cache do shell, mude CACHE_NAME (ex.: vexgame-v9)
+ * Para atualizar o cache do shell, mude CACHE_NAME (ex.: vexgame-v10)
  * e publique o sw.js novo junto com os arquivos alterados.
  */
 
-const CACHE_NAME = 'vexgame-v9';
+const CACHE_NAME = 'vexgame-v10';
 
 // Shell do app: arquivos estáticos que mudam raramente.
 const SHELL_FILES = [
@@ -65,7 +65,7 @@ self.addEventListener('install', function (event) {
   );
 });
 
-// Ativa: apaga caches antigos (ex.: vexgame-v9) e assume o controle
+// Ativa: apaga caches antigos (ex.: vexgame-v10) e assume o controle
 // das páginas já abertas.
 self.addEventListener('activate', function (event) {
   event.waitUntil(
