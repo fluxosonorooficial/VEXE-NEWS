@@ -796,7 +796,7 @@ nav.tabs button{padding:7px 15px;min-height:36px;font-size:13px}
    Card flutuante embaixo, acima da barra inferior: so pra quem ainda
    nao ativou; dispensou, volta so depois de 7 dias. Sem poluir. */
 .push-invite{position:fixed;left:12px;right:12px;bottom:calc(78px + env(safe-area-inset-bottom));
-  max-width:520px;margin:0 auto;z-index:65;display:none;
+  max-width:520px;margin:0 auto;z-index:45;display:none;
   background:linear-gradient(160deg,#2a1450,#1a0f38);border:2px solid #ffd60a;border-radius:20px;
   padding:16px 18px 14px;box-shadow:0 18px 44px rgba(0,0,0,.65);color:#fff;
   animation:pushInviteIn .35s ease both}
@@ -3628,7 +3628,7 @@ if(VEX_ONESIGNAL_APP_ID) vexPushInit();
 <script>
 
 </script>
-<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" style="position:fixed;right:18px;bottom:90px;z-index:50;background:linear-gradient(90deg,#b3121f,#7b2ff7);color:#fff;border:1px solid #ffd400;border-radius:999px;padding:8px 12px;font-weight:700;font-size:13px;opacity:.85;cursor:pointer;display:none">⬆ Topo</button>
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" style="position:fixed;right:18px;bottom:90px;z-index:40;background:linear-gradient(90deg,#b3121f,#7b2ff7);color:#fff;border:1px solid #ffd400;border-radius:999px;padding:8px 12px;font-weight:700;font-size:13px;opacity:.85;cursor:pointer;display:none">⬆ Topo</button>
 <script>window.addEventListener('scroll',()=>{document.getElementById('back-top').style.display=window.scrollY>600?'block':'none'},{passive:true});</script>
 </body>
 </html>
