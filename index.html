@@ -2269,7 +2269,7 @@ function bodyToHtml(body, escFn) {
 function originalSourceName(link) {
   try {
     const host = new URL(link).hostname.replace(/^www\./, '');
-    const map = { 'eurogamer.net': 'Eurogamer', 'ign.com': 'IGN', 'kotaku.com': 'Kotaku', 'gamespot.com': 'GameSpot', 'pcgamer.com': 'PC Gamer', 'gamesradar.com': 'GamesRadar+', 'criticalhits.com.br': 'Critical Hits', 'adrenaline.com.br': 'Adrenaline', 'canaltech.com.br': 'Canaltech', 'gamevicio.com': 'GameVicio', 'theenemy.com.br': 'The Enemy', 'omelete.com.br': 'Omelete', 'jovemnerd.com.br': 'Jovem Nerd', 'polygon.com': 'Polygon', 'vg247.com': 'VG247', 'pushsquare.com': 'Push Square', 'nintendolife.com': 'Nintendo Life', 'purexbox.com': 'Pure Xbox', 'rockpapershotgun.com': 'Rock Paper Shotgun', 'eurogamer.pt': 'Eurogamer Portugal' };
+    const map = { 'eurogamer.net': 'Eurogamer', 'ign.com': 'IGN', 'kotaku.com': 'Kotaku', 'gamespot.com': 'GameSpot', 'pcgamer.com': 'PC Gamer', 'gamesradar.com': 'GamesRadar+', 'criticalhits.com.br': 'Critical Hits', 'adrenaline.com.br': 'Adrenaline', 'canaltech.com.br': 'Canaltech', 'gamevicio.com': 'GameVicio', 'theenemy.com.br': 'The Enemy', 'omelete.com.br': 'Omelete', 'jovemnerd.com.br': 'Jovem Nerd', 'polygon.com': 'Polygon', 'vg247.com': 'VG247', 'pushsquare.com': 'Push Square', 'nintendolife.com': 'Nintendo Life', 'purexbox.com': 'Pure Xbox', 'rockpapershotgun.com': 'Rock Paper Shotgun', 'eurogamer.pt': 'Eurogamer Portugal', 'videogameschronicle.com': 'VGC', 'gematsu.com': 'Gematsu' };
     if (map[host]) return map[host];
     const base = host.split('.')[0];
     return base.charAt(0).toUpperCase() + base.slice(1);
@@ -2283,7 +2283,7 @@ function openArticle(id){
   regClick(id); // 🔥 Mais lidas: conta o clique neste aparelho
   renderMaisLidas();
   const f=FULL[id]||null;
-  const body=f&&f.body?bodyToHtml(f.body,esc):'';
+  const own=a.source==='VEXGAME NEWS';const ownName=own?(((String((f&&f.body)||'').match(/Fonte de origem:\s*([^(.]+)/i)||[])[1]||'').trim()||originalSourceName(a.link)):'';const bodyTxt=f&&f.body?(own?String(f.body).split(String.fromCharCode(10)+String.fromCharCode(10)).filter(p=>!/^\s*Fonte de origem:/i.test(p)).join(String.fromCharCode(10)+String.fromCharCode(10)):f.body):'';const body=(bodyTxt?bodyToHtml(bodyTxt,esc):'')+(own&&ownName?'<p class="source">Fonte original: <a href="'+esc(a.link)+'" target="_blank" rel="noopener">'+esc(ownName)+'</a></p>':'');
   const kps=f&&f.key_points&&f.key_points.length?`<div class="kp"><b>Pontos principais</b><ul>${f.key_points.map(k=>`<li>${esc(k)}</li>`).join('')}</ul></div>`:'';
   const summary=f&&f.summary?`<p><b>Resumo:</b> ${esc(f.summary)}</p>`:`<p><b>Resumo:</b> ${esc(a.excerpt)}</p>`;
   document.getElementById('reader-content').innerHTML=`
