@@ -3223,7 +3223,7 @@ function loadTranslateWidget(){
 markLangButtons();
 if(currentLang!=='pt'){ setGoogCookie(currentLang); loadTranslateWidget(); }
 showInstallBtn();
-(function(){ const m = location.hash.match(/^#jogo=([a-z0-9-]+)$/); if(m) renderGamePage(m[1]); })();
+(function(){ const m = location.hash.match(/^#jogo=([a-z0-9-]+)$/); if(m) renderGamePage(m[1]); })(); window.addEventListener('hashchange',function(){ if(location.hash==='#promocoes') showTab('deals'); });;
 
 
 updateBell();
@@ -3234,7 +3234,7 @@ renderTga();
 // Link direto para uma matéria: https://vexgamenews.com.br/?noticia=<id>
 // (é o link que os botões de compartilhar usam). Abre a matéria na hora.
 window.addEventListener('popstate', function(){ const r=document.getElementById('reader'); if(r && r.classList.contains('open')){ r.classList.remove('open'); } });
-(function(){ try{ const q = new URLSearchParams(location.search); const id = parseInt(q.get('noticia') || '', 10); if(id && ARTICLES.some(a=>a.id===id)){ try{ history.replaceState(null,'',SITE_URL+'/'); }catch(e){} openArticle(id); } const aba=q.get('aba')||localStorage.getItem('vex-tab')||''; if(['videos','vexyt','nostalgia','galerias','deals','rel','reviews','tga'].includes(aba)) showTab(aba); const rid = q.get('lancamento') || ''; if(rid && REL.some(g=>g.id===rid)){ showTab('rel'); openRel(rid); } const pid = q.get('promocao') || ''; if(pid){ showTab('deals'); setTimeout(function(){ const el = document.querySelector('[data-deal="'+pid+'"]'); if(el){ el.scrollIntoView({behavior:'smooth', block:'center'}); el.classList.add('flash'); setTimeout(function(){ el.classList.remove('flash'); }, 3000); } }, 300); } }catch(e){} })();
+(function(){ try{ const q = new URLSearchParams(location.search); const id = parseInt(q.get('noticia') || '', 10); if(id && ARTICLES.some(a=>a.id===id)){ try{ history.replaceState(null,'',SITE_URL+'/'); }catch(e){} openArticle(id); } /* Link direto #promocoes (letreiro aberto em aba nova): abre Promoções, com prioridade sobre ?aba= e a aba salva. */ const aba=(location.hash==='#promocoes'?'deals':q.get('aba'))||localStorage.getItem('vex-tab')||''; if(['videos','vexyt','nostalgia','galerias','deals','rel','reviews','tga'].includes(aba)) showTab(aba); const rid = q.get('lancamento') || ''; if(rid && REL.some(g=>g.id===rid)){ showTab('rel'); openRel(rid); } const pid = q.get('promocao') || ''; if(pid){ showTab('deals'); setTimeout(function(){ const el = document.querySelector('[data-deal="'+pid+'"]'); if(el){ el.scrollIntoView({behavior:'smooth', block:'center'}); el.classList.add('flash'); setTimeout(function(){ el.classList.remove('flash'); }, 3000); } }, 300); } }catch(e){} })();
 </script>
 <script>
   if ('serviceWorker' in navigator) { var hadController=!!navigator.serviceWorker.controller; var swReloaded=false; navigator.serviceWorker.addEventListener('controllerchange',function(){ if(hadController&&!swReloaded){swReloaded=true;location.reload();} });
