@@ -1,5 +1,47 @@
 [
   {
+    "id": 3746,
+    "title": "O Santo ganhará novo filme com diretor de Piratas do Caribe",
+    "excerpt": "O Santo ganhará uma nova adaptação para o cinema, com Gore Verbinski cotado para dirigir o projeto da Paramount.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-15T22:29:11.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/o-santo-ganhara-novo-filme-com-diretor-de-piratas-do-caribe",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/o-santo-ganhara-novo-filme-com-diretor-de-piratas-do-caribe-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3747,
+    "title": "Saber Interactive mira o maior remake de todos os tempos com KOTOR",
+    "excerpt": "A Saber Interactive quer transformar o remake de Star Wars: Knights of the Old Republic no maior remake de todos os tempos, afirmou Matthew Karch, CEO do estúdio.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T22:27:53.000Z",
+    "link": "https://criticalhits.com.br/games/saber-interactive-mira-o-maior-remake-de-todos-os-tempos-com-kotor",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/saber-interactive-mira-o-maior-remake-de-todos-os-tempos-com-kotor-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3748,
+    "title": "Dragon Ball Super pode dar mais espaço à história de Pan",
+    "excerpt": "A história de Pan ainda tem espaço para crescer em Dragon Ball Super, que pode transformar a filha de Gohan e Videl em uma das principais guerreiras da próxima geração.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-15T22:26:30.000Z",
+    "link": "https://criticalhits.com.br/anime/dragon-ball-super-pode-dar-mais-espaco-a-historia-de-pan",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dragon-ball-super-pode-dar-mais-espaco-a-historia-de-pan-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 3734,
     "title": "10 Metroidvanias Com Maior Potencial Desperdiçado",
     "excerpt": "De Akatori a Constance, estes dez metroidvanias se destacam por ideias, visuais ou mundos promissores que não chegam a se realizar por completo.",
@@ -267,20 +309,6 @@
     "published_at": "2026-12-15T21:22:53.000Z",
     "link": "https://criticalhits.com.br/games/tides-of-annihilation-pode-ganhar-novo-trailer-em-janeiro-de-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/tides-of-annihilation-pode-ganhar-novo-trailer-em-janeiro-de-2027-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3739,
-    "title": "Jogos da Capcom para PlayStation em oferta com até 85% de desconto",
-    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Fim de Ano na PS Store, válida até 22 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-15T21:20:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/jogos-da-capcom-para-playstation-em-oferta-com-ate-85-de-desconto",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -754,20 +782,6 @@
     "has_gallery": false
   },
   {
-    "id": 3745,
-    "title": "Until Dawn 2 não possui opções gráficas e roda a 30 fps no PS5 padrão e Pro",
-    "excerpt": "O jogo, que será lançado em breve, ganhou uma página oficial no site da PlayStation",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T18:35:38.000Z",
-    "link": "https://br.ign.com/until-dawn-2/158549/until-dawn-2-nao-possui-opcoes-graficas-e-roda-a-30-fps-no-ps5-padrao-e-pro",
-    "image": "https://sm.ign.com/ign_br/news/u/until-dawn/until-dawn-2-doesnt-have-graphics-options-runs-at-30fps-on-b_2h2c.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 3702,
     "title": "Until Dawn 2 State of Play June 2026 Reveal Trailer - Screenshots",
     "excerpt": "Confira a matéria completa na fonte original — o link está no final desta página.",
@@ -778,6 +792,20 @@
     "link": "https://br.ign.com/until-dawn-2/158550/until-dawn-2-state-of-play-june-2026-reveal-trailer-screenshots",
     "image": "https://sm.ign.com/ign_br/gallery/u/until-dawn/until-dawn-2-state-of-play-june-2026-reveal-trailer-screensh_wee5.jpg",
     "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3757,
+    "title": "James Gunn na Marvel Studios se quiser",
+    "excerpt": "Kevin Feige, líder da Marvel Studios, diz que o seu foco é ajudar a criar bons filmes, capazes de despertar o entusiasmo das audiências.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T18:35:00.000Z",
+    "link": "https://www.eurogamer.pt/james-gunn-na-marvel-studios-se-quiser",
+    "image": "https://assetsio.gnwcdn.com/1495551278-guardians-of-the-galaxy-vol-2-cast.jpeg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -1921,7 +1949,13 @@
     "image": "https://meups.com.br/wp-content/uploads/2026/12/Until-Dawn-2.png",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "IGN Brasil",
+        "url": "https://br.ign.com/until-dawn-2/158549/until-dawn-2-nao-possui-opcoes-graficas-e-roda-a-30-fps-no-ps5-padrao-e-pro"
+      }
+    ]
   },
   {
     "id": 3571,
@@ -3123,34 +3157,6 @@
     "published_at": "2026-12-15T00:56:43.000Z",
     "link": "https://criticalhits.com.br/card-games/as-10-cartas-promocionais-de-pokemon-mais-valiosas-de-2026",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-10-cartas-promocionais-de-pokemon-mais-valiosas-de-2026-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3279,
-    "title": "Armored Core: Prisoner’s Vigil terá mais missões sem campanha mais longa",
-    "excerpt": "Armored Core: Prisoner’s Vigil terá uma campanha com duração semelhante à de Armored Core VI: Fires of Rubicon, mas oferecerá mais missões e caminhos alternativos.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T00:52:43.000Z",
-    "link": "https://criticalhits.com.br/games/armored-core-prisoners-vigil-tera-mais-missoes-sem-campanha-mais-longa",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/armored-core-prisoners-vigil-tera-mais-missoes-sem-campanha-mais-longa-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3280,
-    "title": "Sébastien Vaniček pode dirigir novo filme de Alien",
-    "excerpt": "Sébastien Vaniček, diretor de A Morte do Demônio: Em Chamas, estaria cotado para comandar um novo filme de Alien.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-15T00:22:39.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/sebastien-vanicek-pode-dirigir-novo-filme-de-alien",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/sebastien-vanicek-pode-dirigir-novo-filme-de-alien-featured.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
