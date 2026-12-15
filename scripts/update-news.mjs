@@ -1320,7 +1320,7 @@ const BOILERPLATE_RES = [
   /\bWhatsApp\s*Telegram\b/gi,
   /\b(?:Leia|Confira|Veja) tamb[eé]m\s*:[^\n]*/gi,
   /\bClique aqui[^.!?\n]*/gi,
-  /\b(?:Saiba mais|Continue lendo|Mat[eé]ria relacionada|Publicidade|An[uú]ncio)\s*:?\s*/gi,
+  /\b(?:Saiba mais|Continue lendo|Mat[eé]ria relacionada|Publicidade)\s*:?\s*/gi, /\bAn[uú]ncio\s*:\s*/gi, /^\s*An[uú]ncio\s*$/gi,
   /\b(?:Inscreva-se|Assine|Compartilhe)(?:\s+no|\s+o|\s+a)?\s+[^.!?\n]{0,60}/gi,
   /\bEntre para o (?:grupo|canal)[^.!?\n]*/gi,
   /\bParticipe (?:nos coment[aá]rios|do grupo|do canal)[^\n]*/gi,
