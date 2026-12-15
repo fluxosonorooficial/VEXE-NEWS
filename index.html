@@ -1866,7 +1866,7 @@ function shareRow(id, compact){
       + `<button class="share-ico ig" type="button" aria-label="Compartilhar no Instagram" title="Instagram" onclick="event.stopPropagation();igMenu(${id})">${ico(ig)}</button>`
       + `<button class="share-ico cp" type="button" aria-label="Copiar link" title="Copiar link" onclick="event.stopPropagation();copyLink(${id},this)">${ico(cp)}</button>`;
   }
-  if(compact===false||compact==='pill'){return '<div class="share-pill-wrap"><div class="share-pill"><span class="share-pill-label">📣 Compartilhar</span>'+wa.replace('Compartilhar no WhatsApp','WhatsApp')+'<button class="share-pill-more" type="button" aria-expanded="false" onclick="event.stopPropagation();toggleShareMore(this)">Mais ▾</button></div><div class="share-more" hidden>'+(compact===false?nativeBtn:'')+fb.replace('Compartilhar no Facebook','Facebook')+x.replace('Compartilhar no X','X')+th.replace('Compartilhar no Threads','Threads')+tg.replace('Compartilhar no Telegram','Telegram')+ig.replace('Compartilhar no Instagram','Instagram')+cp+'</div></div>';} return nativeBtn + wa + fb + x + th + tg + ig + cp;
+  if(compact===false||compact==='pill'||compact==='destaque'){return '<div class="share-pill-wrap"><div class="share-pill"><span class="share-pill-label">📣 Compartilhar</span>'+wa.replace('Compartilhar no WhatsApp','WhatsApp')+'<button class="share-pill-more" type="button" aria-expanded="false" onclick="event.stopPropagation();toggleShareMore(this)">Mais ▾</button></div><div class="share-more" hidden>'+(compact===false?nativeBtn:'')+fb.replace('Compartilhar no Facebook','Facebook')+x.replace('Compartilhar no X','X')+th.replace('Compartilhar no Threads','Threads')+tg.replace('Compartilhar no Telegram','Telegram')+ig.replace('Compartilhar no Instagram','Instagram')+cp+'</div></div>';} return nativeBtn + wa + fb + x + th + tg + ig + cp;
 }
 function toggleShareMore(btn){const wrap=btn.closest('.share-pill-wrap');if(!wrap)return;const more=wrap.querySelector('.share-more');if(!more)return;const open=more.hidden;more.hidden=!open;btn.setAttribute('aria-expanded',String(open));btn.textContent=open?'Menos ▴':'Mais ▾';} function copyLink(id, btn, doneMsg){
   const url = articleUrl(id);
@@ -2170,7 +2170,7 @@ function render(){
       <h3>${esc(a.title)}</h3><p class="excerpt">${esc(a.excerpt)}</p>
       <p class="tag-line">${FULL[a.id]&&FULL[a.id].body?'<span class="tag-full">✓ Matéria completa</span>':'<span class="tag-resumo">Resumo</span>'}</p>
       ${(groupMap.get(a.id)||[]).length?`<p class="also-sources">Também em: ${(groupMap.get(a.id)||[]).map(o=>`<a href="${esc(o.link)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(o.source)}</a>`).join(' • ')}</p>`:''}
-      <div class="share-icons" onclick="event.stopPropagation()">${shareRow(a.id,'destaque')}</div>
+      <div class="share-icons" onclick="event.stopPropagation()">${shareRow(a.id,'pill')}</div>
     </article>`).join('') || (savedOnly ? '<p class="empty">Nenhuma matéria salva ainda. Toque em "☆ Salvar" numa matéria para guardá-la aqui.</p>' : '<p class="empty">Nenhuma matéria encontrada para essa busca.</p>');
 }
 
@@ -2238,7 +2238,7 @@ function renderGalerias(){
       <div class="meta">${a.source==='VEXGAME NEWS'?'<span class="src-own">⭐ EXCLUSIVO VEXGAME NEWS</span><span class="rev-mini" title="Matéria revisada • prova e fonte linkadas">✅ Revisada</span>':`<span class="src-txt">${esc(a.source.toUpperCase())}</span>`}<span>• ${relTime(a.published_at)}</span><span>• ${readMins(a)} min de leitura</span></div>
       <h3>${esc(a.title)}</h3><p class="excerpt">${esc(a.excerpt)}</p>
       <p class="tag-line"><span class="gal-tag">🖼️ ${n?'Galeria com '+n+' imagens':'Galeria de imagens'}</span></p>
-      <div class="share-icons" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div>
+      <div class="share-icons" onclick="event.stopPropagation()">${shareRow(a.id,'pill')}</div>
     </article>`;
   }).join('') || '<p class="empty">Nenhuma galeria publicada ainda. Volta já já que vem galeria nova por aí! 🖼️</p>';
 }
@@ -2568,7 +2568,7 @@ function renderTgaNews(){
       <h3>${esc(a.title)}</h3><p class="excerpt">${esc(a.excerpt)}</p>
       <p class="tag-line">${FULL[a.id]&&FULL[a.id].body?'<span class="tag-full">✓ Matéria completa</span>':'<span class="tag-resumo">Resumo</span>'}</p>
       ${(groupMap.get(a.id)||[]).length?`<p class="also-sources">Também em: ${(groupMap.get(a.id)||[]).map(o=>`<a href="${esc(o.link)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(o.source)}</a>`).join(' • ')}</p>`:''}
-      <div class="share-icons" onclick="event.stopPropagation()">${shareRow(a.id, true)}</div>
+      <div class="share-icons" onclick="event.stopPropagation()">${shareRow(a.id,'pill')}</div>
     </article>`).join('') || '<p class="empty">Nenhuma matéria da TGA 2026 na lista atual.</p>';
 }
 function renderTgaTab(){ renderTga(); renderTgaNews(); }
