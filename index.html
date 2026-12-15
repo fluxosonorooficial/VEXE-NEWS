@@ -1067,6 +1067,7 @@ header{background:radial-gradient(900px 240px at 16% -70px,rgba(255,45,45,.22),t
 .fc-bell:active{transform:scale(.98)}
 @media(prefers-reduced-motion:reduce){.fc-gift,.fc-spark,.fc-box{animation:none!important}}
 @media(max-width:640px){.fc-gift{font-size:64px}.fc-boxes{gap:8px}.fc-num{font-size:32px}}
+.body-link{color:#ffd60a;text-decoration:underline;text-underline-offset:2px;word-break:break-all}.body-link:hover{color:#ffe66d}
 </style>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BV07VTCQ5S"></script>
@@ -2246,12 +2247,13 @@ function parseOffers(paragraph) {
   }
   return rows.length >= 3 ? rows : null;
 }
+function linkifyUrls(escaped){return String(escaped).replace(/https?:\/\/[^\s<>"']+/g,(m)=>{let trail='';while(/[.,;:!?]$/.test(m)){trail=m.slice(-1)+trail;m=m.slice(0,-1)}while(m.endsWith(')')&&!m.includes('(')){trail=')'+trail;m=m.slice(0,-1)}return '<a class="body-link" href="'+m+'" target="_blank" rel="noopener">'+m+'</a>'+trail})}
 function bodyToHtml(body, escFn) {
   const esc = escFn || ((s) => String(s || ''));
   return String(body || '').split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean).map((p) => {
     const rows = parseOffers(p);
     if (rows) return '<div class="offers-wrap"><table class="offers-table"><thead><tr><th>Jogo</th><th>Preço</th></tr></thead><tbody>' + rows.map((r) => '<tr><td>' + esc(r[0]) + '</td><td class="offers-price">' + esc(r[1]) + '</td></tr>').join('') + '</tbody></table></div>';
-    if (p.startsWith('• ')) return '<p style="margin:4px 0 4px 14px">' + esc(p) + '</p>'; return '<p>' + esc(p).replace(/\n/g, '<br>') + '</p>';
+    if (p.startsWith('• ')) return '<p style="margin:4px 0 4px 14px">' + linkifyUrls(esc(p)) + '</p>'; return '<p>' + linkifyUrls(esc(p)).replace(/\n/g, '<br>') + '</p>';
   }).join('');
 }
 function originalSourceName(link) {
