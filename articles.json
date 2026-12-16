@@ -1,5 +1,19 @@
 [
   {
+    "id": 3865,
+    "title": "Horizon em oferta! Jogos da saga para PS5 ficam até 50% mais baratos em liquidação da Amazon",
+    "excerpt": "Aloy volta ao centro das atenções com três opções para PS5. Compare o conteúdo de cada edição, descubra por onde começar a luta contra as máquinas e escolha agora a sua na Amazon, com desconto para renovar a coleção e.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-16T02:55:19.000Z",
+    "link": "https://br.ign.com/descontos/158567/horizon-em-oferta-jogos-da-saga-para-ps5-ficam-ate-50-mais-baratos-em-liquidacao-da-amazon",
+    "image": "https://sm.ign.com/ign_br/photo/default/horizonforbiddenwest-blogroll-2-jpeg-1644591843427-164796790_24dm.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 3850,
     "title": "Kernel Hearts recebe atualização de versão 1.1.0; detalhes",
     "excerpt": "A publisher Whitethorn Games e a desenvolvedora Ephemera anunciaram que Kernel Hearts recebeu a atualização de versão 1.1.0.",
@@ -336,6 +350,20 @@
     "has_gallery": false
   },
   {
+    "id": 3867,
+    "title": "Aliens: Fireteam Elite 2 chega ao Switch 2 em 9 de março",
+    "excerpt": "A edição física do Switch 2 exigirá o download completo do jogo.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T22:40:03.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/aliens-fireteam-elite-2-nintendo-switch-2",
+    "image": "https://i.ytimg.com/vi/DeUd-mxmeZQ/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 3776,
     "title": "Lucasfilm lança novas edições dos livros de Star Wars para aniversário de 50 anos",
     "excerpt": "A Lucasfilm anunciou novas edições dos livros de Star Wars que adaptam a trilogia sequência. Os volumes chegarão como parte das comemorações dos 50 anos da franquia, em 2027, ano que também terá o retorno do primeiro.",
@@ -659,20 +687,6 @@
     "published_at": "2026-12-15T21:22:53.000Z",
     "link": "https://criticalhits.com.br/games/tides-of-annihilation-pode-ganhar-novo-trailer-em-janeiro-de-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/tides-of-annihilation-pode-ganhar-novo-trailer-em-janeiro-de-2027-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3855,
-    "title": "Jogos da Capcom para PlayStation em oferta com até 85% de desconto",
-    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Fim de Ano na PS Store, válida até 22 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-15T21:20:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/jogos-da-capcom-para-playstation-em-oferta-com-ate-85-de-desconto",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -1234,20 +1248,6 @@
     "has_gallery": false
   },
   {
-    "id": 3860,
-    "title": "Vampire Survivors ganhará crossover com Terraria e cross-save entre PS4 e PS5",
-    "excerpt": "Parceria está prevista para fevereiro de 2027",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T18:18:20.000Z",
-    "link": "https://meups.com.br/noticias/vampire-survivors-crossover-com-terraria",
-    "image": "https://i.ytimg.com/vi/1w0hekdsJDo/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 3653,
     "title": "Veja cartões de Boas Festas 2026 de várias empresas de jogos",
     "excerpt": "O PlayStation.Blog divulgou uma quantidade gigantesca de cartões de Boas Festas 2026 das empresas de jogos.",
@@ -1425,6 +1425,20 @@
     "published_at": "2026-12-15T17:55:35.000Z",
     "link": "https://meups.com.br/especiais/prism-collection-design-transparente-playstation",
     "image": "https://blog.br.playstation.com/tachyon/sites/4/2026/10/ac29d4c169796a5dc11764931e634aaec32016d8.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3872,
+    "title": "Catálogo do PS Plus passa de 2,5 bilhões de horas jogadas em 2026",
+    "excerpt": "Big Walk reuniu mais de 2 milhões de jogadores no mês de estreia.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T17:52:42.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/ps-plus-2026-catalogo-2-5-bilhoes-horas",
+    "image": "https://blog.playstation.com/uploads/2026/12/731800abd0c85d2400675523f60e8619201933c4.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
