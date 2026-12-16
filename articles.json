@@ -1,5 +1,47 @@
 [
   {
+    "id": 4193,
+    "title": "Jogos exclusivos de PlayStation em oferta por tempo limitado; veja lista!",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Fim de Ano na PS Store, válida até 22 de dezembro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-16T21:03:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-exclusivos-de-playstation-em-oferta-por-tempo-limitado-veja-lista",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/10/13-bloodborne-PC-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4194,
+    "title": "Afterlife with Archie escala tias de Sabrina e pais dos protagonistas",
+    "excerpt": "Constance Shulman e Kristine Nielsen vão interpretar as tias Hilda e Zelda em Afterlife with Archie, série prevista para chegar ao Disney+ em outubro de 2027.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Séries",
+    "published_at": "2026-12-16T21:01:01.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/afterlife-with-archie-escala-tias-de-sabrina-e-pais-dos-protagonistas",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/afterlife-with-archie-escala-tias-de-sabrina-e-pais-dos-protagonistas-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4195,
+    "title": "Overwatch 5v5 ou 6v6: como a mudança de formato transforma a maneira de jogar?",
+    "excerpt": "Overwatch 5v5 ou 6v6? Entenda como os formatos influenciam as estratégias, o equilíbrio das equipes e a experiência competitiva",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-16T20:35:58.000Z",
+    "link": "https://br.ign.com/descontos/158588/overwatch-5v5-ou-6v6-como-a-mudanca-de-formato-transforma-a-maneira-de-jogar",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/ovr-s6-pk-hudson-beauty-003-1_mbhm.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4184,
     "title": "Veterano de Halo 2 e Halo 3 volta à franquia para o próximo jogo, e chefe da Halo Studios deixa o cargo",
     "excerpt": "CJ Cowan, que trabalhou 13 anos na Bungie, será diretor de design narrativo do próximo Halo na Methodical Games. Ao mesmo tempo, Pierre Hintze deixou o comando da Halo Studios.",
@@ -98,6 +140,20 @@
     "has_gallery": false
   },
   {
+    "id": 4198,
+    "title": "Star Wars: KOTOR Remake ia ser removido dos Game Awards",
+    "excerpt": "Star Wars: Knights of the Old Republic foi novamente revelado aos jogadores, agora na segunda versão do projeto após passar da Aspyr para a Saber Interactive.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-16T19:28:30.000Z",
+    "link": "https://www.eurogamer.pt/star-wars-kotor-remake-ia-ser-removido-dos-game-awards",
+    "image": "https://assetsio.gnwcdn.com/KOTOR-Remake-Ann_12-10-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4190,
     "title": "DokeV, o próximo jogo do estúdio de Crimson Desert, chega em 2028",
     "excerpt": "Pearl Abyss publica trailer capturado na engine de DokeV e promete o jogo para 2028",
@@ -136,20 +192,6 @@
     "link": "https://br.ign.com/silver-palace/158598/silver-palace-mistura-combate-frenetico-com-parry-e-visual-steampunk-para-fisgar-fas-de-rpg-de-acao",
     "image": "https://sm.ign.com/ign_br/screenshot/default/3840x2160-v4_1gtb.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4192,
-    "title": "Gothic 1 Remake vendeu 1 milhão de cópias",
-    "excerpt": "A Alkimia Interactive está a comemorar um grande marco de vendas alcançado por Gothic Remake, lançado a 5 de junho de 2026 para PC, Xbox Series e PS5. Ler mais",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T19:13:20.000Z",
-    "link": "https://www.eurogamer.pt/gothic-1-remake-vendeu-1-milhao-de-copias",
-    "image": "https://assetsio.gnwcdn.com/images_zpGBV8x.jpeg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -311,7 +353,13 @@
     "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/gothic1million.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/gothic-1-remake-vendeu-1-milhao-de-copias"
+      }
+    ]
   },
   {
     "id": 4172,
@@ -2726,20 +2774,6 @@
     "has_gallery": false
   },
   {
-    "id": 3702,
-    "title": "Until Dawn 2 State of Play June 2026 Reveal Trailer - Screenshots",
-    "excerpt": "Confira a matéria completa na fonte original — o link está no final desta página.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-15T18:35:38.000Z",
-    "link": "https://br.ign.com/until-dawn-2/158550/until-dawn-2-state-of-play-june-2026-reveal-trailer-screenshots",
-    "image": "https://sm.ign.com/ign_br/gallery/u/until-dawn/until-dawn-2-state-of-play-june-2026-reveal-trailer-screensh_wee5.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 3757,
     "title": "James Gunn na Marvel Studios se quiser",
     "excerpt": "Kevin Feige, líder da Marvel Studios, diz que o seu foco é ajudar a criar bons filmes, capazes de despertar o entusiasmo das audiências.",
@@ -3142,34 +3176,6 @@
     "link": "https://br.ign.com/descontos/158543/marvels-wolverine-sai-por-r-196-em-oferta-relampago-do-mercado-livre",
     "image": "https://sm.ign.com/ign_br/news/m/marvels-wo/marvels-wolverine-developer-nerfs-scent-trails-and-audio-sen_ytan.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3627,
-    "title": "Referência a “Steel” nos arquivos de Silksong alimenta rumor de novo DLC",
-    "excerpt": "Um novo DLC de Silksong pode explorar a Cidade de Aço, região mencionada ao longo da franquia. A possibilidade surgiu após jogadores encontrarem uma referência a “Steel” nos arquivos do jogo, mas a Team Cherry ainda não.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T16:57:51.000Z",
-    "link": "https://criticalhits.com.br/games/referencia-a-steel-nos-arquivos-de-silksong-alimenta-rumor-de-novo-dlc",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/novo-dlc-de-silksong-pode-levar-hornet-a-cidade-de-aco-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3628,
-    "title": "Till Hell Is Empty libera demo no Steam e ganha novo trailer",
-    "excerpt": "A demo no Steam de Till Hell Is Empty já está disponível, acompanhada por um novo trailer do jogo narrativo de simulação de julgamentos.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-15T16:56:35.000Z",
-    "link": "https://criticalhits.com.br/games/till-hell-is-empty-libera-demo-no-steam-e-ganha-novo-trailer",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/till-hell-is-empty-libera-demo-no-steam-e-ganha-novo-trailer-featured.png",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
