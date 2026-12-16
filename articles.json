@@ -1,5 +1,47 @@
 [
   {
+    "id": 4184,
+    "title": "Veterano de Halo 2 e Halo 3 volta à franquia para o próximo jogo, e chefe da Halo Studios deixa o cargo",
+    "excerpt": "CJ Cowan, que trabalhou 13 anos na Bungie, será diretor de design narrativo do próximo Halo na Methodical Games. Ao mesmo tempo, Pierre Hintze deixou o comando da Halo Studios.",
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/HaloGame.png?w=1200",
+    "link": "https://www.gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves/",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "category": "Games",
+    "has_body": true,
+    "has_summary": true,
+    "published_at": "2026-12-16T20:16:10.000Z",
+    "has_gallery": false
+  },
+  {
+    "id": 4185,
+    "title": "Until Dawn 2 vai rodar a 30 quadros por segundo até no PS5 Pro, sem opção de modo gráfico",
+    "excerpt": "A página oficial do jogo no site da PlayStation confirma a meta de 30 quadros por segundo em todos os modelos de PS5. No PS5 Pro, os ganhos ficam na imagem, com PSSR e ray tracing avançado.",
+    "image": "https://assetsio.gnwcdn.com/until-dawn-2-screen-chicken-1.jpeg?width=1200&quality=85&format=jpg&auto=webp",
+    "link": "https://www.eurogamer.net/until-dawn-2-frame-rate-graphics-modes-ps5-pro",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "category": "Games",
+    "has_body": true,
+    "has_summary": true,
+    "published_at": "2026-12-16T20:16:10.000Z",
+    "has_gallery": false
+  },
+  {
+    "id": 4187,
+    "title": "Os jogos que mais queremos jogar em 2027",
+    "excerpt": "Nós já fizemos nossas escolhas para 2027. Quais são as suas? O post Os jogos que mais queremos jogar em 2027.",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-16T20:04:13.000Z",
+    "link": "https://meups.com.br/especiais/os-jogos-que-mais-queremos-jogar-em-2027",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/LANCAMENTOS-2027-o-que-mais-queremos-jogar.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4174,
     "title": "Marathon terá versão gratuita",
     "excerpt": "A Bungie anunciou que em 2027 será possível jogar Marathon sem pagar nada, o que permitirá a milhões descobrir se esta experiência Jogador contra Jogador Contra Jogo é para si, sem investir dinheiro. Ler mais",
@@ -56,15 +98,29 @@
     "has_gallery": false
   },
   {
-    "id": 4178,
-    "title": "Star Wars: KOTOR Remake ia ser removido dos Game Awards",
-    "excerpt": "Star Wars: Knights of the Old Republic foi novamente revelado aos jogadores, agora na segunda versão do projeto após passar da Aspyr para a Saber Interactive.",
+    "id": 4190,
+    "title": "DokeV, o próximo jogo do estúdio de Crimson Desert, chega em 2028",
+    "excerpt": "Pearl Abyss publica trailer capturado na engine de DokeV e promete o jogo para 2028",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-16T19:27:35.000Z",
+    "link": "https://www.adrenaline.com.br/games/dokev-o-proximo-jogo-do-estudio-de-crimson-desert-chega-em-2028",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/dokev-pearl-abyss-estreia-2028-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4191,
+    "title": "Silver Palace alcança 11 milhões de downloads",
+    "excerpt": "A Elementa Games está a celebrar o sucesso alcançado com o lançamento de Silver Palace, o mais recente RPG gratuito em mundo aberto produzido na China para iOS, Android, PC e PS5. Ler mais",
     "source": "Eurogamer PT",
     "source_br": true,
     "category": "Games",
-    "published_at": "2026-12-16T19:28:30.000Z",
-    "link": "https://www.eurogamer.pt/star-wars-kotor-remake-ia-ser-removido-dos-game-awards",
-    "image": "https://assetsio.gnwcdn.com/KOTOR-Remake-Ann_12-10-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "published_at": "2026-12-16T19:19:00.000Z",
+    "link": "https://www.eurogamer.pt/silver-palace-alcanca-11-milhoes-de-downloads",
+    "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-12-16%2C-a%CC%80s-19.14.02.png?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -80,6 +136,20 @@
     "link": "https://br.ign.com/silver-palace/158598/silver-palace-mistura-combate-frenetico-com-parry-e-visual-steampunk-para-fisgar-fas-de-rpg-de-acao",
     "image": "https://sm.ign.com/ign_br/screenshot/default/3840x2160-v4_1gtb.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4192,
+    "title": "Gothic 1 Remake vendeu 1 milhão de cópias",
+    "excerpt": "A Alkimia Interactive está a comemorar um grande marco de vendas alcançado por Gothic Remake, lançado a 5 de junho de 2026 para PC, Xbox Series e PS5. Ler mais",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-16T19:13:20.000Z",
+    "link": "https://www.eurogamer.pt/gothic-1-remake-vendeu-1-milhao-de-copias",
+    "image": "https://assetsio.gnwcdn.com/images_zpGBV8x.jpeg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -624,6 +694,10 @@
       {
         "source": "PSX Brasil",
         "url": "https://psxbrasil.com.br/rumor-vazamento-de-star-wars-kotor-remake-quase-removeu-trailer-do-the-game-awards"
+      },
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/star-wars-kotor-remake-ia-ser-removido-dos-game-awards"
       }
     ]
   },
@@ -3095,48 +3169,6 @@
     "published_at": "2026-12-15T16:56:35.000Z",
     "link": "https://criticalhits.com.br/games/till-hell-is-empty-libera-demo-no-steam-e-ganha-novo-trailer",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/till-hell-is-empty-libera-demo-no-steam-e-ganha-novo-trailer-featured.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3629,
-    "title": "Wei Qing é anunciado para PC como RPG histórico de ação e estratégia",
-    "excerpt": "A Gratesca anunciou Wei Qing para PC como um RPG histórico que combina combate em tempo real, estratégia e decisões políticas.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T16:56:03.000Z",
-    "link": "https://criticalhits.com.br/games/wei-qing-e-anunciado-para-pc-como-rpg-historico-de-acao-e-estrategia",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/wei-qing-e-anunciado-para-pc-como-rpg-historico-de-acao-e-estrategia-featured.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3630,
-    "title": "Halo terá filme sobre a origem da Bungie",
-    "excerpt": "A história da origem da Bungie vai ganhar um filme de comédia satírica ligado a Halo. Em vez de adaptar os acontecimentos dos jogos, Halo’d contará como um pequeno estúdio de Chicago, formado por amigos, criou uma das.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-15T16:55:08.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/halo-tera-filme-sobre-a-origem-da-bungie",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/halo-tera-filme-sobre-a-origem-da-bungie-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3634,
-    "title": "Sistema de condução assistida da Tesla chega a toda a União Europeia",
-    "excerpt": "Os países da União Europeia aprovaram o sistema de condução assistida da Tesla. A decisão permite à marca lançar esta tecnologia nos restantes Estados-membros, depois de já estar disponível em 12 países europeus.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T16:47:00.000Z",
-    "link": "https://www.eurogamer.pt/sistema-de-conducao-assistida-da-tesla-chega-a-toda-a-uniao-europeia",
-    "image": "https://assetsio.gnwcdn.com/Tesla_9janlCH.jpg?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
