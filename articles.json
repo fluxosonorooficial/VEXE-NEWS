@@ -1,5 +1,47 @@
 [
   {
+    "id": 4121,
+    "title": "DokeV recebe gameplay e será lançado em 2028 para PS5",
+    "excerpt": "Título chega em uma data não revelada de 2028 ao PS5, Xbox Series e PC",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-16T16:52:21.000Z",
+    "link": "https://meups.com.br/noticias/dokev-gameplay-sera-lancado-em-2028-para-ps5",
+    "image": "https://i.ytimg.com/vi/YshMTRi0jzU/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4123,
+    "title": "Fundo saudita anuncia plano para reunir EA e Savvy Games Group em uma nova empresa",
+    "excerpt": "Andrew Wilson foi escolhido para comandar a nova empresa e continuará no cargo de CEO da EA.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-16T16:37:24.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/fusao-ea-savvy-games",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/Fundo-soberano-da-Arabia-Saudita-planeja-fundir-EA-e-Savvy-Games-Group-em-nova-empresa.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4126,
+    "title": "Pearl Abyss confirma DokeV para 2028; novo gameplay",
+    "excerpt": "A Pearl Abyss divulgou hoje (16) um novo vídeo dos desenvolvedores de DokeV no canal oficial do jogo no YouTube, com imagens inéditas do gameplay. Além disso, o título foi confirmado para 2028 no PS5, Xbox Series e PC.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-16T16:16:55.000Z",
+    "link": "https://psxbrasil.com.br/pearl-abyss-confirma-dokev-para-2028-novo-gameplay",
+    "image": "https://i.ytimg.com/vi/wFZ0w9mhCec/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4111,
     "title": "Ochikobore Eishi Minarai no Shōnen ganhará adaptação em anime",
     "excerpt": "A light novel Ochikobore Eishi Minarai no Shōnen. (Jitsu wa) Saikyō Saiaku no Ansatsusha. ganhará uma adaptação em anime.",
@@ -52,34 +94,6 @@
     "link": "https://flowgames.gg/lost-records-bloom-and-rage-vai-ganhar-serie-de-tv",
     "image": "https://flowgames.gg/wp-content/uploads/2025/10/ss_c5cafa6567a4f69bf7800dd210e82.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4114,
-    "title": "Rumor: vazamento de Star Wars KOTOR Remake quase removeu trailer do The Game Awards",
-    "excerpt": "Um dia antes do The Game Awards 2026, a Xbox publicou acidentalmente um trailer de Star Wars: Knights of the Old Republic. Isso acabou estragando uma das surpresas do evento.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-16T16:09:06.000Z",
-    "link": "https://psxbrasil.com.br/rumor-vazamento-de-star-wars-kotor-remake-quase-removeu-trailer-do-the-game-awards",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/HZq7XIuWAAACnmo.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4115,
-    "title": "‘Vingadores: Doutor Destino’: filme acumula críticas negativas",
-    "excerpt": "A crítica não foi gentil com Vingadores: Doutor Destino. Desde a liberação das resenhas, na terça-feira...",
-    "source": "EiNerd",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-16T16:00:00.000Z",
-    "link": "https://www.einerd.com/vingadores-doutor-destino-filme-acumula-criticas-negativas",
-    "image": "https://www.einerd.com/wp-content/uploads/2026/12/maxresdefault.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -151,7 +165,13 @@
     "image": "https://meups.com.br/wp-content/uploads/2026/12/Star-Wars-Knights-of-the-Old-Republic-Remake-4.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/rumor-vazamento-de-star-wars-kotor-remake-quase-removeu-trailer-do-the-game-awards"
+      }
+    ]
   },
   {
     "id": 4104,
@@ -507,21 +527,13 @@
     "image": "https://www.einerd.com/wp-content/uploads/2026/12/avengersdoomsday_lob_mas_mob_03.webp",
     "has_body": false,
     "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4065,
-    "title": "Mercado Livre derruba preço de controles Joy-Con do Switch 2 com cupom exclusivo",
-    "excerpt": "Mercado Livre derruba preço de controles Joy-Con do Switch 2 com cupom exclusivo Chamar os amigos ou a família para jogar no sofá fica difícil quando falta controle em casa.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T13:24:18.000Z",
-    "link": "https://canaltech.com.br/games/mercado-livre-derruba-preco-dos-controles-joy-con-do-switch-2-com-cupom-exclusivo",
-    "image": "https://tl.ctcdn.com.br/IuAM5LaQnfv_S_WgNjg8XLwjSl4=/1200x675/smart/filters:format(webp):quality(85)/d3c27799-45b3-40fa-82a1-c3ddc789f05e.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "EiNerd",
+        "url": "https://www.einerd.com/vingadores-doutor-destino-filme-acumula-criticas-negativas"
+      }
+    ]
   },
   {
     "id": 4066,
