@@ -1,5 +1,61 @@
 [
   {
+    "id": 3850,
+    "title": "Kernel Hearts recebe atualização de versão 1.1.0; detalhes",
+    "excerpt": "A publisher Whitethorn Games e a desenvolvedora Ephemera anunciaram que Kernel Hearts recebeu a atualização de versão 1.1.0.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-16T02:53:53.000Z",
+    "link": "https://psxbrasil.com.br/kernel-hearts-recebe-atualizacao-de-versao-1-1-0-detalhes",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/Kernel-Hearts.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3851,
+    "title": "Os 86 Jogos de Janeiro de 2027 Que Chegam ao Longo do Mês",
+    "excerpt": "O calendário de jogos de janeiro de 2027 reúne estreias como Stranger Than Heaven, Metroid Ravenous, Until Dawn 2 e a chegada de Forza Horizon 6 ao PS5.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-16T02:24:42.000Z",
+    "link": "https://criticalhits.com.br/games/os-86-jogos-de-janeiro-de-2027-que-chegam-ao-longo-do-mes",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-86-jogos-de-janeiro-de-2027-que-chegam-ao-longo-do-mes-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3852,
+    "title": "18% OFF! Controle Dualsense Edição Limitada Black de Ghost of Yotei surge em oferta na Amazon",
+    "excerpt": "Com acabamento preto escovado inspirado no jogo, o DualSense de Ghost of Yōtei entra em promoção na Amazon e traz mais imersão para a jornada de Atsu.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-16T02:23:28.000Z",
+    "link": "https://br.ign.com/descontos/158565/18-off-controle-dualsense-edicao-limitada-black-de-ghost-of-yotei-surge-em-oferta-na-amazon",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/goy-dualsense_ft4j.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3853,
+    "title": "Menor preço histórico! Jogo The Adventures Of Elliot The Millennium Tales para PS5 surge em oferta no Mercado Livre",
+    "excerpt": "Dos criadores de Octopath Traveler, o action RPG com visual HD-2D reúne exploração, combate dinâmico e uma jornada por quatro eras ao lado de uma fada.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-16T02:16:18.000Z",
+    "link": "https://br.ign.com/descontos/158563/menor-preco-historico-jogo-the-adventures-of-elliot-the-millennium-tales-para-ps5-surge-em-oferta-no",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/el1000-packageart-1920-1080-original-data-6057423664993527_mvaq.png",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 3836,
     "title": "Persona 4 Revival ganha trailer de roupas alternativas do grupo e chega em fevereiro de 2027, também no Game Pass",
     "excerpt": "A Atlus soltou o trailer Costume Change Vol. 1, que mostra o primeiro conjunto de visuais alternativos da party. O remake sai em 18 de fevereiro de 2027 no PS5, Xbox Series e PC, e em 20 de maio no Switch 2.",
@@ -224,20 +280,6 @@
     "has_gallery": false
   },
   {
-    "id": 3783,
-    "title": "Vingadores: Doutor Destino estreia com 46% de aprovação no Rotten Tomatoes",
-    "excerpt": "As primeiras avaliações de Vingadores: Doutor Destino deixaram o filme abaixo da marca de 50% no Rotten Tomatoes: a produção aparece com 46% de aprovação e recebeu o selo “Rotten”, usado pela plataforma para títulos mal.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-15T23:23:09.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/vingadores-doutor-destino-estreia-com-46-de-aprovacao-no-rotten-tomatoes",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-doutor-destino-estreia-com-46-de-aprovacao-no-rotten-tomatoes-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 3770,
     "title": "Warner Bros. desenvolve série de Lost Records: Bloom & Rage",
     "excerpt": "Uma série de Lost Records: Bloom & Rage está em desenvolvimento inicial na Warner Bros. A adaptação levará para a TV a história sobrenatural do jogo narrativo da DON’T NOD, centrada em antigas amizades, música punk e um.",
@@ -248,20 +290,6 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/warner-bros-desenvolve-serie-de-lost-records-bloom-rage",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/warner-bros-desenvolve-serie-de-lost-records-bloom-rage-featured.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3771,
-    "title": "Vingadores: Doutor Destino é um épico grandioso e covarde na mesma medida",
-    "excerpt": "Com Robert Downey Jr. na pele do vilão, quinto filme da equipe chega esta semana aos cinemas",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T23:03:31.000Z",
-    "link": "https://br.ign.com/avengers-doomsday/158557/vingadores-doutor-destino-e-um-epico-grandioso-e-covarde-na-mesma-medida",
-    "image": "https://sm.ign.com/ign_br/blogroll/m/marvel-has/marvel-has-already-shot-scenes-from-avengers-secret-wars-des_5zrs.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -303,20 +331,6 @@
     "published_at": "2026-12-15T22:46:35.000Z",
     "link": "https://www.gamevicio.com/noticias/2026/12/roblox-anuncios-video-jogos-mobile",
     "image": "https://static.beebom.com/wp-content/uploads/2026/12/Roblox-pre-roll-ad-playing-with-skip-ad-option-on-screen.jpg?quality=75&w=1168",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3840,
-    "title": "Aliens: Fireteam Elite 2 chega ao Switch 2 em 9 de março",
-    "excerpt": "A edição física do Switch 2 exigirá o download completo do jogo.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T22:40:03.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/aliens-fireteam-elite-2-nintendo-switch-2",
-    "image": "https://i.ytimg.com/vi/DeUd-mxmeZQ/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -645,6 +659,20 @@
     "published_at": "2026-12-15T21:22:53.000Z",
     "link": "https://criticalhits.com.br/games/tides-of-annihilation-pode-ganhar-novo-trailer-em-janeiro-de-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/tides-of-annihilation-pode-ganhar-novo-trailer-em-janeiro-de-2027-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3855,
+    "title": "Jogos da Capcom para PlayStation em oferta com até 85% de desconto",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Fim de Ano na PS Store, válida até 22 de dezembro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-15T21:20:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-da-capcom-para-playstation-em-oferta-com-ate-85-de-desconto",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -1076,26 +1104,6 @@
     "has_gallery": false
   },
   {
-    "id": 3686,
-    "title": "Vingadores: Doutor Destino terá cena extra exclusiva em salas Infinity Vision",
-    "excerpt": "Quem assistir a Vingadores: Doutor Destino em uma sala Infinity Vision verá uma cena extra que não estará nas sessões convencionais.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-15T18:39:36.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/vingadores-doutor-destino-tera-cena-extra-exclusiva-em-salas-infinity-vision",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-doutor-destino-tera-cena-extra-exclusiva-em-salas-infinity-vision-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/cinema-e-tv/vingadores-doutor-destino-tera-orcamento-de-us-400-milhoes"
-      }
-    ]
-  },
-  {
     "id": 3687,
     "title": "Sony explica o visual transparente dos controles DualSense Prism",
     "excerpt": "A Sony apresentou a inspiração por trás do visual transparente da coleção DualSense Prism, criada para os controles do PlayStation 5.",
@@ -1105,20 +1113,6 @@
     "published_at": "2026-12-15T18:38:59.000Z",
     "link": "https://criticalhits.com.br/games/sony-explica-o-visual-transparente-dos-controles-dualsense-prism",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/sony-explica-o-visual-transparente-dos-controles-dualsense-prism-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3846,
-    "title": "Until Dawn 2 não possui opções gráficas e roda a 30 fps no PS5 padrão e Pro",
-    "excerpt": "O jogo, que será lançado em breve, ganhou uma página oficial no site da PlayStation",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T18:35:38.000Z",
-    "link": "https://br.ign.com/until-dawn-2/158549/until-dawn-2-nao-possui-opcoes-graficas-e-roda-a-30-fps-no-ps5-padrao-e-pro",
-    "image": "https://sm.ign.com/ign_br/news/u/until-dawn/until-dawn-2-doesnt-have-graphics-options-runs-at-30fps-on-b_2h2c.png",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -1235,6 +1229,20 @@
     "published_at": "2026-12-15T18:18:41.000Z",
     "link": "https://psxbrasil.com.br/veja-o-trailer-de-lancamento-de-sanitarium-enhanced-ja-disponivel",
     "image": "https://psxbrasil.com.br/wp-content/uploads/2026/08/Sanitarium-Enhanced.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3860,
+    "title": "Vampire Survivors ganhará crossover com Terraria e cross-save entre PS4 e PS5",
+    "excerpt": "Parceria está prevista para fevereiro de 2027",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T18:18:20.000Z",
+    "link": "https://meups.com.br/noticias/vampire-survivors-crossover-com-terraria",
+    "image": "https://i.ytimg.com/vi/1w0hekdsJDo/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -1417,34 +1425,6 @@
     "published_at": "2026-12-15T17:55:35.000Z",
     "link": "https://meups.com.br/especiais/prism-collection-design-transparente-playstation",
     "image": "https://blog.br.playstation.com/tachyon/sites/4/2026/10/ac29d4c169796a5dc11764931e634aaec32016d8.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3847,
-    "title": "Catálogo do PS Plus passa de 2,5 bilhões de horas jogadas em 2026",
-    "excerpt": "Big Walk reuniu mais de 2 milhões de jogadores no mês de estreia.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T17:52:42.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/ps-plus-2026-catalogo-2-5-bilhoes-horas",
-    "image": "https://blog.playstation.com/uploads/2026/12/731800abd0c85d2400675523f60e8619201933c4.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3848,
-    "title": "Tainted Grail: A King Foretold é anunciado para 2027 e fechará trilogia",
-    "excerpt": "O lançamento é esperado para o outono brasileiro de 2027 no PS5 O post Tainted Grail: A King Foretold é anunciado para 2027 e fechará trilogia apareceu primeiro em.",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T17:42:45.000Z",
-    "link": "https://meups.com.br/noticias/tainted-grail-a-king-foretold-anunciado-fechar-trilogia",
-    "image": "https://i.ytimg.com/vi/uSg6vK33jsY/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -2020,34 +2000,6 @@
     "has_gallery": false
   },
   {
-    "id": 3592,
-    "title": "As 4 Teorias de Fãs Sobre Vingadores: Doutor Destino Que Podem se Confirmar",
-    "excerpt": "Quatro teorias de fãs sobre Vingadores: Doutor Destino tentam explicar os mistérios do novo filme, do papel de Robert Downey Jr. ao futuro dos heróis no multiverso.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-15T15:00:41.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/as-4-teorias-de-fas-sobre-vingadores-doutor-destino-que-podem-se-confirmar",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-4-teorias-de-fas-sobre-vingadores-doutor-destino-que-podem-se-confirmar-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3594,
-    "title": "Sebastian Stan brinca sobre mortes em Vingadores: Doutor Destino",
-    "excerpt": "Sebastian Stan deu a entender que vários personagens podem morrer em Vingadores: Doutor Destino, mas não ficou claro se a fala foi um spoiler ou apenas uma brincadeira.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-15T14:54:12.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/sebastian-stan-brinca-sobre-mortes-em-vingadores-doutor-destino",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/sebastian-stan-brinca-sobre-mortes-em-vingadores-doutor-destino-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 3595,
     "title": "Ahsoka: 2ª temporada deve estrear com dois episódios em 20 de janeiro de 2027",
     "excerpt": "A segunda temporada de Ahsoka deve estrear no Disney+ em 20 de janeiro de 2027 com dois episódios lançados juntos.",
@@ -2239,20 +2191,6 @@
     "published_at": "2026-12-15T14:00:40.000Z",
     "link": "https://criticalhits.com.br/anime/os-40-mangas-mais-bem-colocados-no-kono-manga-ga-sugoi-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-40-mangas-mais-bem-colocados-no-kono-manga-ga-sugoi-2027-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3584,
-    "title": "A Estranha na Cama ganha pôster e imagens antes da estreia na Netflix",
-    "excerpt": "A Estranha na Cama ganhou pôster e as primeiras imagens antes de chegar à Netflix em 20 de janeiro. A adaptação do livro mais recente de Raphael Montes é estrelada por Paolla Oliveira, Bella Campos e Emílio Dantas.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-15T13:56:21.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/a-estranha-na-cama-ganha-poster-e-imagens-antes-da-estreia-na-netflix",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/a-estranha-na-cama-ganha-poster-e-imagens-antes-da-estreia-na-netflix-featured.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -2542,20 +2480,6 @@
     ]
   },
   {
-    "id": 3557,
-    "title": "Marvel grava parte de Vingadores: Guerras Secretas durante produção de Doutor Destino",
-    "excerpt": "Kevin Feige confirmou que a Marvel aproveitou as gravações de Vingadores: Doutor Destino para filmar parte de Vingadores: Guerras Secretas, previsto para chegar aos cinemas em 17 de dezembro de 2027.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-15T12:34:06.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/marvel-grava-parte-de-vingadores-guerras-secretas-durante-producao-de-doutor-destino",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/marvel-grava-parte-de-vingadores-guerras-secretas-durante-producao-de-doutor-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 3559,
     "title": "Uru Okabe insinua jogo de Yajin que continuará o mangáem 2028",
     "excerpt": "A artista Uru Okabe insinuou em uma publicação no X a existência de um jogo de Yajin que dará continuidade à história do mangá.",
@@ -2787,20 +2711,6 @@
     "published_at": "2026-12-15T11:44:35.000Z",
     "link": "https://criticalhits.com.br/games/peticao-pela-saida-de-tim-sweeney-leva-ceo-da-epic-a-questionar-change-org",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/peticao-pela-saida-de-tim-sweeney-leva-ceo-da-epic-a-questionar-change-org-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3534,
-    "title": "Vingadores: Doutor Destino recebe elogios pelo tom sombrio e por Robert Downey Jr.",
-    "excerpt": "As primeiras reações a Vingadores: Doutor Destino destacam o tom mais sombrio do novo filme da Marvel e a atuação de Robert Downey Jr. como Doutor Destino.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-15T11:42:57.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/vingadores-doutor-destino-recebe-elogios-pelo-tom-sombrio-e-por-robert-downey-jr",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/avengers-doomsday-recebe-elogios-pelo-tom-sombrio-e-por-doutor-destino-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
