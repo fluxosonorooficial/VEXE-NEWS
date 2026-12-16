@@ -1,0 +1,28 @@
+# .github/workflows/auditar-capas.yml
+# Auditoria manual das capas recentes: capa aparecendo de verdade
+# (arquivo local + cadeia proxy local -> /og absoluto -> proxy origem),
+# nao so a URL da origem respondendo. Nao commita nada.
+name: Auditar capas das materias recentes
+on:
+  workflow_dispatch:
+    inputs:
+      limite:
+        description: Quantas materias recentes auditar
+        required: true
+        default: '40'
+permissions:
+  contents: read
+jobs:
+  auditar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o repositorio (main mais recente)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Instalar o Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Auditar capas (local + ao vivo)
+        run: node scripts/auditar-capas.mjs --limite ${{ inputs.limite }} --live --falhar
