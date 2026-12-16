@@ -1,5 +1,47 @@
 [
   {
+    "id": 4210,
+    "title": "GTA 6 já foi zerado em menos de 24 horas: recorde mundial de speedrun é de 21 horas e 38 minutos",
+    "excerpt": "O streamer English_Ben terminou a história de GTA 6 em 21 horas, 38 minutos e 6 segundos na categoria Any%, a primeira marca verificada abaixo de um dia e o recorde mundial atual.",
+    "image": "https://assets-prd.ignimgs.com/2026/11/27/vintage-vice-city-pack-vapid-stanier-02-1795782728767.jpg",
+    "link": "https://www.ign.com/articles/gta-6-speedrun-world-record-any-percent",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "category": "Games",
+    "has_body": true,
+    "has_summary": true,
+    "published_at": "2026-12-16T22:17:07.000Z",
+    "has_gallery": false
+  },
+  {
+    "id": 4211,
+    "title": "Fortnite ganha nova skin do Paul Atreides para Duna: Parte Três, e visual mais realista divide opiniões",
+    "excerpt": "A conta oficial do Fortnite mostrou a nova skin do Imperador Paul Atreides, inspirada em Timothée Chalamet. Parte dos jogadores criticou o estilo mais realista do visual nas redes sociais.",
+    "image": "https://assets-prd.ignimgs.com/2026/12/16/fortnitedune-1797432744008.png",
+    "link": "https://www.ign.com/articles/fortnite-gets-uncanny-new-paul-atreides-skin-dune-part-3",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "category": "Games",
+    "has_body": true,
+    "has_summary": true,
+    "published_at": "2026-12-16T22:17:07.000Z",
+    "has_gallery": false
+  },
+  {
+    "id": 4212,
+    "title": "Rockstar pode encurtar o ciclo de desenvolvimento após GTA 6",
+    "excerpt": "As declarações do CEO da Take-Two Interactive, Strauss Zelnick, indicam que a Rockstar pode reduzir o ciclo de desenvolvimento de seus próximos jogos após GTA 6.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-16T22:11:36.000Z",
+    "link": "https://criticalhits.com.br/games/rockstar-pode-encurtar-o-ciclo-de-desenvolvimento-apos-gta-6",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/rockstar-pode-encurtar-o-ciclo-de-desenvolvimento-apos-gta-6-featured-scaled.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4206,
     "title": "Modder roda GTA: Vice City Stories na TV de Jason em GTA 6",
     "excerpt": "Sword testou o emulador em um PS5 Pro desbloqueado e publicou o código no GitHub.",
@@ -37,6 +79,20 @@
     "published_at": "2026-12-16T21:33:53.000Z",
     "link": "https://www.gamevicio.com/noticias/2026/12/kotor-remake-vazamento-the-game-awards-pagamento",
     "image": "https://i.ytimg.com/vi/NmhPnuzCcqk/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4213,
+    "title": "Marathon vai ganhar Starter Edition gratuita em março",
+    "excerpt": "A Bungie promete lançar o novo método de acesso a Marathon junto à grande atualização Evolved",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-16T21:24:45.000Z",
+    "link": "https://www.adrenaline.com.br/games/marathon-vai-ganhar-starter-edition-gratuita-em-marco",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Marathon-Starter-Edition-Gratuita-640x400.jpeg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -196,20 +252,6 @@
     "has_gallery": false
   },
   {
-    "id": 4209,
-    "title": "Star Wars: KOTOR Remake ia ser removido dos Game Awards",
-    "excerpt": "Star Wars: Knights of the Old Republic foi novamente revelado aos jogadores, agora na segunda versão do projeto após passar da Aspyr para a Saber Interactive.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T19:28:30.000Z",
-    "link": "https://www.eurogamer.pt/star-wars-kotor-remake-ia-ser-removido-dos-game-awards",
-    "image": "https://assetsio.gnwcdn.com/KOTOR-Remake-Ann_12-10-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4190,
     "title": "DokeV, o próximo jogo do estúdio de Crimson Desert, chega em 2028",
     "excerpt": "Pearl Abyss publica trailer capturado na engine de DokeV e promete o jogo para 2028",
@@ -248,6 +290,20 @@
     "link": "https://br.ign.com/silver-palace/158598/silver-palace-mistura-combate-frenetico-com-parry-e-visual-steampunk-para-fisgar-fas-de-rpg-de-acao",
     "image": "https://sm.ign.com/ign_br/screenshot/default/3840x2160-v4_1gtb.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4216,
+    "title": "Gothic 1 Remake vendeu 1 milhão de cópias",
+    "excerpt": "A Alkimia Interactive está a comemorar um grande marco de vendas alcançado por Gothic Remake, lançado a 5 de junho de 2026 para PC, Xbox Series e PS5. Ler mais",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-16T19:13:20.000Z",
+    "link": "https://www.eurogamer.pt/gothic-1-remake-vendeu-1-milhao-de-copias",
+    "image": "https://assetsio.gnwcdn.com/images_zpGBV8x.jpeg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3140,44 +3196,6 @@
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 3643,
-    "title": "Crunchyroll anuncia mais de 50 títulos para o inverno de 2027",
-    "excerpt": "A Crunchyroll divulgou uma programação com mais de 50 animes inéditos e retornos para a temporada de inverno de 2027.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-15T17:38:53.000Z",
-    "link": "https://criticalhits.com.br/anime/crunchyroll-anuncia-mais-de-50-titulos-para-o-inverno-de-2027",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/crunchyroll-anuncia-mais-de-50-titulos-para-o-inverno-de-2027-featured.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3645,
-    "title": "Jogos da PlayStation para PC em oferta de fim de ano; até 75% de desconto",
-    "excerpt": "Os interessados podem aproveitar as ofertas para grandes jogos na Promoção de Fim de Ano da Epic Games por tempo limitado",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-15T17:35:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-playstation-para-pc-em-oferta-de-fim-de-ano-ate-75-de-desconto",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2025/02/spider-man-2-chamada-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/games/os-15-jogos-da-square-enix-para-pc-com-ate-82-de-desconto"
-      },
-      {
-        "source": "Adrenaline",
-        "url": "https://www.adrenaline.com.br/games/playstation/jogos-da-capcom-para-playstation-em-oferta-com-ate-85-de-desconto"
-      }
-    ]
   },
   {
     "id": 3614,
