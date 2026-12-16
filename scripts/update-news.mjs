@@ -1923,13 +1923,13 @@ function capaLocalValida(buf) { if (!buf || buf.length <= 3000 || buf[0] !== 0xf
         const r2 = await fetch(raw, { signal: AbortSignal.timeout(10000) }).catch(() => null);
         if (!r2 || !r2.ok) continue;
         const buf2 = Buffer.from(await r2.arrayBuffer());
-        if (buf2.length < 3000 || buf2[0] !== 0xff || buf2[1] !== 0xd8) continue;
+        if (!capaLocalValida(buf2)) continue;
         mkdirSync(join(ROOT, "og"), { recursive: true });
         writeFileSync(file, buf2); done++; continue;
       }
       if (!res.ok) continue;
       const buf = Buffer.from(await res.arrayBuffer());
-      if (buf.length < 3000 || buf[0] !== 0xff || buf[1] !== 0xd8) continue;
+      if (!capaLocalValida(buf)) continue;
       mkdirSync(join(ROOT, "og"), { recursive: true });
       writeFileSync(file, buf);
       done++;
