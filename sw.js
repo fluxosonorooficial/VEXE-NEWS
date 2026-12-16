@@ -1,4 +1,4 @@
-/* VEXGAME NEWS — Service Worker v31 (15/12/2026: Destaque no tamanho e modelo de antes, so enquadramento sem cortar logo, selo nem personagem, desktop e mobile)
+/* VEXGAME NEWS — Service Worker v32 (15/12/2026: Destaque no tamanho e modelo de antes, so enquadramento sem cortar logo, selo nem personagem, desktop e mobile)
  * Estratégia:
  *  - App shell (estático): cache-first — carrega rápido e funciona offline.
  *  - Dados de notícias (articles.js, articles.json, full-articles.js,
@@ -8,11 +8,11 @@
  *    entra se a rede falhar. Toda vez que o site abre, o SW novo apaga
  *    os caches velhos (activate) e busca os dados frescos.
  *  - Qualquer outro recurso: rede com fallback para o cache.
- * Para atualizar o cache do shell, mude CACHE_NAME (ex.: vexgame-v31)
+ * Para atualizar o cache do shell, mude CACHE_NAME (ex.: vexgame-v32)
  * e publique o sw.js novo junto com os arquivos alterados.
  */
 
-const CACHE_NAME = 'vexgame-v31';
+const CACHE_NAME = 'vexgame-v32';
 
 // Shell do app: arquivos estáticos que mudam raramente.
 const SHELL_FILES = [
@@ -65,7 +65,7 @@ self.addEventListener('install', function (event) {
   );
 });
 
-// Ativa: apaga caches antigos (ex.: vexgame-v31) e assume o controle
+// Ativa: apaga caches antigos (ex.: vexgame-v32) e assume o controle
 // das páginas já abertas.
 self.addEventListener('activate', function (event) {
   event.waitUntil(
