@@ -1,4 +1,4 @@
-/* VEXGAME NEWS — Service Worker v34 (16/12/2026: mobile compacto, topo menor, filtro grudado sem cobrir card e cards enxutos; 15/12/2026: Destaque no tamanho e modelo de antes, so enquadramento sem cortar logo, selo nem personagem, desktop e mobile)
+/* VEXGAME NEWS — Service Worker v35 (16/12/2026: capa oficial local no card/Destaque/leitor/pagina; antes: mobile compacto, topo menor, filtro grudado sem cobrir card e cards enxutos; 15/12/2026: Destaque no tamanho e modelo de antes, so enquadramento sem cortar logo, selo nem personagem, desktop e mobile)
  * Estratégia:
  *  - App shell (estático): cache-first — carrega rápido e funciona offline.
  *  - Dados de notícias (articles.js, articles.json, full-articles.js,
@@ -12,7 +12,7 @@
  * e publique o sw.js novo junto com os arquivos alterados.
  */
 
-const CACHE_NAME = 'vexgame-v34';
+const CACHE_NAME = 'vexgame-v35';
 
 // Shell do app: arquivos estáticos que mudam raramente.
 const SHELL_FILES = [
