@@ -104,6 +104,15 @@ const ROOT = process.cwd(); // no Actions, o job roda na raiz do repositório
 const MAX_ARTICLES = 200; // retenção das matérias de outras fontes; as próprias (VEXGAME NEWS/manual) ficam sempre, além das 200
 const MAX_NEW_PER_RUN = 12; // protege as cotas gratuitas de tradução (só as gringas contam)
 const MAX_BR_NEW_PER_RUN = 12; // matérias BR novas por rodada (já em PT-BR, sem tradução — o limite aqui é só para não virar o site de uma vez)
+// Etapa 2 (15/12/2026): teto de participação por fonte agregada, só na ENTRADA.
+// Nenhuma matéria já publicada é apagada por este teto: a base atual dilui aos
+// poucos conforme entram matérias de outras fontes (e as próprias, sem teto).
+// Fonte abaixo do teto: até 3 das 12 vagas da rodada (25%). Fonte que já está
+// no teto ou acima dele na base agregada: só a mais nova da rodada (1), para
+// não travar a atualização nem deixar uma fonte só dominar as entradas.
+const SOURCE_SHARE_CAP = 0.25;
+const MAX_BR_NEW_PER_SOURCE_PER_RUN = 3;
+const MAX_BR_NEW_PER_SOURCE_OVER_CAP_PER_RUN = 1;
 const MAX_FULL_NEW_PER_RUN = 12; // v5: texto completo — 12 matérias novas por rodada (era 8). Quando o agendamento falha e entram ~19 novas de uma vez, 2 por rodada não davam conta e o total com texto caía rodada após rodada.
 const MAX_FULL_BACKFILL_PER_RUN = 6; // v5: texto completo — 6 matérias antigas sem texto por rodada (era 4). O teto de tempo (BODY_BUDGET_MS, 120s) continua valendo: se estourar, o resto fica para a próxima rodada.
 const BODY_FETCH_TIMEOUT_MS = 12000; // buscar a página da matéria: 1 tentativa curta
@@ -2562,9 +2571,38 @@ async function main() {
   const gnNews = brNews.filter((i) => i.google_news);
   const redditNews = brNews.filter((i) => i.source && i.source.startsWith("Reddit"));
   const directBrNews = brNews.filter((i) => !i.google_news && !(i.source && i.source.startsWith("Reddit")));
-  const toAddBr = [...directBrNews, ...gnNews.slice(0, GN_MAX_NEW_PER_RUN), ...redditNews.slice(0, REDDIT_BR_MAX_NEW_PER_RUN)]
-    .sort((a, b) => new Date(b.published_at) - new Date(a.published_at))
-    .slice(0, MAX_BR_NEW_PER_RUN);
+  // Etapa 2: seleção das novas agregadas com teto por fonte (ver constantes).
+  // Vale para todos os canais agregados (feed direto, Google Notícias e Reddit),
+  // contando pela fonte da matéria. Matéria própria/manual não passa por aqui
+  // (toAddOwn/manual seguem sem teto) e nada já publicado é removido.
+  const brCandidates = [...directBrNews, ...gnNews.slice(0, GN_MAX_NEW_PER_RUN), ...redditNews.slice(0, REDDIT_BR_MAX_NEW_PER_RUN)]
+    .sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
+  const aggregatedExisting = existing.filter((a) => !manualById.has(a.id) && a.source !== "VEXGAME NEWS");
+  const existingBySource = {};
+  for (const a of aggregatedExisting) {
+    const src = a.source || "sem fonte";
+    existingBySource[src] = (existingBySource[src] || 0) + 1;
+  }
+  const sourceAllowance = (source) => {
+    const share = aggregatedExisting.length ? (existingBySource[source] || 0) / aggregatedExisting.length : 0;
+    return share >= SOURCE_SHARE_CAP ? MAX_BR_NEW_PER_SOURCE_OVER_CAP_PER_RUN : MAX_BR_NEW_PER_SOURCE_PER_RUN;
+  };
+  const acceptedBySource = {};
+  const heldBySource = {};
+  const toAddBr = [];
+  for (const item of brCandidates) {
+    const source = item.source || "sem fonte";
+    if ((acceptedBySource[source] || 0) >= sourceAllowance(source)) {
+      heldBySource[source] = (heldBySource[source] || 0) + 1;
+      continue;
+    }
+    if (toAddBr.length >= MAX_BR_NEW_PER_RUN) continue;
+    acceptedBySource[source] = (acceptedBySource[source] || 0) + 1;
+    toAddBr.push(item);
+  }
+  const fmtBySource = (obj) => Object.entries(obj).sort((a, b) => b[1] - a[1]).map(([src, n]) => `${src} ${n}`).join(" | ") || "nenhuma";
+  console.log(`  Teto por fonte: base agregada ${aggregatedExisting.length} (${fmtBySource(existingBySource)}); teto ${(SOURCE_SHARE_CAP * 100).toFixed(0)}% -> máx. ${MAX_BR_NEW_PER_SOURCE_PER_RUN}/rodada por fonte, ${MAX_BR_NEW_PER_SOURCE_OVER_CAP_PER_RUN} se já acima do teto.`);
+  console.log(`  Novas agregadas aceitas por fonte: ${fmtBySource(acceptedBySource)}; seguradas pelo teto nesta rodada: ${fmtBySource(heldBySource)}.`);
   const translated = [];
   let brCount = 0, gnCount = 0, redditCount = 0;
   // 4a. Brasileiras: título e resumo já estão em português — entram como
