@@ -98,6 +98,34 @@
     "has_gallery": false
   },
   {
+    "id": 4133,
+    "title": "Rumor: vazamento de Star Wars KOTOR Remake quase removeu trailer do The Game Awards",
+    "excerpt": "Um dia antes do The Game Awards 2026, a Xbox publicou acidentalmente um trailer de Star Wars: Knights of the Old Republic. Isso acabou estragando uma das surpresas do evento.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Trailers",
+    "published_at": "2026-12-16T16:09:06.000Z",
+    "link": "https://psxbrasil.com.br/rumor-vazamento-de-star-wars-kotor-remake-quase-removeu-trailer-do-the-game-awards",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/HZq7XIuWAAACnmo.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4134,
+    "title": "‘Vingadores: Doutor Destino’: filme acumula críticas negativas",
+    "excerpt": "A crítica não foi gentil com Vingadores: Doutor Destino. Desde a liberação das resenhas, na terça-feira...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-16T16:00:00.000Z",
+    "link": "https://www.einerd.com/vingadores-doutor-destino-filme-acumula-criticas-negativas",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/12/maxresdefault.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4116,
     "title": "Savvy Entertainment é nome da empresa com Electronic Arts e Savvy Games Group",
     "excerpt": "De acordo com a Variety, o Fundo de Investimento Público da Arábia Saudita está lançando a Savvy Entertainment, uma empresa de mídia que englobará o Savvy Games Group — pertencente ao próprio fundo — e a Electronic.",
@@ -172,6 +200,20 @@
         "url": "https://psxbrasil.com.br/rumor-vazamento-de-star-wars-kotor-remake-quase-removeu-trailer-do-the-game-awards"
       }
     ]
+  },
+  {
+    "id": 4137,
+    "title": "Jogadores do Steam dedicaram só 10% do tempo a lançamentos de 2026",
+    "excerpt": "Jogos com oito anos ou mais concentraram 46% das horas, a maior fatia da retrospectiva da Valve.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Lançamentos",
+    "published_at": "2026-12-16T15:31:29.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/steam-replay-2026-tempo-jogo-lancamentos",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/Jogadores-do-Steam-dedicaram-so-10-do-tempo-a-lancamentos-de-2026.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 4104,
@@ -3122,34 +3164,6 @@
     "has_gallery": false
   },
   {
-    "id": 3600,
-    "title": "Luna Abyss e Doki Doki Literature Club Plus! chegam ao Xbox Game Pass",
-    "excerpt": "A Microsoft confirmou as últimas novidades de 2026 para o Xbox Game Pass. Luna Abyss e Doki Doki Literature Club Plus!",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T14:44:26.000Z",
-    "link": "https://criticalhits.com.br/games/luna-abyss-e-doki-doki-literature-club-plus-chegam-ao-xbox-game-pass",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/xbox-game-pass-anuncia-as-ultimas-novidades-do-catalogo-em-2026-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3601,
-    "title": "Escape from Tarkov recebe UNTAR Control com neve em dezembro",
-    "excerpt": "A atualização UNTAR Control, que marca a segunda temporada de Escape from Tarkov, está prevista para chegar por volta de 24 de dezembro de 2026.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T14:43:14.000Z",
-    "link": "https://criticalhits.com.br/games/escape-from-tarkov-recebe-untar-control-com-neve-em-dezembro",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/escape-from-tarkov-recebe-untar-control-com-neve-em-dezembro-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 3576,
     "title": "Metroid Ravenous ganha Direct próprio em 7 de janeiro, três semanas antes do lançamento no Switch 2",
     "excerpt": "A Nintendo marcou uma apresentação de 15 minutos dedicada a Metroid Ravenous para 7 de janeiro de 2027, às 11h no horário de Brasília, com informações novas sobre o jogo do Switch 2.",
@@ -3174,20 +3188,6 @@
     "link": "https://www.videogameschronicle.com/news/a-number-of-bandai-namco-and-fromsoftware-titles-have-been-added-to-xboxs-disc-to-digital-service/",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/library_hero.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3578,
-    "title": "Metroid Ravenous Direct anunciada",
-    "excerpt": "O primeiro grande lançamento de 2027 é Metroid Ravenous para a Nintendo Switch 2, o que merece um olhar especial ao jogo. Ler mais",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T14:14:20.000Z",
-    "link": "https://www.eurogamer.pt/metroid-ravenous-direct-anunciada",
-    "image": "https://assetsio.gnwcdn.com/image_L08sv1r.png?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
