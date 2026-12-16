@@ -2080,15 +2080,34 @@ async function postTopNewsToDiscord(newArticles, merged, full, { onlyForced = fa
   const pool = merged.filter((a) => a.image && !isBrandCover(a.image) && full[String(a.id)] && full[String(a.id)].body && full[String(a.id)].body.length > 700
     && (Date.now() - new Date(a.published_at).getTime()) <= 24 * 3600000
     && !postedSet.has(String(a.id)));
-  const top = pool.map((a) => ({ article: a, score: discordScore(a, full[String(a.id)].body.length) }))
-    .filter((d) => d.article.source === "VEXGAME NEWS" || d.score >= DISCORD_BOMB_SCORE)
+  let top = pool.map((a) => ({ article: a, score: discordScore(a, full[String(a.id)].body.length) }))
+    .filter((d) => d.article.source === "VEXGAME NEWS" || d.score >= 65)
     .sort((x, y) => (Number(y.article.source === "VEXGAME NEWS") - Number(x.article.source === "VEXGAME NEWS")) || (y.score - x.score) || (new Date(y.article.published_at) - new Date(x.article.published_at)))
-    .slice(0, 5);
+    .slice(0, 30);
   if (!top.length) {
-    console.log("  Discord: nenhuma notícia top de verdade hoje (exclusiva ou 80+ pts) — resumo não postado.");
+    console.log("  Discord: nenhuma notícia top de verdade hoje (exclusiva forte ou outro portal 65+ pts) — resumo não postado.");
     return;
   }
-  const lines = top.map((d, i) => `${i + 1}. [${discordText(d.article.title)}](${DISCORD_SITE_URL}/noticia/${d.article.id}/)${d.article.source === "VEXGAME NEWS" ? " ⭐" : ""}`);
+  /* REGRA NOVA do resumo (Wagner, 16/12/2026): máximo 3 matérias por resumo, um post só, sem floodar. Composição: 1 exclusiva nossa forte/recente elegível + 2 matérias top de OUTROS portais (no máximo 1 por portal de origem). Sem exclusiva elegível, até 3 de outros portais (1 por portal). Se faltar matéria boa, não encher linguiça: entra só o que for top de verdade; sem nada top, silêncio. Régua 65 (era 80+, raríssima): na pontuação existente, portal de 20 pts + texto completo 25 + capa 10 = 55, então 65 exige 2 temas fortes (71 antes do desconto de idade); IGN Brasil (30 pts) exige 1 tema forte (73); portal fora da lista (10 pts) exige 3 temas fortes (69). Matéria fraca/sem tema forte (55-63) continua fora. Exclusiva nossa: 35+25+10=70, elegível se forte/recente (65+). Link continua sendo a nossa página da matéria, com a fonte de outro portal nomeada no post (via <portal>), nunca link externo. */
+  const DIGEST_MIN_SCORE = 65;
+  const ownTop = top.find((d) => d.article.source === "VEXGAME NEWS" && d.score >= DIGEST_MIN_SCORE);
+  const otherTop = [];
+  const seenPortals = new Set();
+  for (const d of top) {
+    if (d.article.source === "VEXGAME NEWS" || d.score < DIGEST_MIN_SCORE) continue;
+    const portal = d.article.source || "outro portal";
+    if (seenPortals.has(portal)) continue;
+    seenPortals.add(portal);
+    otherTop.push(d);
+    if (otherTop.length >= (ownTop ? 2 : 3)) break;
+  }
+  top = [...(ownTop ? [ownTop] : []), ...otherTop].slice(0, 3);
+  if (!top.length) {
+    console.log("  Discord: nenhuma notícia top de verdade hoje (exclusiva forte ou outro portal 65+ pts) — resumo não postado.");
+    return;
+  }
+  console.log("  Discord: resumo " + slot + " montado (" + top.length + "/3): " + top.map((d) => d.article.source + " " + d.score.toFixed(1) + " pts - " + d.article.title.slice(0, 60)).join(" | "));
+  const lines = top.map((d, i) => `${i + 1}. [${discordText(d.article.title)}](${DISCORD_SITE_URL}/noticia/${d.article.id}/)${d.article.source === "VEXGAME NEWS" ? " ⭐" : " — via " + discordText(d.article.source || "outro portal")}`);
   const payload = {
     content: slot === "12h" ? "📰 **RESUMO DO ALMOÇO — as notícias mais top**" : "📰 **RESUMO DA NOITE — as notícias mais top**",
     embeds: [{
