@@ -1,5 +1,89 @@
 [
   {
+    "id": 3778,
+    "title": "GTA 6 no Linux: correção em teste reduz travadas do port VODKA na RX 9070 XT",
+    "excerpt": "Uma variante do VODKA para Linux já inclui a correção e registrou média de 55 FPS sem geração de quadros.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T23:53:26.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/gta-6-linux-vodka-teste-vram-rx-9070-xt",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/veyra-nrvideo-gta-6-60fps-ps5-xbox-lag-e1797378789760.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3779,
+    "title": "Curta brasileiro 18 Months entra na pré-lista do Oscar 2027",
+    "excerpt": "O curta de animação 18 Months, dirigido pelos brasileiros Paulo Garcia e Natália Gouvea, avançou para a pré-lista do Oscar 2027.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-15T23:40:10.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/curta-brasileiro-18-months-entra-na-pre-lista-do-oscar-2027",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/curta-brasileiro-18-months-entra-na-pre-lista-do-oscar-2027-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3780,
+    "title": "Halo'd: comédia satírica sobre a criação de Halo e da Bungie",
+    "excerpt": "Ólafur Darri Ólafsson vai ser o protagonista de Halo'd, uma comédia satírica sobre a criação de Halo e o início do estúdio Bungie. A notícia foi avançada pelo Deadline, mas o papel do ator ainda não foi revelado.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-15T23:39:40.000Z",
+    "link": "https://www.eurogamer.pt/anunciado-filme-halo-uma-comedia-satirica",
+    "image": "https://assetsio.gnwcdn.com/Halo-Campaign-Evolved_hbcGy5B.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3781,
+    "title": "Versão estendida de Homem-Aranha: Um Novo Dia chega à Netflix em 29 de dezembro",
+    "excerpt": "A versão estendida de Homem-Aranha: Um Novo Dia estreia na Netflix em 29 de dezembro, com cenas inéditas e um novo título em inglês: Spider-Man: [Brand New] Brand New Day.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-15T23:27:09.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/versao-estendida-de-homem-aranha-um-novo-dia-chega-a-netflix-em-29-de-dezembro",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/versao-estendida-de-spider-man-brand-new-day-chega-a-netflix-em-29-de-dezembro-featured-scaled.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3782,
+    "title": "10 Grandes Animes Desde 2015, Ranqueados do 10º ao 1º Lugar",
+    "excerpt": "Os animes desde 2015 reuniram histórias que vão de mistérios cheios de pistas a jornadas de fantasia sobre amizade e passagem do tempo.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-15T23:24:38.000Z",
+    "link": "https://criticalhits.com.br/anime/10-grandes-animes-desde-2015-ranqueados-do-10o-ao-1o-lugar",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-grandes-animes-desde-2015-ranqueados-do-10o-ao-1o-lugar-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 3783,
+    "title": "Vingadores: Doutor Destino estreia com 46% de aprovação no Rotten Tomatoes",
+    "excerpt": "As primeiras avaliações de Vingadores: Doutor Destino deixaram o filme abaixo da marca de 50% no Rotten Tomatoes: a produção aparece com 46% de aprovação e recebeu o selo “Rotten”, usado pela plataforma para títulos mal.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-15T23:23:09.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/vingadores-doutor-destino-estreia-com-46-de-aprovacao-no-rotten-tomatoes",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-doutor-destino-estreia-com-46-de-aprovacao-no-rotten-tomatoes-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 3770,
     "title": "Warner Bros. desenvolve série de Lost Records: Bloom & Rage",
     "excerpt": "Uma série de Lost Records: Bloom & Rage está em desenvolvimento inicial na Warner Bros. A adaptação levará para a TV a história sobrenatural do jogo narrativo da DON’T NOD, centrada em antigas amizades, música punk e um.",
@@ -65,20 +149,6 @@
     "published_at": "2026-12-15T22:46:35.000Z",
     "link": "https://www.gamevicio.com/noticias/2026/12/roblox-anuncios-video-jogos-mobile",
     "image": "https://static.beebom.com/wp-content/uploads/2026/12/Roblox-pre-roll-ad-playing-with-skip-ad-option-on-screen.jpg?quality=75&w=1168",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3775,
-    "title": "Aliens: Fireteam Elite 2 chega ao Switch 2 em 9 de março",
-    "excerpt": "A edição física do Switch 2 exigirá o download completo do jogo.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T22:40:03.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/aliens-fireteam-elite-2-nintendo-switch-2",
-    "image": "https://i.ytimg.com/vi/DeUd-mxmeZQ/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -412,6 +482,20 @@
     "has_gallery": false
   },
   {
+    "id": 3787,
+    "title": "Jogos da Capcom para PlayStation em oferta com até 85% de desconto",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Fim de Ano na PS Store, válida até 22 de dezembro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-15T21:20:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-da-capcom-para-playstation-em-oferta-com-ate-85-de-desconto",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 3703,
     "title": "Steam divulga os jogos mais vendidos da semana no PC; veja o ranking",
     "excerpt": "Red Dead Redemption, EA Sports FC 27 e Grand Theft Auto V Enhanced são alguns jogos entre os mais vendidos da semana na Steam",
@@ -465,7 +549,13 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/aliens-fireteam-elite-2-chega-ao-switch-2-em-9-de-marco-de-2027-featured.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "GameVicio",
+        "url": "https://www.gamevicio.com/noticias/2026/12/aliens-fireteam-elite-2-nintendo-switch-2"
+      }
+    ]
   },
   {
     "id": 3708,
@@ -3046,62 +3136,6 @@
     "has_gallery": false
   },
   {
-    "id": 3299,
-    "title": "Três jogos clássicos de SNES chegando ao Nintendo Switch 1 & 2",
-    "excerpt": "Os assinantes do Nintendo Switch Online poderão acessar os três jogos diretamente do aplicativo do SNES no Switch",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T02:30:04.000Z",
-    "link": "https://www.adrenaline.com.br/games/nintendo/tres-jogos-classicos-de-snes-chegando-ao-nintendo-switch-1-2",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/nintendo-switch-classics-snes-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3300,
-    "title": "Dying Light 2 ganha novo modo de sobrevivência, evento de inverno e passe de recompensas gratuito",
-    "excerpt": "Winter Tales terá seis semanas de atividades, equipamentos inéditos e desafios comunitários; novo modo High-Stakes limita o inventário e faz jogadores perderem equipamentos ao morrer",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-15T02:23:34.000Z",
-    "link": "https://www.adrenaline.com.br/games/dying-light-2-modo-sobrevivencia",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Captura-de-Tela-2026-12-14-as-23.21.59-640x350.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3301,
-    "title": "Os 6 Sistemas de Poder Mais Marcantes de Animes Isekai",
-    "excerpt": "De encantamentos que alteram o mundo a habilidades conquistadas por evolução, os sistemas de poder ajudam a dar identidade aos animes isekai.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-15T02:15:32.000Z",
-    "link": "https://criticalhits.com.br/anime/os-6-sistemas-de-poder-mais-marcantes-de-animes-isekai",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-6-sistemas-de-poder-mais-marcantes-de-animes-isekai-5.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3302,
-    "title": "Digimon Story Time Stranger: A Hero’s Eternal Legacy ganha trailer com novos personagens e detalhes da história",
-    "excerpt": "Nova aventura terá lançamento em 2027 para PC, PlayStation 5, Xbox Series X|S, Nintendo Switch e Switch 2; jogadores terão de enfrentar ZeedMillenniumon para recuperar o futuro do Mundo Digital",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-15T02:14:30.000Z",
-    "link": "https://www.adrenaline.com.br/games/digimon-story-time-stranger-a-heros-eternal-legacy",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/02/digimon-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Ofertas",
     "excerpt": "A atualização gratuita chega em 15 de dezembro para Xbox, PS5 e PC, com co-op para até quatro jogadores, crossplay e tela dividida para dois nos consoles.",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806050/4288a35884445fcf22f4fe7315944c376ecb1cf5/ss_4288a35884445fcf22f4fe7315944c376ecb1cf5.1920x1080.jpg?t=1786379031",
@@ -3128,40 +3162,6 @@
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 3294,
-    "title": "Veja os jogos que deixam o PS Plus Extra e Deluxe em janeiro de 2027",
-    "excerpt": "A Sony atualizou a seção da PS Store que indica quais jogos deixam o PS Plus Extra e Deluxe em janeiro de 2027. Caso tenha perdido, veja os jogos de dezembro de 2026 do PS Plus Extra e Deluxe. Confira a lista a seguir.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T02:07:12.000Z",
-    "link": "https://psxbrasil.com.br/veja-os-jogos-que-deixam-o-ps-plus-extra-e-deluxe-em-janeiro-de-2027",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/PS-Plus-Extra-Deluxe-Deixam-Janeiro-2027.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3295,
-    "title": "Capcom restaura modo online de Street Fighter V; jogo retorna à venda",
-    "excerpt": "Há algum tempo, o modo online de Street Fighter V foi comprometido e a Capcom u que deixaria o jogo offline para arrumar o problema. Da mesma forma, o título havia sido removido das lojas digitais.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T02:02:01.000Z",
-    "link": "https://psxbrasil.com.br/capcom-restaura-modo-online-de-street-fighter-v-jogo-retorna-a-venda",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/jbqKKc70HoYhd.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/games/capcom-restaura-modo-online-de-street-fighter-v-e-retoma-vendas"
-      }
-    ]
   },
   {
     "category": "Games",
