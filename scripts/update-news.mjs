@@ -1905,7 +1905,7 @@ ${relatedHtml}
 `;
 }
 
-function capaLocalValida(buf){try{let i=2;while(i+9<buf.length){if(buf[i]!==0xff){i++;continue;}const m=buf[i+1],len=buf.readUInt16BE(i+2);if(m>=0xc0&&m<=0xcf&&m!==0xc4&&m!==0xc8&&m!==0xcc)return buf.length>3000&&buf[0]===0xff&&buf[1]===0xd8&&buf.readUInt16BE(i+7)>=600&&buf.readUInt16BE(i+5)>=300;if(len<2)return false;i+=2+len;}}catch{}return false;}   async function ensureOgImages(articles) {
+function capaLocalValida(buf){try{let i=2;while(i+9<buf.length){if(buf[i]!==0xff){i++;continue;}const m=buf[i+1],len=buf.readUInt16BE(i+2);if(m>=0xc0&&m<=0xcf&&m!==0xc4&&m!==0xc8&&m!==0xcc)return buf.length>3000&&buf[0]===0xff&&buf[1]===0xd8&&buf.readUInt16BE(i+7)>=600&&buf.readUInt16BE(i+5)>=300;if(len<2)return false;i+=2+len;}}catch{return false;}
   async function ensureOgImages(articles) { // REGRA (16/12/2026): capa conferida APARECENDO antes de publicar = copia local og/<id>.jpg valida (JPEG decodificavel, >=600x300) que card/Destaque/leitor/pagina exibem; URL da origem respondendo (ou 403 mantido) nao basta. Baixa a capa convertida (JPG 1200x630) e guarda no repo em og/<id>.jpg
   // pras prévias de Threads/Facebook/X/WhatsApp nunca dependerem de proxy.
   let done = 0;
