@@ -1,0 +1,39 @@
+# .github/workflows/regenerar-paginas-capa.yml
+# Regenera as paginas noticia/<id>/ das materias cuja capa quebrava no
+# leitor (origem bloqueia o proxy: Gematsu). Auditoria 16/12/2026 nas 40
+# recentes: 3990 Iron Saga, 3946 BOKURA, 3885 PRAGMATA, 3836 Persona 4.
+# So commita essas 4 paginas; o resto da regeneracao e descartado.
+name: Regenerar paginas das capas corrigidas
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: vexgame-regenerar-paginas-capa
+  cancel-in-progress: false
+jobs:
+  regenerar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o repositorio (main mais recente)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Instalar o Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Conferir sintaxe dos scripts de capa
+        run: node --check scripts/update-news.mjs && node --check scripts/auditar-capas.mjs
+      - name: Regenerar paginas noticia (share-pages-only)
+        run: node scripts/update-news.mjs --share-pages-only
+      - name: Commitar so as 4 paginas corrigidas
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add noticia/3990/index.html noticia/3946/index.html noticia/3885/index.html noticia/3836/index.html
+          git diff --cached --stat
+          if git diff --cached --quiet; then echo "Sem mudancas nas 4 paginas."; exit 0; fi
+          git commit -m "fix(capas): paginas noticia com capa oficial local (3990, 3946, 3885, 3836)"
+          git pull --rebase origin main
+          git push origin main
