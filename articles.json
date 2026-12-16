@@ -28,6 +28,20 @@
     "has_gallery": false
   },
   {
+    "id": 4044,
+    "title": "Jogos da Capcom em oferta na Nuuvem; até 88% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-16T12:04:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-hoje",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/03/review-resident-evil-requiem-e-o-jogo-que-todo-fa-de-longa-data-sempre-pediu-cover-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4036,
     "title": "Warner anuncia adaptação de Lost Records: Bloom & Rage",
     "excerpt": "Série terá a mesma história do jogo O post Warner anuncia adaptação de Lost Records: Bloom & Rage.",
@@ -135,6 +149,20 @@
     "published_at": "2026-12-16T11:00:26.000Z",
     "link": "https://br.ign.com/games/158558/duas-instrucoes-45-minutos-de-trabalho-e-um-arquivo-de-28-mb-pesquisador-de-ia-criou-jogo-de-terror",
     "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_9dqf.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4050,
+    "title": "\"Eles ignoraram tudo\": Star Trek Voyager é aclamada pelos fãs, mas os filhos da Capitã Janeway nunca viram a mãe na série",
+    "excerpt": "A atriz Kate Mulgrew pagou um alto preço na vida pessoal A vida com uma mãe famosa nem sempre é fácil, principalmente quando o trabalho exige muito.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Séries",
+    "published_at": "2026-12-16T10:00:26.000Z",
+    "link": "https://br.ign.com/star-trek/158552/eles-ignoraram-tudo-star-trek-voyager-e-aclamada-pelos-fas-mas-os-filhos-da-capita-janeway-nunca-vir",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_dnh7.jpg",
     "has_body": false,
     "has_summary": true,
     "has_gallery": false
@@ -2886,26 +2914,6 @@
     "has_gallery": false
   },
   {
-    "id": 3563,
-    "title": "Diretor da Epic Games diz que um jogo como GTA 6 pode ser feito com inteligência artificial",
-    "excerpt": "Daniel Vogel, diretor criativo da Epic Games, disse que as funcionalidades de Grand Theft Auto 6 não estão fora do alcance da inteligência artificial.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T12:28:30.000Z",
-    "link": "https://www.eurogamer.pt/diretor-da-epic-games-diz-que-um-jogo-como-gta-6-pode-ser-feito-com-inteligencia-artificial",
-    "image": "https://assetsio.gnwcdn.com/Leonida_Keys_02_MbqZDLe.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "IGN Brasil",
-        "url": "https://br.ign.com/grand-theft-auto-vi/158541/diretor-de-operacoes-da-epic-games-afirma-que-criar-um-jogo-como-gta-6-nao-esta-fora-do-alcance-da-i"
-      }
-    ]
-  },
-  {
     "category": "Games",
     "excerpt": "A colaboração coloca três sobreviventes de Dead by Daylight dentro do jogo de estratégia com zumbis State of Survival, com esquadrão próprio, minijogos e eventos temáticos no iOS e no Android.",
     "has_body": true,
@@ -3131,20 +3139,6 @@
     "published_at": "2026-12-15T11:28:55.000Z",
     "link": "https://meups.com.br/noticias/gta-vi-motivou-milhoes-a-trocarem-o-ps4-pelo-ps5",
     "image": "https://meups.com.br/wp-content/uploads/2026/11/GTA-VI-26.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3527,
-    "title": "Estúdio reforça: Cyberpunk 2077 não terá nova expansão",
-    "excerpt": "O anúncio de uma terceira expansão para The Witcher 3 reacendeu as esperanças dos fãs de Cyberpunk 2077, mas...",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T11:24:28.000Z",
-    "link": "https://meups.com.br/noticias/estudio-reforca-cyberpunk-2077-nao-tera-nova-expansao",
-    "image": "https://meups.com.br/wp-content/uploads/2024/01/Cyberpunk-2077-1.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
