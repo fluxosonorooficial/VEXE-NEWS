@@ -1737,7 +1737,7 @@ const SHARE_IMAGE_FIX = {
 function shareOgImage(a) {
   // Capa hospedada no próprio site (og/<id>.jpg): Threads/Facebook/X
   // buscam direto do vexgamenews.com.br, sem proxy de terceiros.
-  try { if (existsSync(join(ROOT, "og", `${a.id}.jpg`))) return `${SITE_URL}/og/${a.id}.jpg`; } catch {}
+  try { if ((existsSync(join(ROOT, "og", `${a.id}.jpg`)) && capaLocalValida(readFileSync(join(ROOT, "og", `${a.id}.jpg`))))) return `${SITE_URL}/og/${a.id}.jpg`; } catch {}
 
   if (SHARE_IMAGE_FIX[a.id]) return SHARE_IMAGE_FIX[a.id];
   const raw = String(a.image || "").trim();
@@ -1762,7 +1762,7 @@ function shareOgImage(a) {
 // X/Twitter: imagem DIRETA (sem proxy com query, que o card do X
 // rejeita e mostra placeholder quebrado — visto em 13/12/2026).
 function shareTwitterImage(a) {
-  try { if (existsSync(join(ROOT, "og", `${a.id}.jpg`))) return `${SITE_URL}/og/${a.id}.jpg`; } catch {}
+  try { if ((existsSync(join(ROOT, "og", `${a.id}.jpg`)) && capaLocalValida(readFileSync(join(ROOT, "og", `${a.id}.jpg`))))) return `${SITE_URL}/og/${a.id}.jpg`; } catch {}
   if (SHARE_IMAGE_FIX[a.id]) return SHARE_IMAGE_FIX[a.id];
   const raw = String(a.image || "").trim();
   if (!raw || isBrandCover(raw)) return `${SITE_URL}/vex-og.jpg`;
@@ -1828,7 +1828,7 @@ function buildSharePage(a, fullEntry, related) {
   const target = `${SITE_URL}/?noticia=${a.id}`;
   const t = esc(title), d = esc(desc), img = esc(image), twImg = esc(shareTwitterImage(a));
   const rawImg = /^https?:[/][/]/i.test(String(a.image || "")) ? esc(String(a.image).replace(/'/g, "%27")) : ""; // fallback: se o proxy weserv falhar, a capa troca para a URL original
-  const coverOnError = rawImg && rawImg !== img ? " onerror=\"this.onerror=null;this.src='" + rawImg + "'\"" : "";
+  const coverSrc = img ? "https://images.weserv.nl/?url=" + encodeURIComponent(String(image).replace(/^https?:\/\//, "")) + "&w=1200&h=675&fit=cover&output=webp&q=72" : ""; const coverOnError = img ? " onerror=\"this.onerror=null;this.src='" + rawImg + "'\"" : "";
   const f = fullEntry || {};
   const exclusive = a.source === "VEXGAME NEWS";
   const dateBrt = new Date(a.published_at).toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" });
@@ -1890,7 +1890,7 @@ return `<!DOCTYPE html>
 <div class="badges">${badgesHtml}</div>
 <h1>${t}</h1>
 <p class="byline">Por <strong>Redação VEXGAME NEWS</strong> • ${dateBrt} (Brasília)</p>${reviewedSealHtml}${rumorHtml}${updatedHtml}
-<img class="cover" src="${img}" alt="${t}" width="1200" height="630"${coverOnError}>
+<img class="cover" src="${coverSrc}" fetchpriority="high" decoding="async" alt="${t}" width="1200" height="630"${coverOnError}>
 ${summaryHtml}
 ${keyHtml}
 <div class="body">${bodyHtml}</div>
@@ -1905,14 +1905,14 @@ ${relatedHtml}
 `;
 }
 
-async function ensureOgImages(articles) {
-  // Baixa a capa convertida (JPG 1200x630) e guarda no repo em og/<id>.jpg
+function capaLocalValida(buf) { if (!buf || buf.length <= 3000 || buf[0] !== 0xff || buf[1] !== 0xd8) return false; let i = 2; while (i + 9 < buf.length) { if (buf[i] !== 0xff) { i++; continue; } const m = buf[i + 1]; const len = buf.readUInt16BE(i + 2); if (m >= 0xc0 && m <= 0xcf && m !== 0xc4 && m !== 0xc8 && m !== 0xcc) return buf.readUInt16BE(i + 7) >= 600 && buf.readUInt16BE(i + 5) >= 300; if (len < 2) return false; i += 2 + len; } return false; } async function ensureOgImages(articles) {
+  async function ensureOgImages(articles) { // REGRA (16/12/2026): capa conferida APARECENDO antes de publicar = copia local og/<id>.jpg valida (JPEG decodificavel, >=600x300) que card/Destaque/leitor/pagina exibem; URL da origem respondendo (ou 403 mantido) nao basta. Baixa a capa convertida (JPG 1200x630) e guarda no repo em og/<id>.jpg
   // pras prévias de Threads/Facebook/X/WhatsApp nunca dependerem de proxy.
   let done = 0;
   for (const a of articles.slice(0, 60)) {
     if (done >= 25) break;
     const file = join(ROOT, "og", `${a.id}.jpg`);
-    if (existsSync(file)) continue;
+    if (existsSync(file) && capaLocalValida(readFileSync(file))) continue;
     const url = shareOgImage(a);
     if (!url || url.includes("/og/")) continue;
     try {
