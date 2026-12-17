@@ -29,6 +29,7 @@ on:
   schedule:
     # A cada 15 minutos (minutos 07, 22, 37 e 52, fora do pico do minuto 00).
     - cron: "7,22,37,52 * * * *"
+    - cron: "0,2 16 * * *"
   workflow_dispatch: # permite rodar manualmente em Actions > Run workflow
     inputs:
       teste_push:
