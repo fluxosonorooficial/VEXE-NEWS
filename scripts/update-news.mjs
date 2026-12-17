@@ -1769,7 +1769,7 @@ const SHARE_IMAGE_FIX = {
   1269: "https://flowgames.gg/wp-content/uploads/2026/12/fallout-shelter-nova-serie-trailer.jpg",
 };
 
-function shareOgImage(a) {
+function photonImage(u,w){try{const x=new URL(u);if(!/^https?:$/.test(x.protocol)||x.hostname.endsWith('.wp.com'))return '';return 'https://i0.wp.com/'+x.hostname+x.pathname+'?w='+(w||1200)}catch{return ''}} function shareOgImage(a) {
   // Capa hospedada no próprio site (og/<id>.jpg): Threads/Facebook/X
   // buscam direto do vexgamenews.com.br, sem proxy de terceiros.
   try { if ((existsSync(join(ROOT, "og", `${a.id}.jpg`)) && capaLocalValida(readFileSync(join(ROOT, "og", `${a.id}.jpg`))))) return `${SITE_URL}/og/${a.id}.jpg`; } catch {}
@@ -1863,7 +1863,7 @@ function buildSharePage(a, fullEntry, related) {
   const target = `${SITE_URL}/?noticia=${a.id}`;
   const t = esc(title), d = esc(desc), img = esc(image), twImg = esc(shareTwitterImage(a));
   const rawImg = /^https?:[/][/]/i.test(String(a.image || "")) ? esc(String(a.image).replace(/'/g, "%27")) : ""; // fallback: se o proxy weserv falhar, a capa troca para a URL original
-  const coverSrc = img ? "https://images.weserv.nl/?url=" + encodeURIComponent(String(image).replace(/^https?:\/\//, "")) + "&w=1200&h=675&fit=cover&output=webp&q=72" : ""; const coverOnError = img ? " onerror=\"this.onerror=null;this.src='" + rawImg + "'\"" : "";
+  const coverSrc = img ? "https://images.weserv.nl/?url=" + encodeURIComponent(String(image).replace(/^https?:\/\//, "")) + "&w=1200&h=675&fit=cover&output=webp&q=72" : ""; const photonImg=esc(photonImage(a.image,1200));const localImg=esc(SITE_URL+'/og/'+a.id+'.jpg');const coverOnError=img?` onerror="var s=this.dataset.s||'0';if(s==='0'){this.dataset.s='1';this.src='${localImg}'}else if(s==='1'&&'${photonImg}'){this.dataset.s='2';this.src='${photonImg}'}else if(s!=='3'){this.dataset.s='3';this.src='${rawImg}'}else{this.onerror=null;this.style.display='none'}"` : "";
   const f = fullEntry || {};
   const exclusive = a.source === "VEXGAME NEWS";
   const dateBrt = new Date(a.published_at).toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" });
@@ -1940,11 +1940,11 @@ ${relatedHtml}
 `;
 }
 
-function capaLocalValida(buf){try{let i=2;while(i+9<buf.length){if(buf[i]!==0xff){i++;continue;}const m=buf[i+1],len=buf.readUInt16BE(i+2);if(m>=0xc0&&m<=0xcf&&m!==0xc4&&m!==0xc8&&m!==0xcc)return buf.length>3000&&buf[0]===0xff&&buf[1]===0xd8&&buf.readUInt16BE(i+7)>=600&&buf.readUInt16BE(i+5)>=300;if(len<2)return false;i+=2+len;}}catch{}return false;}
+function capaLocalValida(buf){try{if(buf.length>24&&buf[0]===0x89&&buf[1]===0x50)return buf.readUInt32BE(16)>=600&&buf.readUInt32BE(20)>=300;let i=2;while(i+9<buf.length){if(buf[i]!==0xff){i++;continue;}const m=buf[i+1],len=buf.readUInt16BE(i+2);if(m>=0xc0&&m<=0xcf&&m!==0xc4&&m!==0xc8&&m!==0xcc)return buf.length>3000&&buf[0]===0xff&&buf[1]===0xd8&&buf.readUInt16BE(i+7)>=600&&buf.readUInt16BE(i+5)>=300;if(len<2)return false;i+=2+len;}}catch{}return false;}
   async function ensureOgImages(articles) { // REGRA (16/12/2026): capa conferida APARECENDO antes de publicar = copia local og/<id>.jpg valida (JPEG decodificavel, >=600x300) que card/Destaque/leitor/pagina exibem; URL da origem respondendo (ou 403 mantido) nao basta. Baixa a capa convertida (JPG 1200x630) e guarda no repo em og/<id>.jpg
   // pras prévias de Threads/Facebook/X/WhatsApp nunca dependerem de proxy.
   let done = 0;
-  for (const a of articles.slice(0, 60)) {
+  for (const a of articles) {
     if (done >= 25) break;
     const file = join(ROOT, "og", `${a.id}.jpg`);
     if (existsSync(file) && capaLocalValida(readFileSync(file))) continue;
@@ -1955,7 +1955,7 @@ function capaLocalValida(buf){try{let i=2;while(i+9<buf.length){if(buf[i]!==0xff
       if (!res || !res.ok) { // weserv pode bloquear o host (ex.: Nintendo Life, 14/12/2026): baixa a original e hospeda aqui
         const raw = String(a.image || "");
         if (!/^https?:[/][/]/i.test(raw)) continue;
-        const r2 = await fetch(raw, { signal: AbortSignal.timeout(10000) }).catch(() => null);
+        let r2 = await fetch(photonImage(raw, 1200) || raw, { signal: AbortSignal.timeout(10000) }).catch(() => null);
         if (!r2 || !r2.ok) continue;
         const buf2 = Buffer.from(await r2.arrayBuffer());
         if (!capaLocalValida(buf2)) continue;
