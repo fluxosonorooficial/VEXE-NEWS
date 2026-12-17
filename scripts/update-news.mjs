@@ -1325,6 +1325,17 @@ const GENERIC_SUMMARY =
 
 /* Qualidade Filmes/Séries/Animes + limpeza de boilerplate (anti-lista-genérica) */
 const normText = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+// Matéria agregada bloqueada manualmente (duplicada de matéria própria):
+// nunca volta pelo feed, mesmo depois de sair da lista (quando o link
+// dela sai do seenLinks). Bloqueio por id E trecho do link de origem;
+// matéria própria/manual nunca é removida por esta lista.
+const BLOCKED_AGGREGATED = [
+  { id: 4547, linkPart: "/grand-theft-auto-vi/158630/" }, // duplicada da própria 4539 (China veta lives de GTA 6), aprov. 17/12/2026
+];
+function isBlockedAggregated(a) {
+  const link = String(a?.link || "");
+  return BLOCKED_AGGREGATED.some((b) => Number(a?.id) === b.id || (b.linkPart && link.includes(b.linkPart)));
+}
 function isGenericListicle(a) {
   if (!a || a.source === 'VEXGAME NEWS') return false; // nunca barrar a nossa
   const cat = a.category || (typeof categorize === 'function' ? categorize(a.title, a.excerpt, a.source, a.link) : '');
@@ -2483,6 +2494,7 @@ async function main() {
   // letreiro, página gerada, og e texto completo). A foto existingBefore
   // acima garante que a remoção seja gravada nesta rodada.
   const spamExisting = existing.filter((a) => isGamblingSpam(a));
+  const blockedRemoved = existing.filter((a) => isBlockedAggregated(a) && !manualById.has(String(a.id)));
   const genericRemoved = existing.filter((a) => isGenericListicle(a) && !manualById.has(String(a.id)));
     const topicDupRemoved = existing.filter((a) => !genericRemoved.includes(a) && duplicatesExclusiveTopic(a, existing, manualById));
     if (topicDupRemoved.length) console.log('Duplicada de exclusiva recente removida: ' + topicDupRemoved.map((a) => a.id + ' ' + a.title).join(' | '));
@@ -2490,6 +2502,17 @@ async function main() {
     existing = existing.filter((a) => !topicDupRemoved.includes(a)); for (const a of topicDupRemoved) { delete existingFull[String(a.id)]; if (!DRY_RUN) rmSync(join(ROOT, 'noticia', String(a.id)), { recursive: true, force: true }); }
   if (genericRemoved.length) console.log(`Listas genericas removidas (Filmes/Series/Animes): ${genericRemoved.length} - ` + genericRemoved.map((a) => a.title).join(' | '));
   existing = existing.filter((a) => !genericRemoved.includes(a)); for (const a of genericRemoved) { delete existingFull[String(a.id)]; if (!DRY_RUN) rmSync(join(ROOT, 'noticia', String(a.id)), { recursive: true, force: true }); }
+  if (blockedRemoved.length) {
+    existing = existing.filter((a) => !blockedRemoved.includes(a));
+    for (const a of blockedRemoved) {
+      delete existingFull[String(a.id)];
+      if (!DRY_RUN) {
+        rmSync(join(ROOT, "noticia", String(a.id)), { recursive: true, force: true });
+        rmSync(join(ROOT, "og", a.id + ".jpg"), { force: true });
+      }
+    }
+    console.log("  Materia agregada bloqueada removida: " + blockedRemoved.map((a) => a.id).join(", "));
+  }
   if (spamExisting.length) {
     existing = existing.filter((a) => !isGamblingSpam(a));
     for (const a of spamExisting) {
@@ -2875,7 +2898,7 @@ async function main() {
   if (spamDropped) console.log(`  Anti-spam cassino/apostas: ${spamDropped} item(ns) de feed descartado(s) na entrada.`);
   const spamNew = translated.filter((a) => isGamblingSpam(a));
   if (spamNew.length) console.log(`  Anti-spam cassino/apostas: ${spamNew.length} item(ns) novo(s) descartado(s) antes de publicar.`);
-  const translatedClean = translated.filter((a) => !isGamblingSpam(a) && !isGenericListicle(a) && !duplicatesExclusiveTopic(a, [...existing, ...manualArticles], manualById));
+  const translatedClean = translated.filter((a) => !isBlockedAggregated(a) && !isGamblingSpam(a) && !isGenericListicle(a) && !duplicatesExclusiveTopic(a, [...existing, ...manualArticles], manualById));
   const byIdFinal = new Map();
   for (const a of [...translatedClean, ...manualArticles, ...existing.filter((x) => !manualById.has(String(x.id)))]) {
     if (!byIdFinal.has(String(a.id))) byIdFinal.set(String(a.id), a); // sem duplicar id
