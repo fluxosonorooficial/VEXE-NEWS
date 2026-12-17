@@ -11,10 +11,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 const SITE = 'https://vexgamenews.com.br';
 const args = process.argv.slice(2);
-const limite = Math.max(1, Number(args[args.indexOf('--limite') + 1]) || 40);
+const limite = Math.max(1, Number(args[args.indexOf('--limite') + 1]) || 9999);
 const live = args.includes('--live');
 const falhar = args.includes('--falhar');
-function jpegDim(buf) {
+function jpegDim(buf) { if(buf.length>24&&buf[0]===0x89&&buf[1]===0x50)return{w:buf.readUInt32BE(16),h:buf.readUInt32BE(20)};
   if (!buf || buf.length < 4 || buf[0] !== 0xff || buf[1] !== 0xd8) return null;
   let i = 2;
   while (i + 9 < buf.length) {
@@ -32,7 +32,7 @@ function jpegDim(buf) {
 function proxy(u, w) {
   return 'https://images.weserv.nl/?url=' + encodeURIComponent(String(u).replace(/^https?:\/\//, '')) + '&w=' + w + '&h=' + Math.round(w * 9 / 16) + '&fit=cover&output=webp&q=72';
 }
-async function testa(url) {
+function photon(u){try{const x=new URL(u);return x.hostname.endsWith('.wp.com')?'':'https://i0.wp.com/'+x.hostname+x.pathname+'?w=1200'}catch{return ''}} async function testa(url) {
   if (!url) return { ok: false, status: 0, tipo: '' };
   try {
     const r = await fetch(url, { redirect: 'follow', signal: AbortSignal.timeout(20000), headers: { 'User-Agent': 'Mozilla/5.0 VEXGAME-NEWS-auditoria-capas', Referer: SITE + '/' } });
@@ -64,7 +64,7 @@ for (const a of lista) {
     linha.proxyLocal = await testa(proxy(localUrl, 1200));
     linha.localLive = await testa(localUrl);
     linha.leitorAntigoRisco = !linha.proxyOrigem.ok;
-    linha.cadeiaNovaOk = linha.proxyLocal.ok || linha.localLive.ok || linha.proxyOrigem.ok;
+    linha.photon = await testa(a.image ? photon(a.image) : ''); linha.cadeiaNovaOk = linha.proxyLocal.ok || linha.localLive.ok || linha.proxyOrigem.ok || linha.photon.ok;
   }
   const ok = localOk && (!live || linha.cadeiaNovaOk);
   if (!ok) quebradas.push(a.id);
