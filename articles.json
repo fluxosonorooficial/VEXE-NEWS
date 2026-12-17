@@ -1,5 +1,61 @@
 [
   {
+    "id": 4518,
+    "title": "ArtPlay apresenta história e personagens de Bloodstained: The Scarlet Engagement",
+    "excerpt": "O prelúdio terá mais que o triplo do conteúdo narrativo de Bloodstained: Ritual of the Night.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T15:33:01.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/bloodstained-the-scarlet-engagement-historia-personagens",
+    "image": "https://i.ytimg.com/vi/1fdSk6uOTVw/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4519,
+    "title": "CONSCRIPT recebe atualização Director’s Cut em consoles e novas lojas de PC",
+    "excerpt": "A Team17 e a Catchweight Studio lançaram a atualização Director’s Cut de CONSCRIPT para PlayStation 5, Xbox Series X|S, PlayStation 4, Xbox One, Nintendo Switch e PC, pela Epic Games Store e GOG.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T15:32:26.000Z",
+    "link": "https://criticalhits.com.br/games/conscript-recebe-atualizacao-directors-cut-em-consoles-e-novas-lojas-de-pc",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/conscript-recebe-atualizacao-directors-cut-em-consoles-e-novas-lojas-de-pc-featured-scaled.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4520,
+    "title": "Demo do prólogo de Stranger Than Heaven está disponível",
+    "excerpt": "A SEGA anunciou que uma demo do prólogo de Stranger Than Heaven está disponível. Veja um trailer, uma canção e uma transmissão especial a seguir.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T15:28:09.000Z",
+    "link": "https://psxbrasil.com.br/demo-prologo-stranger-than-heaven-disponivel",
+    "image": "https://i.ytimg.com/vi/9ER340WZoxY/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4521,
+    "title": "Comissão Europeia multa TikTok em 1,91 mil milhões de euros",
+    "excerpt": "O TikTok vai ter de mudar a forma como funciona na União Europeia depois de ser multado em 1,91 mil milhões de euros.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T15:26:10.000Z",
+    "link": "https://www.eurogamer.pt/comissao-europeia-multa-tiktok-em-191-mil-milhoes-de-euros",
+    "image": "https://assets.gnwcdn.com/1394558142.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4505,
     "title": "PlayStation mostra os bastidores do controle de qualidade do PS5",
     "excerpt": "O texto abaixo foi publicado no PlayStation.Blog brasileiro. Quando você está mergulhando em um game, provavelmente não pensa muito sobre o hardware que está usando.",
@@ -70,6 +126,20 @@
     "has_gallery": false
   },
   {
+    "id": 4524,
+    "title": "Disgaea 7 recebe DLC de história; detalhes e trailer",
+    "excerpt": "A NIS America anunciou que novos DLCs de história estão disponíveis para Disgaea 7. São diversas opções, mas há dois pacotes que basicamente resumem tudo (ou seja, você pode adquirir separadamente o que tiver.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Trailers",
+    "published_at": "2026-12-17T15:07:40.000Z",
+    "link": "https://psxbrasil.com.br/disgaea-7-recebe-dlc-de-historia-detalhes-e-trailer",
+    "image": "https://i.ytimg.com/vi/5ERnNwbWiL8/maxresdefault.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4511,
     "title": "HP amplifica o trabalho inteligente com a IA",
     "excerpt": "Durante a sua Amplify Conference, a HP apresentou diversas novidades concebidas para ajudar a transformar os investimentos em IA em algo concreto.",
@@ -112,6 +182,20 @@
     "has_gallery": false
   },
   {
+    "id": 4525,
+    "title": "Storybook Series: The Liar Princess / The Cruel King é anunciado para PS5",
+    "excerpt": "A Nippon Ichi Software anunciou Storybook Series: The Liar Princess / The Cruel King, um pacote que inclui The Liar Princess and the Blind Prince e The Cruel King and the Great Hero.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T14:56:22.000Z",
+    "link": "https://psxbrasil.com.br/storybook-series-the-liar-princess-the-cruel-king-e-anunciado-para-ps5",
+    "image": "https://i.ytimg.com/vi/pjpbCkoQMUM/maxresdefault.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4514,
     "title": "Começa Stranger than Heaven de borla",
     "excerpt": "Stranger Than Heaven é um dos nossos mais aguardados jogos para o arranque de 2027 e a SEGA decidiu dar-nos uma prenda, na forma da demo que te permite jogar o início do jogo. Ler mais",
@@ -126,15 +210,15 @@
     "has_gallery": false
   },
   {
-    "id": 4516,
-    "title": "Jogos de PC em oferta por menos de R$ 10 nesta semana; até 95% de desconto",
-    "excerpt": "Os interessados podem aproveitar as ofertas da GOG por tempo limitado, até que novos jogos entrem em promoção",
-    "source": "Adrenaline",
+    "id": 4528,
+    "title": "Natal Nintendo no Japão",
+    "excerpt": "Entre os dias 7 e 13 de dezembro de 2026, Professor Layton and the New World of Steam foi o jogo físico mais vendido nas lojas japonesas, com forte contributo das consolas Nintendo, avança a Famitsu. Ler mais",
+    "source": "Eurogamer PT",
     "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-17T14:50:31.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-por-menos-de-r-10-nesta-semana-ate-95-de-desconto",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/01/Remake-Fallout-3-New-Vegas-Planos-Bethesda-640x400.jpg",
+    "category": "Games",
+    "published_at": "2026-12-17T14:46:20.000Z",
+    "link": "https://www.eurogamer.pt/natal-nintendo-no-japao",
+    "image": "https://assetsio.gnwcdn.com/l-kv-pic-ezgif-com-webp-to-jpg-converter.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3116,6 +3200,10 @@
       {
         "source": "Adrenaline",
         "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-hoje"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-por-menos-de-r-10-nesta-semana-ate-95-de-desconto"
       }
     ]
   },
@@ -3241,90 +3329,6 @@
     "published_at": "2026-12-15T23:24:38.000Z",
     "link": "https://criticalhits.com.br/anime/10-grandes-animes-desde-2015-ranqueados-do-10o-ao-1o-lugar",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-grandes-animes-desde-2015-ranqueados-do-10o-ao-1o-lugar-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3770,
-    "title": "Warner Bros. desenvolve série de Lost Records: Bloom & Rage",
-    "excerpt": "Uma série de Lost Records: Bloom & Rage está em desenvolvimento inicial na Warner Bros. A adaptação levará para a TV a história sobrenatural do jogo narrativo da DON’T NOD, centrada em antigas amizades, música punk e um.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Séries",
-    "published_at": "2026-12-15T23:08:41.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/warner-bros-desenvolve-serie-de-lost-records-bloom-rage",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/warner-bros-desenvolve-serie-de-lost-records-bloom-rage-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3772,
-    "title": "Os 6 Maiores Lançamentos de Anime de 2027",
-    "excerpt": "Seis lançamentos de anime previstos para 2027 incluem continuações aguardadas, um novo filme de One Piece e a estreia de Kagurabachi.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-15T23:00:50.000Z",
-    "link": "https://criticalhits.com.br/anime/os-6-maiores-lancamentos-de-anime-de-2027",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-6-maiores-lancamentos-de-anime-de-2027-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3773,
-    "title": "Caio Vieira morre aos 30 anos após dirigir clipes de Marina Sena e IZA",
-    "excerpt": "O cineasta mineiro Caio Vieira morreu aos 30 anos, após complicações graves de Encefalomielite Disseminada Aguda (ADEM), condição neurológica autoimune rara que se desenvolveu depois de uma infecção por mpox.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T22:53:21.000Z",
-    "link": "https://criticalhits.com.br/musica/caio-vieira-morre-aos-30-anos-apos-dirigir-clipes-de-marina-sena-e-iza",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/caio-vieira-morre-aos-30-anos-apos-dirigir-clipes-de-marina-sena-e-iza-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3774,
-    "title": "Criadores do Roblox criticam teste de anúncios obrigatórios em jogos gratuitos no celular",
-    "excerpt": "Os vídeos podem ser pulados após cinco segundos, e assinantes do Roblox Plus ficam isentos.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T22:46:35.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/roblox-anuncios-video-jogos-mobile",
-    "image": "https://static.beebom.com/wp-content/uploads/2026/12/Roblox-pre-roll-ad-playing-with-skip-ad-option-on-screen.jpg?quality=75&w=1168",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3776,
-    "title": "Lucasfilm lança novas edições dos livros de Star Wars para aniversário de 50 anos",
-    "excerpt": "A Lucasfilm anunciou novas edições dos livros de Star Wars que adaptam a trilogia sequência. Os volumes chegarão como parte das comemorações dos 50 anos da franquia, em 2027, ano que também terá o retorno do primeiro.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T22:38:21.000Z",
-    "link": "https://criticalhits.com.br/livros/lucasfilm-lanca-novas-edicoes-dos-livros-de-star-wars-para-aniversario-de-50-anos",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/lucasfilm-lanca-novas-edicoes-dos-livros-de-star-wars-para-aniversario-de-50-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3746,
-    "title": "O Santo ganhará novo filme com diretor de Piratas do Caribe",
-    "excerpt": "O Santo ganhará uma nova adaptação para o cinema, com Gore Verbinski cotado para dirigir o projeto da Paramount.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-15T22:29:11.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/o-santo-ganhara-novo-filme-com-diretor-de-piratas-do-caribe",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/o-santo-ganhara-novo-filme-com-diretor-de-piratas-do-caribe-featured.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
