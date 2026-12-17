@@ -1,5 +1,5 @@
 window.VEX_DEALS = {
- "generated_at": "17/12/2026, 18:38:09 (Brasília)",
+ "generated_at": "17/12/2026, 18:57:39 (Brasília)",
  "steam_br": [
   {
    "title": "Dying Light 2 Stay Human: Reloaded Edition",
@@ -10,7 +10,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/534380/?cc=br",
    "saleLabel": "R$ 24,90",
    "normalLabel": "R$ 249,00",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -23,7 +23,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/996580/?cc=br",
    "saleLabel": "R$ 21,99",
    "normalLabel": "R$ 219,90",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -36,7 +36,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/2208920/?cc=br",
    "saleLabel": "R$ 19,99",
    "normalLabel": "R$ 199,99",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -49,7 +49,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/1282100/?cc=br",
    "saleLabel": "R$ 19,99",
    "normalLabel": "R$ 199,99",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -62,33 +62,33 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/1149460/?cc=br",
    "saleLabel": "R$ 10,99",
    "normalLabel": "R$ 109,99",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
   {
    "title": "Yakuza Kiwami",
    "discount": 90,
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3717330/435c187b30f2adac3e6565d3c927910c0587c4de/capsule_231x87.jpg?t=1796997636",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/435c187b30f2adac3e6565d3c927910c0587c4de/capsule_231x87.jpg?t=1796997636",
    "store": "Steam",
    "currency": "BRL",
    "link": "https://store.steampowered.com/app/3717330/?cc=br",
    "saleLabel": "R$ 9,09",
    "normalLabel": "R$ 90,90",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
   {
    "title": "Yakuza Kiwami 2",
    "discount": 90,
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3717340/78a7982f2c48b89ef00024fe4fb7134e5e4a4e03/capsule_231x87.jpg?t=1797348518",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717340/78a7982f2c48b89ef00024fe4fb7134e5e4a4e03/capsule_231x87.jpg?t=1797348518",
    "store": "Steam",
    "currency": "BRL",
    "link": "https://store.steampowered.com/app/3717340/?cc=br",
    "saleLabel": "R$ 9,09",
    "normalLabel": "R$ 90,90",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -101,7 +101,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/361420/?cc=br",
    "saleLabel": "R$ 8,89",
    "normalLabel": "R$ 88,99",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -114,7 +114,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/1174180/?cc=br",
    "saleLabel": "R$ 74,97",
    "normalLabel": "R$ 299,90",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -127,7 +127,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/2399830/?cc=br",
    "saleLabel": "R$ 55,00",
    "normalLabel": "R$ 220,00",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -140,7 +140,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/2050650/?cc=br",
    "saleLabel": "R$ 42,25",
    "normalLabel": "R$ 169,00",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -153,7 +153,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/1172620/?cc=br",
    "saleLabel": "R$ 27,49",
    "normalLabel": "R$ 109,99",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -166,7 +166,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/227300/?cc=br",
    "saleLabel": "R$ 16,74",
    "normalLabel": "R$ 66,99",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -179,7 +179,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/270880/?cc=br",
    "saleLabel": "R$ 16,74",
    "normalLabel": "R$ 66,99",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -192,7 +192,20 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/2124490/?cc=br",
    "saleLabel": "R$ 79,90",
    "normalLabel": "R$ 285,36",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
+   "until": "2027-01-04T16:00:00.000Z",
+   "untilLabel": "04/01"
+  },
+  {
+   "title": "SILENT HILL f",
+   "discount": 72,
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/header.jpg",
+   "store": "Steam",
+   "currency": "BRL",
+   "link": "https://store.steampowered.com/app/2947440/?cc=br",
+   "saleLabel": "R$ 79,90",
+   "normalLabel": "R$ 285,36",
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -205,7 +218,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/1771300/?cc=br",
    "saleLabel": "R$ 89,70",
    "normalLabel": "R$ 299,00",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -218,7 +231,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/1091500/?cc=br",
    "saleLabel": "R$ 59,97",
    "normalLabel": "R$ 199,90",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -231,7 +244,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/12210/?cc=br",
    "saleLabel": "R$ 23,70",
    "normalLabel": "R$ 79,00",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -244,7 +257,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/582660/?cc=br",
    "saleLabel": "R$ 5,23",
    "normalLabel": "R$ 17,46",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -257,7 +270,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/1547000/?cc=br",
    "saleLabel": "R$ 98,96",
    "normalLabel": "R$ 299,90",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -270,33 +283,33 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/250900/?cc=br",
    "saleLabel": "R$ 9,23",
    "normalLabel": "R$ 27,99",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
   {
    "title": "NBA 2K27",
    "discount": 60,
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4356430/92d7aa92bafdd80d200ef25467a3680cf525836a/capsule_231x87.jpg?t=1796237638",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356430/92d7aa92bafdd80d200ef25467a3680cf525836a/capsule_231x87.jpg?t=1796237638",
    "store": "Steam",
    "currency": "BRL",
    "link": "https://store.steampowered.com/app/4356430/?cc=br",
    "saleLabel": "R$ 139,60",
    "normalLabel": "R$ 349,00",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
   {
    "title": "EA SPORTS FC™ 27",
    "discount": 60,
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1796407205",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1796407205",
    "store": "Steam",
    "currency": "BRL",
    "link": "https://store.steampowered.com/app/4080220/?cc=br",
    "saleLabel": "R$ 119,60",
    "normalLabel": "R$ 299,00",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -309,7 +322,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/2668510/?cc=br",
    "saleLabel": "R$ 99,80",
    "normalLabel": "R$ 249,50",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -322,7 +335,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/1593500/?cc=br",
    "saleLabel": "R$ 79,96",
    "normalLabel": "R$ 199,90",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -335,7 +348,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/381210/?cc=br",
    "saleLabel": "R$ 27,99",
    "normalLabel": "R$ 69,99",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -348,7 +361,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/3008130/?cc=br",
    "saleLabel": "R$ 112,05",
    "normalLabel": "R$ 249,00",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -361,7 +374,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/814380/?cc=br",
    "saleLabel": "R$ 137,00",
    "normalLabel": "R$ 274,00",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -374,7 +387,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/1888160/?cc=br",
    "saleLabel": "R$ 128,95",
    "normalLabel": "R$ 257,90",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -387,7 +400,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/2215430/?cc=br",
    "saleLabel": "R$ 124,95",
    "normalLabel": "R$ 249,90",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -400,7 +413,7 @@ window.VEX_DEALS = {
    "link": "https://store.steampowered.com/app/1888930/?cc=br",
    "saleLabel": "R$ 124,95",
    "normalLabel": "R$ 249,90",
-   "first_seen": 1797543489769,
+   "first_seen": 1797544659112,
    "until": "2027-01-04T16:00:00.000Z",
    "untilLabel": "04/01"
   },
@@ -1371,7 +1384,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 354,19",
    "normalLabel": "R$ 926,86",
    "discount": 62,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Borderlands 4 Super Deluxe Edition",
@@ -1382,7 +1395,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 343,08",
    "normalLabel": "R$ 802,26",
    "discount": 57,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Sid Meier's Civilization VII Settler's Edition",
@@ -1393,7 +1406,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 361,60",
    "normalLabel": "R$ 740,54",
    "discount": 51,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Fairy Tail 2 Ultimate Edition",
@@ -1404,7 +1417,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 398,63",
    "normalLabel": "R$ 802,26",
    "discount": 50,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "EA Sports College Football 27 Deluxe Edition",
@@ -1415,7 +1428,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 343,70",
    "normalLabel": "R$ 678,82",
    "discount": 49,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Street Fighter 6 Ultimate Edition",
@@ -1426,7 +1439,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 369,01",
    "normalLabel": "R$ 709,68",
    "discount": 48,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Starfield Digital Premium Edition",
@@ -1437,7 +1450,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 356,04",
    "normalLabel": "R$ 678,82",
    "discount": 48,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "EA Sports FC 27 Ultimate Edition (EA App)",
@@ -1449,7 +1462,7 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 617,11",
    "discount": 45,
    "lowestLabel": "R$ 340,00",
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Microsoft Flight Simulator 2024 - Aviator Edition (Steam)",
@@ -1460,7 +1473,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 768,31",
    "normalLabel": "R$ 1357,71",
    "discount": 43,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Microsoft Flight Simulator 2024 - Deluxe Edition",
@@ -1471,7 +1484,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 387,52",
    "normalLabel": "R$ 678,82",
    "discount": 43,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Suicide Squad: Kill The Justice League - Digital Deluxe Edition",
@@ -1482,7 +1495,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 351,72",
    "normalLabel": "R$ 617,11",
    "discount": 43,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Skull and Bones Premium Edition",
@@ -1493,7 +1506,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 396,16",
    "normalLabel": "R$ 678,82",
    "discount": 42,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Microsoft Flight Simulator 2024 - Aviator Edition",
@@ -1505,7 +1518,7 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 1357,71",
    "discount": 41,
    "lowestLabel": "R$ 768,31",
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Microsoft Flight Simulator 2024 - Premium Deluxe Edition (Microsoft Store)",
@@ -1517,7 +1530,7 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 864,59",
    "discount": 41,
    "lowestLabel": "R$ 475,25",
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Forza Horizon 6 Premium Edition",
@@ -1528,7 +1541,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 444,92",
    "normalLabel": "R$ 740,54",
    "discount": 40,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Tom Clancy's Rainbow Six Siege - Ultimate Edition",
@@ -1539,7 +1552,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 333,83",
    "normalLabel": "R$ 555,39",
    "discount": 40,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Nioh 3 Digital Deluxe Edition",
@@ -1550,7 +1563,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 453,56",
    "normalLabel": "R$ 740,54",
    "discount": 39,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Battlefield 6 Phantom Edition (EA App)",
@@ -1561,7 +1574,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 378,88",
    "normalLabel": "R$ 617,11",
    "discount": 39,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Diablo IV Digital Deluxe Edition",
@@ -1572,7 +1585,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 378,88",
    "normalLabel": "R$ 617,11",
    "discount": 39,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Forza Horizon 6 Deluxe Edition",
@@ -1583,7 +1596,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 382,58",
    "normalLabel": "R$ 617,11",
    "discount": 38,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Mortal Kombat 1 Khaos Reign Kollection",
@@ -1803,7 +1816,7 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 230,58",
    "discount": 95,
    "lowestLabel": "R$ 11,32",
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "The Saboteur™",
@@ -1815,7 +1828,7 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 115,26",
    "discount": 90,
    "lowestLabel": "R$ 11,32",
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Divinity 2: Developer's Cut",
@@ -1826,7 +1839,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 11,47",
    "normalLabel": "R$ 115,26",
    "discount": 90,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Beyond: Two Souls",
@@ -1838,7 +1851,7 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 115,26",
    "discount": 90,
    "lowestLabel": "R$ 11,43",
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "New Super Lucky's Tale",
@@ -1850,7 +1863,7 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 172,92",
    "discount": 90,
    "lowestLabel": "R$ 17,21",
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Hitman: Blood Money",
@@ -1862,7 +1875,7 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 57,60",
    "discount": 90,
    "lowestLabel": "R$ 5,63",
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Fleet Defender: The F-14 Tomcat Simulation",
@@ -1873,7 +1886,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 3,40",
    "normalLabel": "R$ 34,54",
    "discount": 90,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Tomb Raider: Anniversary",
@@ -1885,7 +1898,7 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 51,83",
    "discount": 89,
    "lowestLabel": "R$ 5,63",
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Tomb Raider: Underworld",
@@ -1897,7 +1910,7 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 51,83",
    "discount": 89,
    "lowestLabel": "R$ 5,63",
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Tomb Raider: Legend",
@@ -1909,7 +1922,7 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 40,30",
    "discount": 86,
    "lowestLabel": "R$ 5,63",
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "The Witcher: Enhanced Edition",
@@ -1921,7 +1934,7 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 57,60",
    "discount": 85,
    "lowestLabel": "R$ 8,48",
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "The Witcher 2: Assassins of Kings Enhanced Edition",
@@ -1933,7 +1946,7 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 115,26",
    "discount": 85,
    "lowestLabel": "R$ 17,01",
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Sleeping Dogs: Definitive Edition",
@@ -1945,7 +1958,7 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 115,26",
    "discount": 85,
    "lowestLabel": "R$ 17,17",
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Divine Divinity",
@@ -1956,7 +1969,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 5,13",
    "normalLabel": "R$ 34,54",
    "discount": 85,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Tomb Raider GOTY",
@@ -1968,7 +1981,7 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 115,26",
    "discount": 85,
    "lowestLabel": "R$ 17,01",
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Dungeon Keeper™ 2",
@@ -1980,7 +1993,7 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 34,54",
    "discount": 83,
    "lowestLabel": "R$ 5,69",
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Dungeon Keeper Gold™",
@@ -1992,7 +2005,7 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 34,54",
    "discount": 83,
    "lowestLabel": "R$ 5,69",
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Populous™: The Beginning",
@@ -2004,7 +2017,7 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 34,54",
    "discount": 83,
    "lowestLabel": "R$ 5,63",
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Theme Park",
@@ -2016,7 +2029,7 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 34,54",
    "discount": 83,
    "lowestLabel": "R$ 5,69",
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "The Elder Scrolls V: Skyrim Special Edition",
@@ -2028,7 +2041,7 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 230,58",
    "discount": 80,
    "lowestLabel": "R$ 45,89",
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Planet of Lana",
@@ -2659,7 +2672,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 34,99",
    "normalLabel": "R$ 349,99",
    "discount": 90,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Dying Light 2: Stay Human - Reloaded Edition",
@@ -2671,7 +2684,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 26,49",
    "normalLabel": "R$ 264,95",
    "discount": 90,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Dead Island 2",
@@ -2683,7 +2696,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 24,99",
    "normalLabel": "R$ 249,95",
    "discount": 90,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "FINAL FANTASY VII REBIRTH",
@@ -2695,7 +2708,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 42,73",
    "normalLabel": "R$ 284,90",
    "discount": 85,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Echoes of the End: Enhanced Edition",
@@ -2707,7 +2720,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 32,23",
    "normalLabel": "R$ 214,90",
    "discount": 85,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "METRO Exodus Gold Edition",
@@ -2720,7 +2733,7 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 76,00",
    "discount": 85,
    "lowestLabel": "R$ 7,60",
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Tomb Raider: Definitive Survivor Trilogy",
@@ -2733,7 +2746,7 @@ window.VEX_DEALS = {
    "normalLabel": "R$ 262,86",
    "discount": 80,
    "lowestLabel": "R$ 26,28",
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Fallout 76",
@@ -2745,7 +2758,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 39,99",
    "normalLabel": "R$ 199,95",
    "discount": 80,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Red Dead Redemption 2 (Xbox)",
@@ -2757,7 +2770,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 74,97",
    "normalLabel": "R$ 299,90",
    "discount": 75,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Cyberpunk 2077 (Xbox)",
@@ -2769,7 +2782,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 74,70",
    "normalLabel": "R$ 249,00",
    "discount": 70,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Borderlands®4",
@@ -2781,7 +2794,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 125,36",
    "normalLabel": "R$ 379,90",
    "discount": 67,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Grand Theft Auto IV",
@@ -2793,31 +2806,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 27,65",
    "normalLabel": "R$ 79,00",
    "discount": 65,
-   "first_seen": 1797543489769
-  },
-  {
-   "title": "EA SPORTS™ Madden NFL 27 Deluxe Edition",
-   "image": "https://store-images.s-microsoft.com/image/apps.30559.13598035819403926.ae06353b-c35b-43c7-b0fd-898a369c15da.a207abfc-7792-4a9e-ba0b-dabe2c6c2aac?w=616&h=353",
-   "store": "Xbox",
-   "platform": "Xbox",
-   "currency": "BRL",
-   "link": "https://www.xbox.com/pt-BR/games/store/ea-sports-madden-nfl-27-deluxe-edition/9NFJRH7WM33M",
-   "saleLabel": "R$ 199,60",
-   "normalLabel": "R$ 499,00",
-   "discount": 60,
-   "first_seen": 1797543489769
-  },
-  {
-   "title": "NHL 27 Deluxe Edition para XBOX Series X|S",
-   "image": "https://store-images.s-microsoft.com/image/apps.12655.13835900118445321.6e4a5616-c065-4713-89cd-d1ed289282e0.240afa1e-08ad-4faa-864c-7b504afd6bf0?w=616&h=353",
-   "store": "Xbox",
-   "platform": "Xbox",
-   "currency": "BRL",
-   "link": "https://www.xbox.com/pt-BR/games/store/nhl-27-deluxe-edition-para-xbox-series-x-s/9MWWH8WK2G98",
-   "saleLabel": "R$ 199,60",
-   "normalLabel": "R$ 499,00",
-   "discount": 60,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Edição Ultimate do EA SPORTS FC™ 27 para XBOX One e XBOX Series X|S",
@@ -2829,7 +2818,31 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 199,60",
    "normalLabel": "R$ 499,00",
    "discount": 60,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
+  },
+  {
+   "title": "EA SPORTS™ Madden NFL 27 Deluxe Edition",
+   "image": "https://store-images.s-microsoft.com/image/apps.30559.13598035819403926.ae06353b-c35b-43c7-b0fd-898a369c15da.a207abfc-7792-4a9e-ba0b-dabe2c6c2aac?w=616&h=353",
+   "store": "Xbox",
+   "platform": "Xbox",
+   "currency": "BRL",
+   "link": "https://www.xbox.com/pt-BR/games/store/ea-sports-madden-nfl-27-deluxe-edition/9NFJRH7WM33M",
+   "saleLabel": "R$ 199,60",
+   "normalLabel": "R$ 499,00",
+   "discount": 60,
+   "first_seen": 1797544659112
+  },
+  {
+   "title": "NHL 27 Deluxe Edition para XBOX Series X|S",
+   "image": "https://store-images.s-microsoft.com/image/apps.12655.13835900118445321.6e4a5616-c065-4713-89cd-d1ed289282e0.240afa1e-08ad-4faa-864c-7b504afd6bf0?w=616&h=353",
+   "store": "Xbox",
+   "platform": "Xbox",
+   "currency": "BRL",
+   "link": "https://www.xbox.com/pt-BR/games/store/nhl-27-deluxe-edition-para-xbox-series-x-s/9MWWH8WK2G98",
+   "saleLabel": "R$ 199,60",
+   "normalLabel": "R$ 499,00",
+   "discount": 60,
+   "first_seen": 1797544659112
   },
   {
    "title": "Edição Standard do EA SPORTS FC™ 27 para XBOX One & XBOX Series X|S",
@@ -2841,7 +2854,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 139,60",
    "normalLabel": "R$ 349,00",
    "discount": 60,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Injustice™2 - Edição Lendária",
@@ -3227,7 +3240,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 33,99",
    "normalLabel": "R$ 339,90",
    "discount": 90,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Sniper Elite 4",
@@ -3239,7 +3252,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 31,99",
    "normalLabel": "R$ 319,90",
    "discount": 90,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Need for Speed™ Heat",
@@ -3251,7 +3264,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 29,99",
    "normalLabel": "R$ 299,90",
    "discount": 90,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Dead Island 2 (PlayStation)",
@@ -3263,7 +3276,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 24,95",
    "normalLabel": "R$ 249,50",
    "discount": 90,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "RIDE 3",
@@ -3275,7 +3288,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 16,99",
    "normalLabel": "R$ 169,90",
    "discount": 90,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Saints Row: The Third Remastered",
@@ -3287,7 +3300,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 16,99",
    "normalLabel": "R$ 169,90",
    "discount": 90,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Sniper Ghost Warrior Contracts",
@@ -3299,7 +3312,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 16,49",
    "normalLabel": "R$ 164,90",
    "discount": 90,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "House Flipper",
@@ -3311,7 +3324,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 12,45",
    "normalLabel": "R$ 124,50",
    "discount": 90,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "MXGP PRO",
@@ -3323,7 +3336,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 11,49",
    "normalLabel": "R$ 114,90",
    "discount": 90,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "MXGP2 - The Official Motocross Videogame",
@@ -3335,7 +3348,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 8,55",
    "normalLabel": "R$ 85,50",
    "discount": 90,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Homefront®: The Revolution",
@@ -3347,7 +3360,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 7,15",
    "normalLabel": "R$ 71,50",
    "discount": 90,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "MotoGP™14",
@@ -3359,7 +3372,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 5,69",
    "normalLabel": "R$ 56,90",
    "discount": 90,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "SAMURAI SHODOWN",
@@ -3371,7 +3384,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 44,98",
    "normalLabel": "R$ 299,90",
    "discount": 85,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "FINAL FANTASY VII REBIRTH (PlayStation)",
@@ -3383,7 +3396,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 42,73",
    "normalLabel": "R$ 284,90",
    "discount": 85,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Shenmue I & II",
@@ -3395,7 +3408,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 26,92",
    "normalLabel": "R$ 179,50",
    "discount": 85,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Mega Man 11",
@@ -3407,7 +3420,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 22,49",
    "normalLabel": "R$ 149,99",
    "discount": 85,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Dead Island 2",
@@ -3685,7 +3698,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 19,99",
    "normalLabel": "R$ 199,99",
    "discount": 90,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "The LEGO Movie 2 Videogame",
@@ -3697,7 +3710,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 19,99",
    "normalLabel": "R$ 199,99",
    "discount": 90,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "LEGO® Jurassic World",
@@ -3709,7 +3722,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 19,99",
    "normalLabel": "R$ 199,90",
    "discount": 90,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Blasphemous",
@@ -3721,7 +3734,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 13,39",
    "normalLabel": "R$ 133,90",
    "discount": 90,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "The Serpent Rogue",
@@ -3733,7 +3746,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 11,99",
    "normalLabel": "R$ 104,90",
    "discount": 89,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Monster Harvest",
@@ -3745,7 +3758,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 11,99",
    "normalLabel": "R$ 101,95",
    "discount": 88,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Alex Kidd in Miracle World DX",
@@ -3757,7 +3770,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 11,99",
    "normalLabel": "R$ 101,95",
    "discount": 88,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Syndrome",
@@ -3769,7 +3782,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 11,99",
    "normalLabel": "R$ 99,99",
    "discount": 88,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Figment",
@@ -3781,7 +3794,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 11,99",
    "normalLabel": "R$ 99,99",
    "discount": 88,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "The Suicide of Rachel Foster",
@@ -3793,7 +3806,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 11,99",
    "normalLabel": "R$ 99,00",
    "discount": 88,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Farm Tycoon",
@@ -3805,7 +3818,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 11,99",
    "normalLabel": "R$ 89,99",
    "discount": 87,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "For The Warp",
@@ -3817,7 +3830,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 11,99",
    "normalLabel": "R$ 89,99",
    "discount": 87,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "The Dark Eye: Memoria",
@@ -3829,7 +3842,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 11,99",
    "normalLabel": "R$ 89,00",
    "discount": 87,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "The Dark Eye: Chains of Satinav",
@@ -3841,7 +3854,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 11,99",
    "normalLabel": "R$ 89,00",
    "discount": 87,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Edna & Harvey: Harvey's New Eyes",
@@ -3853,7 +3866,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 11,99",
    "normalLabel": "R$ 89,00",
    "discount": 87,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Edna & Harvey: The Breakout – Anniversary Edition",
@@ -3865,7 +3878,7 @@ window.VEX_DEALS = {
    "saleLabel": "R$ 11,99",
    "normalLabel": "R$ 89,00",
    "discount": 87,
-   "first_seen": 1797543489769
+   "first_seen": 1797544659112
   },
   {
    "title": "Blasphemous (Nintendo)",
@@ -4166,13 +4179,13 @@ window.VEX_DEALS = {
    },
    {
     "title": "ROB RUN",
-    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4262460/0cef00dbfabf5f15adbf8b18e84cc8ef53dce963/capsule_231x87.jpg?t=1795595062",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/0cef00dbfabf5f15adbf8b18e84cc8ef53dce963/capsule_231x87.jpg?t=1795595062",
     "store": "Steam",
     "link": "https://store.steampowered.com/app/4262460/?cc=br"
    },
    {
     "title": "AION 2",
-    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3393110/50275f9ab2067b40475999a7274274a1c98532fb/capsule_231x87.jpg?t=1797429672",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3393110/50275f9ab2067b40475999a7274274a1c98532fb/capsule_231x87.jpg?t=1797429672",
     "store": "Steam",
     "link": "https://store.steampowered.com/app/3393110/?cc=br"
    },
