@@ -1,5 +1,75 @@
 [
   {
+    "id": 4659,
+    "title": "Michael Gandolfini entra na 2ª temporada de Margô Está em Apuros",
+    "excerpt": "A série Margô Está em Apuros terá Michael Gandolfini no elenco recorrente de sua 2ª temporada, mas ainda não revelou qual personagem o ator vai interpretar.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Séries",
+    "published_at": "2026-12-17T23:16:18.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/michael-gandolfini-entra-na-2a-temporada-de-margo-esta-em-apuros",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/michael-gandolfini-entra-na-2a-temporada-de-margo-esta-em-apuros-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4660,
+    "title": "Dicas essenciais para sobreviver no game: manual oficial ilustrado de Minecraft está disponível para leitura no app do Skeelo",
+    "excerpt": "Livro oficial reúne orientações sobre crafting e sobrevivência para ajudar jogadores iniciantes a explorarem o universo do jogo",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T23:07:42.000Z",
+    "link": "https://br.ign.com/descontos/158645/dicas-essenciais-para-sobreviver-no-game-manual-oficial-ilustrado-de-minecraft-esta-disponivel-para",
+    "image": "https://sm.ign.com/ign_br/news/m/minecraft-/minecraft-beat-itself-after-nearly-2-billion-simulated-years_u65n.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4661,
+    "title": "The Game Awards 2026 ultrapassa os 200 milhões em direto pela primeira vez",
+    "excerpt": "A edição de 2026 dos The Game Awards chegou aos 205 milhões de livestreams em todo o mundo. Os números foram divulgados pela organização, uma semana depois da gala de 10 de dezembro. Ler mais",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T23:00:40.000Z",
+    "link": "https://www.eurogamer.pt/the-game-awards-2026-ultrapassa-os-200-milhoes-em-direto-pela-primeira-vez",
+    "image": "https://assetsio.gnwcdn.com/e1aab280-tga26_stats_web.webp?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4663,
+    "title": "Para o CEO da Sony, o dinheiro não chega para atrair estúdios à PlayStation",
+    "excerpt": "O CEO da Sony, Hiroki Totoki, disse numa entrevista com investidores que é importante manter uma relação próxima com os estúdios para continuar a ter jogos de grande sucesso na PlayStation.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T22:42:30.000Z",
+    "link": "https://www.eurogamer.pt/para-o-ceo-da-sony-o-dinheiro-nao-chega-para-atrair-estudios-a-playstation",
+    "image": "https://assetsio.gnwcdn.com/ps5-pro-jpeg.webp?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4664,
+    "title": "XBOX libera 13 jogos para jogar de graça neste fim de semana – veja lista!",
+    "excerpt": "Assinantes XBOX Game Pass Essential, Premium e Ultimate podem aproveitar esses jogos grátis para jogar durante os próximos dias",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T22:41:19.000Z",
+    "link": "https://www.adrenaline.com.br/games/xbox/xbox-libera-13-jogos-para-jogar-de-graca-neste-fim-de-semana-veja-lista",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/10/Call-Of-Duty-Modern-Warfare-4-Campanha-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4653,
     "title": "Hideo Kojima diz que OD – KNOCK “vai fazer você ter medo de batidas na porta”",
     "excerpt": "O novo jogo de terror do Xbox está entrando na fase de refinamento.",
@@ -11,7 +81,13 @@
     "image": "https://i.ytimg.com/vi/eHCqxLtwy5g/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/hideo-kojima-diz-que-od-entrou-na-fase-de-refinamento"
+      }
+    ]
   },
   {
     "id": 4654,
@@ -100,6 +176,10 @@
       {
         "source": "Adrenaline",
         "url": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-com-ate-90-de-desconto-veja-lista-5"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-por-menos-de-r-10-em-oferta-de-fim-de-ano-ate-95-de-desconto"
       }
     ]
   },
@@ -114,20 +194,6 @@
     "link": "https://criticalhits.com.br/games/paradox-cobra-uso-de-ia-dos-funcionarios-e-fala-em-consequencias",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/paradox-cobra-uso-de-ia-dos-funcionarios-e-fala-em-consequencias-featured.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4633,
-    "title": "Deadpool e Wolverine estão em Vingadores: Doutor Destino?",
-    "excerpt": "Com o filme já em cartaz, a participação de Ryan Reynolds e Hugh Jackman foi confirmada...",
-    "source": "EiNerd",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T21:20:00.000Z",
-    "link": "https://www.einerd.com/deadpool-wolverine-vingadores-doutor-destino",
-    "image": "https://www.einerd.com/wp-content/uploads/2025/07/X-Men-e1786454150749.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -161,20 +227,6 @@
     "published_at": "2026-12-17T21:03:09.000Z",
     "link": "https://www.adrenaline.com.br/games/sony-nao-tem-nenhuma-pressa-para-lancar-o-playstation-6-ps6",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/10/ps6-pode-custar-mais-de-us-1-000-e-transformar-console-em-produto-de-luxo-cover-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4657,
-    "title": "Jogos de PS5 para 2027 são destaques de novo vídeo da Sony",
-    "excerpt": "Vídeo promocional da Sony lista alguns dos maiores lançamentos de PS5 para 2027, como os exclusivos God of War: Laufey e Until Dawn 2 O post Jogos de PS5 para 2027 são.",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T21:00:46.000Z",
-    "link": "https://meups.com.br/noticias/jogos-de-ps5-para-2027-destaques-video-da-sony",
-    "image": "https://i.ytimg.com/vi/wBrkvY-mpi0/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -217,20 +269,6 @@
     "published_at": "2026-12-17T20:34:11.000Z",
     "link": "https://br.ign.com/atomic-heart-the-cube/158642/atomic-heart-the-cube-tem-uma-otima-ideia-e-mais-umas-trinta-junto",
     "image": "https://sm.ign.com/ign_br/screenshot/default/1-23_j7kk.png",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4658,
-    "title": "Mega Man Dual Override ganha data para abril de 2027!",
-    "excerpt": "Veja o novo e empolgante trailer de Mega Man Dual Override",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T20:32:44.000Z",
-    "link": "https://flowgames.gg/mega-man-dual-override-ganha-data-para-abril-de-2027",
-    "image": "https://i.ytimg.com/vi/x0cOrVKVjN4/maxresdefault.jpg",
     "has_body": false,
     "has_summary": true,
     "has_gallery": false
@@ -466,6 +504,20 @@
     ]
   },
   {
+    "id": 4670,
+    "title": "Jogos para XBOX em oferta com até 90% de desconto – veja lista!",
+    "excerpt": "Os interessados já podem aproveitar as ofertas na loja do Xbox por tempo limitado e adquirir os jogos da lista de desejos",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-17T19:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-com-ate-90-de-desconto-veja-lista-5",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/06/control-resonant-2-640x400.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4596,
     "title": "April O’Neil ganha minissérie solo de As Tartarugas Ninja em 2027",
     "excerpt": "April O’Neil vai liderar uma minissérie solo de As Tartarugas Ninja em 2027. A história terá cinco edições e colocará a jornalista em uma missão para resgatar Baxter Stockman, um antigo inimigo, antes que o tempo acabe.",
@@ -505,7 +557,17 @@
     "image": "https://tl.ctcdn.com.br/9eH4SYNDukOgtb9rRoMZdRHFSBA=/1200x675/smart/filters:format(webp):quality(85)/f2429b62-e893-4d93-9dd3-4ea32d255da4.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/promocoes/pre-venda-god-of-war-laufey-ganha-100-desconto-amazon"
+      },
+      {
+        "source": "IGN Brasil",
+        "url": "https://br.ign.com/descontos/158591/menor-preco-historico-horizon-zero-dawn-remastered-para-ps5-por-menos-de-r-90-com-cupom-na-amazon"
+      }
+    ]
   },
   {
     "id": 4599,
@@ -581,7 +643,13 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-10-jogos-e-consoles-mais-vendidos-no-japao-entre-7-e-13-de-dezembro-de-2026-featured.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/ranking-de-venda-de-consoles-e-jogos-no-japao-entre-7-e-13-de-dezembro-de-2026"
+      }
+    ]
   },
   {
     "id": 4574,
@@ -730,20 +798,6 @@
     ]
   },
   {
-    "id": 4555,
-    "title": "Solitude: Echoes from the Bloodline libera demo grátis na Steam",
-    "excerpt": "A demo grátis de Solitude: Echoes from the Bloodline chegou à Steam em 17 de dezembro e já pode ser jogada no PC.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-17T16:19:36.000Z",
-    "link": "https://criticalhits.com.br/games/solitude-echoes-from-the-bloodline-libera-demo-gratis-na-steam",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/solitude-echoes-from-the-bloodline-libera-demo-gratis-na-steam-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4556,
     "title": "Skyrim recebe expansão A Frozen Hunt com apoio da Bethesda",
     "excerpt": "A expansão A Frozen Hunt já está disponível para Skyrim na loja oficial Creations. Criada pelo modder TheLootist e verificada pela Bethesda antes de ser publicada, a aventura leva os jogadores a Shimmeriss, uma região.",
@@ -825,7 +879,13 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/registro-reforca-ligacao-de-lies-of-p-2-com-o-magico-de-oz-featured.webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/lies-of-p-2-deve-ser-baseado-o-magico-de-oz-registro"
+      }
+    ]
   },
   {
     "id": 4545,
@@ -842,20 +902,6 @@
     "has_gallery": false
   },
   {
-    "id": 4548,
-    "title": "GTA 6 é o melhor lançamento de sempre nos EUA",
-    "excerpt": "GTA 6 tornou-se no melhor lançamento de sempre na história dos videojogos nos Estados Unidos em dinheiro arrecadado. Ler mais",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Lançamentos",
-    "published_at": "2026-12-17T16:10:10.000Z",
-    "link": "https://www.eurogamer.pt/gta-6-e-o-melhor-lancamento-de-sempre-nos-eua",
-    "image": "https://assetsio.gnwcdn.com/Jason_Lucia_Lock_And_Load_landscape.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4549,
     "title": "My Time at Sandrock está grátis na Epic Games Store durante 24 horas",
     "excerpt": "My Time at Sandrock é o novo jogo gratuito da Epic Games Store e substitui Skull and Bones Deluxe Edition (39,99 euros) na campanha de Natal.",
@@ -867,7 +913,13 @@
     "image": "https://assetsio.gnwcdn.com/free-games-Epic-Games.jpg?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/ultimas-horas-para-resgatar-skull-and-bones-deluxe-edition-gratis-na-epic-games-store"
+      }
+    ]
   },
   {
     "id": 4550,
@@ -895,21 +947,17 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/wtf-waifu-tactical-force-libera-demo-gratuita-na-steam-featured.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4559,
-    "title": "Lies of P 2 deve ser mesmo baseado em O Mágico de Oz, indica registro",
-    "excerpt": "Novo registro na Coreia do Sul indica que nome do jogo pode ser \"Mirales of O\" O post Lies of P 2 deve ser mesmo baseado em O Mágico de Oz, indica registro apareceu.",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T15:54:10.000Z",
-    "link": "https://meups.com.br/noticias/lies-of-p-2-deve-ser-baseado-o-magico-de-oz-registro",
-    "image": "https://i.ytimg.com/vi/RgI3gmhTOis/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/solitude-echoes-from-the-bloodline-libera-demo-gratis-na-steam"
+      },
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/desenvolvedor-brasileiro-libera-demo-gratis-de-alia-domus-no-steam"
+      }
+    ]
   },
   {
     "id": 4530,
@@ -940,20 +988,6 @@
     "has_gallery": false
   },
   {
-    "id": 4518,
-    "title": "ArtPlay apresenta história e personagens de Bloodstained: The Scarlet Engagement",
-    "excerpt": "O prelúdio terá mais que o triplo do conteúdo narrativo de Bloodstained: Ritual of the Night.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T15:33:01.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/bloodstained-the-scarlet-engagement-historia-personagens",
-    "image": "https://i.ytimg.com/vi/1fdSk6uOTVw/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4519,
     "title": "CONSCRIPT recebe atualização Director’s Cut em consoles e novas lojas de PC",
     "excerpt": "A Team17 e a Catchweight Studio lançaram a atualização Director’s Cut de CONSCRIPT para PlayStation 5, Xbox Series X|S, PlayStation 4, Xbox One, Nintendo Switch e PC, pela Epic Games Store e GOG.",
@@ -963,20 +997,6 @@
     "published_at": "2026-12-17T15:32:26.000Z",
     "link": "https://criticalhits.com.br/games/conscript-recebe-atualizacao-directors-cut-em-consoles-e-novas-lojas-de-pc",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/conscript-recebe-atualizacao-directors-cut-em-consoles-e-novas-lojas-de-pc-featured-scaled.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4533,
-    "title": "Village in the Shade anuncia DLC Invasive Species para 2027",
-    "excerpt": "A Nippon Ichi Software anunciou o DLC Invasive Species de Village in the Shade, com lançamento mundial previsto para o outono de 2027.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T15:31:09.000Z",
-    "link": "https://criticalhits.com.br/games/village-in-the-shade-anuncia-dlc-invasive-species-para-2027",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/village-in-the-shade-anuncia-dlc-invasive-species-para-2027-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -1069,7 +1089,13 @@
     "image": "https://i.ytimg.com/vi/1fdSk6uOTVw/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "GameVicio",
+        "url": "https://www.gamevicio.com/noticias/2026/12/bloodstained-the-scarlet-engagement-historia-personagens"
+      }
+    ]
   },
   {
     "id": 4507,
@@ -1097,7 +1123,13 @@
     "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/Village-in-the-Shade_2026_12-17-26_003.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/village-in-the-shade-anuncia-dlc-invasive-species-para-2027"
+      }
+    ]
   },
   {
     "id": 4510,
@@ -1265,7 +1297,13 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/queens-domain-vende-500-mil-copias-em-todo-o-mundo-featured.png",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/queens-domain-alcanca-mais-de-500-mil-unidades-vendidas"
+      }
+    ]
   },
   {
     "id": 4497,
@@ -1282,20 +1320,6 @@
     "has_gallery": false
   },
   {
-    "id": 4498,
-    "title": "Queen’s Domain alcança mais de 500 mil unidades vendidas",
-    "excerpt": "A Future Friends Games e a Freshly Baked Games anunciaram que Queen’s Domain alcançou a marca de mais de 500 mil unidades vendidas. Veja uma descrição do jogo: Queen’s Domain é um RPG de ação de fantasia retrô.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T14:13:16.000Z",
-    "link": "https://psxbrasil.com.br/queens-domain-alcanca-mais-de-500-mil-unidades-vendidas",
-    "image": "https://i.ytimg.com/vi/DbaRBhCYdbw/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4499,
     "title": "Para o Natal: estes jogos com coop local para 4 pessoas estão em oferta na PS Store",
     "excerpt": "Jogos de corrida, terror, party games e muito mais! O post Para o Natal: estes jogos com coop local para 4 pessoas estão em oferta na PS Store apareceu primeiro em.",
@@ -1305,20 +1329,6 @@
     "published_at": "2026-12-17T14:09:52.000Z",
     "link": "https://meups.com.br/promocoes/jogos-com-coop-local-para-4-pessoas-oferta-ps-store",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/PS-Store.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4486,
-    "title": "Ranking de venda de consoles e jogos no Japão entre 7 e 13 de dezembro de 2026",
-    "excerpt": "A Famitsu liberou o ranking semanal de venda de consoles e jogos no Japão com base em dados de uma pesquisa realizada em todas as lojas do país entre os dias 7 e 13 de dezembro de 2026.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T13:45:08.000Z",
-    "link": "https://psxbrasil.com.br/ranking-de-venda-de-consoles-e-jogos-no-japao-entre-7-e-13-de-dezembro-de-2026",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/08/attacktitan3.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -1360,6 +1370,10 @@
       {
         "source": "EiNerd",
         "url": "https://www.einerd.com/quem-morre-vingadores-doutor-destino"
+      },
+      {
+        "source": "EiNerd",
+        "url": "https://www.einerd.com/deadpool-wolverine-vingadores-doutor-destino"
       }
     ]
   },
@@ -1387,20 +1401,6 @@
     "published_at": "2026-12-17T13:00:21.000Z",
     "link": "https://br.ign.com/the-chronicles-of-narnia-the-magicians-nephew/158617/narnia-the-magicians-nephew-trailer-2-photos",
     "image": "https://sm.ign.com/ign_br/gallery/n/narnia-the/narnia-the-magicians-nephew-trailer-2-photos_1k4n.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4477,
-    "title": "Trails Beyond the Horizon 2 anunciado",
-    "excerpt": "A Falcom anunciou The Legend of Heroes: Trails Beyond the Horizon 2 para a Nintendo Switch 2, PS5 e PC, com previsão de lançamento algures em 2027, no Japão. Ler mais",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T12:43:30.000Z",
-    "link": "https://www.eurogamer.pt/trails-beyond-the-horizon-2-anunciado",
-    "image": "https://assetsio.gnwcdn.com/Legend-of-Heroes-Trails-Beyond-the-Horizon.jpg?width=690&quality=85&format=jpg&auto=webp",
     "has_body": false,
     "has_summary": true,
     "has_gallery": false
@@ -1630,20 +1630,6 @@
     "has_gallery": false
   },
   {
-    "id": 4439,
-    "title": "Hideo Kojima diz que OD entrou na fase de refinamento",
-    "excerpt": "OD entrou na fase de refinamento, afirmou Hideo Kojima em entrevista à revista japonesa anan. O criador não revelou uma previsão de lançamento para o jogo de terror exclusivo de Xbox, mas comentou que a equipe está.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T10:40:06.000Z",
-    "link": "https://criticalhits.com.br/games/hideo-kojima-diz-que-od-entrou-na-fase-de-refinamento",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/hideo-kojima-diz-que-od-entrou-na-fase-de-refinamento-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4427,
     "title": "Pokémon TCG revela carta ilustrada por Tetsuo Hara, cocriador de Fist of the North Star",
     "excerpt": "A carta Crasher Wake's Fervor, da coleção Flowing Fists, é a segunda ilustração de Tetsuo Hara no Pokémon TCG. A coleção chega em 6 de fevereiro de 2027.",
@@ -1862,6 +1848,10 @@
       {
         "source": "MeuPS",
         "url": "https://meups.com.br/noticias/the-legend-of-heroes-trails-beyond-the-horizon-ii-ps5"
+      },
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/trails-beyond-the-horizon-2-anunciado"
       }
     ]
   },
@@ -2194,6 +2184,10 @@
       {
         "source": "MeuPS",
         "url": "https://meups.com.br/noticias/mega-man-dual-override-data-anunciada-23-de-abril"
+      },
+      {
+        "source": "Flow Games",
+        "url": "https://flowgames.gg/mega-man-dual-override-ganha-data-para-abril-de-2027"
       }
     ]
   },
@@ -2242,20 +2236,6 @@
     "link": "https://br.ign.com/descontos/158604/para-lives-e-reunioes-webcam-logitech-c920s-em-full-hd-esta-com-50-de-desconto-na-amazon",
     "image": "https://sm.ign.com/ign_br/screenshot/default/para-lives-e-reunioes-webcam-logitech-c920s-em-full-hd-esta_zhef.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4221,
-    "title": "Desenvolvedor brasileiro libera demo grátis de Alia Domus no Steam",
-    "excerpt": "O desenvolvedor brasileiro Gabriel Nogueira já disponibilizou uma demo grátis de Alia Domus, RPG isométrico de sobrevivência e ficção científica em desenvolvimento solo para PC.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-16T22:25:08.000Z",
-    "link": "https://criticalhits.com.br/games/desenvolvedor-brasileiro-libera-demo-gratis-de-alia-domus-no-steam",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/desenvolvedor-brasileiro-libera-demo-gratis-de-alia-domus-no-steam-featured.png",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -2484,20 +2464,6 @@
     "has_gallery": false
   },
   {
-    "id": 4174,
-    "title": "Marathon terá versão gratuita",
-    "excerpt": "A Bungie anunciou que em 2027 será possível jogar Marathon sem pagar nada, o que permitirá a milhões descobrir se esta experiência Jogador contra Jogador Contra Jogo é para si, sem investir dinheiro. Ler mais",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T19:47:50.000Z",
-    "link": "https://www.eurogamer.pt/marathon-tera-versao-gratuita",
-    "image": "https://assetsio.gnwcdn.com/Marathon_2.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4175,
     "title": "Snake Plissken volta aos quadrinhos em Escape from Tokyo em 2027",
     "excerpt": "Snake Plissken vai encarar uma nova missão em Escape from Tokyo, quadrinho de 40 páginas que expande o universo de Fuga de Nova York.",
@@ -2596,20 +2562,6 @@
     "has_gallery": false
   },
   {
-    "id": 4181,
-    "title": "Jogos de PC por menos de R$ 10 em oferta de fim de ano; até 95% de desconto",
-    "excerpt": "Os interessados podem aproveitar as ofertas para grandes jogos na Promoção de Fim de Ano da Epic Games por tempo limitado",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-16T19:00:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-por-menos-de-r-10-em-oferta-de-fim-de-ano-ate-95-de-desconto",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2025/12/batman-arkham-knight-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4163,
     "title": "Landman volta em 2027 com prévia da terceira temporada",
     "excerpt": "Landman volta em 2027, e a Paramount+ divulgou imagens inéditas e uma prévia da terceira temporada da série. A estreia está prevista para o início do ano, mas ainda não tem data definida.",
@@ -2663,7 +2615,13 @@
     "image": "https://psxbrasil.com.br/wp-content/uploads/2025/06/Marathon.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/marathon-tera-versao-gratuita"
+      }
+    ]
   },
   {
     "id": 4168,
@@ -2712,20 +2670,6 @@
         "url": "https://www.eurogamer.pt/gothic-1-remake-vendeu-1-milhao-de-copias"
       }
     ]
-  },
-  {
-    "id": 4172,
-    "title": "Pré-venda de God of War: Laufey ganha R$ 100 de desconto na Amazon",
-    "excerpt": "Jogo chega em 20 de maio de 2027 e você pode garanti-lo com desconto na pré-venda O post Pré-venda de God of War: Laufey ganha R$ 100 de desconto na Amazon apareceu.",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-16T18:20:25.000Z",
-    "link": "https://meups.com.br/promocoes/pre-venda-god-of-war-laufey-ganha-100-desconto-amazon",
-    "image": "https://meups.com.br/wp-content/uploads/2026/09/God-of-War-Laufey.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 4151,
@@ -2784,20 +2728,6 @@
     "has_gallery": false
   },
   {
-    "id": 4173,
-    "title": "Menor preço histórico: Horizon Zero Dawn Remastered para PS5 por menos de R$ 90 com cupom na Amazon",
-    "excerpt": "A edição em mídia física traz a primeira aventura de Aloy com gráficos atualizados e a expansão The Frozen Wilds",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T18:08:25.000Z",
-    "link": "https://br.ign.com/descontos/158591/menor-preco-historico-horizon-zero-dawn-remastered-para-ps5-por-menos-de-r-90-com-cupom-na-amazon",
-    "image": "https://sm.ign.com/ign_br/news/s/sony-delis/sony-delists-original-horizon-zero-dawn-on-pc-forces-psn-req_k8us.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4154,
     "title": "Novo trailer de Warhammer 40,000: Dark Heresy introduz Touma Ortos",
     "excerpt": "A Owlcat Games revelou detalhes de Touma Ortos em Warhammer 40,000: Dark Heresy. Confira: Touma Ortos é um agente implacável, conhecido por seu comportamento frio e métodos eficientes.",
@@ -2808,20 +2738,6 @@
     "link": "https://psxbrasil.com.br/novo-trailer-de-warhammer-40000-dark-heresy-introduz-touma-ortos",
     "image": "https://i.ytimg.com/vi/KFTgJ3wzB_8/maxresdefault.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4138,
-    "title": "Últimas horas para resgatar Skull and Bones Deluxe Edition grátis na Epic Games Store",
-    "excerpt": "Reta final para resgatar gratuitamente Skull and Bones Deluxe Edition na Epic Games Store. A oferta termina amanhã, quinta-feira, dia 17 de dezembro. Ler mais",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-16T17:51:20.000Z",
-    "link": "https://www.eurogamer.pt/ultimas-horas-para-resgatar-skull-and-bones-deluxe-edition-gratis-na-epic-games-store",
-    "image": "https://assetsio.gnwcdn.com/Epic-Games_NXYzix7.png?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3019,7 +2935,13 @@
     "image": "https://psxbrasil.com.br/wp-content/uploads/2025/04/EA-Layoffs_04-29-25.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/electronic-arts-fara-parte-da-savvy-entertainment"
+      }
+    ]
   },
   {
     "id": 4117,
@@ -3237,20 +3159,6 @@
     "published_at": "2026-12-16T14:39:32.000Z",
     "link": "https://meups.com.br/promocoes/ps5-com-leitor-de-disco-cupom-no-aliexpress",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/PS5-Slim-com-leitor-1.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4094,
-    "title": "Electronic Arts fará parte da Savvy Entertainment",
-    "excerpt": "O fundo público de investimento a Arábia Saudita vai lançar a Savvy Entertainment, uma companhia de entretenimento que vai combinar a Electronic Arts e a Savvy Games Group. Ler mais",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T14:35:50.000Z",
-    "link": "https://www.eurogamer.pt/electronic-arts-fara-parte-da-savvy-entertainment",
-    "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-09-29%2C-a%CC%80s-09.45.32.png?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
