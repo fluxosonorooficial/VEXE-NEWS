@@ -1,5 +1,19 @@
 [
   {
+    "id": 4291,
+    "title": "Duna: Parte 3 define quem vive e quem morre no final da saga",
+    "excerpt": "O final de Duna: Parte 3 define o destino da maior parte do elenco central: alguns personagens morrem durante as conspirações contra Paul Atreides, enquanto outros sobrevivem e apontam para o futuro de Arrakis.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-17T02:24:12.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/duna-parte-3-define-quem-vive-e-quem-morre-no-final-da-saga",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-12-personagens-de-duna-parte-3-e-seus-destinos-no-final-featured.webp",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4283,
     "title": "SUNSOFT anuncia coletânea retrô com Blaster Master original para PS5, Switch e PC",
     "excerpt": "SUNSOFT is Back! Retro Game Selection 3 chega em 25 de março de 2027 com três clássicos de ficção científica do fim dos anos 1980 e do começo dos anos 1990. A lista traz Metafight, Rough World e Battle Formula.",
@@ -186,20 +200,6 @@
         "url": "https://criticalhits.com.br/dicas/link-start-codigos-dezembro-2026"
       }
     ]
-  },
-  {
-    "id": 4287,
-    "title": "Mega Man: Dual Override tem data anunciada para 23 de abril no PlayStation",
-    "excerpt": "Mega Man: Dual Override tem pré-venda aberta por R$ 199,50 na PS Store O post Mega Man: Dual Override tem data anunciada para 23 de abril no PlayStation apareceu primeiro.",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T23:04:45.000Z",
-    "link": "https://meups.com.br/noticias/mega-man-dual-override-data-anunciada-23-de-abril",
-    "image": "https://i.ytimg.com/vi/AUZSv1OItPs/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 4232,
@@ -572,6 +572,20 @@
     "has_gallery": false
   },
   {
+    "id": 4295,
+    "title": "Star Wars: KOTOR Remake ia ser removido dos Game Awards",
+    "excerpt": "Star Wars: Knights of the Old Republic foi novamente revelado aos jogadores, agora na segunda versão do projeto após passar da Aspyr para a Saber Interactive.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-16T19:28:30.000Z",
+    "link": "https://www.eurogamer.pt/star-wars-kotor-remake-ia-ser-removido-dos-game-awards",
+    "image": "https://assetsio.gnwcdn.com/KOTOR-Remake-Ann_12-10-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4190,
     "title": "DokeV, o próximo jogo do estúdio de Crimson Desert, chega em 2028",
     "excerpt": "Pearl Abyss publica trailer capturado na engine de DokeV e promete o jogo para 2028",
@@ -610,20 +624,6 @@
     "link": "https://br.ign.com/silver-palace/158598/silver-palace-mistura-combate-frenetico-com-parry-e-visual-steampunk-para-fisgar-fas-de-rpg-de-acao",
     "image": "https://sm.ign.com/ign_br/screenshot/default/3840x2160-v4_1gtb.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4290,
-    "title": "Gothic 1 Remake vendeu 1 milhão de cópias",
-    "excerpt": "A Alkimia Interactive está a comemorar um grande marco de vendas alcançado por Gothic Remake, lançado a 5 de junho de 2026 para PC, Xbox Series e PS5. Ler mais",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T19:13:20.000Z",
-    "link": "https://www.eurogamer.pt/gothic-1-remake-vendeu-1-milhao-de-copias",
-    "image": "https://assetsio.gnwcdn.com/images_zpGBV8x.jpeg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
