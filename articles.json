@@ -1,5 +1,61 @@
 [
   {
+    "id": 4640,
+    "title": "Filme de Outlast muda de estúdio e vai para a Neon, com roteirista dos jogos no roteiro",
+    "excerpt": "O projeto anunciado em 2024 com a Lionsgate trocou de mãos. O produtor Roy Lee e o roteirista J.T. Petty seguem no filme, ainda sem diretor, elenco ou data.",
+    "category": "Filmes",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/238320/capsule_616x353.jpg",
+    "link": "https://www.gamespot.com/articles/after-resident-evils-huge-success-its-producers-next-gaming-movie-has-new-life/",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "has_body": true,
+    "has_summary": true,
+    "published_at": "2026-12-17T22:13:50Z",
+    "has_gallery": false
+  },
+  {
+    "id": 4641,
+    "title": "Clutch, dos criadores de Forza Horizon, mistura corrida profissional, rua e assaltos em Mônaco",
+    "excerpt": "Prévia do Eurogamer mostra o jogo da Maverick Games alternando entre o circuito R1K, corridas de rua e missões de assalto, com os irmãos Theo e Cass no centro da história.",
+    "category": "Games",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3061930/bc405f91109de4ee2a90e283d25842693ace2f2f/page_bg_raw.jpg",
+    "link": "https://www.eurogamer.net/clutch-forza-horizon-devs-preview",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "has_body": true,
+    "has_summary": true,
+    "published_at": "2026-12-17T22:13:50Z",
+    "has_gallery": false
+  },
+  {
+    "id": 4642,
+    "title": "Fear Not: Christmas Night chega grátis à Steam com terror natalino",
+    "excerpt": "Lançado em 16 de dezembro de 2026, Fear Not: Christmas Night é um jogo de terror gratuito que transforma o Natal em cenário para uma história de paranoia.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-17T22:11:29.000Z",
+    "link": "https://criticalhits.com.br/games/fear-not-christmas-night-chega-gratis-a-steam-com-terror-natalino",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/fear-not-christmas-night-chega-gratis-a-steam-com-terror-natalino-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4643,
+    "title": "Jogos na Steam em oferta de Fim de Ano com até 90% de desconto",
+    "excerpt": "A Steam iniciou a sua Grande Promoção de Fim de Ano em sua plataforma trazendo diversos jogos para PC com desconto por tempo limitado",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-17T22:00:09.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-na-steam-em-oferta-de-fim-de-ano-com-ate-90-de-desconto",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2025/10/Black-Myth-Wukong-FSR-4-Melhorias-Desempenho-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4632,
     "title": "Paradox cobra uso de IA dos funcionários e fala em consequências",
     "excerpt": "A Paradox Interactive quer que seus funcionários incorporem o uso de IA ao trabalho e avisou que a diretriz poderá ter consequências para quem não se adaptar, segundo reportagem do site Vertical Slice.",
@@ -39,7 +95,13 @@
     "image": "https://i.ytimg.com/vi/wBrkvY-mpi0/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/jogos-de-ps5-para-2027-destaques-video-da-sony"
+      }
+    ]
   },
   {
     "id": 4635,
@@ -51,20 +113,6 @@
     "published_at": "2026-12-17T21:03:09.000Z",
     "link": "https://www.adrenaline.com.br/games/sony-nao-tem-nenhuma-pressa-para-lancar-o-playstation-6-ps6",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/10/ps6-pode-custar-mais-de-us-1-000-e-transformar-console-em-produto-de-luxo-cover-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4636,
-    "title": "Jogos de PS5 para 2027 são destaques de novo vídeo da Sony",
-    "excerpt": "Vídeo promocional da Sony lista alguns dos maiores lançamentos de PS5 para 2027, como os exclusivos God of War: Laufey e Until Dawn 2 O post Jogos de PS5 para 2027 são.",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T21:00:46.000Z",
-    "link": "https://meups.com.br/noticias/jogos-de-ps5-para-2027-destaques-video-da-sony",
-    "image": "https://i.ytimg.com/vi/wBrkvY-mpi0/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -107,20 +155,6 @@
     "published_at": "2026-12-17T20:34:11.000Z",
     "link": "https://br.ign.com/atomic-heart-the-cube/158642/atomic-heart-the-cube-tem-uma-otima-ideia-e-mais-umas-trinta-junto",
     "image": "https://sm.ign.com/ign_br/screenshot/default/1-23_j7kk.png",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4639,
-    "title": "Mega Man Dual Override ganha data para abril de 2027!",
-    "excerpt": "Veja o novo e empolgante trailer de Mega Man Dual Override",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T20:32:44.000Z",
-    "link": "https://flowgames.gg/mega-man-dual-override-ganha-data-para-abril-de-2027",
-    "image": "https://i.ytimg.com/vi/x0cOrVKVjN4/maxresdefault.jpg",
     "has_body": false,
     "has_summary": true,
     "has_gallery": false
@@ -446,6 +480,20 @@
     ]
   },
   {
+    "id": 4650,
+    "title": "Quem morre em Vingadores: Doutor Destino? Lista completa",
+    "excerpt": "O novo épico da Marvel transformou a Saga do Multiverso em um campo de batalha sem...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T18:26:00.000Z",
+    "link": "https://www.einerd.com/quem-morre-vingadores-doutor-destino",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/07/Destino-4-e1783449358639.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "category": "Games",
     "excerpt": "Os ingressos da apresentação final de A Painted Symphony acabaram rápido, e a Sandfall Interactive anunciou uma data extra em 28 de julho de 2028 no estádio francês.",
     "has_body": true,
@@ -471,6 +519,20 @@
     "title": "Company of Heroes: Definitive Edition chega ao PC em 11 de fevereiro de 2027",
     "id": 4581,
     "published_at": "2026-12-17T18:14:26Z",
+    "has_gallery": false
+  },
+  {
+    "id": 4652,
+    "title": "Demo de Stranger Than Heaven já está disponível; Sega também divulga canção tema completa em serviços de streaming",
+    "excerpt": "Dados da demo serão transferidas para o jogo quando ele foi lançado A demo de Stranger Than Heaven já está disponível para consoles Xbox Series S/X e PlayStation 5.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T18:09:37.000Z",
+    "link": "https://br.ign.com/stranger-than-heaven/158638/demo-de-stranger-than-heaven-ja-esta-disponivel-sega-tambem-divulga-cancao-tema-completa-em-servicos",
+    "image": "https://sm.ign.com/ign_br/gallery/s/stranger-t/stranger-than-heaven-xbox-presents-showcase-images_repm.jpg",
+    "has_body": false,
+    "has_summary": true,
     "has_gallery": false
   },
   {
@@ -1587,7 +1649,13 @@
     "image": "https://assetsio.gnwcdn.com/MM-Dual-Override-Date_12-16-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Flow Games",
+        "url": "https://flowgames.gg/mega-man-dual-override-ganha-data-para-abril-de-2027"
+      }
+    ]
   },
   {
     "id": 4406,
@@ -3295,34 +3363,6 @@
     "published_at": "2026-12-16T14:04:51.000Z",
     "link": "https://flowgames.gg/ps5-ganha-novo-update-e-serve-para-quebrar-pirataria",
     "image": "https://flowgames.gg/wp-content/uploads/2025/03/sanju-pandita-G9UI8uFGRxY-unsplash-1.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4078,
-    "title": "Um dos mais procurados: DualSense na cor Midnight Black ganha superdesconto no Mercado Livre",
-    "excerpt": "A versão preta do controle da Sony é uma das favoritas dos jogadores",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T13:57:50.000Z",
-    "link": "https://br.ign.com/descontos/158582/um-dos-mais-procurados-dualsense-na-cor-midnight-black-ganha-superdesconto-no-mercado-livre",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/capa-mb_17j4.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4061,
-    "title": "GTA 6 esconde cão que resgata jogadores no mar",
-    "excerpt": "Um cão que resgata jogadores em alto-mar é um dos encontros secretos de GTA 6. O pastor-alemão usa óculos escuros e colete salva-vidas laranja e aparece pilotando um jet ski quando Jason ou Lucia ficam longe da costa.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T13:47:07.000Z",
-    "link": "https://criticalhits.com.br/games/gta-6-esconde-cao-que-resgata-jogadores-no-mar",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gta-6-esconde-cao-que-resgata-jogadores-no-mar-featured-scaled.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
