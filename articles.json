@@ -1,5 +1,19 @@
 [
   {
+    "id": 4406,
+    "title": "Xiaomi Redmi Pad 3 revelado",
+    "excerpt": "A Xiaomi vai lançar os telemóveis Redmi Note 18 na China dentro de dias, mas estes dispositivos não vão chegar sozinhos às lojas: no dia 18 de dezembro também vai lançar o Xiaomi Redmi Pad 3. Ler mais",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T09:42:50.000Z",
+    "link": "https://www.eurogamer.pt/xiaomi-redmi-pad-3-revelado",
+    "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-12-17%2C-a%CC%80s-09.38.15.png?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4404,
     "title": "Youtube Premium recebeu novas funcionalidades",
     "excerpt": "A Google lançou novas funcionalidades e expandiu outras para os membros Youtube Premium. O objetivo foi dar maior controlo sobre a forma como acedem ao conteúdo. Ler mais",
@@ -464,6 +478,20 @@
     ]
   },
   {
+    "id": 4412,
+    "title": "Mega Man: Dual Override tem data anunciada para 23 de abril no PlayStation",
+    "excerpt": "Mega Man: Dual Override tem pré-venda aberta por R$ 199,50 na PS Store O post Mega Man: Dual Override tem data anunciada para 23 de abril no PlayStation apareceu primeiro.",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-16T23:04:45.000Z",
+    "link": "https://meups.com.br/noticias/mega-man-dual-override-data-anunciada-23-de-abril",
+    "image": "https://i.ytimg.com/vi/AUZSv1OItPs/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4232,
     "title": "Mouse Logitech MX Master 3S funciona até sobre vidro e está com R$ 180 de desconto na Amazon",
     "excerpt": "Modelo sem fio tem cliques silenciosos, sensor de 8K DPI e bateria que dura até 70 dias",
@@ -829,6 +857,20 @@
     "published_at": "2026-12-16T19:39:05.000Z",
     "link": "https://meups.com.br/noticias/revamp-ps5-com-lancamento-para-o-outono-de-2027",
     "image": "https://i.ytimg.com/vi/N5Kj1qEJYhs/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4415,
+    "title": "Star Wars: KOTOR Remake ia ser removido dos Game Awards",
+    "excerpt": "Star Wars: Knights of the Old Republic foi novamente revelado aos jogadores, agora na segunda versão do projeto após passar da Aspyr para a Saber Interactive.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-16T19:28:30.000Z",
+    "link": "https://www.eurogamer.pt/star-wars-kotor-remake-ia-ser-removido-dos-game-awards",
+    "image": "https://assetsio.gnwcdn.com/KOTOR-Remake-Ann_12-10-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3275,34 +3317,6 @@
     "published_at": "2026-12-15T18:52:49.000Z",
     "link": "https://criticalhits.com.br/games/nihon-falcom-pede-que-sites-removam-scans-e-traducoes-nao-autorizadas",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/nihon-falcom-pede-que-sites-removam-scans-e-traducoes-nao-autorizadas-featured-scaled.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3668,
-    "title": "Box de colecionador de Supernatural entra em oferta por tempo limitado na Amazon",
-    "excerpt": "Edição inclui o diário do pai de Sam e Dean, um pôster e três marcadores de página",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-15T18:50:01.000Z",
-    "link": "https://br.ign.com/descontos/158554/box-de-colecionador-de-supernatural-entra-em-oferta-por-tempo-limitado-na-amazon",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/04-box-supernatural_5x11.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3669,
-    "title": "Annapurna Interactive começa a celebrar 10 anos antes de 2027",
-    "excerpt": "A Annapurna Interactive iniciou as comemorações de seu décimo aniversário, que será celebrado em 2027.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T18:48:22.000Z",
-    "link": "https://criticalhits.com.br/games/annapurna-interactive-comeca-a-celebrar-10-anos-antes-de-2027",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/annapurna-interactive-comeca-a-celebrar-10-anos-antes-de-2027-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
