@@ -1,19 +1,5 @@
 [
   {
-    "id": 4454,
-    "title": "Ridge Racer 2 de fliperama chega aos consoles pela 1ª vez após 32 anos",
-    "excerpt": "Ridge Racer 2 de fliperama chega aos consoles pela 1ª vez após 32 anos A Hamster Corporation anunciou que Arcade Archives 2: Ridge Racer 2 será lançado no PS5, XBOX Series e Nintendo Switch 2 nesta quinta-feira (17) e.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T12:23:00.000Z",
-    "link": "https://canaltech.com.br/games/ridge-racer-2-de-fliperama-chega-aos-consoles-pela-1-vez-apos-32-anos",
-    "image": "https://tl.ctcdn.com.br/83oVuh76HM8T7o2r2dBTKP5F2A0=/1200x675/smart/filters:format(webp):quality(85)/6df3992c-a594-4500-a194-0dd6b66c0b41.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4457,
     "title": "Novo jogo de Kojima, OD está em fase de “refinamento”",
     "excerpt": "Por enquanto, a Kojima Productions não divulgou uma previsão oficial de lançamento para OD, novo jogo de terror.",
@@ -51,6 +37,34 @@
     "published_at": "2026-12-17T12:10:04.000Z",
     "link": "https://meups.com.br/noticias/curse-of-the-crimson-stag-terror-ps5-em-janeiro",
     "image": "https://i.ytimg.com/vi/a2HYSQ2_8ls/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4471,
+    "title": "Electronic Arts vai se fundir com grupo saudita e formar nova companhia",
+    "excerpt": "Savvy Entertainment será liderada pelo atual chefe da EA",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T11:58:57.000Z",
+    "link": "https://meups.com.br/noticias/ea-vai-se-fundir-com-grupo-saudita",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/ELECTRONIC-ARTS.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4472,
+    "title": "Próximo jogo do estúdio de Clair Obscur: Expedition 33 pode se chamar “Midnight”",
+    "excerpt": "Fãs descobrem possível teaser do próximo projeto da Sandfall Interactive O post Próximo jogo do estúdio de Clair Obscur: Expedition 33 pode se chamar “Midnight” apareceu.",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T11:55:35.000Z",
+    "link": "https://meups.com.br/noticias/estudio-de-clair-obscur-expedition-33-chamar-midnight",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/Midnight.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -695,7 +709,13 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Ridge-Racer-2-Lancamento-Consoles-640x400.jpeg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Canaltech",
+        "url": "https://canaltech.com.br/games/ridge-racer-2-de-fliperama-chega-aos-consoles-pela-1-vez-apos-32-anos"
+      }
+    ]
   },
   {
     "id": 4234,
@@ -3335,20 +3355,6 @@
     "published_at": "2026-12-15T20:12:10.000Z",
     "link": "https://criticalhits.com.br/quadrinhos/dc-revela-novo-visual-de-diana-adolescente-em-serie-ambientada-no-seculo-31",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dc-revela-novo-visual-de-diana-adolescente-em-serie-ambientada-no-seculo-31-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3693,
-    "title": "The Duskbloods já roda no PC em 4K a 60 FPS por emulação",
-    "excerpt": "The Duskbloods já pode ser executado no PC em 4K a 60 FPS, apesar de ser anunciado como exclusivo do Nintendo Switch 2.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T20:10:12.000Z",
-    "link": "https://criticalhits.com.br/games/the-duskbloods-ja-roda-no-pc-em-4k-a-60-fps-por-emulacao",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-duskbloods-ja-roda-no-pc-em-4k-a-60-fps-por-emulacao-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
