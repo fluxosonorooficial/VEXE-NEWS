@@ -1,5 +1,33 @@
 [
   {
+    "id": 4438,
+    "title": "Crimson Desert recebe update com decorações natalinas e mudanças no Comércio Real",
+    "excerpt": "Comércio Real também ganhou muitos ajustes",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T10:50:12.000Z",
+    "link": "https://meups.com.br/noticias/crimson-desert-recebe-update-com-decoracoes-natalinas",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/CRIMSON-DESERT.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4439,
+    "title": "Hideo Kojima diz que OD entrou na fase de refinamento",
+    "excerpt": "OD entrou na fase de refinamento, afirmou Hideo Kojima em entrevista à revista japonesa anan. O criador não revelou uma previsão de lançamento para o jogo de terror exclusivo de Xbox, mas comentou que a equipe está.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T10:40:06.000Z",
+    "link": "https://criticalhits.com.br/games/hideo-kojima-diz-que-od-entrou-na-fase-de-refinamento",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/hideo-kojima-diz-que-od-entrou-na-fase-de-refinamento-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4427,
     "title": "Pokémon TCG revela carta ilustrada por Tetsuo Hara, cocriador de Fist of the North Star",
     "excerpt": "A carta Crasher Wake's Fervor, da coleção Flowing Fists, é a segunda ilustração de Tetsuo Hara no Pokémon TCG. A coleção chega em 6 de fevereiro de 2027.",
@@ -506,20 +534,6 @@
     ]
   },
   {
-    "id": 4435,
-    "title": "Mega Man: Dual Override tem data anunciada para 23 de abril no PlayStation",
-    "excerpt": "Mega Man: Dual Override tem pré-venda aberta por R$ 199,50 na PS Store O post Mega Man: Dual Override tem data anunciada para 23 de abril no PlayStation apareceu primeiro.",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T23:04:45.000Z",
-    "link": "https://meups.com.br/noticias/mega-man-dual-override-data-anunciada-23-de-abril",
-    "image": "https://i.ytimg.com/vi/AUZSv1OItPs/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4232,
     "title": "Mouse Logitech MX Master 3S funciona até sobre vidro e está com R$ 180 de desconto na Amazon",
     "excerpt": "Modelo sem fio tem cliques silenciosos, sensor de 8K DPI e bateria que dura até 70 dias",
@@ -890,20 +904,6 @@
     "has_gallery": false
   },
   {
-    "id": 4437,
-    "title": "Star Wars: KOTOR Remake ia ser removido dos Game Awards",
-    "excerpt": "Star Wars: Knights of the Old Republic foi novamente revelado aos jogadores, agora na segunda versão do projeto após passar da Aspyr para a Saber Interactive.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T19:28:30.000Z",
-    "link": "https://www.eurogamer.pt/star-wars-kotor-remake-ia-ser-removido-dos-game-awards",
-    "image": "https://assetsio.gnwcdn.com/KOTOR-Remake-Ann_12-10-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4190,
     "title": "DokeV, o próximo jogo do estúdio de Crimson Desert, chega em 2028",
     "excerpt": "Pearl Abyss publica trailer capturado na engine de DokeV e promete o jogo para 2028",
@@ -942,6 +942,20 @@
     "link": "https://br.ign.com/silver-palace/158598/silver-palace-mistura-combate-frenetico-com-parry-e-visual-steampunk-para-fisgar-fas-de-rpg-de-acao",
     "image": "https://sm.ign.com/ign_br/screenshot/default/3840x2160-v4_1gtb.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4448,
+    "title": "Gothic 1 Remake vendeu 1 milhão de cópias",
+    "excerpt": "A Alkimia Interactive está a comemorar um grande marco de vendas alcançado por Gothic Remake, lançado a 5 de junho de 2026 para PC, Xbox Series e PS5. Ler mais",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-16T19:13:20.000Z",
+    "link": "https://www.eurogamer.pt/gothic-1-remake-vendeu-1-milhao-de-copias",
+    "image": "https://assetsio.gnwcdn.com/images_zpGBV8x.jpeg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3317,20 +3331,6 @@
     "published_at": "2026-12-15T19:03:53.000Z",
     "link": "https://www.adrenaline.com.br/hardware/commodore-amiga-1200-esta-de-volta-na-forma-do-thea1200",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/amiga-1200-plaion-replai-thea1200-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 3666,
-    "title": "Warframe ganha modo de 40 Hz e VRR no Nintendo Switch 2",
-    "excerpt": "Warframe recebeu um modo de 40 Hz e suporte a VRR no Nintendo Switch 2 com a atualização Warframe: Tau, considerada a maior expansão do jogo até agora.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-15T18:53:28.000Z",
-    "link": "https://criticalhits.com.br/games/warframe-ganha-modo-de-40-hz-e-vrr-no-nintendo-switch-2",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/warframe-ganha-modo-de-40-hz-e-vrr-no-nintendo-switch-2-featured.png",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
