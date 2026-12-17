@@ -1,5 +1,61 @@
 [
   {
+    "id": 4615,
+    "title": "Two Point Museum apresenta Strange Horticulture, Strange Antiquities e Tavern Keeper ao Digiverso",
+    "excerpt": "A Two Point Studios e a SEGA Europe trazem novidades ao Two Point Museum com a inclusão de Strange Horticulture, Strange Antiquities e Tavern Keeper na mais recente atualização gratuita do Digiverso e que já está.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T20:16:27.000Z",
+    "link": "https://psxbrasil.com.br/two-point-museum-apresenta-strange-horticulture-strange-antiquities-e-tavern-keeper-ao-digiverso",
+    "image": "https://i.ytimg.com/vi/_xSom4jiyvU/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "category": "Games",
+    "excerpt": "A CD Projekt Red separou um time dedicado ao conteúdo secundário do novo RPG, com a ideia de recompensar quem explora o mapa sem depender de marcadores.",
+    "has_body": true,
+    "has_summary": true,
+    "image": "https://assets-prd.ignimgs.com/2026/12/17/ss-437540cf4ea0035d10614c90fade34233132dcb1-1920x1080-1797525899261.jpg",
+    "link": "https://www.ign.com/articles/inspired-by-red-dead-redemption-2-the-witcher-4-side-content",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "The Witcher 4 terá equipe só para atividades secundárias, inspirada em Red Dead Redemption 2",
+    "id": 4613,
+    "published_at": "2026-12-17T20:15:47Z",
+    "has_gallery": false
+  },
+  {
+    "category": "Games",
+    "excerpt": "O jogo da Ghost Town Games com a Hello Games é uma aventura de escape room para dois jogadores, em que cada um enxerga uma versão diferente do mesmo lugar.",
+    "has_body": true,
+    "has_summary": true,
+    "image": "https://www.videogameschronicle.com/files/2026/12/Stage-Fright-Hands-On-Screenshot-2.jpg",
+    "link": "https://www.videogameschronicle.com/features/overcooked-creators-next-delightful-co-op-game-stage-fright-feels-like-their-next-surprise-hit/",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "Stage Fright, novo coop dos criadores de Overcooked, coloca cada jogador em uma dimensão",
+    "id": 4614,
+    "published_at": "2026-12-17T20:15:47Z",
+    "has_gallery": false
+  },
+  {
+    "id": 4616,
+    "title": "Dylan O’Brien vai estrelar reboot de Magia Negra dirigido por Sam Raimi",
+    "excerpt": "Dylan O’Brien ficará à frente do elenco do reboot de Magia Negra, clássico de 1978 que será dirigido por Sam Raimi. O ator será o protagonista, embora os detalhes sobre seu papel ainda não tenham sido divulgados.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-17T20:13:13.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/dylan-obrien-vai-estrelar-reboot-de-magia-negra-dirigido-por-sam-raimi",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dylan-obrien-vai-estrelar-reboot-de-magia-negra-dirigido-por-sam-raimi-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4603,
     "title": "Greyhound 2 ganha primeiras imagens e data de estreia para 2027",
     "excerpt": "A sequência Greyhound 2, estrelada por Tom Hanks, teve suas primeiras imagens divulgadas e chegaráem 28 de maio de 2027. O filme dá continuidade à história do comandante Ernie Krause, apresentado no longa de 2020.",
@@ -70,6 +126,20 @@
     "has_gallery": false
   },
   {
+    "id": 4619,
+    "title": "DLC de The Witcher 3: Wild Hunt está disponível para Maestro",
+    "excerpt": "A Double Jack anunciou que Maestro de PS VR2 recebeu o DLC de The Witcher 3: Wild Hunt chamado “Songs of the Path”. Veja o trailer e os detalhes a seguir.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T19:18:29.000Z",
+    "link": "https://psxbrasil.com.br/dlc-de-the-witcher-3-wild-hunt-esta-disponivel-para-maestro",
+    "image": "https://i.ytimg.com/vi/BNwCP5yyVSE/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4594,
     "title": "Fan service no anime ainda interrompe histórias importantes",
     "excerpt": "O fan service no anime continua tirando o público de momentos dramáticos quando surge sem relação com a história.",
@@ -109,7 +179,13 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/riot-games-trabalha-em-ate-quatro-novos-jogos-e-atualiza-situacao-do-mmo-de-league-of-legends-cover-640x400.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Flow Games",
+        "url": "https://flowgames.gg/riot-games-trabalha-em-3-ou-4-jogos-novos"
+      }
+    ]
   },
   {
     "id": 4612,
@@ -202,6 +278,20 @@
     ]
   },
   {
+    "id": 4622,
+    "title": "Quem morre em Vingadores: Doutor Destino? Lista completa",
+    "excerpt": "O novo épico da Marvel transformou a Saga do Multiverso em um campo de batalha sem...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T18:26:00.000Z",
+    "link": "https://www.einerd.com/quem-morre-vingadores-doutor-destino",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/07/Destino-4-e1783449358639.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "category": "Games",
     "excerpt": "Os ingressos da apresentação final de A Painted Symphony acabaram rápido, e a Sandfall Interactive anunciou uma data extra em 28 de julho de 2028 no estádio francês.",
     "has_body": true,
@@ -227,6 +317,20 @@
     "title": "Company of Heroes: Definitive Edition chega ao PC em 11 de fevereiro de 2027",
     "id": 4581,
     "published_at": "2026-12-17T18:14:26Z",
+    "has_gallery": false
+  },
+  {
+    "id": 4624,
+    "title": "Demo de Stranger Than Heaven já está disponível; Sega também divulga canção tema completa em serviços de streaming",
+    "excerpt": "Dados da demo serão transferidas para o jogo quando ele foi lançado A demo de Stranger Than Heaven já está disponível para consoles Xbox Series S/X e PlayStation 5.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T18:09:37.000Z",
+    "link": "https://br.ign.com/stranger-than-heaven/158638/demo-de-stranger-than-heaven-ja-esta-disponivel-sega-tambem-divulga-cancao-tema-completa-em-servicos",
+    "image": "https://sm.ign.com/ign_br/gallery/s/stranger-t/stranger-than-heaven-xbox-presents-showcase-images_repm.jpg",
+    "has_body": false,
+    "has_summary": true,
     "has_gallery": false
   },
   {
@@ -993,20 +1097,6 @@
     "published_at": "2026-12-17T13:45:08.000Z",
     "link": "https://psxbrasil.com.br/ranking-de-venda-de-consoles-e-jogos-no-japao-entre-7-e-13-de-dezembro-de-2026",
     "image": "https://psxbrasil.com.br/wp-content/uploads/2026/08/attacktitan3.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4487,
-    "title": "Riot Games trabalha em 3 ou 4 jogos novos",
-    "excerpt": "Um rioter confirmou que a Riot Games trabalha em 3 ou 4 jogos, mesmo que eles corram o risco de não serem lançados. Entenda!",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T13:43:36.000Z",
-    "link": "https://flowgames.gg/riot-games-trabalha-em-3-ou-4-jogos-novos",
-    "image": "https://flowgames.gg/wp-content/uploads/2023/01/621799.jpeg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3250,34 +3340,6 @@
     "has_gallery": false
   },
   {
-    "id": 4058,
-    "title": "Fim de uma era? XBOX pode se separar da Microsoft em 2027?",
-    "excerpt": "Fim de uma era? XBOX pode se separar da Microsoft em 2027? Em um texto de previsão publicado nesta terça-feira (15), o chefe de análise de mercado da Alinea Analytics, Rhys Elliot, aposta que a Microsoft irá se separar.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T12:30:00.000Z",
-    "link": "https://canaltech.com.br/games/fim-de-uma-era-xbox-pode-se-separar-da-microsoft-em-2027",
-    "image": "https://tl.ctcdn.com.br/QOe4M84ZOSXVPTFB9ou-iOaQvec=/1200x675/smart/filters:format(webp):quality(85)/2457327d-b253-4aad-9cdf-b83f5831f011.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4059,
-    "title": "s&box passa a ser gratuito no Steam e dá acesso a centenas de jogos",
-    "excerpt": "s&box, o jogo sandbox da Facepunch Studios, passou a ser gratuito no Steam; foi lançado originalmente a 28 de abril de 2026 pelo estúdio responsável pelo Garry’s Mod e pelo Rust. Ler mais",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-16T12:26:40.000Z",
-    "link": "https://www.eurogamer.pt/sbox-passa-a-ser-gratuito-no-steam-e-da-acesso-a-centenas-de-jogos",
-    "image": "https://assetsio.gnwcdn.com/s%26box.webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Games",
     "excerpt": "Em entrevista após o The Game Awards 2026, diretores de The Witcher 4 disseram que a recepção de GTA 6 e a defesa dos jogos single-player mostraram que a equipe está no caminho certo.",
     "has_body": true,
@@ -3289,34 +3351,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "CD Projekt Red diz que sucesso do GTA 6 reforça confiança em The Witcher 4: \"ainda estamos vivos\"",
-    "has_gallery": false
-  },
-  {
-    "id": 4035,
-    "title": "Manni L. Perez já atuou em Jessica Jones antes de viver Lucia em GTA 6",
-    "excerpt": "Manni L. Perez já tinha passagens por séries conhecidas antes de assumir o papel de Lucia em GTA 6. A atriz apareceu em produções como Jessica Jones e Lei & Ordem: Unidade de Vítimas Especiais, em trabalhos que ajudaram.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T12:10:03.000Z",
-    "link": "https://criticalhits.com.br/games/manni-l-perez-ja-atuou-em-jessica-jones-antes-de-viver-lucia-em-gta-6",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/manni-l-perez-ja-atuou-em-jessica-jones-antes-de-viver-lucia-em-gta-6-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4036,
-    "title": "Warner anuncia adaptação de Lost Records: Bloom & Rage",
-    "excerpt": "Série terá a mesma história do jogo O post Warner anuncia adaptação de Lost Records: Bloom & Rage.",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T12:01:04.000Z",
-    "link": "https://meups.com.br/noticias/warner-anuncia-adaptacao-de-lost-records-bloom-rage",
-    "image": "https://meups.com.br/wp-content/uploads/2025/01/Lost-Records-Bloom-Rage.jpg",
-    "has_body": true,
-    "has_summary": true,
     "has_gallery": false
   },
   {
