@@ -344,7 +344,37 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 }
 
 /* A fonte às vezes parte a palavra no acento: "pr&eacute; mios", "vota&ccedil;&atilde; o", "dispon&iacute; vel". Recola só quando o pedaço seguinte não é palavra solta ou é sufixo típico; "j&aacute; est&aacute;", "chegar&aacute; no" e "ser&aacute; feita" mantêm o espaço. */ const ENTITY_SPLIT_SUFFIXES = new Set("mios mia mias vel veis rie ries ria rias rio rios cio cia cias ncia ncias gina ginas quina quinas cil ceis ltimo ltima ltimos ltimas fico fica ficos ficas pido pida pidos pidas pidamente ximo xima ximos ximas dia dias dio dios rea reas lise lises bito bita bitos bitas dito dita ditos ditas rito rita vido vida todo toda todos todas cie cies cula culo culas culos tulo tula tulos tulas nimo nima nimos nimas sica sico sicas sicos blico blica blicos blicas nico nica nicos nicas mida mido midas midos xito xita grafia grafias logia logias metro metros grafo grafa fonia scopia dade dades mente mento mentos amento amentos ador adora adores ado ada ados adas ido ida idos idas ando endo indo es ou eu ei ar er ir al el il ol am em ais eis ois uis mara mpada mica mico ntico ntica stico stica gico gica logo loga pria prio prias prios tima timo timas timos tica tico ticas ticos digo diga dulo dula camente vamente damente lmente rmente smente tamente velmente az ez iz oz uz poca pocas is ndice ndices ngulo ngulos nfase nfases rgão rgãos gua guas cone cones ndio ndios".split(" ")); const ENTITY_COMPLETE_WORDS = new Set("já está será até só após também você avô avó aí daí não irmã amanhã manhã maçã romã põe têm vêm dão são vão estão além através três mês português inglês francês japonês mãe pão mão chão irmão coração café chá sofá jacaré maré boné filé purê bebê cipó dominó paletó metrô robô vovô vovó açaí".split(" ")); const ENTITY_COMMON_WORDS = new Set("a e o as os de do da dos das em no na nos nas se que para com por pelo pela mais como mas ao aos um uma uns umas foi ser ter tem vai quer pode hoje bem mal sim vem cedo dele dela deles delas entre sobre desde quando onde muito pouco este esta esse essa isso isto ele ela eles elas meu minha seu sua novo nova grande outro outra mesmo mesma depois antes agora aqui ali".split(" ")); function shouldJoinEntitySplit(word, frag) { const w = word.toLowerCase(); const last = w.slice(-1); if (!last || !/[a-zà-ÿ]/.test(last)) return false; if (frag.length === 1) { if (!"aeiou".includes(frag)) return true; return "çãõ".includes(last) && !ENTITY_COMPLETE_WORDS.has(w); } if (last === "ç") return true; if (ENTITY_SPLIT_SUFFIXES.has(frag)) return !ENTITY_COMPLETE_WORDS.has(w); if ("âôãõ".includes(last) && frag.length <= 4 && !ENTITY_COMMON_WORDS.has(frag)) return true; return false; } function stripHtml(s) {
-  return decodeEntities(s.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim());
+  // Bloco de estilo/script nunca é texto da matéria: sem tirar o bloco
+  // inteiro antes, o CSS do widget da fonte (ex.: MeuPS, matéria 4187 em
+  // 16/12/2026) vazava como texto no corpo e nos Pontos principais.
+  const semCodigo = String(s || "").replace(/<(script|style|noscript|svg|iframe|template)[\s\S]*?<\/\1>/gi, " ");
+  return decodeEntities(semCodigo.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim());
+}
+/* Trava anti-código (Wagner, 16/12/2026): mesmo se um bloco de estilo
+   escapar da extração, ele não pode chegar ao leitor. Remove regras CSS
+   coladas no texto e reconhece parágrafo que é código, não matéria. */
+function stripCssRules(text) {
+  let t = String(text || "");
+  for (let i = 0; i < 4; i++) {
+    const antes = t;
+    t = t.replace(/@(?:font-face|media|keyframes|supports|import|charset)[^{;]*\{[\s\S]*?\}\s*\}?/gi, " ");
+    t = t.replace(/[.#][\w-]+(?:\s*[.#:*][\w-]*(?:\([^)]*\))?|\s+[a-z][\w-]*)*\s*\{[^{}]*\}/g, " ");
+    t = t.replace(/(?:^|\s)[a-z][\w-]*(?:\s*,\s*[.#a-z][\w-]*)*\s*\{[^{}]*:[^{}]*\}/gi, " ");
+    if (t === antes) break;
+  }
+  // Sobrou seletor quebrado (ex.: "*::before" partido): corta do primeiro
+  // marcador de código em diante, preservando a frase boa colada antes.
+  const corte = t.search(/(?:^|\s)[.#][\w-]+(?:[.#:\s*][\w*-]*)*\s*\{|@(?:font-face|media|keyframes|supports)|--[\w-]+\s*:|!important/);
+  if (corte > 0 && looksLikeCode(t.slice(corte))) t = t.slice(0, corte).trim();
+  return t;
+}
+function looksLikeCode(t) {
+  const s = String(t || "");
+  if (/!important|@font-face|@media|@keyframes|--[\w-]+\s*:|var\(--/.test(s)) return true;
+  if (/[.#][\w-]+\s*\{[^}]*:[^}]*\}/.test(s)) return true;
+  const braces = (s.match(/[{}]/g) || []).length;
+  const semis = (s.match(/;/g) || []).length;
+  return braces >= 2 && semis >= 3;
 }
 
 function decodeEntityTokens(s) { let out = String(s ?? ""); for (let i = 0; i < 3; i++) { const before = out; out = out.replace(/&(#x[0-9a-fA-F]+|#\d+|[A-Za-z][A-Za-z0-9]+);/g, (m, body) => { if (body[0] === "#") { const cp = body[1] === "x" || body[1] === "X" ? parseInt(body.slice(2), 16) : parseInt(body.slice(1), 10); return cp > 0 && cp < 0x110000 && !(cp >= 0xd800 && cp <= 0xdfff) ? String.fromCodePoint(cp) : m; } const v = NAMED_HTML_ENTITIES[body] ?? NAMED_HTML_ENTITIES[body.toLowerCase()]; return v === undefined ? m : v; }); if (out === before) break; } return out; } function decodeEntities(s) { const joined = String(s ?? "").replace(/([A-Za-zÀ-ÿ]+(?:&(?:[A-Za-z][A-Za-z0-9]*|#\d+|#x[0-9A-Fa-f]+);)+) +([a-zà-ÿ]{1,8})(?=[\s.,;:!?%)\]}"»'\-]|$)/g, (m, word, frag) => shouldJoinEntitySplit(decodeEntityTokens(word), frag) ? word + frag : m); const decoded = decodeEntityTokens(joined); return decoded.replace(/([A-Za-zÀ-ÿ]{1,20}) +([a-zà-ÿ]{1,8})(?=[\s.,;:!?%)\]}"»'\-]|$)/g, (m, word, frag) => shouldJoinDecodedSplit(word, frag) ? word + frag : m); } function shouldJoinDecodedSplit(word, frag) { const w = word.toLowerCase(); const last = w.slice(-1); if (!"áàâãéèêíïóôõúùüç".includes(last)) return false; if (w.length === 1) return ["poca","pocas","az","is","rie","ries","mios","vel","cio","ncia","rea","lise","bito","gua","xito","timo","til","nico","ndice","cone","ltimo","ltima"].includes(frag) || (frag.length === 1 && !"aeiou".includes(frag)); if (frag.length === 1) { if (!"aeiou".includes(frag)) return true; return "çãõ".includes(last) && !ENTITY_COMPLETE_WORDS.has(w); } if (last === "ç") return true; if (ENTITY_SPLIT_SUFFIXES.has(frag)) return !ENTITY_COMPLETE_WORDS.has(w); return false; } function tag(block, name) {
@@ -1342,14 +1372,14 @@ const BOILERPLATE_PARA_RES = [
   /^(?:por|fonte|via|com informa[cç][oõ]es de)\s*:[^\n]{0,80}$/i,
   /^(?:leia|confira|veja) tamb[eé]m\b/i,
 ];
-function cleanBoilerplate(text) { text = decodeEntities(text || "");
+function cleanBoilerplate(text) { text = stripCssRules(decodeEntities(text || ""));
   if (!text) return '';
   const paras = String(text).split(/\n\s*\n/).map((p) => {
     let x = p;
     for (const re of BOILERPLATE_RES) x = x.replace(re, ' ');
     x = x.replace(/\s+/g, ' ').replace(/\s+([.,;:!?])/g, '$1').trim();
     return x;
-  }).filter((p) => p && p.length > 2 && !BOILERPLATE_PARA_RES.some((re) => re.test(p)));
+  }).filter((p) => p && p.length > 2 && !looksLikeCode(p) && !BOILERPLATE_PARA_RES.some((re) => re.test(p)));
   return paras.join('\n\n');
 }
 function trimToSentence(text,max){const t=String(text||'').replace(/\s+/g,' ').trim();if(t.length<=max)return t;const cut=t.slice(0,max);const end=Math.max(cut.lastIndexOf('. '),cut.lastIndexOf('! '),cut.lastIndexOf('? '));if(end>max*0.45)return cut.slice(0,end+1);const sp=cut.lastIndexOf(' ');return (sp>0?cut.slice(0,sp):cut).replace(/[,;:]$/,'')+'.'}
@@ -1367,7 +1397,7 @@ function cleanFullEntry(f) { if(f.caption)f.caption=applyTextRules(f.caption); i
   const sumN = normText(f.summary);
   const seen = new Set();
   f.key_points = (Array.isArray(f.key_points) ? f.key_points : []).map((k) => completeSentence(cleanBoilerplate(k))).filter((k) => {
-    const n = normText(k); if (/NOME DO JOGO|VALOR COM DESCONTO/i.test(k) || (k.match(/R\$/g)||[]).length>=3) return false; if (!k || seen.has(n)) return false; seen.add(n);
+    const n = normText(k); if (/NOME DO JOGO|VALOR COM DESCONTO/i.test(k) || (k.match(/R\$/g)||[]).length>=3) return false; if (!k || looksLikeCode(k) || /^confira abaixo\b/i.test(k) || seen.has(n)) return false; seen.add(n);
     if (sumN && (sumN.includes(n) || n.includes(sumN))) return false;
     return true;
   });
@@ -1377,6 +1407,9 @@ function cleanFullEntry(f) { if(f.caption)f.caption=applyTextRules(f.caption); i
     if (sumN && (n === sumN || n.startsWith(sumN.slice(0, 120)) || sumN.startsWith(n.slice(0, 120)))) return false;
     return true;
   });
+  // Frase órfã no fim ("Confira abaixo...") quando o conteúdo abaixo dela
+  // era widget/código removido: não promete o que a página não mostra.
+  while (paras.length > 1 && /^confira abaixo\b/i.test(paras[paras.length - 1].trim())) paras.pop();
   f.body = paras.join('\n\n');
   if (f.body.replace(/\s/g, '').length < 240) f.body = ''; // curto demais: só resumo + fonte
   f._cleanChanged = JSON.stringify(f) !== before;
@@ -1450,6 +1483,7 @@ const BODY_JUNK_PATTERNS = [
 
 function isJunkParagraph(t) {
   if (!t || t.length < 50) return true;
+  if (looksLikeCode(t)) return true; // CSS/JS da fonte nunca é parágrafo
   if (t.startsWith("{") || t.includes("=>")) return true;
   if ((t.match(/ : /g) || []).length >= 2) return true; // lista de links relacionados
   return BODY_JUNK_PATTERNS.some((re) => re.test(t));
@@ -1571,6 +1605,7 @@ async function translateBodyToPt(bodyEn) {
 function buildKeyPoints(bodyPt) {
   const kps = [];
   for (const p of bodyPt.split("\n\n").slice(0, 3)) {
+    if (looksLikeCode(p)) continue;
     const first = (p.split(/(?<=[.!?])\s/)[0] || p).trim();
     if (first.length > 30) kps.push(first.length > 180 ? `${first.slice(0, 177).trimEnd()}…` : first);
   }
