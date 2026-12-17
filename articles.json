@@ -1,5 +1,19 @@
 [
   {
+    "id": 4416,
+    "title": "Mega Man Dual Override terá preço reduzido",
+    "excerpt": "A Capcom revelou um novo trailer, a data de lançamento, as edições e os preços para Mega Man: Dual Override. Ler mais",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T10:02:40.000Z",
+    "link": "https://www.eurogamer.pt/mega-man-dual-override-tera-preco-reduzido",
+    "image": "https://assetsio.gnwcdn.com/MM-Dual-Override-Date_12-16-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4406,
     "title": "Xiaomi Redmi Pad 3 revelado",
     "excerpt": "A Xiaomi vai lançar os telemóveis Redmi Note 18 na China dentro de dias, mas estes dispositivos não vão chegar sozinhos às lojas: no dia 18 de dezembro também vai lançar o Xiaomi Redmi Pad 3. Ler mais",
@@ -478,20 +492,6 @@
     ]
   },
   {
-    "id": 4412,
-    "title": "Mega Man: Dual Override tem data anunciada para 23 de abril no PlayStation",
-    "excerpt": "Mega Man: Dual Override tem pré-venda aberta por R$ 199,50 na PS Store O post Mega Man: Dual Override tem data anunciada para 23 de abril no PlayStation apareceu primeiro.",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T23:04:45.000Z",
-    "link": "https://meups.com.br/noticias/mega-man-dual-override-data-anunciada-23-de-abril",
-    "image": "https://i.ytimg.com/vi/AUZSv1OItPs/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4232,
     "title": "Mouse Logitech MX Master 3S funciona até sobre vidro e está com R$ 180 de desconto na Amazon",
     "excerpt": "Modelo sem fio tem cliques silenciosos, sensor de 8K DPI e bateria que dura até 70 dias",
@@ -862,20 +862,6 @@
     "has_gallery": false
   },
   {
-    "id": 4415,
-    "title": "Star Wars: KOTOR Remake ia ser removido dos Game Awards",
-    "excerpt": "Star Wars: Knights of the Old Republic foi novamente revelado aos jogadores, agora na segunda versão do projeto após passar da Aspyr para a Saber Interactive.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T19:28:30.000Z",
-    "link": "https://www.eurogamer.pt/star-wars-kotor-remake-ia-ser-removido-dos-game-awards",
-    "image": "https://assetsio.gnwcdn.com/KOTOR-Remake-Ann_12-10-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4190,
     "title": "DokeV, o próximo jogo do estúdio de Crimson Desert, chega em 2028",
     "excerpt": "Pearl Abyss publica trailer capturado na engine de DokeV e promete o jogo para 2028",
@@ -914,6 +900,20 @@
     "link": "https://br.ign.com/silver-palace/158598/silver-palace-mistura-combate-frenetico-com-parry-e-visual-steampunk-para-fisgar-fas-de-rpg-de-acao",
     "image": "https://sm.ign.com/ign_br/screenshot/default/3840x2160-v4_1gtb.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4426,
+    "title": "Gothic 1 Remake vendeu 1 milhão de cópias",
+    "excerpt": "A Alkimia Interactive está a comemorar um grande marco de vendas alcançado por Gothic Remake, lançado a 5 de junho de 2026 para PC, Xbox Series e PS5. Ler mais",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-16T19:13:20.000Z",
+    "link": "https://www.eurogamer.pt/gothic-1-remake-vendeu-1-milhao-de-copias",
+    "image": "https://assetsio.gnwcdn.com/images_zpGBV8x.jpeg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
