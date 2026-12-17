@@ -1,5 +1,47 @@
 [
   {
+    "id": 4653,
+    "title": "Hideo Kojima diz que OD – KNOCK “vai fazer você ter medo de batidas na porta”",
+    "excerpt": "O novo jogo de terror do Xbox está entrando na fase de refinamento.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T22:35:15.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/kojima-od-knock-terror",
+    "image": "https://i.ytimg.com/vi/eHCqxLtwy5g/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4654,
+    "title": "Como Treinar o Seu Dragão 2 dá mais espaço a Drago no live-action",
+    "excerpt": "Drago no live-action de Como Treinar o Seu Dragão 2 terá uma história mais desenvolvida, com entrada antecipada na trama e uma ligação maior com os outros personagens.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-17T22:27:53.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/como-treinar-o-seu-dragao-2-da-mais-espaco-a-drago-no-live-action",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/como-treinar-o-seu-dragao-2-da-mais-espaco-a-drago-no-live-action-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4655,
+    "title": "Guilherme Briggs e Duda Ribeiro dublarão Superman e Batman em Injustice 3",
+    "excerpt": "Vozes já interpretaram os mesmos personagens em animações da DC O post Guilherme Briggs e Duda Ribeiro dublarão Superman e Batman em Injustice 3 apareceu primeiro em.",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T22:18:32.000Z",
+    "link": "https://meups.com.br/noticias/guilherme-briggs-e-duda-ribeiro-injustice-3",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/INJUSTICE-3-DESTACADA.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4640,
     "title": "Filme de Outlast muda de estúdio e vai para a Neon, com roteirista dos jogos no roteiro",
     "excerpt": "O projeto anunciado em 2024 com a Lionsgate trocou de mãos. O produtor Roy Lee e o roteirista J.T. Petty seguem no filme, ainda sem diretor, elenco ou data.",
@@ -53,7 +95,13 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2025/10/Black-Myth-Wukong-FSR-4-Melhorias-Desempenho-640x400.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-com-ate-90-de-desconto-veja-lista-5"
+      }
+    ]
   },
   {
     "id": 4632,
@@ -118,6 +166,20 @@
     "has_gallery": false
   },
   {
+    "id": 4657,
+    "title": "Jogos de PS5 para 2027 são destaques de novo vídeo da Sony",
+    "excerpt": "Vídeo promocional da Sony lista alguns dos maiores lançamentos de PS5 para 2027, como os exclusivos God of War: Laufey e Until Dawn 2 O post Jogos de PS5 para 2027 são.",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T21:00:46.000Z",
+    "link": "https://meups.com.br/noticias/jogos-de-ps5-para-2027-destaques-video-da-sony",
+    "image": "https://i.ytimg.com/vi/wBrkvY-mpi0/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4625,
     "title": "Injustice 3 prepara novidades para janeiro de 2027",
     "excerpt": "Uma nova transmissão de Injustice 3 está prevista para janeiro de 2027, indicando que mais informações sobre o jogo serão divulgadas no próximo mês.",
@@ -155,6 +217,20 @@
     "published_at": "2026-12-17T20:34:11.000Z",
     "link": "https://br.ign.com/atomic-heart-the-cube/158642/atomic-heart-the-cube-tem-uma-otima-ideia-e-mais-umas-trinta-junto",
     "image": "https://sm.ign.com/ign_br/screenshot/default/1-23_j7kk.png",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4658,
+    "title": "Mega Man Dual Override ganha data para abril de 2027!",
+    "excerpt": "Veja o novo e empolgante trailer de Mega Man Dual Override",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T20:32:44.000Z",
+    "link": "https://flowgames.gg/mega-man-dual-override-ganha-data-para-abril-de-2027",
+    "image": "https://i.ytimg.com/vi/x0cOrVKVjN4/maxresdefault.jpg",
     "has_body": false,
     "has_summary": true,
     "has_gallery": false
@@ -390,20 +466,6 @@
     ]
   },
   {
-    "id": 4612,
-    "title": "Jogos para XBOX em oferta com até 90% de desconto – veja lista!",
-    "excerpt": "Os interessados já podem aproveitar as ofertas na loja do Xbox por tempo limitado e adquirir os jogos da lista de desejos",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-17T19:00:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-com-ate-90-de-desconto-veja-lista-5",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/06/control-resonant-2-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4596,
     "title": "April O’Neil ganha minissérie solo de As Tartarugas Ninja em 2027",
     "excerpt": "April O’Neil vai liderar uma minissérie solo de As Tartarugas Ninja em 2027. A história terá cinco edições e colocará a jornalista em uma missão para resgatar Baxter Stockman, um antigo inimigo, antes que o tempo acabe.",
@@ -480,20 +542,6 @@
     ]
   },
   {
-    "id": 4650,
-    "title": "Quem morre em Vingadores: Doutor Destino? Lista completa",
-    "excerpt": "O novo épico da Marvel transformou a Saga do Multiverso em um campo de batalha sem...",
-    "source": "EiNerd",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T18:26:00.000Z",
-    "link": "https://www.einerd.com/quem-morre-vingadores-doutor-destino",
-    "image": "https://www.einerd.com/wp-content/uploads/2026/07/Destino-4-e1783449358639.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Games",
     "excerpt": "Os ingressos da apresentação final de A Painted Symphony acabaram rápido, e a Sandfall Interactive anunciou uma data extra em 28 de julho de 2028 no estádio francês.",
     "has_body": true,
@@ -519,20 +567,6 @@
     "title": "Company of Heroes: Definitive Edition chega ao PC em 11 de fevereiro de 2027",
     "id": 4581,
     "published_at": "2026-12-17T18:14:26Z",
-    "has_gallery": false
-  },
-  {
-    "id": 4652,
-    "title": "Demo de Stranger Than Heaven já está disponível; Sega também divulga canção tema completa em serviços de streaming",
-    "excerpt": "Dados da demo serão transferidas para o jogo quando ele foi lançado A demo de Stranger Than Heaven já está disponível para consoles Xbox Series S/X e PlayStation 5.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T18:09:37.000Z",
-    "link": "https://br.ign.com/stranger-than-heaven/158638/demo-de-stranger-than-heaven-ja-esta-disponivel-sega-tambem-divulga-cancao-tema-completa-em-servicos",
-    "image": "https://sm.ign.com/ign_br/gallery/s/stranger-t/stranger-than-heaven-xbox-presents-showcase-images_repm.jpg",
-    "has_body": false,
-    "has_summary": true,
     "has_gallery": false
   },
   {
@@ -804,20 +838,6 @@
     "link": "https://flowgames.gg/dokev-finalmente-ganha-gameplay-e-mais-detalhes",
     "image": "https://i.ytimg.com/vi/wFZ0w9mhCec/maxresdefault.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4547,
-    "title": "China proíbe GTA 6 em sites de transmissão ao vivo, mas jogadores ainda encontram maneiras de contornar restrição",
-    "excerpt": "Alguns usavam jogos de palavras para contornar a censura chinesa",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T16:10:18.000Z",
-    "link": "https://br.ign.com/grand-theft-auto-vi/158630/china-proibe-gta-6-em-sites-de-transmissao-ao-vivo-mas-jogadores-ainda-encontram-maneiras-de-contorn",
-    "image": "https://sm.ign.com/ign_br/news/c/china-outr/china-outright-bans-gta-6-from-livestreaming-sites-but-playe_afp1.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3349,20 +3369,6 @@
     "published_at": "2026-12-16T14:07:06.000Z",
     "link": "https://meups.com.br/noticias/the-blood-of-dawnwalker-update-eliminar-crashes",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/The-Blood-of-Dawnwalker.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4077,
-    "title": "PS5 ganha novo update (e serve para quebrar pirataria)",
-    "excerpt": "A Sony está em uma corrida de correção de segurança no PS5 e o novo update de sistema é mais um antipirataria",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T14:04:51.000Z",
-    "link": "https://flowgames.gg/ps5-ganha-novo-update-e-serve-para-quebrar-pirataria",
-    "image": "https://flowgames.gg/wp-content/uploads/2025/03/sanju-pandita-G9UI8uFGRxY-unsplash-1.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
