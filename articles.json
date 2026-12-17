@@ -1,5 +1,33 @@
 [
   {
+    "id": 4348,
+    "title": "Melty Blood: Type Lumina passa de 700 mil cópias vendidas no mundo",
+    "excerpt": "O jogo de luta da Project Lumina somou mais 100 mil unidades desde dezembro de 2025, quando estava em 600 mil. Um novo título da série chega em abril de 2027.",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Melty-Blood-Tpe-Lumina-Sales_12-16-26.jpg",
+    "link": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-700000",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "category": "Games",
+    "has_body": true,
+    "has_summary": true,
+    "published_at": "2026-12-17T06:13:45Z",
+    "has_gallery": false
+  },
+  {
+    "id": 4349,
+    "title": "Adam Scott, de Ruptura, vai dar voz a um droide em Star Wars: Starfighter",
+    "excerpt": "Segundo o IGN, que cita o Deadline, o ator interpretará Ratchet, personagem novo no filme estrelado por Ryan Gosling. A estreia está marcada para 28 de maio de 2027.",
+    "image": "https://i.ytimg.com/vi/-2--8j4JRcI/maxresdefault.jpg",
+    "link": "https://www.ign.com/articles/adam-scott-lands-voice-over-role-for-droid-in-star-wars-starfighter",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "category": "Games",
+    "has_body": true,
+    "has_summary": true,
+    "published_at": "2026-12-17T06:13:45Z",
+    "has_gallery": false
+  },
+  {
     "id": 4340,
     "title": "Veja o trailer de lançamento do DLC “Insurreição Sangrenta” de Nioh 3; patch notes",
     "excerpt": "A Koei Tecmo anunciou que o DLC “Insurreição Sangrenta” (Bloody Insurrection) de Nioh 3 está disponível. Veja o trailer de lançamento e os detalhes a seguir.",
@@ -11,7 +39,17 @@
     "image": "https://i.ytimg.com/vi/NrDQ6tjhc9E/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/veja-o-trailer-de-lancamento-de-armatus"
+      },
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/veja-o-trailer-de-lancamento-de-sanitarium-enhanced-ja-disponivel"
+      }
+    ]
   },
   {
     "id": 4341,
@@ -25,21 +63,13 @@
     "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/The-Legend-of-Heroes-Trails-beyond-the-Horizon-II_2026_12-17-26_001.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4342,
-    "title": "Remakes de The Legend of Heroes: Trails in the Sky the 3rd e Trails from Zero são anunciados",
-    "excerpt": "A Falcom anunciou que deu sinal verde para remakes completos de The Legend of Heroes: Trails in the Sky the 3rd e The Legend of Heroes: Trails from Zero.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T05:08:57.000Z",
-    "link": "https://psxbrasil.com.br/remakes-de-the-legend-of-heroes-trails-in-the-sky-the-3rd-e-trails-from-zero-sao-anunciados",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/Trails-3rd-Zero-Remakes-Ann_12-17-26.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/remakes-de-the-legend-of-heroes-trails-in-the-sky-the-3rd-e-trails-from-zero-sao-anunciados"
+      }
+    ]
   },
   {
     "id": 4343,
@@ -326,6 +356,20 @@
         "url": "https://criticalhits.com.br/dicas/link-start-codigos-dezembro-2026"
       }
     ]
+  },
+  {
+    "id": 4353,
+    "title": "Mega Man: Dual Override tem data anunciada para 23 de abril no PlayStation",
+    "excerpt": "Mega Man: Dual Override tem pré-venda aberta por R$ 199,50 na PS Store O post Mega Man: Dual Override tem data anunciada para 23 de abril no PlayStation apareceu primeiro.",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-16T23:04:45.000Z",
+    "link": "https://meups.com.br/noticias/mega-man-dual-override-data-anunciada-23-de-abril",
+    "image": "https://i.ytimg.com/vi/AUZSv1OItPs/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 4232,
@@ -698,20 +742,6 @@
     "has_gallery": false
   },
   {
-    "id": 4347,
-    "title": "Star Wars: KOTOR Remake ia ser removido dos Game Awards",
-    "excerpt": "Star Wars: Knights of the Old Republic foi novamente revelado aos jogadores, agora na segunda versão do projeto após passar da Aspyr para a Saber Interactive.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T19:28:30.000Z",
-    "link": "https://www.eurogamer.pt/star-wars-kotor-remake-ia-ser-removido-dos-game-awards",
-    "image": "https://assetsio.gnwcdn.com/KOTOR-Remake-Ann_12-10-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4190,
     "title": "DokeV, o próximo jogo do estúdio de Crimson Desert, chega em 2028",
     "excerpt": "Pearl Abyss publica trailer capturado na engine de DokeV e promete o jogo para 2028",
@@ -750,6 +780,20 @@
     "link": "https://br.ign.com/silver-palace/158598/silver-palace-mistura-combate-frenetico-com-parry-e-visual-steampunk-para-fisgar-fas-de-rpg-de-acao",
     "image": "https://sm.ign.com/ign_br/screenshot/default/3840x2160-v4_1gtb.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4356,
+    "title": "Gothic 1 Remake vendeu 1 milhão de cópias",
+    "excerpt": "A Alkimia Interactive está a comemorar um grande marco de vendas alcançado por Gothic Remake, lançado a 5 de junho de 2026 para PC, Xbox Series e PS5. Ler mais",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-16T19:13:20.000Z",
+    "link": "https://www.eurogamer.pt/gothic-1-remake-vendeu-1-milhao-de-copias",
+    "image": "https://assetsio.gnwcdn.com/images_zpGBV8x.jpeg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -864,26 +908,6 @@
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 4169,
-    "title": "Veja o trailer de lançamento de Armatus",
-    "excerpt": "A publisher Fictions e a desenvolvedora Counterplay Games divulgaram um novo trailer do jogo de tiro em terceira pessoa roguelite Armatus.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-16T18:36:11.000Z",
-    "link": "https://psxbrasil.com.br/veja-o-trailer-de-lancamento-de-armatus",
-    "image": "https://i.ytimg.com/vi/wHS8FhjKEo0/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "PSX Brasil",
-        "url": "https://psxbrasil.com.br/veja-o-trailer-de-lancamento-de-sanitarium-enhanced-ja-disponivel"
-      }
-    ]
   },
   {
     "id": 4170,
