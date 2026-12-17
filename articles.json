@@ -11,7 +11,13 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/nintendo-switch-2-assume-5o-lugar-em-ritmo-de-vendas-nos-eua-featured.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/nintendo-switch-2-e-a-5a-consola-que-mais-rapidamente-vende-nos-eua"
+      }
+    ]
   },
   {
     "id": 4555,
@@ -84,15 +90,15 @@
     "has_gallery": false
   },
   {
-    "id": 4543,
-    "title": "Nintendo Switch 2 é a 5ª consola que mais rapidamente vende nos EUA",
-    "excerpt": "A Circana revelou que a Nintendo Switch 2 vende a um ritmo superior à grande maioria das consolas, nos Estados Unidos. Ler mais",
-    "source": "Eurogamer PT",
+    "id": 4561,
+    "title": "House of Ashur ganha segunda temporada no MGM+",
+    "excerpt": "Spartacus: House of Ashur terá uma segunda temporada no MGM+, depois de a Starz desistir de continuar a produção. A mudança também levará para o novo serviço as temporadas anteriores da franquia Spartacus. Steven S.",
+    "source": "Critical Hits",
     "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T16:14:10.000Z",
-    "link": "https://www.eurogamer.pt/nintendo-switch-2-e-a-5a-consola-que-mais-rapidamente-vende-nos-eua",
-    "image": "https://assetsio.gnwcdn.com/Switch-2-Bundle-Japan_10-05-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "category": "Séries",
+    "published_at": "2026-12-17T16:16:37.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/house-of-ashur-ganha-segunda-temporada-no-mgm",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/house-of-ashur-ganha-segunda-temporada-no-mgm-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
