@@ -1,15 +1,71 @@
 [
   {
-    "id": 4979,
-    "title": "Diz o que vais jogar neste fim de semana",
-    "excerpt": "O fim de semana está aí e com ele aquela sensação de alívio depois de uma longa semana de trabalho duro. Agora é tempo de abrandar o ritmo, deixar o stress de lado e fazer o que muitos de nós mais gostamos: jogar.",
-    "source": "Eurogamer PT",
+    "id": 4986,
+    "title": "Epic Games Store remove Palworld e atrapalha crossover com Fortnite",
+    "excerpt": "Epic Games retira Palworld de sua loja, cancela crossover com Fortnite e anuncia reembolso integral para os jogadores afetados.",
+    "source": "MeuPS",
     "source_br": true,
     "category": "Games",
-    "published_at": "2026-12-18T11:00:50.000Z",
-    "link": "https://www.eurogamer.pt/diz-o-que-vais-jogar-neste-fim-de-semana-148",
-    "image": "https://assetsio.gnwcdn.com/Eurogamer_9JYUhFQ.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "published_at": "2026-12-18T11:36:21.000Z",
+    "link": "https://meups.com.br/noticias/epic-game-store-remove-palworld",
+    "image": "https://meups.com.br/wp-content/uploads/2024/09/Palworld-no-PS5.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4987,
+    "title": "Modo offline do Steam agora pode ser ativado sem uma conexão com a internet",
+    "excerpt": "A Valve finalmente atendeu a uma reclamação bastante antiga dos usuários do Steam",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T11:32:58.000Z",
+    "link": "https://www.adrenaline.com.br/games/modo-offline-do-steam-agora-pode-ser-ativado-sem-uma-conexao-com-a-internet",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Steam-Jogos-IA-Catalogo-01-640x400.jpeg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4988,
+    "title": "Vehicles in GTA 6",
+    "excerpt": "Confira a matéria completa na fonte original, o link está no final desta página.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T11:27:07.000Z",
+    "link": "https://br.ign.com/grand-theft-auto-vi/158657/vehicles-in-gta-6",
+    "image": "https://sm.ign.com/ign_br/gallery/v/vehicles-i/vehicles-in-gta-6_1rme.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4989,
+    "title": "Bug em GTA 6 permite que jogadores registrem permanentemente um tanque ou qualquer outro veículo restrito",
+    "excerpt": "Nesta semana, começaram a surgir vídeos de jogadores de GTA 6 conseguindo, de alguma forma, registrar tanques, barcos e outros veículos que normalmente são proibidos nas garagens.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T11:27:07.000Z",
+    "link": "https://br.ign.com/grand-theft-auto-vi/158656/bug-em-gta-6-permite-que-jogadores-registrem-permanentemente-um-tanque-ou-qualquer-outro-veiculo-res",
+    "image": "https://sm.ign.com/ign_br/news/g/gta-6-expl/gta-6-exploit-lets-you-permanently-register-a-tank-or-any-ot_k7ft.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4990,
+    "title": "Manor Lords está chegando ao clímax: novo mapa e propriedades estão \"quase prontos\" no jogo de estratégia",
+    "excerpt": "Alianças com rivais, propriedades rurais e novas regras comerciais A Slavic Magic anunciou mudanças experimentais no sistema de combustível e um novo tipo de cultivo.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T11:00:27.000Z",
+    "link": "https://br.ign.com/manor-lords/158639/manor-lords-esta-chegando-ao-climax-novo-mapa-e-propriedades-estao-quase-prontos-no-jogo-de-estrateg",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_qdw8.jpg",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -24,6 +80,20 @@
     "link": "https://www.eurogamer.pt/tekken-x-nike-chegou-as-lojas",
     "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-12-18%2C-a%CC%80s-10.54.46.png?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4992,
+    "title": "Konosuba num RPG gratuito em 2027",
+    "excerpt": "A Kadokawa anunciou que KONOSUBA – God’s Blessing on This Wonderful World! Prosperity to This Beloved Town! chegará ao Japão em fevereiro para PC, iOS e Android, como um “RPG de vida problemática” grátis de jogar.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-18T10:43:10.000Z",
+    "link": "https://www.eurogamer.pt/konosuba-num-rpg-gratuito-em-2027",
+    "image": "https://assetsio.gnwcdn.com/KONOSUBA-Mobile-Dated_12-17-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -211,6 +281,20 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "published_at": "2026-12-18T04:12:40Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4994,
+    "title": "SNK abre votação para fãs escolherem personagem DLC de Fatal Fury: City of the Wolves",
+    "excerpt": "A SNK abriu uma votação para que os fãs possam escolher qual deve ser um personagem DLC para Fatal Fury: City of the Wolves. Como anunciado anteriormente, a Temporada 4 já foi confirmada para o jogo.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T04:11:04.000Z",
+    "link": "https://psxbrasil.com.br/snk-abre-votacao-para-fas-escolherem-personagem-dlc-de-fatal-fury-city-of-the-wolves",
+    "image": "https://i.ytimg.com/vi/Twl8uSPBR2I/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -422,6 +506,20 @@
     "has_gallery": false
   },
   {
+    "id": 4995,
+    "title": "Jogos de PC em oferta de Natal na Nuuvem; até 91% de desconto e cupom limitado",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-17T23:22:14.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-de-natal-na-nuuvem-ate-91-de-desconto-e-cupom-limitado",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/05/007-First-Light-Gameplay-60-FPS-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4659,
     "title": "Michael Gandolfini entra na 2ª temporada de Margô Está em Apuros",
     "excerpt": "A série Margô Está em Apuros terá Michael Gandolfini no elenco recorrente de sua 2ª temporada, mas ainda não revelou qual personagem o ator vai interpretar.",
@@ -480,6 +578,10 @@
       {
         "source": "Adrenaline",
         "url": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-com-ate-90-de-desconto-veja-lista-5"
+      },
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/diz-o-que-vais-jogar-neste-fim-de-semana-148"
       }
     ]
   },
