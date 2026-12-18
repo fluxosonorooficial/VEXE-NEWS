@@ -33,7 +33,7 @@
     "excerpt": "A temporada final de Avatar: O Último Mestre do Ar chega à Netflix em 2027.",
     "source": "Critical Hits",
     "source_br": true,
-    "category": "Filmes",
+    "category": "Séries",
     "published_at": "2026-12-18T01:44:00.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/avatar-o-ultimo-mestre-do-ar-estreia-temporada-final-em-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/avatar-o-ultimo-mestre-do-ar-estreia-temporada-final-em-2027-featured-scaled.jpg",
@@ -158,20 +158,6 @@
     ]
   },
   {
-    "id": 4677,
-    "title": "PRAGMATA pode ter sequência e produtor espera que não demore seis anos para sair",
-    "excerpt": "A Capcom ainda não confirmou um novo PRAGMATA, mas o produtor Naoto Oyama admite que o jogo pode ter continuação. Ele disse isso em uma conversa com o GamesRadar+.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T23:52:00.000Z",
-    "link": "https://www.eurogamer.pt/pragmata-pode-ter-sequela-e-produtor-espera-que-nao-demore-seis-anos-a-sair",
-    "image": "https://assetsio.gnwcdn.com/Pragmata_VRWPXUb.webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4678,
     "title": "Produtor de PRAGMATA vê potencial para uma sequência e brinca sobre seis anos de espera",
     "excerpt": "Naoto Oyama garante que não se arrepende do final do primeiro jogo.",
@@ -183,7 +169,13 @@
     "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/pragmata-produtor-possibilidade-sequencia-e1797551317997.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/pragmata-pode-ter-sequela-e-produtor-espera-que-nao-demore-seis-anos-a-sair"
+      }
+    ]
   },
   {
     "id": 4679,
@@ -195,20 +187,6 @@
     "published_at": "2026-12-17T23:42:02.000Z",
     "link": "https://www.gamevicio.com/noticias/2026/12/sony-ps5-100-milhoes-vendas-sem-pressa-ps6",
     "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/CEO-da-Sony-diz-que-PS5-vai-bem-demais-para-a-empresa-apressar-a-chegada-do-PS6-scaled-e1797550757482.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4730,
-    "title": "Jogos de PC em oferta de Natal na Nuuvem; até 91% de desconto e cupom limitado",
-    "excerpt": "",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-17T23:22:14.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-de-natal-na-nuuvem-ate-91-de-desconto-e-cupom-limitado",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/05/007-First-Light-Gameplay-60-FPS-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -237,6 +215,20 @@
     "published_at": "2026-12-17T23:07:42.000Z",
     "link": "https://br.ign.com/descontos/158645/dicas-essenciais-para-sobreviver-no-game-manual-oficial-ilustrado-de-minecraft-esta-disponivel-para",
     "image": "https://sm.ign.com/ign_br/news/m/minecraft-/minecraft-beat-itself-after-nearly-2-billion-simulated-years_u65n.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4737,
+    "title": "The Game Awards 2026 ultrapassa os 200 milhões em direto pela primeira vez",
+    "excerpt": "A edição de 2026 dos The Game Awards chegou aos 205 milhões de livestreams em todo o mundo. Os números foram divulgados pela organização, uma semana depois da gala de 10 de dezembro.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T23:00:40.000Z",
+    "link": "https://www.eurogamer.pt/the-game-awards-2026-ultrapassa-os-200-milhoes-em-direto-pela-primeira-vez",
+    "image": "https://assetsio.gnwcdn.com/e1aab280-tga26_stats_web.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -408,20 +400,6 @@
     "has_gallery": false
   },
   {
-    "id": 4733,
-    "title": "Deadpool e Wolverine estão em Vingadores: Doutor Destino?",
-    "excerpt": "Com o filme já em cartaz, a participação de Ryan Reynolds e Hugh Jackman foi confirmada...",
-    "source": "EiNerd",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T21:20:00.000Z",
-    "link": "https://www.einerd.com/deadpool-wolverine-vingadores-doutor-destino",
-    "image": "https://www.einerd.com/wp-content/uploads/2025/07/X-Men-e1786454150749.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4634,
     "title": "PlayStation lista os jogos de PS5 mais aguardados para 2027",
     "excerpt": "A PlayStation liberou uma lista com os jogos de PlayStation 5 mais aguardados que serão lançados em 2027. Confira os detalhes a seguir.",
@@ -451,20 +429,6 @@
     "published_at": "2026-12-17T21:03:09.000Z",
     "link": "https://www.adrenaline.com.br/games/sony-nao-tem-nenhuma-pressa-para-lancar-o-playstation-6-ps6",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/10/ps6-pode-custar-mais-de-us-1-000-e-transformar-console-em-produto-de-luxo-cover-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4734,
-    "title": "Jogos de PS5 para 2027 são destaques de novo vídeo da Sony",
-    "excerpt": "Vídeo promocional da Sony lista alguns dos maiores lançamentos de PS5 para 2027, como os exclusivos God of War: Laufey e Until Dawn 2",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T21:00:46.000Z",
-    "link": "https://meups.com.br/noticias/jogos-de-ps5-para-2027-destaques-video-da-sony",
-    "image": "https://i.ytimg.com/vi/wBrkvY-mpi0/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -507,20 +471,6 @@
     "published_at": "2026-12-17T20:34:11.000Z",
     "link": "https://br.ign.com/atomic-heart-the-cube/158642/atomic-heart-the-cube-tem-uma-otima-ideia-e-mais-umas-trinta-junto",
     "image": "https://sm.ign.com/ign_br/screenshot/default/1-23_j7kk.png",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4735,
-    "title": "Mega Man Dual Override ganha data para abril de 2027!",
-    "excerpt": "Veja o novo e empolgante trailer de Mega Man Dual Override",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T20:32:44.000Z",
-    "link": "https://flowgames.gg/mega-man-dual-override-ganha-data-para-abril-de-2027",
-    "image": "https://i.ytimg.com/vi/x0cOrVKVjN4/maxresdefault.jpg",
     "has_body": false,
     "has_summary": true,
     "has_gallery": false
@@ -756,6 +706,20 @@
     ]
   },
   {
+    "id": 4744,
+    "title": "Jogos para Xbox em oferta com até 90% de desconto – veja lista!",
+    "excerpt": "Os interessados já podem aproveitar as ofertas na loja do Xbox por tempo limitado e adquirir os jogos da lista de desejos",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-17T19:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-com-ate-90-de-desconto-veja-lista-5",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/06/control-resonant-2-640x400.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4596,
     "title": "April O’Neil ganha minissérie solo de As Tartarugas Ninja em 2027",
     "excerpt": "April O’Neil vai liderar uma minissérie solo de As Tartarugas Ninja em 2027. A história terá cinco edições e colocará a jornalista em uma missão para resgatar Baxter Stockman, um antigo inimigo, antes que o tempo acabe.",
@@ -844,6 +808,20 @@
         "url": "https://www.eurogamer.pt/the-game-awards-2026-ultrapassa-os-200-milhoes-em-direto-pela-primeira-vez"
       }
     ]
+  },
+  {
+    "id": 4746,
+    "title": "Quem morre em Vingadores: Doutor Destino? Lista completa",
+    "excerpt": "O novo épico da Marvel transformou a Saga do Multiverso em um campo de batalha sem...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T18:26:00.000Z",
+    "link": "https://www.einerd.com/quem-morre-vingadores-doutor-destino",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/07/Destino-4-e1783449358639.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "category": "Games",
@@ -2398,6 +2376,10 @@
       {
         "source": "Canaltech",
         "url": "https://canaltech.com.br/games/ridge-racer-2-de-fliperama-chega-aos-consoles-pela-1-vez-apos-32-anos"
+      },
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/ridge-racer-2-pela-primeira-vez-nas-consolas"
       }
     ]
   },
@@ -2828,20 +2810,6 @@
     "has_gallery": false
   },
   {
-    "id": 4170,
-    "title": "Ridge Racer 2 pela primeira vez nas consoles",
-    "excerpt": "Arcade Archives 2 Ridge Racer 2 é o próximo lançamento da Hamster Corporation na sua linha através da qual apresenta nas plataformas modernas alguns clássicos perdidos de anteriores gerações.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T18:34:00.000Z",
-    "link": "https://www.eurogamer.pt/ridge-racer-2-pela-primeira-vez-nas-consolas",
-    "image": "https://assetsio.gnwcdn.com/Arcade-Archives-RR2_12-16-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4183,
     "title": "Gothic 1 Remake alcança 1 milhão de unidades vendidas",
     "excerpt": "A publisher THQ Nordic e a desenvolvedora Alkimia Interactive anunciaram que as vendas totais de Gothic 1 Remake ultrapassaram 1 milhão de unidades.",
@@ -2927,20 +2895,6 @@
     "published_at": "2026-12-16T18:05:31.000Z",
     "link": "https://psxbrasil.com.br/novo-trailer-de-warhammer-40000-dark-heresy-introduz-touma-ortos",
     "image": "https://i.ytimg.com/vi/KFTgJ3wzB_8/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4139,
-    "title": "EXODUS ultrapassa 1 milhão de adições à lista de desejos e 650 mil downloads da demo",
-    "excerpt": "A Wizards of the Coast e a Archetype Entertainment anunciaram que EXODUS ultrapassou a marca de 1 milhão de adições à lista de desejos, com mais de 650 mil downloads da demo em menos de uma semana.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T17:43:47.000Z",
-    "link": "https://psxbrasil.com.br/exodus-ultrapassa-1-milhao-de-adicoes-a-lista-de-desejos-e-650-mil-downloads-da-demo",
-    "image": "https://i.ytimg.com/vi/S6K7R7AOAfU/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
