@@ -1,5 +1,33 @@
 [
   {
+    "category": "Games",
+    "excerpt": "Satoru Nihei afirmou que, se houver outro Onimusha, a ideia é preservar os elementos centrais da série e criar uma experiência nova ao redor deles. Nenhuma sequência foi anunciada.",
+    "has_body": true,
+    "has_summary": true,
+    "id": 5008,
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/40e49fbd098140a69e897dcce736cba5eae8662f/ss_40e49fbd098140a69e897dcce736cba5eae8662f.1920x1080.jpg?t=1797296491",
+    "link": "https://www.gamespot.com/articles/onimusha-way-of-the-sword-director-is-already-thinking-about-what-comes-next/",
+    "published_at": "2026-12-18T12:14:48Z",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "Diretor de Onimusha: Way of the Sword quer manter a manopla em um possível próximo jogo",
+    "has_gallery": false
+  },
+  {
+    "id": 5010,
+    "title": "Novo jogo Yu Hakusho anunciado",
+    "excerpt": "Os responsáveis pela propriedade Yu Hakusho revelaram que estão a produzir um novo jogo baseado nesta franquia.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T12:14:20.000Z",
+    "link": "https://www.eurogamer.pt/novo-jogo-yu-yu-hakusho-anunciado",
+    "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-12-18%2C-a%CC%80s-12.08.51.png?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4996,
     "title": "GTA 6 pode ganhar expansões de mapa, mas pistas não confirmam DLC",
     "excerpt": "Pistas encontradas em GTA 6 levaram jogadores a especular sobre expansões de mapa, embora a Rockstar Games não tenha confirmado nenhum conteúdo adicional.",
@@ -14,16 +42,16 @@
     "has_gallery": false
   },
   {
-    "id": 4997,
-    "title": "Sony mostra lista de 19 jogos que vão chegar à PS5 em 2027",
-    "excerpt": "A Sony publicou um trailer com 19 jogos previstos para o PS5 em 2027. A maioria é de editoras third-party e serão lançados também noutras plataformas, mas a lista inclui também alguns jogos exclusivos para o console.",
-    "source": "Eurogamer PT",
+    "id": 5011,
+    "title": "Square Up – Códigos (Dezembro 2026)",
+    "excerpt": "Square Up é um jogo de arena caótico no Roblox, ambientado nas ruas do Brooklyn, onde os jogadores enfrentam uns aos outros e podem roubar dinheiro dos rivais.",
+    "source": "Critical Hits",
     "source_br": true,
     "category": "Games",
-    "published_at": "2026-12-18T12:08:40.000Z",
-    "link": "https://www.eurogamer.pt/sony-mostra-lista-de-19-jogos-que-vao-chegar-a-ps5-em-2027",
-    "image": "https://assetsio.gnwcdn.com/PlayStation.jpeg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
+    "published_at": "2026-12-18T12:08:43.000Z",
+    "link": "https://criticalhits.com.br/dicas/square-up-codigos-dezembro-2026",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/square-up-codigos-dezembro-2026-featured.jpg",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -356,6 +384,20 @@
     "has_gallery": false
   },
   {
+    "id": 5017,
+    "title": "SNK abre votação para fãs escolherem personagem DLC de Fatal Fury: City of the Wolves",
+    "excerpt": "A SNK abriu uma votação para que os fãs possam escolher qual deve ser um personagem DLC para Fatal Fury: City of the Wolves. Como anunciado anteriormente, a Temporada 4 já foi confirmada para o jogo.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T04:11:04.000Z",
+    "link": "https://psxbrasil.com.br/snk-abre-votacao-para-fas-escolherem-personagem-dlc-de-fatal-fury-city-of-the-wolves",
+    "image": "https://i.ytimg.com/vi/Twl8uSPBR2I/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4766,
     "title": "Demo de Ace Combat 8: Wings of Theve está disponível",
     "excerpt": "A Bandai Namco anunciou que uma demo de Ace Combat 8: Wings of Theve está disponível. Veja um trailer e os detalhes a seguir. [PS Store BR] ACE COMBAT 8: WINGS OF THEVE – DEMO Descrição: Jogue o começo do Modo Campanha.",
@@ -562,6 +604,20 @@
     "has_gallery": false
   },
   {
+    "id": 5018,
+    "title": "Jogos de PC em oferta de Natal na Nuuvem; até 91% de desconto e cupom limitado",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-17T23:22:14.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-de-natal-na-nuuvem-ate-91-de-desconto-e-cupom-limitado",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/05/007-First-Light-Gameplay-60-FPS-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4659,
     "title": "Michael Gandolfini entra na 2ª temporada de Margô Está em Apuros",
     "excerpt": "A série Margô Está em Apuros terá Michael Gandolfini no elenco recorrente de sua 2ª temporada, mas ainda não revelou qual personagem o ator vai interpretar.",
@@ -760,20 +816,6 @@
     "has_gallery": false
   },
   {
-    "id": 5007,
-    "title": "Deadpool e Wolverine estão em Vingadores: Doutor Destino?",
-    "excerpt": "Com o filme já em cartaz, a participação de Ryan Reynolds e Hugh Jackman foi confirmada...",
-    "source": "EiNerd",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T21:20:00.000Z",
-    "link": "https://www.einerd.com/deadpool-wolverine-vingadores-doutor-destino",
-    "image": "https://www.einerd.com/wp-content/uploads/2025/07/X-Men-e1786454150749.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4634,
     "title": "PlayStation lista os jogos de PS5 mais aguardados para 2027",
     "excerpt": "A PlayStation liberou uma lista com os jogos de PlayStation 5 mais aguardados que serão lançados em 2027. Confira os detalhes a seguir.",
@@ -790,6 +832,10 @@
       {
         "source": "MeuPS",
         "url": "https://meups.com.br/noticias/jogos-de-ps5-para-2027-destaques-video-da-sony"
+      },
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/sony-mostra-lista-de-19-jogos-que-vao-chegar-a-ps5-em-2027"
       }
     ]
   },
@@ -1739,7 +1785,7 @@
     "excerpt": "A Nippon Ichi Software anunciou Storybook Séries: The Liar Princess / The Cruel King, um pacote que inclui The Liar Princess and the Blind Prince e The Cruel King and the Great Hero.",
     "source": "PSX Brasil",
     "source_br": true,
-    "category": "Games",
+    "category": "Séries",
     "published_at": "2026-12-17T14:56:22.000Z",
     "link": "https://psxbrasil.com.br/storybook-series-the-liar-princess-the-cruel-king-e-anunciado-para-ps5",
     "image": "https://i.ytimg.com/vi/pjpbCkoQMUM/maxresdefault.jpg",
@@ -3606,40 +3652,6 @@
     "has_gallery": false
   },
   {
-    "id": 4096,
-    "title": "Jogos novos do Steam ocuparam somente 10% do tempo dos usuários em 2026",
-    "excerpt": "Games com oito anos de idade ou mais foram os mais populares entre o público de Steam no último ano",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T14:29:17.000Z",
-    "link": "https://www.adrenaline.com.br/games/jogos-novos-do-steam-ocuparam-somente-10-do-tempo-dos-usuarios-em-2026",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/10/Steam-Recorde-Arrecadao-2026-01-640x400.jpeg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "GameVicio",
-        "url": "https://www.gamevicio.com/noticias/2026/12/steam-replay-2026-tempo-jogo-lancamentos"
-      }
-    ]
-  },
-  {
-    "id": 4108,
-    "title": "Trama de Dead Rising Wreckoning pode ter vazado",
-    "excerpt": "Confira possíveis detalhes da narrativa de Dead Rising Wreckoning",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T14:22:33.000Z",
-    "link": "https://flowgames.gg/dead-rising-wreckoning-narrativa-vazada-rumor",
-    "image": "https://i.ytimg.com/vi/_UU6jW0ZY7E/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Games",
     "excerpt": "Em entrevista de bastidores, a Pocketpair mostrou novas imagens de Palworld: Palfarm e detalhou a vida tranquila nas Ilhas Palpagos, com decoração temática, rostos conhecidos e relacionamentos com moradores.",
     "has_body": true,
@@ -4062,7 +4074,7 @@
   {
     "id": 3151,
     "title": "CEO da Bandai Namco explica crossplay inédito da FromSoftware e fala do filme de Elden Ring",
-    "excerpt": "Não Udagawa detalhou por que Armored Core: Prisoner's Vigil terá crossplay, comentou o remake de Tales of the Abyss e disse que o filme de Elden Ring, previsto para 2028, pode ser visto por quem nunca jogou.",
+    "excerpt": "Nao Udagawa detalhou por que Armored Core: Prisoner's Vigil terá crossplay, comentou o remake de Tales of the Abyss e disse que o filme de Elden Ring, previsto para 2028, pode ser visto por quem nunca jogou.",
     "category": "Filmes",
     "source": "VEXGAME NEWS",
     "source_br": false,
