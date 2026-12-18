@@ -1,5 +1,61 @@
 [
   {
+    "id": 4979,
+    "title": "Diz o que vais jogar neste fim de semana",
+    "excerpt": "O fim de semana está aí e com ele aquela sensação de alívio depois de uma longa semana de trabalho duro. Agora é tempo de abrandar o ritmo, deixar o stress de lado e fazer o que muitos de nós mais gostamos: jogar.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T11:00:50.000Z",
+    "link": "https://www.eurogamer.pt/diz-o-que-vais-jogar-neste-fim-de-semana-148",
+    "image": "https://assetsio.gnwcdn.com/Eurogamer_9JYUhFQ.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4980,
+    "title": "Tekken x Nike chegou às lojas",
+    "excerpt": "A Nike lançou hoje a sua coleção de vestuário inspirado na série Tekken da Bandai Namco.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T11:00:00.000Z",
+    "link": "https://www.eurogamer.pt/tekken-x-nike-chegou-as-lojas",
+    "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-12-18%2C-a%CC%80s-10.54.46.png?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4983,
+    "title": "Crusader Kings 3: Royal Court Screenshots",
+    "excerpt": "Confira a matéria completa na fonte original, o link está no final desta página.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T10:17:40.000Z",
+    "link": "https://br.ign.com/crusader-kings-iii/158653/crusader-kings-3-royal-court-screenshots",
+    "image": "https://sm.ign.com/ign_br/gallery/c/crusader-k/crusader-kings-3-royal-court-screenshots_nkq1.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4984,
+    "title": "Paradox teria dito aos funcionários que “IA é obrigatória” após polêmica em torno do DLC de Crusader Kings 3",
+    "excerpt": "A empresa teria informado aos funcionários que o uso da IA generativa é “uma orientação da empresa, e não uma escolha pessoal”",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T10:17:40.000Z",
+    "link": "https://br.ign.com/crusader-kings-iii/158652/paradox-teria-dito-aos-funcionarios-que-ia-e-obrigatoria-apos-polemica-em-torno-do-dlc-de-crusader-k",
+    "image": "https://sm.ign.com/ign_br/news/p/paradox-re/paradox-reportedly-tells-employees-ai-is-mandatory-after-cru_cgwe.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "category": "Lançamentos",
     "excerpt": "A ArenaNet apresentou os vahti, povo nômade ligado aos espíritos de Orr. Eles fecham o elenco inicial do MMO ao lado de humanos, kodan e asura.",
     "has_body": true,
@@ -39,7 +95,13 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/snk-deixa-fas-escolherem-personagem-dlc-de-fatal-fury-city-of-the-wolves-featured.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/snk-abre-votacao-para-fas-escolherem-personagem-dlc-de-fatal-fury-city-of-the-wolves"
+      }
+    ]
   },
   {
     "id": 4934,
@@ -149,20 +211,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "published_at": "2026-12-18T04:12:40Z",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4788,
-    "title": "SNK abre votação para fãs escolherem personagem DLC de Fatal Fury: City of the Wolves",
-    "excerpt": "A SNK abriu uma votação para que os fãs possam escolher qual deve ser um personagem DLC para Fatal Fury: City of the Wolves. Como anunciado anteriormente, a Temporada 4 já foi confirmada para o jogo.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T04:11:04.000Z",
-    "link": "https://psxbrasil.com.br/snk-abre-votacao-para-fas-escolherem-personagem-dlc-de-fatal-fury-city-of-the-wolves",
-    "image": "https://i.ytimg.com/vi/Twl8uSPBR2I/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -340,20 +388,6 @@
     ]
   },
   {
-    "id": 4972,
-    "title": "PRAGMATA pode ter sequência e produtor espera que não demore seis anos",
-    "excerpt": "A Capcom ainda não confirmou um novo PRAGMATA, mas o produtor Naoto Oyama admite que o jogo pode ter continuação. Ele disse isso em uma conversa com o GamesRadar+.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T23:52:00.000Z",
-    "link": "https://www.eurogamer.pt/pragmata-pode-ter-sequela-e-produtor-espera-que-nao-demore-seis-anos-a-sair",
-    "image": "https://assetsio.gnwcdn.com/Pragmata_VRWPXUb.webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4678,
     "title": "Produtor de PRAGMATA vê potencial para uma sequência e brinca sobre seis anos de espera",
     "excerpt": "Naoto Oyama garante que não se arrepende do final do primeiro jogo.",
@@ -383,20 +417,6 @@
     "published_at": "2026-12-17T23:42:02.000Z",
     "link": "https://www.gamevicio.com/noticias/2026/12/sony-ps5-100-milhoes-vendas-sem-pressa-ps6",
     "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/CEO-da-Sony-diz-que-PS5-vai-bem-demais-para-a-empresa-apressar-a-chegada-do-PS6-scaled-e1797550757482.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4973,
-    "title": "Jogos de PC em oferta de Natal na Nuuvem; até 91% de desconto e cupom limitado",
-    "excerpt": "",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-17T23:22:14.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-de-natal-na-nuuvem-ate-91-de-desconto-e-cupom-limitado",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/05/007-First-Light-Gameplay-60-FPS-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -596,20 +616,6 @@
     "has_gallery": false
   },
   {
-    "id": 4976,
-    "title": "Deadpool e Wolverine estão em Vingadores: Doutor Destino?",
-    "excerpt": "Com o filme já em cartaz, a participação de Ryan Reynolds e Hugh Jackman foi confirmada...",
-    "source": "EiNerd",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T21:20:00.000Z",
-    "link": "https://www.einerd.com/deadpool-wolverine-vingadores-doutor-destino",
-    "image": "https://www.einerd.com/wp-content/uploads/2025/07/X-Men-e1786454150749.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4634,
     "title": "PlayStation lista os jogos de PS5 mais aguardados para 2027",
     "excerpt": "A PlayStation liberou uma lista com os jogos de PlayStation 5 mais aguardados que serão lançados em 2027. Confira os detalhes a seguir.",
@@ -644,20 +650,6 @@
     "has_gallery": false
   },
   {
-    "id": 4977,
-    "title": "Jogos de PS5 para 2027 são destaques de novo vídeo da Sony",
-    "excerpt": "Vídeo promocional da Sony lista alguns dos maiores lançamentos de PS5 para 2027, como os exclusivos God of War: Laufey e Until Dawn 2",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T21:00:46.000Z",
-    "link": "https://meups.com.br/noticias/jogos-de-ps5-para-2027-destaques-video-da-sony",
-    "image": "https://i.ytimg.com/vi/wBrkvY-mpi0/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4637,
     "title": "Com presentes para os jogadores, Fortnite: Festival Invernal 2026 é detalhado",
     "excerpt": "Festival Invernal 2026 acontece entre os dias 17 de dezembro e 8 de janeiro",
@@ -681,20 +673,6 @@
     "published_at": "2026-12-17T20:34:11.000Z",
     "link": "https://br.ign.com/atomic-heart-the-cube/158642/atomic-heart-the-cube-tem-uma-otima-ideia-e-mais-umas-trinta-junto",
     "image": "https://sm.ign.com/ign_br/screenshot/default/1-23_j7kk.png",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4978,
-    "title": "Mega Man Dual Override ganha data para abril de 2027!",
-    "excerpt": "Veja o novo e empolgante trailer de Mega Man Dual Override",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T20:32:44.000Z",
-    "link": "https://flowgames.gg/mega-man-dual-override-ganha-data-para-abril-de-2027",
-    "image": "https://i.ytimg.com/vi/x0cOrVKVjN4/maxresdefault.jpg",
     "has_body": false,
     "has_summary": true,
     "has_gallery": false
@@ -1702,20 +1680,6 @@
     ]
   },
   {
-    "id": 4497,
-    "title": "Toxic Crusaders será lançado em 1º de abril de 2027",
-    "excerpt": "A Retroware anunciou que o jogo beat’em up side-scroll Toxic Crusaders será lançado em 1º de abril de 2027 para PlayStation 5, Xbox Series, Switch 2, PlayStation 4, Xbox One, Switch e PC via Steam.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T14:16:35.000Z",
-    "link": "https://psxbrasil.com.br/toxic-crusaders-sera-lancado-em-1o-de-abril-de-2027",
-    "image": "https://i.ytimg.com/vi/8sPENu3HSbw/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4499,
     "title": "Para o Natal: estes jogos com coop local para 4 pessoas estão em oferta na PS Store",
     "excerpt": "Jogos de corrida, terror, party games e muito mais!",
@@ -1728,26 +1692,6 @@
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 4488,
-    "title": "RollerCoaster Tycoon 3 chega ao Nintendo Switch 2 com suporte a 4K",
-    "excerpt": "Disponível desde 16 de dezembro, RollerCoaster Tycoon 3: Complete Edition ganhou uma versão digital para Nintendo Switch 2 com resolução de até 4K e suporte para usar os Joy-Con 2 como mouse.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T13:41:40.000Z",
-    "link": "https://criticalhits.com.br/games/rollercoaster-tycoon-3-chega-ao-nintendo-switch-2-com-suporte-a-4k",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/rollercoaster-tycoon-3-chega-ao-nintendo-switch-2-com-suporte-a-4k-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/games/caves-of-qud-chega-ao-nintendo-switch-2-nas-americas-com-upgrade-gratis"
-      }
-    ]
   },
   {
     "id": 4490,
