@@ -1,6 +1,8 @@
 // Posta 1 vez cada jogo grátis atual da Epic (deals.js > free_games)
-// no canal de jogos grátis do Discord. Anti-duplicata:
-// discord-posted-free-games.json (chave: loja + link oficial + prazo).
+// no canal de jogos grátis do Discord, com uma frase top curta e
+// específica de cada jogo (pelo título/descrição do deals.js).
+// Anti-duplicata: discord-posted-free-games.json
+// (chave: loja + link oficial + prazo).
 // Segredo necessário: DISCORD_WEBHOOK_FREE_GAMES_URL
 // (webhook criado NO canal de jogos grátis; sem ele, nada é postado
 // e nada é marcado como postado).
@@ -12,6 +14,23 @@ const MAX_PER_RUN = 3;
 if (!WEBHOOK) {
 console.log('::warning::DISCORD_WEBHOOK_FREE_GAMES_URL não configurado: nenhum jogo postado e nenhum marcado como postado.');
 process.exit(0);
+}
+function fraseTop(g) {
+const t = `${g.title} ${g.description || ''}`.toLowerCase();
+const temas = [
+[/restaurante|cozinha|culin|chef|comida/, 'Chama a galera, monta a cozinha e serve todo mundo antes que o relógio — e o prazo do resgate — acabe! 🍽️'],
+[/corrida|carro|velocidade|pista|racing/, `Pé no fundo: ${g.title} de graça é largada que não se perde! 🏎️`],
+[/terror|horror|medo|assombr|zumbi|zombie/, `Apaga a luz e segura o coração: ${g.title} de graça é susto garantido! 👻`],
+[/espaço|espaco|galáxia|galaxia|planeta|nave|ficção científica/, `Prepare a nave: ${g.title} de graça é viagem que vale cada estrela! 🚀`],
+[/futebol|esporte|basquete|tênis|tenis|golfe/, `Entra em campo: ${g.title} de graça é vitória antes do apito final! 🏆`],
+[/cidade|constru|construa|gerencie|simulador|simulação|fazenda/, `Mãos à obra: ${g.title} de graça é o começo perfeito da sua próxima criação! 🏗️`],
+[/quebra-cabeça|puzzle|enigmas|lógica/, `Afia a mente: ${g.title} de graça é desafio que prende até a última peça! 🧩`],
+[/luta|combate|batalha|guerra|tiro|shooter|fps/, `Prepara o reflexo: ${g.title} de graça é batalha que começa no resgate! ⚔️`],
+[/aventura|rpg|mundo aberto|explor|jornada|reino|magia/, `A jornada começa agora: ${g.title} de graça é aventura que não espera! 🗺️`],
+[/cooperativo|coop|multiplayer|amigos|equipe/, `Chama a galera: ${g.title} de graça fica ainda melhor em equipe! 🤝`],
+];
+for (const [re, frase] of temas) if (re.test(t)) return frase;
+return `${g.title} de graça é aquele resgate que você faz agora e agradece depois! 🎮`;
 }
 const raw = await readFile('deals.js', 'utf8');
 const json = raw.replace(/^\s*window\.DEALS\s*=\s*/, '').replace(/;\s*$/, '');
@@ -59,6 +78,8 @@ const embed = {
 title: `🎮 Jogo grátis na Epic: ${g.title}`,
 url: g.url,
 description: [
+`*${fraseTop(g)}*`,
+'',
 g.untilLabel ? `**Resgate até ${g.untilLabel}**` : '**Grátis por tempo limitado**',
 g.originalPrice ? `Preço original: ~~${g.originalPrice}~~ → **Grátis**` : '**Grátis**',
 '',
