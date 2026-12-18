@@ -1404,7 +1404,7 @@ function duplicatesExclusiveTopic(article,pool,manualById){if(!article||article.
 function cleanFullEntry(f) { if(f.caption)f.caption=applyTextRules(f.caption); if(f.summary)f.summary=applyTextRules(f.summary); if(f.body)f.body=applyTextRules(f.body); if(Array.isArray(f.key_points))f.key_points=f.key_points.map((k)=>applyTextRules(k));
   if (!f) return f;
   const before = JSON.stringify(f);
-  f.summary = completeSentence(cleanBoilerplate(f.summary || ''));
+  f.summary = fixTruncatedExcerpt(completeSentence(cleanBoilerplate(applyTextRules(f.summary || ''))));
   const sumN = normText(f.summary);
   const seen = new Set();
   f.key_points = (Array.isArray(f.key_points) ? f.key_points : []).map((k) => completeSentence(cleanBoilerplate(k))).filter((k) => {
@@ -2959,7 +2959,7 @@ async function main() {
   // (merged) segue para a postagem no Discord no fim da rodada.
   const mergedPublic = merged.map(({ discord_force, push_force, ...a }) => a);
   let cleanedCount = 0;
-  for (const a of mergedPublic) { const e0 = a.excerpt; a.excerpt = cleanBoilerplate(a.excerpt || ''); if (a.excerpt !== e0) cleanedCount++; }
+  for (const a of mergedPublic) { const e0 = a.excerpt; if (a.title) a.title = applyTextRules(a.title); a.excerpt = fixTruncatedExcerpt(cleanBoilerplate(applyTextRules(a.excerpt || ''))); if (a.excerpt !== e0) cleanedCount++; }
   for (const id of Object.keys(full)) { cleanFullEntry(full[id]); if (full[id]._cleanChanged) cleanedCount++; delete full[id]._cleanChanged; }
   if (cleanedCount) console.log(`Limpeza boilerplate/dedupe: ${cleanedCount} materia(s) limpas.`);
   
