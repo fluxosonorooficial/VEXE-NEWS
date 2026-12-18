@@ -1413,7 +1413,7 @@ function cleanFullEntry(f) { if(f.caption)f.caption=applyTextRules(f.caption); i
     return true;
   });
   const seenP = new Set();
-  const seenUrls = new Set(); const paras = cleanBoilerplate(f.body || '').split(/\n\s*\n/).filter((p) => { const t = p.trim(); if (/^https?:\/\/\S+$/.test(t)) return false; const urls = t.match(/https?:\/\/[^\s)]+/g) || []; if (urls.length && urls.every((u) => seenUrls.has(u)) && t.length < 220) return false; urls.forEach((u) => seenUrls.add(u));
+  const seenUrls = new Set(); const paras = applyTextRules(cleanBoilerplate(f.body || '')).split(/\n\s*\n/).filter((p) => { const t = p.trim(); if (/^https?:\/\/\S+$/.test(t)) return false; const urls = t.match(/https?:\/\/[^\s)]+/g) || []; if (urls.length && urls.every((u) => seenUrls.has(u)) && t.length < 220) return false; urls.forEach((u) => seenUrls.add(u));
     const n = normText(p); if (!n || seenP.has(n)) return false; seenP.add(n);
     if (sumN && (n === sumN || n.startsWith(sumN.slice(0, 120)) || sumN.startsWith(n.slice(0, 120)))) return false;
     return true;
