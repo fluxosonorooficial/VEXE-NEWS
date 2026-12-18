@@ -1,8 +1,36 @@
 [
   {
+    "category": "Games",
+    "excerpt": "A demonstração de Ace Combat 8: Wings of Theve já pode ser baixada e cobre o começo da campanha até a Missão 4, com trechos do treinamento e transferência do progresso para a versão completa.",
+    "has_body": true,
+    "has_summary": true,
+    "id": 4727,
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/AC8-Demo_12-17-26.jpg?w=1200",
+    "link": "https://www.gematsu.com/2026/12/ace-combat-8-wings-of-theve-demo-now-available",
+    "published_at": "2026-12-18T02:15:42Z",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "Ace Combat 8 ganha demo gratuita no PS5, Xbox Series e PC, com progresso que vai para o jogo completo",
+    "has_gallery": false
+  },
+  {
+    "category": "Games",
+    "excerpt": "A Rockstar fechou parceria com a Sideshow para uma linha de colecionáveis em escala 1/6 de Grand Theft Auto VI. Personagens, preço e data ainda não foram revelados, mas já dá para entrar na lista de aviso.",
+    "has_body": true,
+    "has_summary": true,
+    "id": 4728,
+    "image": "https://www.rockstargames.com/VI/_next/static/media/launch-trailer-mobile.11.007xolt5y2.jpg?akim=1&imdensity=1&imwidth=1920",
+    "link": "https://www.ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
+    "published_at": "2026-12-18T02:15:42Z",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "GTA 6 vai ganhar colecionáveis oficiais da Sideshow, e a lista de interessados já está aberta",
+    "has_gallery": false
+  },
+  {
     "id": 4715,
     "title": "Avatar: O Último Mestre do Ar estreia temporada final em 2027",
-    "excerpt": "A temporada final de Avatar: O Último Mestre do Ar chega à Netflix em 2027. A terceira leva de episódios encerrará a adaptação em live-action da animação da Nickelodeon, mas ainda não tem uma data exata de estreia; a.",
+    "excerpt": "A temporada final de Avatar: O Último Mestre do Ar chega à Netflix em 2027.",
     "source": "Critical Hits",
     "source_br": true,
     "category": "Filmes",
@@ -39,7 +67,17 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/my-time-at-sandrock-1-640x400.webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/my-time-at-sandrock-esta-gratis-na-epic-games-store-durante-24-horas"
+      },
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/ultimas-horas-para-resgatar-skull-and-bones-deluxe-edition-gratis-na-epic-games-store"
+      }
+    ]
   },
   {
     "id": 4697,
@@ -58,7 +96,7 @@
   {
     "id": 4688,
     "title": "Attack on Titan vai ganhar filme live-action ocidental da Warner, com diretor de Jurassic World",
-    "excerpt": "J.A. Bayona, de Jurassic World: Reino Ameaçado, vai dirigir e produzir a adaptação para a Warner Bros., com roteiro de Justin Kuritzkes a partir de texto de Jane Goldman.",
+    "excerpt": "J. A. Bayona, de Jurassic World: Reino Ameaçado, vai dirigir e produzir a adaptação para a Warner Bros., com roteiro de Justin Kuritzkes a partir de texto de Jane Goldman.",
     "category": "Animes",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/601050/page_bg_raw.jpg",
     "link": "https://www.ign.com/articles/attack-on-titan-live-action-movie-in-the-works-for-warner-bros",
@@ -121,8 +159,8 @@
   },
   {
     "id": 4677,
-    "title": "Pragmata pode ter sequela e produtor espera que não demore seis anos a sair",
-    "excerpt": "A Capcom ainda não confirmou um novo Pragmata, mas o produtor Naoto Oyama admite que o jogo pode ter continuação. Disse-o numa conversa com o GamesRadar+. Ler mais",
+    "title": "PRAGMATA pode ter sequência e produtor espera que não demore seis anos para sair",
+    "excerpt": "A Capcom ainda não confirmou um novo PRAGMATA, mas o produtor Naoto Oyama admite que o jogo pode ter continuação. Ele disse isso em uma conversa com o GamesRadar+.",
     "source": "Eurogamer PT",
     "source_br": true,
     "category": "Games",
@@ -135,7 +173,7 @@
   },
   {
     "id": 4678,
-    "title": "Produtor de Pragmata vê potencial para uma sequência e brinca sobre seis anos de espera",
+    "title": "Produtor de PRAGMATA vê potencial para uma sequência e brinca sobre seis anos de espera",
     "excerpt": "Naoto Oyama garante que não se arrepende do final do primeiro jogo.",
     "source": "GameVicio",
     "source_br": true,
@@ -157,6 +195,20 @@
     "published_at": "2026-12-17T23:42:02.000Z",
     "link": "https://www.gamevicio.com/noticias/2026/12/sony-ps5-100-milhoes-vendas-sem-pressa-ps6",
     "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/CEO-da-Sony-diz-que-PS5-vai-bem-demais-para-a-empresa-apressar-a-chegada-do-PS6-scaled-e1797550757482.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4730,
+    "title": "Jogos de PC em oferta de Natal na Nuuvem; até 91% de desconto e cupom limitado",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-17T23:22:14.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-de-natal-na-nuuvem-ate-91-de-desconto-e-cupom-limitado",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/05/007-First-Light-Gameplay-60-FPS-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -190,20 +242,6 @@
     "has_gallery": false
   },
   {
-    "id": 4717,
-    "title": "The Game Awards 2026 ultrapassa os 200 milhões em direto pela primeira vez",
-    "excerpt": "A edição de 2026 dos The Game Awards chegou aos 205 milhões de livestreams em todo o mundo. Os números foram divulgados pela organização, uma semana depois da gala de 10 de dezembro. Ler mais",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T23:00:40.000Z",
-    "link": "https://www.eurogamer.pt/the-game-awards-2026-ultrapassa-os-200-milhoes-em-direto-pela-primeira-vez",
-    "image": "https://assetsio.gnwcdn.com/e1aab280-tga26_stats_web.webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4663,
     "title": "Para o CEO da Sony, o dinheiro não chega para atrair estúdios à PlayStation",
     "excerpt": "O CEO da Sony, Hiroki Totoki, disse numa entrevista com investidores que é importante manter uma relação próxima com os estúdios para continuar a ter jogos de grande sucesso na PlayStation.",
@@ -219,8 +257,8 @@
   },
   {
     "id": 4664,
-    "title": "XBOX libera 13 jogos para jogar de graça neste fim de semana – veja lista!",
-    "excerpt": "Assinantes XBOX Game Pass Essential, Premium e Ultimate podem aproveitar esses jogos grátis para jogar durante os próximos dias",
+    "title": "Xbox libera 13 jogos para jogar de graça neste fim de semana – veja lista!",
+    "excerpt": "Assinantes Xbox Game Pass Essential, Premium e Ultimate podem aproveitar esses jogos grátis para jogar durante os próximos dias",
     "source": "Adrenaline",
     "source_br": true,
     "category": "Games",
@@ -274,7 +312,7 @@
   {
     "id": 4655,
     "title": "Guilherme Briggs e Duda Ribeiro dublarão Superman e Batman em Injustice 3",
-    "excerpt": "Vozes já interpretaram os mesmos personagens em animações da DC O post Guilherme Briggs e Duda Ribeiro dublarão Superman e Batman em Injustice 3 apareceu primeiro em.",
+    "excerpt": "Vozes já interpretaram os mesmos personagens em animações da DC",
     "source": "MeuPS",
     "source_br": true,
     "category": "Games",
@@ -288,7 +326,7 @@
   {
     "id": 4640,
     "title": "Filme de Outlast muda de estúdio e vai para a Neon, com roteirista dos jogos no roteiro",
-    "excerpt": "O projeto anunciado em 2024 com a Lionsgate trocou de mãos. O produtor Roy Lee e o roteirista J.T. Petty seguem no filme, ainda sem diretor, elenco ou data.",
+    "excerpt": "O projeto anunciado em 2024 com a Lionsgate trocou de mãos. O produtor Roy Lee e o roteirista J. T. Petty seguem no filme, ainda sem diretor, elenco ou data.",
     "category": "Filmes",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/238320/capsule_616x353.jpg",
     "link": "https://www.gamespot.com/articles/after-resident-evils-huge-success-its-producers-next-gaming-movie-has-new-life/",
@@ -370,6 +408,20 @@
     "has_gallery": false
   },
   {
+    "id": 4733,
+    "title": "Deadpool e Wolverine estão em Vingadores: Doutor Destino?",
+    "excerpt": "Com o filme já em cartaz, a participação de Ryan Reynolds e Hugh Jackman foi confirmada...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T21:20:00.000Z",
+    "link": "https://www.einerd.com/deadpool-wolverine-vingadores-doutor-destino",
+    "image": "https://www.einerd.com/wp-content/uploads/2025/07/X-Men-e1786454150749.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4634,
     "title": "PlayStation lista os jogos de PS5 mais aguardados para 2027",
     "excerpt": "A PlayStation liberou uma lista com os jogos de PlayStation 5 mais aguardados que serão lançados em 2027. Confira os detalhes a seguir.",
@@ -392,13 +444,27 @@
   {
     "id": 4635,
     "title": "Sony não tem nenhuma pressa para lançar o PlayStation 6 (PS6)",
-    "excerpt": "A empresa afirma que o PS6 pode esperar, dado os bons resultados de seu hardware mais recente",
+    "excerpt": "A empresa afirma que o PS6 pode esperar, dados os bons resultados de seu hardware mais recente",
     "source": "Adrenaline",
     "source_br": true,
     "category": "Games",
     "published_at": "2026-12-17T21:03:09.000Z",
     "link": "https://www.adrenaline.com.br/games/sony-nao-tem-nenhuma-pressa-para-lancar-o-playstation-6-ps6",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/10/ps6-pode-custar-mais-de-us-1-000-e-transformar-console-em-produto-de-luxo-cover-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4734,
+    "title": "Jogos de PS5 para 2027 são destaques de novo vídeo da Sony",
+    "excerpt": "Vídeo promocional da Sony lista alguns dos maiores lançamentos de PS5 para 2027, como os exclusivos God of War: Laufey e Until Dawn 2",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T21:00:46.000Z",
+    "link": "https://meups.com.br/noticias/jogos-de-ps5-para-2027-destaques-video-da-sony",
+    "image": "https://i.ytimg.com/vi/wBrkvY-mpi0/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -420,7 +486,7 @@
   {
     "id": 4637,
     "title": "Com presentes para os jogadores, Fortnite: Festival Invernal 2026 é detalhado",
-    "excerpt": "Festival Invernal 2026 acontece entre os dias 17 de dezembro e 8 de janeiro O post Com presentes para os jogadores, Fortnite: Festival Invernal 2026 é detalhado apareceu.",
+    "excerpt": "Festival Invernal 2026 acontece entre os dias 17 de dezembro e 8 de janeiro",
     "source": "MeuPS",
     "source_br": true,
     "category": "Games",
@@ -433,7 +499,7 @@
   },
   {
     "id": 4638,
-    "title": "Atomic Heart: The Cube tem uma ótima ideia — e mais umas trinta junto",
+    "title": "Atomic Heart: The Cube tem uma ótima ideia, e mais umas trinta junto",
     "excerpt": "Jogamos o novo game da Mundfish na semana do The Game Awards 2026",
     "source": "IGN Brasil",
     "source_br": true,
@@ -441,6 +507,20 @@
     "published_at": "2026-12-17T20:34:11.000Z",
     "link": "https://br.ign.com/atomic-heart-the-cube/158642/atomic-heart-the-cube-tem-uma-otima-ideia-e-mais-umas-trinta-junto",
     "image": "https://sm.ign.com/ign_br/screenshot/default/1-23_j7kk.png",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4735,
+    "title": "Mega Man Dual Override ganha data para abril de 2027!",
+    "excerpt": "Veja o novo e empolgante trailer de Mega Man Dual Override",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T20:32:44.000Z",
+    "link": "https://flowgames.gg/mega-man-dual-override-ganha-data-para-abril-de-2027",
+    "image": "https://i.ytimg.com/vi/x0cOrVKVjN4/maxresdefault.jpg",
     "has_body": false,
     "has_summary": true,
     "has_gallery": false
@@ -462,7 +542,7 @@
   {
     "id": 4628,
     "title": "Prévias de The Cube comparam o jogo a uma mistura de Arc Raiders com Stellar Blade",
-    "excerpt": "Uma experiência bem única O post Prévias de The Cube comparam o jogo a uma mistura de Arc Raiders com Stellar Blade.",
+    "excerpt": "Uma experiência bem única",
     "source": "MeuPS",
     "source_br": true,
     "category": "Games",
@@ -574,7 +654,7 @@
   {
     "id": 4606,
     "title": "“Precisa ser algo especial”: CEO da Sony parece cético com IA",
-    "excerpt": "Hiroki Totoki parece defender a criatividade humana contra a IA, mas não descarta a tecnologia O post “Precisa ser algo especial”: CEO da Sony parece cético com IA.",
+    "excerpt": "Hiroki Totoki parece defender a criatividade humana contra a IA, mas não descarta a tecnologia",
     "source": "MeuPS",
     "source_br": true,
     "category": "Games",
@@ -676,20 +756,6 @@
     ]
   },
   {
-    "id": 4724,
-    "title": "Jogos para XBOX em oferta com até 90% de desconto – veja lista!",
-    "excerpt": "Os interessados já podem aproveitar as ofertas na loja do Xbox por tempo limitado e adquirir os jogos da lista de desejos",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-17T19:00:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-com-ate-90-de-desconto-veja-lista-5",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/06/control-resonant-2-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4596,
     "title": "April O’Neil ganha minissérie solo de As Tartarugas Ninja em 2027",
     "excerpt": "April O’Neil vai liderar uma minissérie solo de As Tartarugas Ninja em 2027. A história terá cinco edições e colocará a jornalista em uma missão para resgatar Baxter Stockman, um antigo inimigo, antes que o tempo acabe.",
@@ -758,7 +824,7 @@
   {
     "id": 4600,
     "title": "The Game Awards 2026 foi o mais assistido da história com 205 milhões de transmissões ao vivo",
-    "excerpt": "Geoff Keighley divulga números do \"The Game Awards mais assistido da história\" O post The Game Awards 2026 foi o mais assistido da história com 205 milhões de transmissões.",
+    "excerpt": "Geoff Keighley divulga números do \"The Game Awards mais assistido da história\"",
     "source": "MeuPS",
     "source_br": true,
     "category": "Games",
@@ -778,20 +844,6 @@
         "url": "https://www.eurogamer.pt/the-game-awards-2026-ultrapassa-os-200-milhoes-em-direto-pela-primeira-vez"
       }
     ]
-  },
-  {
-    "id": 4726,
-    "title": "Quem morre em Vingadores: Doutor Destino? Lista completa",
-    "excerpt": "O novo épico da Marvel transformou a Saga do Multiverso em um campo de batalha sem...",
-    "source": "EiNerd",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T18:26:00.000Z",
-    "link": "https://www.einerd.com/quem-morre-vingadores-doutor-destino",
-    "image": "https://www.einerd.com/wp-content/uploads/2026/07/Destino-4-e1783449358639.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Games",
@@ -844,7 +896,7 @@
   {
     "id": 4574,
     "title": "PS5 “está indo muito bem” e não há pressa pelo PS6, afirma Sony",
-    "excerpt": "Mesmo com vários aumentos de preço nos últimos 18 meses, PS5 segue vendendo bem; Sony não tem pressa com a next-gen O post PS5 “está indo muito bem” e não há pressa pelo.",
+    "excerpt": "Mesmo com vários aumentos de preço nos últimos 18 meses, PS5 segue vendendo bem; Sony não tem pressa com a next-gen",
     "source": "MeuPS",
     "source_br": true,
     "category": "Games",
@@ -885,7 +937,7 @@
   },
   {
     "id": 4579,
-    "title": "Sony sem pressa para a PS6",
+    "title": "Sony sem pressa para o PS6",
     "excerpt": "Hiroki Totoki, CEO da Sony, falou com a Mizuho Securities sobre o estado da empresa e como pretende enfrentar os vários problemas que estão a surgir no mundo da tecnologia.",
     "source": "Eurogamer PT",
     "source_br": true,
@@ -990,7 +1042,7 @@
   {
     "id": 4556,
     "title": "Skyrim recebe expansão A Frozen Hunt com apoio da Bethesda",
-    "excerpt": "A expansão A Frozen Hunt já está disponível para Skyrim na loja oficial Creations. Criada pelo modder TheLootist e verificada pela Bethesda antes de ser publicada, a aventura leva os jogadores a Shimmeriss, uma região.",
+    "excerpt": "A expansão A Frozen Hunt já está disponível para Skyrim na loja oficial Creations.",
     "source": "Critical Hits",
     "source_br": true,
     "category": "Games",
@@ -1046,7 +1098,7 @@
   {
     "id": 4561,
     "title": "House of Ashur ganha segunda temporada no MGM+",
-    "excerpt": "Spartacus: House of Ashur terá uma segunda temporada no MGM+, depois de a Starz desistir de continuar a produção. A mudança também levará para o novo serviço as temporadas anteriores da franquia Spartacus. Steven S.",
+    "excerpt": "Spartacus: House of Ashur terá uma segunda temporada no MGM+, depois de a Starz desistir de continuar a produção. A mudança também levará para o novo serviço as temporadas anteriores da franquia Spartacus.",
     "source": "Critical Hits",
     "source_br": true,
     "category": "Séries",
@@ -1060,7 +1112,7 @@
   {
     "id": 4544,
     "title": "Registro reforça ligação de Lies of P 2 com O Mágico de Oz",
-    "excerpt": "Um novo registro de marca na Coreia do Sul reforça a possibilidade de que Lies of P 2 seja inspirado em O Mágico de Oz.",
+    "excerpt": "Um novo registro de marca na Coreia do Sul reforça possibilidade de que Lies of P 2 seja inspirado em O Mágico de Oz.",
     "source": "Critical Hits",
     "source_br": true,
     "category": "Games",
@@ -1090,26 +1142,6 @@
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 4549,
-    "title": "My Time at Sandrock está grátis na Epic Games Store durante 24 horas",
-    "excerpt": "My Time at Sandrock é o novo jogo gratuito da Epic Games Store e substitui Skull and Bones Deluxe Edition (39,99 euros) na campanha de Natal.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-17T16:09:40.000Z",
-    "link": "https://www.eurogamer.pt/my-time-at-sandrock-esta-gratis-na-epic-games-store-durante-24-horas",
-    "image": "https://assetsio.gnwcdn.com/free-games-Epic-Games.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Eurogamer PT",
-        "url": "https://www.eurogamer.pt/ultimas-horas-para-resgatar-skull-and-bones-deluxe-edition-gratis-na-epic-games-store"
-      }
-    ]
   },
   {
     "id": 4550,
@@ -1165,8 +1197,8 @@
   },
   {
     "id": 4531,
-    "title": "Quando e que horas começa a Promoção de Verão do Steam?",
-    "excerpt": "Quando e que horas começa a Promoção de Verão do Steam? A Valve já anunciou a partir de que horas a Promoção de Fim de Ano do Steam de 2026 irá começar.",
+    "title": "Quando e que horas começa Promoção de Verão do Steam?",
+    "excerpt": "Quando e que horas começa Promoção de Verão do Steam? A Valve já anunciou a partir de que horas a Promoção de Fim de Ano do Steam de 2026 irá começar.",
     "source": "Canaltech",
     "source_br": true,
     "category": "Games",
@@ -1256,7 +1288,7 @@
   {
     "id": 4505,
     "title": "PlayStation mostra os bastidores do controle de qualidade do PS5",
-    "excerpt": "O texto abaixo foi publicado no PlayStation.Blog brasileiro. Quando você está mergulhando em um game, provavelmente não pensa muito sobre o hardware que está usando.",
+    "excerpt": "O texto abaixo foi publicado no PlayStation. Blog brasileiro. Quando você está mergulhando em um game, provavelmente não pensa muito sobre o hardware que está usando.",
     "source": "PSX Brasil",
     "source_br": true,
     "category": "Games",
@@ -1270,7 +1302,7 @@
   {
     "id": 4506,
     "title": "Novo vídeo dos bastidores de Bloodstained: The Scarlet Engagement sobre os personagens e história",
-    "excerpt": "A publisher 505 Games e a desenvolvedora ArtPlay lançaram o primeiro vídeo da série “ArtPlay Presents”, dedicada a Bloodstained: The Scarlet Engagement — sequência de Bloodstained: Ritual of the Night.",
+    "excerpt": "A publisher 505 Games e a desenvolvedora ArtPlay lançaram o primeiro vídeo da série “ArtPlay Presents”, dedicada a Bloodstained: The Scarlet Engagement, sequência de Bloodstained: Ritual of the Night.",
     "source": "PSX Brasil",
     "source_br": true,
     "category": "Games",
@@ -1324,7 +1356,7 @@
   {
     "id": 4510,
     "title": "Stranger Than Heaven recebe demo com o prólogo da história no PS5",
-    "excerpt": "Demo já está disponível na PS Store O post Stranger Than Heaven recebe demo com o prólogo da história no.",
+    "excerpt": "Demo já está disponível na PS Store",
     "source": "MeuPS",
     "source_br": true,
     "category": "Games",
@@ -1338,7 +1370,7 @@
   {
     "id": 4524,
     "title": "Disgaea 7 recebe DLC de história; detalhes e trailer",
-    "excerpt": "A NIS America anunciou que novos DLCs de história estão disponíveis para Disgaea 7. São diversas opções, mas há dois pacotes que basicamente resumem tudo (ou seja, você pode adquirir separadamente o que tiver.",
+    "excerpt": "A NIS America anunciou que novos DLCs de história estão disponíveis para Disgaea 7.",
     "source": "PSX Brasil",
     "source_br": true,
     "category": "Trailers",
@@ -1380,7 +1412,7 @@
   {
     "id": 4513,
     "title": "Tizen OS da Samsung lidera na Europa",
-    "excerpt": "A Samsung Electronics anunciou que o Tizen OS permaneceu o sistema operativo líder para Smart TV na Europa, onde conta com mais de 75 milhões de dispositivos ativos. Ler mais",
+    "excerpt": "A Samsung Electronics anunciou que o Tizen OS permaneceu o sistema operativo líder para Smart TV na Europa, onde conta com mais de 75 milhões de dispositivos ativos.",
     "source": "Eurogamer PT",
     "source_br": true,
     "category": "Games",
@@ -1407,8 +1439,8 @@
   },
   {
     "id": 4514,
-    "title": "Começa Stranger than Heaven de borla",
-    "excerpt": "Stranger Than Heaven é um dos nossos mais aguardados jogos para o arranque de 2027 e a SEGA decidiu dar-nos uma prenda, na forma da demo que te permite jogar o início do jogo. Ler mais",
+    "title": "Começa Stranger Than Heaven de graça",
+    "excerpt": "Stranger Than Heaven é um dos nossos mais aguardados jogos para o arranque de 2027 e a SEGA decidiu dar-nos uma prenda, na forma da demo que te permite jogar o início do jogo.",
     "source": "Eurogamer PT",
     "source_br": true,
     "category": "Games",
@@ -1422,7 +1454,7 @@
   {
     "id": 4528,
     "title": "Natal Nintendo no Japão",
-    "excerpt": "Entre os dias 7 e 13 de dezembro de 2026, Professor Layton and the New World of Steam foi o jogo físico mais vendido nas lojas japonesas, com forte contributo das consolas Nintendo, avança a Famitsu. Ler mais",
+    "excerpt": "Entre os dias 7 e 13 de dezembro de 2026, Professor Layton and the New World of Steam foi o jogo físico mais vendido nas lojas japonesas, com forte contributo das consoles Nintendo, avança Famitsu.",
     "source": "Eurogamer PT",
     "source_br": true,
     "category": "Games",
@@ -1512,7 +1544,7 @@
   {
     "id": 4499,
     "title": "Para o Natal: estes jogos com coop local para 4 pessoas estão em oferta na PS Store",
-    "excerpt": "Jogos de corrida, terror, party games e muito mais! O post Para o Natal: estes jogos com coop local para 4 pessoas estão em oferta na PS Store apareceu primeiro em.",
+    "excerpt": "Jogos de corrida, terror, party games e muito mais!",
     "source": "MeuPS",
     "source_br": true,
     "category": "Ofertas",
@@ -1570,7 +1602,7 @@
   {
     "id": 4491,
     "title": "Atriz de Peggy em GTA VI rouba a própria scooter no jogo e a reação é hilária",
-    "excerpt": "Cheryl Stern compartilhou seu gameplay nas redes sociais O post Atriz de Peggy em GTA VI rouba a própria scooter no jogo e a reação é hilária apareceu primeiro em.",
+    "excerpt": "Cheryl Stern compartilhou seu gameplay nas redes sociais",
     "source": "MeuPS",
     "source_br": true,
     "category": "Games",
@@ -1584,7 +1616,7 @@
   {
     "id": 4504,
     "title": "Narnia: The Magician's Nephew Trailer 2 Photos",
-    "excerpt": "Confira a matéria completa na fonte original — o link está no final desta página.",
+    "excerpt": "Confira a matéria completa na fonte original, o link está no final desta página.",
     "source": "IGN Brasil",
     "source_br": true,
     "category": "Trailers",
@@ -1640,7 +1672,7 @@
   {
     "id": 4481,
     "title": "The Top 10 Robert Pattinson Movies",
-    "excerpt": "Confira a matéria completa na fonte original — o link está no final desta página.",
+    "excerpt": "Confira a matéria completa na fonte original, o link está no final desta página.",
     "source": "IGN Brasil",
     "source_br": true,
     "category": "Games",
@@ -1752,7 +1784,7 @@
   {
     "id": 4463,
     "title": "Primeiras imagens do Motorola Razr Flex 27",
-    "excerpt": "A Motorola confirmou que vai revelar ao mundo o seu próximo dobrável panorâmico a 6 de janeiro, mas nem foi preciso esperar pelo ano novo para ver as primeiras fotos do Razr Flex 27. Ler mais",
+    "excerpt": "A Motorola confirmou que vai revelar ao mundo o seu próximo dobrável panorâmico a 6 de janeiro, mas nem foi preciso esperar pelo ano novo para ver as primeiras fotos do Razr Flex 27.",
     "source": "Eurogamer PT",
     "source_br": true,
     "category": "Games",
@@ -1780,7 +1812,7 @@
   {
     "id": 4449,
     "title": "As grandes novidades LEGO de janeiro",
-    "excerpt": "O Grupo LEGO preparou várias novidades para janeiro de 2027, que ficará marcado pela chegada de novos sets nas linhas Star Wars, DC Comics, Batman, Ninjago, Marvel e muito mais. Ler mais",
+    "excerpt": "O Grupo LEGO preparou várias novidades para janeiro de 2027, que ficará marcado pela chegada de novos sets nas linhas Star Wars, DC Comics, Batman, Ninjago, Marvel e muito mais.",
     "source": "Eurogamer PT",
     "source_br": true,
     "category": "Games",
@@ -1836,7 +1868,7 @@
   {
     "id": 4416,
     "title": "Mega Man Dual Override terá preço reduzido",
-    "excerpt": "A Capcom revelou um novo trailer, a data de lançamento, as edições e os preços para Mega Man: Dual Override. Ler mais",
+    "excerpt": "A Capcom revelou um novo trailer, a data de lançamento, as edições e os preços para Mega Man: Dual Override.",
     "source": "Eurogamer PT",
     "source_br": true,
     "category": "Games",
@@ -1856,7 +1888,7 @@
   {
     "id": 4406,
     "title": "Xiaomi Redmi Pad 3 revelado",
-    "excerpt": "A Xiaomi vai lançar os telemóveis Redmi Note 18 na China dentro de dias, mas estes dispositivos não vão chegar sozinhos às lojas: no dia 18 de dezembro também vai lançar o Xiaomi Redmi Pad 3. Ler mais",
+    "excerpt": "A Xiaomi vai lançar os celulares Redmi Note 18 na China dentro de dias, mas estes dispositivos não vão chegar sozinhos às lojas: no dia 18 de dezembro também vai lançar o Xiaomi Redmi Pad 3.",
     "source": "Eurogamer PT",
     "source_br": true,
     "category": "Games",
@@ -1869,8 +1901,8 @@
   },
   {
     "id": 4404,
-    "title": "Youtube Premium recebeu novas funcionalidades",
-    "excerpt": "A Google lançou novas funcionalidades e expandiu outras para os membros Youtube Premium. O objetivo foi dar maior controlo sobre a forma como acedem ao conteúdo. Ler mais",
+    "title": "YouTube Premium recebeu novas funcionalidades",
+    "excerpt": "A Google lançou novas funcionalidades e expandiu outras para os membros YouTube Premium.",
     "source": "Eurogamer PT",
     "source_br": true,
     "category": "Games",
@@ -1884,7 +1916,7 @@
   {
     "id": 4405,
     "title": "Português Bobo and the Chest of Nightmares recebe atualização",
-    "excerpt": "A Polycast Labs apresentou uma nova atualização de conteúdo para Bobo and the Chest of Nightmares, o jogo de plataformas 3D desenvolvido por David Ho. Ler mais",
+    "excerpt": "A Polycast Labs apresentou uma nova atualização de conteúdo para Bobo and the Chest of Nightmares, o jogo de plataformas 3D desenvolvido por David Ho.",
     "source": "Eurogamer PT",
     "source_br": true,
     "category": "Games",
@@ -1911,7 +1943,7 @@
   },
   {
     "id": 4372,
-    "title": "Gungrave G.O.R.E: Blood Heat, versão refeita do jogo de tiro, chega em 25 de março de 2027 ao PS5 e ao Xbox Series",
+    "title": "Gungrave G. O. R. E: Blood Heat, versão refeita do jogo de tiro, chega em 25 de março de 2027 ao PS5 e ao Xbox Series",
     "excerpt": "A nova versão foi reconstruída na Unreal Engine 5, com combate refeito, controles em 360 graus e personagens novos. O lançamento também inclui PC.",
     "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Gungrave-GORE-Date_12-17-26.jpg",
     "link": "https://www.gematsu.com/2026/12/gungrave-gore-blood-heat-launches-march-25-2027",
@@ -2020,7 +2052,7 @@
   {
     "id": 4341,
     "title": "The Legend of Heroes: Trails beyond the Horizon 2 é anunciado para PS5",
-    "excerpt": "A Falcom anunciou The Legend of Heroes: Trails beyond the Horizon 2 para PS5, Switch 2 e PC (Steam). O título será lançado em 2027 no Japão.",
+    "excerpt": "A Falcom anunciou The Legend of Heroes: Trails beyond the Horizon 2 para PS5, Switch 2 e PC (Steam).",
     "source": "PSX Brasil",
     "source_br": true,
     "category": "Games",
@@ -2372,7 +2404,7 @@
   {
     "id": 4234,
     "title": "PlayStation censurou os peitos de Starlene na nova versão de Ratchet & Clank",
-    "excerpt": "A reedição de Ratchet & Clank para a PS5 e a PS4 chegou esta semana sem um Easter Egg que existia na PS2.",
+    "excerpt": "A reedição de Ratchet & Clank para o PS5 e a PS4 chegou esta semana sem um Easter Egg que existia na PS2.",
     "source": "Eurogamer PT",
     "source_br": true,
     "category": "Games",
@@ -2610,7 +2642,7 @@
   {
     "id": 4187,
     "title": "Os jogos que mais queremos jogar em 2027",
-    "excerpt": "Nós já fizemos nossas escolhas para 2027. Quais são as suas? O post Os jogos que mais queremos jogar em 2027.",
+    "excerpt": "Nós já fizemos nossas escolhas para 2027. Quais são as suas?",
     "source": "MeuPS",
     "source_br": true,
     "category": "Games",
@@ -2638,7 +2670,7 @@
   {
     "id": 4176,
     "title": "Frankenstein de Guillermo del Toro em versão prolongada",
-    "excerpt": "A Netflix vai apresentar uma versão prolongada do filme “Frankenstein” do realizador Guillermo del Toro, apresentado originalmente em 2025. Ler mais",
+    "excerpt": "A Netflix vai apresentar uma versão prolongada do filme “Frankenstein” do realizador Guillermo del Toro, apresentado originalmente em 2025.",
     "source": "Eurogamer PT",
     "source_br": true,
     "category": "Games",
@@ -2652,7 +2684,7 @@
   {
     "id": 4177,
     "title": "ReVamp terá versão de PS5 com lançamento para o outono de 2027",
-    "excerpt": "Jogo te coloca na pele de Drácula e mistura roguelite com tower defense O post ReVamp terá versão de PS5 com lançamento para o outono de 2027 apareceu primeiro em.",
+    "excerpt": "Jogo te coloca na pele de Drácula e mistura roguelite com tower defense",
     "source": "MeuPS",
     "source_br": true,
     "category": "Lançamentos",
@@ -2666,7 +2698,7 @@
   {
     "id": 4191,
     "title": "Silver Palace alcança 11 milhões de downloads",
-    "excerpt": "A Elementa Games está a celebrar o sucesso alcançado com o lançamento de Silver Palace, o mais recente RPG gratuito em mundo aberto produzido na China para iOS, Android, PC e PS5. Ler mais",
+    "excerpt": "A Elementa Games está a celebrar o sucesso alcançado com o lançamento de Silver Palace, o mais recente RPG gratuito em mundo aberto produzido na China para iOS, Android, PC e PS5.",
     "source": "Eurogamer PT",
     "source_br": true,
     "category": "Games",
@@ -2736,7 +2768,7 @@
   {
     "id": 4165,
     "title": "LG acusada de fazer \"batota\" nos testes às TVs",
-    "excerpt": "Poucos meses após a controvérsia das televisões que escutam os utilizadores, estamos novamente perante mais uma controvérsia em torno das televisões inteligentes e o comportamento das maiores marcas. Ler mais",
+    "excerpt": "Poucos meses após a controvérsia das televisões que escutam os utilizadores, estamos novamente perante mais uma controvérsia em torno das televisões inteligentes e o comportamento das maiores marcas.",
     "source": "Eurogamer PT",
     "source_br": true,
     "category": "Games",
@@ -2797,8 +2829,8 @@
   },
   {
     "id": 4170,
-    "title": "Ridge Racer 2 pela primeira vez nas consolas",
-    "excerpt": "Arcade Archives 2 Ridge Racer 2 é o próximo lançamento da Hamster Corporation na sua linha através da qual apresenta nas plataformas modernas alguns clássicos perdidos de anteriores gerações. Ler mais",
+    "title": "Ridge Racer 2 pela primeira vez nas consoles",
+    "excerpt": "Arcade Archives 2 Ridge Racer 2 é o próximo lançamento da Hamster Corporation na sua linha através da qual apresenta nas plataformas modernas alguns clássicos perdidos de anteriores gerações.",
     "source": "Eurogamer PT",
     "source_br": true,
     "category": "Games",
@@ -2831,7 +2863,7 @@
   },
   {
     "id": 4151,
-    "title": "Detroit: Become Human alcança a marca de 20 milhões de unidades vendidas",
+    "title": "Detroit: Become Human alcança marca de 20 milhões de unidades vendidas",
     "excerpt": "A desenvolvedora Quantic Dream anunciou que as vendas totais de Detroit: Become Human no PS4 e PC ultrapassaram a marca de 20 milhões de unidades.",
     "source": "PSX Brasil",
     "source_br": true,
@@ -2874,7 +2906,7 @@
   {
     "id": 4153,
     "title": "Ghost of Yotei e Tsushima recebem promoções em suas versões completas na Amazon",
-    "excerpt": "Resgatando cupons de 15% off, jogador garante bons descontos nos jogos na Amazon O post Ghost of Yotei e Tsushima recebem promoções em suas versões completas na Amazon.",
+    "excerpt": "Resgatando cupons de 15% off, jogador garante bons descontos nos jogos na Amazon",
     "source": "MeuPS",
     "source_br": true,
     "category": "Games",
@@ -2902,7 +2934,7 @@
   {
     "id": 4139,
     "title": "EXODUS ultrapassa 1 milhão de adições à lista de desejos e 650 mil downloads da demo",
-    "excerpt": "A Wizards of the Coast e a Archetype Entertainment anunciaram que EXODUS aultrapassou a marca de 1 milhão de adições à lista de desejos, com mais de 650 mil downloads da demo em menos de uma semana.",
+    "excerpt": "A Wizards of the Coast e a Archetype Entertainment anunciaram que EXODUS ultrapassou a marca de 1 milhão de adições à lista de desejos, com mais de 650 mil downloads da demo em menos de uma semana.",
     "source": "PSX Brasil",
     "source_br": true,
     "category": "Games",
@@ -2929,7 +2961,7 @@
   },
   {
     "id": 4141,
-    "title": "Duna: Parte Três apresenta o \"protagonista secreto\" da saga de Frank Herbert — e nunca o veremos mais no cinema",
+    "title": "Duna: Parte Três apresenta o \"protagonista secreto\" da saga de Frank Herbert, e nunca o veremos mais no cinema",
     "excerpt": "O retorno de Duncan Idaho Duna: Parte Três encerra a trilogia que adapta os primeiros livros da saga de Duna, de Frank Herbert, mas, ao mesmo tempo, também apresenta um dos personagens mais importantes para o resto da.",
     "source": "IGN Brasil",
     "source_br": true,
@@ -2944,7 +2976,7 @@
   {
     "id": 4143,
     "title": "“Simulador de Uber”, Rideshare “Stimulator” será lançado em 9 de fevereiro",
-    "excerpt": "Ganhe a sua vida como motorista de aplicativo a partir de 9 de fevereiro O post “Simulador de Uber”, Rideshare “Stimulator” será lançado em 9 de fevereiro apareceu.",
+    "excerpt": "Ganhe a sua vida como motorista de aplicativo a partir de 9 de fevereiro",
     "source": "MeuPS",
     "source_br": true,
     "category": "Games",
@@ -3084,7 +3116,7 @@
   {
     "id": 4116,
     "title": "Savvy Entertainment é nome da empresa com Electronic Arts e Savvy Games Group",
-    "excerpt": "De acordo com a Variety, o Fundo de Investimento Público da Arábia Saudita está lançando a Savvy Entertainment, uma empresa de mídia que englobará o Savvy Games Group — pertencente ao próprio fundo — e a Electronic.",
+    "excerpt": "De acordo com a Variety, o Fundo de Investimento Público da Arábia Saudita está lançando a Savvy Entertainment, uma empresa de mídia que englobará o Savvy Games Group, pertencente ao próprio fundo, e a Electronic.",
     "source": "PSX Brasil",
     "source_br": true,
     "category": "Games",
@@ -3104,7 +3136,7 @@
   {
     "id": 4117,
     "title": "Capcom teria assumido o remake de Resident Evil 0 com cerca de 75% da produção concluída",
-    "excerpt": "Segundo o insider Dusk Golem, o jogo podería sair entre meados e o fim de 2028.",
+    "excerpt": "Segundo o insider Dusk Golem, o jogo poderia sair entre meados e o fim de 2028.",
     "source": "GameVicio",
     "source_br": true,
     "category": "Games",
@@ -3146,7 +3178,7 @@
   {
     "id": 4099,
     "title": "Remake de Star Wars: KOTOR quase foi retirado do The Game Awards após vazamento",
-    "excerpt": "Que situação chata... O post Remake de Star Wars: KOTOR quase foi retirado do The Game Awards após vazamento.",
+    "excerpt": "Que situação chata...",
     "source": "MeuPS",
     "source_br": true,
     "category": "Games",
@@ -3240,7 +3272,7 @@
   {
     "id": 4087,
     "title": "Remedy não queria que Control Resonant parecesse outro jogo de mundo aberto em Nova York",
-    "excerpt": "Remedy recriou Nova York com uma arquitetura brutalista graças às entidades paranormais que tomaram conta de Manhattan O post Remedy não queria que Control Resonant.",
+    "excerpt": "Remedy recriou Nova York com uma arquitetura brutalista graças às entidades paranormais que tomaram conta de Manhattan",
     "source": "MeuPS",
     "source_br": true,
     "category": "Games",
@@ -3296,7 +3328,7 @@
   {
     "id": 4092,
     "title": "Finalmente! Jogabilidade de DokeV",
-    "excerpt": "A Pearl Abyss conquistou os jogadores com Crimson Desert, mas agora está a preparar a chegada de DokeV, um novo jogo PS5, Xbox Series e PC focado na coleção e combate com criaturas. Ler mais",
+    "excerpt": "A Pearl Abyss conquistou os jogadores com Crimson Desert, mas agora está a preparar a chegada de DokeV, um novo jogo PS5, Xbox Series e PC focado na coleção e combate com criaturas.",
     "source": "Eurogamer PT",
     "source_br": true,
     "category": "Games",
@@ -3428,7 +3460,7 @@
   {
     "id": 4076,
     "title": "The Blood of Dawnwalker recebe update com foco em eliminar crashes",
-    "excerpt": "Patch 1.2.1 já está disponível para download O post The Blood of Dawnwalker recebe update com foco em eliminar crashes.",
+    "excerpt": "Patch 1.2.1 já está disponível para download",
     "source": "MeuPS",
     "source_br": true,
     "category": "Games",
@@ -3805,7 +3837,7 @@
   },
   {
     "category": "Games",
-    "excerpt": "A atualização Eclipse, que traz a Season 3 de World of Warcraft: Midnight, sai do fim de janeiro e passa a mirar meados de fevereiro. Segundo a Blizzard, o tempo extra é para polimento, não para adicionar conteúdo.",
+    "excerpt": "A atualização Eclipse, que traz a Season 3 de World of Warcraft: Midnight, sai do fim de janeiro e passa a mirar meados de fevereiro.",
     "has_body": true,
     "has_summary": true,
     "id": 3214,
@@ -4226,7 +4258,7 @@
   {
     "id": 2378,
     "title": "Remedy avisa: próximos jogos não vão copiar o estilo de Control Resonant",
-    "excerpt": "Diretor Mikael Kasurinen disse ao GameSpot que a virada para a ação corpo a corpo de Control Resonant foi escolha daquela história, e não vira fórmula para os próximos jogos do estúdio.",
+    "excerpt": "Diretor Mikael Kasurinen disse ao GameSpot que a virada para ação corpo a corpo de Control Resonant foi escolha daquela história, e não vira fórmula para os próximos jogos do estúdio.",
     "source": "VEXGAME NEWS",
     "source_br": false,
     "category": "Games",
