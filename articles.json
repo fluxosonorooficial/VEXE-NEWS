@@ -1,5 +1,47 @@
 [
   {
+    "id": 5229,
+    "title": "Powerhouse Animation revela primeiro teaser de Hamlet animado",
+    "excerpt": "O primeiro teaser de Hamlet animado apresenta uma versão sombria da tragédia de William Shakespeare, produzida pelo estúdio responsável por Castlevania.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-18T23:43:53.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/powerhouse-animation-revela-primeiro-teaser-de-hamlet-animado",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/powerhouse-animation-revela-primeiro-teaser-de-hamlet-animado-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5230,
+    "title": "Denis Villeneuve explica ausência de Gurney Halleck em Duna: Parte Três",
+    "excerpt": "Denis Villeneuve decidiu deixar Gurney Halleck fora de Duna: Parte Três para concentrar a história na relação entre Paul Atreides e Alia.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-18T23:42:16.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/denis-villeneuve-explica-ausencia-de-gurney-halleck-em-duna-parte-tres",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/denis-villeneuve-explica-ausencia-de-gurney-halleck-em-duna-parte-tres-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5232,
+    "title": "‘Vingadores: Doutor Destino’ estreia com recorde histórico",
+    "excerpt": "O novo filme dos Irmãos Russo arrecadou US$ 75 milhões apenas nas sessões antecipadas dos Estados...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T23:30:00.000Z",
+    "link": "https://www.einerd.com/vingadores-doutor-destino-recorde-pre-estreia",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/12/vingadores-recorde.png",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 5219,
     "title": "Hugh Laurie vira chefe do crime em The Wanted Man, série de 2027",
     "excerpt": "Hugh Laurie interpretará um poderoso chefe do crime em The Wanted Man, série da Apple TV+ prevista para estrear em 6 de janeiro de 2027.",
@@ -39,7 +81,13 @@
     "image": "https://i.ytimg.com/vi/HvL6mwhTRGY/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Flow Games",
+        "url": "https://flowgames.gg/xbox-tem-nba-2k27-e-mais-jogos-gratis-fim-de-semana"
+      }
+    ]
   },
   {
     "id": 5222,
@@ -53,7 +101,29 @@
     "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/stranger-than-heaven-demo-criticas-yokoyama-polemica.webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/demo-prologo-stranger-than-heaven-disponivel"
+      },
+      {
+        "source": "IGN Brasil",
+        "url": "https://br.ign.com/stranger-than-heaven/158638/demo-de-stranger-than-heaven-ja-esta-disponivel-sega-tambem-divulga-cancao-tema-completa-em-servicos"
+      },
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/stranger-than-heaven-recebe-demo-com-o-prologo"
+      },
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/demo-de-stranger-than-heaven-recebe-criticas-por-combate-e-dublagem"
+      },
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/demo-de-stranger-than-heaven-e-criticada-fas"
+      }
+    ]
   },
   {
     "id": 5209,
@@ -216,6 +286,20 @@
     "has_gallery": false
   },
   {
+    "id": 5235,
+    "title": "Jogos da Ubisoft para PlayStation em oferta com até 80% de desconto",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Fim de Ano na PS Store, válida até 22 de dezembro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-18T21:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-da-ubisoft-para-playstation-em-oferta-com-ate-80-de-desconto",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/assassins-creed-valhalla-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 5166,
     "title": "Capcom não quer demorar tanto para lançar o próximo Onimusha",
     "excerpt": "Último jogo levou seis anos para desenvolvimento e estúdio acredita que foi \"tempo até demais\"",
@@ -314,6 +398,20 @@
     "has_gallery": false
   },
   {
+    "id": 5239,
+    "title": "Demo de Stranger Than Heaven é duramente criticada pelos fãs",
+    "excerpt": "Dublagem, gráficos, combate, direção das cenas, roteiro e mixagem de áudio são algumas das áreas criticadas",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T19:44:11.000Z",
+    "link": "https://meups.com.br/noticias/demo-de-stranger-than-heaven-e-criticada-fas",
+    "image": "https://meups.com.br/wp-content/uploads/2026/06/Stranger-Than-Heaven-Destacada.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 5142,
     "title": "Verdun reabre evento da trégua de Natal no PC",
     "excerpt": "O jogo de tiro Verdun voltou a receber o evento da trégua de Natal no PC, com atividades pacíficas inspiradas no cessar-fogo informal entre soldados britânicos e alemães em 1914.",
@@ -379,20 +477,6 @@
     "published_at": "2026-12-18T19:15:43.000Z",
     "link": "https://www.gamevicio.com/noticias/2026/12/chefe-yakuza-aceitaria-perder-publico-feminino",
     "image": "https://times-abema.ismcdn.jp/mwimgs/8/2/724w/img_82b6468551196ad19bb167ef17dc2d9e355642.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5228,
-    "title": "PS Store oferece acesso antecipado para PS Plus à Promoção de Férias",
-    "excerpt": "A PS Store vai oferecer a Promoção de Férias a partir da próxima quarta (23). No entanto, usuários PS Plus já podem aproveitar alguns dos descontos de forma exclusiva temporariamente (até o dia 20 de dezembro).",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T19:14:54.000Z",
-    "link": "https://psxbrasil.com.br/ps-store-oferece-acesso-antecipado-para-ps-plus-a-promocao-de-ferias",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/PS-Store-Ferias.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -2450,20 +2534,6 @@
     ]
   },
   {
-    "id": 4599,
-    "title": "Xbox oferece CoD Modern Warfare 4 mais jogos grátis no fim de semana",
-    "excerpt": "Veja quais são os jogos grátis do Xbox para este fim de semana",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-17T18:42:54.000Z",
-    "link": "https://flowgames.gg/xbox-tem-nba-2k27-e-mais-jogos-gratis-fim-de-semana",
-    "image": "https://flowgames.gg/wp-content/uploads/2026/12/FY26-Social-FPD_12-16-2026_1920x1080-b29bbab4ca63887fe67f.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4600,
     "title": "The Game Awards 2026 foi o mais assistido da história com 205 milhões de transmissões ao vivo",
     "excerpt": "Geoff Keighley divulga números do \"The Game Awards mais assistido da história\"",
@@ -2878,26 +2948,6 @@
     "has_gallery": false
   },
   {
-    "id": 4520,
-    "title": "Demo do prólogo de Stranger Than Heaven está disponível",
-    "excerpt": "A SEGA anunciou que uma demo do prólogo de Stranger Than Heaven está disponível. Veja um trailer, uma canção e uma transmissão especial a seguir.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T15:28:09.000Z",
-    "link": "https://psxbrasil.com.br/demo-prologo-stranger-than-heaven-disponivel",
-    "image": "https://i.ytimg.com/vi/9ER340WZoxY/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "IGN Brasil",
-        "url": "https://br.ign.com/stranger-than-heaven/158638/demo-de-stranger-than-heaven-ja-esta-disponivel-sega-tambem-divulga-cancao-tema-completa-em-servicos"
-      }
-    ]
-  },
-  {
     "id": 4534,
     "title": "Demon Slayer terá novidades exclusivas na Shonen Jump em dezembro",
     "excerpt": "Demon Slayer: Kimetsu no Yaiba terá informações inéditas na edição 5-6 de 2027 da Shonen Jump, que chega em 28 de dezembro.",
@@ -3004,30 +3054,6 @@
       {
         "source": "Critical Hits",
         "url": "https://criticalhits.com.br/games/village-in-the-shade-anuncia-dlc-invasive-species-para-2027"
-      }
-    ]
-  },
-  {
-    "id": 4510,
-    "title": "Stranger Than Heaven recebe demo com o prólogo da história no PS5",
-    "excerpt": "Demo já está disponível na PS Store",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T15:08:57.000Z",
-    "link": "https://meups.com.br/noticias/stranger-than-heaven-recebe-demo-com-o-prologo",
-    "image": "https://i.ytimg.com/vi/9ER340WZoxY/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/games/demo-de-stranger-than-heaven-recebe-criticas-por-combate-e-dublagem"
-      },
-      {
-        "source": "MeuPS",
-        "url": "https://meups.com.br/noticias/demo-de-stranger-than-heaven-e-criticada-fas"
       }
     ]
   },
@@ -3573,20 +3599,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Gungrave G. O. R. E: Blood Heat, versão refeita do jogo de tiro, chega em 25 de março de 2027 ao PS5 e ao Xbox Séries",
-    "has_gallery": false
-  },
-  {
-    "id": 4364,
-    "title": "15 Personagens Que Deveriam Entrar no Elenco de Injustice 3",
-    "excerpt": "Com lançamento previsto para abril de 2027 e dez personagens já confirmados, Injustice 3 ainda tem espaço para ampliar seu elenco.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T07:24:16.000Z",
-    "link": "https://criticalhits.com.br/games/15-personagens-que-deveriam-entrar-no-elenco-de-injustice-3",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/15-personagens-que-deveriam-entrar-no-elenco-de-injustice-3-5.jpg",
-    "has_body": true,
-    "has_summary": true,
     "has_gallery": false
   },
   {
