@@ -67,6 +67,26 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/netflix-libera-dublagem-em-portugues-de-ray-gunn-featured.jpg",
     "has_body": true,
     "has_summary": true,
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/cinema-e-tv/ray-gunn-chega-a-netflix-sem-dublagem-em-portugues"
+      }
+    ]
+  },
+  {
+    "id": 5199,
+    "title": "Robert Eggers diz que adaptação de Um Conto de Natal não avançou",
+    "excerpt": "A adaptação de Um Conto de Natal planejada por Robert Eggers entrou em fase de desenvolvimento, mas não seguiu adiante como esperado.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-18T21:56:38.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/robert-eggers-diz-que-adaptacao-de-um-conto-de-natal-nao-avancou",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/robert-eggers-diz-que-adaptacao-de-um-conto-de-natal-nao-avancou-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
     "has_gallery": false
   },
   {
@@ -107,20 +127,6 @@
     "published_at": "2026-12-18T21:15:03.000Z",
     "link": "https://criticalhits.com.br/games/carx-street-troca-corridas-por-torneios-de-elite-em-atualizacao-gratis",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/carx-street-troca-corridas-por-torneios-de-elite-em-atualizacao-gratis-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5192,
-    "title": "Jogos da Ubisoft para PlayStation em oferta com até 80% de desconto",
-    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Fim de Ano na PS Store, válida até 22 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-18T21:00:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/jogos-da-ubisoft-para-playstation-em-oferta-com-ate-80-de-desconto",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/assassins-creed-valhalla-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -224,20 +230,6 @@
     "has_gallery": false
   },
   {
-    "id": 5196,
-    "title": "Demo de Stranger Than Heaven é duramente criticada pelos fãs",
-    "excerpt": "Dublagem, gráficos, combate, direção das cenas, roteiro e mixagem de áudio são algumas das áreas criticadas",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T19:44:11.000Z",
-    "link": "https://meups.com.br/noticias/demo-de-stranger-than-heaven-e-criticada-fas",
-    "image": "https://meups.com.br/wp-content/uploads/2026/06/Stranger-Than-Heaven-Destacada.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 5142,
     "title": "Verdun reabre evento da trégua de Natal no PC",
     "excerpt": "O jogo de tiro Verdun voltou a receber o evento da trégua de Natal no PC, com atividades pacíficas inspiradas no cessar-fogo informal entre soldados britânicos e alemães em 1914.",
@@ -303,6 +295,20 @@
     "published_at": "2026-12-18T19:15:43.000Z",
     "link": "https://www.gamevicio.com/noticias/2026/12/chefe-yakuza-aceitaria-perder-publico-feminino",
     "image": "https://times-abema.ismcdn.jp/mwimgs/8/2/724w/img_82b6468551196ad19bb167ef17dc2d9e355642.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5204,
+    "title": "PS Store oferece acesso antecipado para PS Plus à Promoção de Férias",
+    "excerpt": "A PS Store vai oferecer a Promoção de Férias a partir da próxima quarta (23). No entanto, usuários PS Plus já podem aproveitar alguns dos descontos de forma exclusiva temporariamente (até o dia 20 de dezembro).",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T19:14:54.000Z",
+    "link": "https://psxbrasil.com.br/ps-store-oferece-acesso-antecipado-para-ps-plus-a-promocao-de-ferias",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/PS-Store-Ferias.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -423,7 +429,13 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/playstation/jogos-da-ubisoft-para-playstation-em-oferta-com-ate-80-de-desconto"
+      }
+    ]
   },
   {
     "id": 5111,
@@ -572,6 +584,20 @@
     "has_gallery": false
   },
   {
+    "id": 5208,
+    "title": "Vingadores: quem são as bruxas do Doutor Destino?",
+    "excerpt": "O mistério que alimentou teorias desde a San Diego Comic-Con finalmente ganhou resposta nos cinemas. A...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T17:26:00.000Z",
+    "link": "https://www.einerd.com/bruxas-latverianas-doutor-destino",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/12/bruxas-dr-destino.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 5102,
     "title": "Teste beta aberto de Vindictus: Defying Fate acontece em 6 de janeiro",
     "excerpt": "A NEXON anunciou que um teste beta aberto de seu RPG de ação e fantasia medieval Vindictus: Defying Fate acontecerá a partir de 6 de janeiro de 2027.",
@@ -679,20 +705,6 @@
     "published_at": "2026-12-18T16:11:00.000Z",
     "link": "https://www.eurogamer.pt/publico-da-84-a-avengers-doomsday-no-rotten-tomatoes",
     "image": "https://assetsio.gnwcdn.com/Avengers-Doomsday.webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5083,
-    "title": "Ray Gunn chega à Netflix sem dublagem em português",
-    "excerpt": "Na estreia de Ray Gunn na Netflix, o longa animado ficou disponível apenas com áudio em inglês.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-18T16:04:11.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/ray-gunn-chega-a-netflix-sem-dublagem-em-portugues",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ray-gunn-chega-a-netflix-sem-dublagem-em-portugues-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
