@@ -42,20 +42,6 @@
     "has_gallery": false
   },
   {
-    "id": 5082,
-    "title": "Epic Games Store libera o seu 3º jogo de Natal grátis",
-    "excerpt": "Veja qual é o novo jogo gratuito liberado pela Epic Games Store no final de ano de 2026",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-18T16:09:05.000Z",
-    "link": "https://flowgames.gg/epic-games-store-libera-seu-3o-jogo-de-natal-gratis",
-    "image": "https://i.ytimg.com/vi/xuTnNP1KRo8/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 5083,
     "title": "Ray Gunn chega à Netflix sem dublagem em português",
     "excerpt": "Na estreia de Ray Gunn na Netflix, o longa animado ficou disponível apenas com áudio em inglês.",
@@ -568,20 +554,6 @@
     "link": "https://meups.com.br/noticias/gta-vi-tera-estatuetas-oficiais-rockstar-e-a-sideshow",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/GTA-VI-12.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5027,
-    "title": "Quando será lançado o PS6? Sony afirma que PS5 está indo tão bem que não há necessidade de “forçar uma transição geracional de forma agressiva”",
-    "excerpt": "\"Os clientes continuaram comprando o console mesmo após os aumentos de preço anteriores\"",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T12:31:46.000Z",
-    "link": "https://br.ign.com/playstation-6/158661/quando-sera-lancado-o-ps6-sony-afirma-que-ps5-esta-indo-tao-bem-que-nao-ha-necessidade-de-forcar-uma",
-    "image": "https://sm.ign.com/ign_br/news/w/when-will-/when-will-ps6-come-out-sony-says-ps5-is-doing-so-well-it-doe_c6dk.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -2007,7 +1979,13 @@
     "image": "https://flowgames.gg/wp-content/uploads/2026/12/my-time-at-sandrock.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Flow Games",
+        "url": "https://flowgames.gg/epic-games-store-libera-seu-3o-jogo-de-natal-gratis"
+      }
+    ]
   },
   {
     "category": "Games",
