@@ -1,5 +1,75 @@
 [
   {
+    "id": 4996,
+    "title": "GTA 6 pode ganhar expansões de mapa, mas pistas não confirmam DLC",
+    "excerpt": "Pistas encontradas em GTA 6 levaram jogadores a especular sobre expansões de mapa, embora a Rockstar Games não tenha confirmado nenhum conteúdo adicional.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T12:09:24.000Z",
+    "link": "https://criticalhits.com.br/games/gta-6-pode-ganhar-expansoes-de-mapa-mas-pistas-nao-confirmam-dlc",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gta-6-pode-ganhar-expansoes-de-mapa-mas-pistas-nao-confirmam-dlc-featured-scaled.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4997,
+    "title": "Sony mostra lista de 19 jogos que vão chegar à PS5 em 2027",
+    "excerpt": "A Sony publicou um trailer com 19 jogos previstos para o PS5 em 2027. A maioria é de editoras third-party e serão lançados também noutras plataformas, mas a lista inclui também alguns jogos exclusivos para o console.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T12:08:40.000Z",
+    "link": "https://www.eurogamer.pt/sony-mostra-lista-de-19-jogos-que-vao-chegar-a-ps5-em-2027",
+    "image": "https://assetsio.gnwcdn.com/PlayStation.jpeg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 4998,
+    "title": "NetherRealm divulga novo teaser de Injustice 3 e promete novidades para janeiro",
+    "excerpt": "Teaser mostra o Irmão Olho transmitindo um chamado à Resistência de Batman.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T12:03:58.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/injustice-3-novidades-janeiro-2027",
+    "image": "https://i.ytimg.com/vi/KRrUxeStvNs/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5000,
+    "title": "Há 21 anos, ele estreou em uma série de super-heróis; hoje, é uma das maiores estrelas do cinema de ação: você o reconhece?",
+    "excerpt": "Primeira aparição foi em 2005 no seriado Smallville Ator é presença constante nas listas de atores prediletos da DC, tendo já interpretado dois super-heróis da franquia na televisão.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Séries",
+    "published_at": "2026-12-18T12:00:31.000Z",
+    "link": "https://br.ign.com/alan-ritchson/158640/ha-21-anos-ele-estreou-em-uma-serie-de-super-herois-hoje-e-uma-das-maiores-estrelas-do-cinema-de-aca",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_489g.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5001,
+    "title": "Turok Origins poderá ser jogado offline com passe de amigo",
+    "excerpt": "Turok Origins terá campanha offline, multiplayer cooperativo para três jogadores, cross-play e Friend’s Pass, confirma Saber Interactive.",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T11:56:07.000Z",
+    "link": "https://meups.com.br/noticias/turok-origins-podera-ser-jogado-offline-com-passe-de-amigo",
+    "image": "https://meups.com.br/wp-content/uploads/2024/12/turok-origins-announcement-trail.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 4986,
     "title": "Epic Games Store remove Palworld e atrapalha crossover com Fortnite",
     "excerpt": "Epic Games retira Palworld de sua loja, cancela crossover com Fortnite e anuncia reembolso integral para os jogadores afetados.",
@@ -286,20 +356,6 @@
     "has_gallery": false
   },
   {
-    "id": 4994,
-    "title": "SNK abre votação para fãs escolherem personagem DLC de Fatal Fury: City of the Wolves",
-    "excerpt": "A SNK abriu uma votação para que os fãs possam escolher qual deve ser um personagem DLC para Fatal Fury: City of the Wolves. Como anunciado anteriormente, a Temporada 4 já foi confirmada para o jogo.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T04:11:04.000Z",
-    "link": "https://psxbrasil.com.br/snk-abre-votacao-para-fas-escolherem-personagem-dlc-de-fatal-fury-city-of-the-wolves",
-    "image": "https://i.ytimg.com/vi/Twl8uSPBR2I/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 4766,
     "title": "Demo de Ace Combat 8: Wings of Theve está disponível",
     "excerpt": "A Bandai Namco anunciou que uma demo de Ace Combat 8: Wings of Theve está disponível. Veja um trailer e os detalhes a seguir. [PS Store BR] ACE COMBAT 8: WINGS OF THEVE – DEMO Descrição: Jogue o começo do Modo Campanha.",
@@ -324,7 +380,7 @@
     "published_at": "2026-12-18T02:15:42Z",
     "source": "VEXGAME NEWS",
     "source_br": false,
-    "title": "Ace Combat 8 ganha demo gratuita no PS5, Xbox Series e PC, com progresso que vai para o jogo completo",
+    "title": "Ace Combat 8 ganha demo gratuita no PS5, Xbox Séries e PC, com progresso que vai para o jogo completo",
     "has_gallery": false
   },
   {
@@ -501,20 +557,6 @@
     "published_at": "2026-12-17T23:42:02.000Z",
     "link": "https://www.gamevicio.com/noticias/2026/12/sony-ps5-100-milhoes-vendas-sem-pressa-ps6",
     "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/CEO-da-Sony-diz-que-PS5-vai-bem-demais-para-a-empresa-apressar-a-chegada-do-PS6-scaled-e1797550757482.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4995,
-    "title": "Jogos de PC em oferta de Natal na Nuuvem; até 91% de desconto e cupom limitado",
-    "excerpt": "",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-17T23:22:14.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-de-natal-na-nuuvem-ate-91-de-desconto-e-cupom-limitado",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/05/007-First-Light-Gameplay-60-FPS-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -714,6 +756,20 @@
     "link": "https://criticalhits.com.br/games/paradox-cobra-uso-de-ia-dos-funcionarios-e-fala-em-consequencias",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/paradox-cobra-uso-de-ia-dos-funcionarios-e-fala-em-consequencias-featured.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5007,
+    "title": "Deadpool e Wolverine estão em Vingadores: Doutor Destino?",
+    "excerpt": "Com o filme já em cartaz, a participação de Ryan Reynolds e Hugh Jackman foi confirmada...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-17T21:20:00.000Z",
+    "link": "https://www.einerd.com/deadpool-wolverine-vingadores-doutor-destino",
+    "image": "https://www.einerd.com/wp-content/uploads/2025/07/X-Men-e1786454150749.jpg",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -1466,7 +1522,7 @@
   {
     "id": 4519,
     "title": "CONSCRIPT recebe atualização Director’s Cut em consoles e novas lojas de PC",
-    "excerpt": "A Team17 e a Catchweight Studio lançaram a atualização Director’s Cut de CONSCRIPT para PlayStation 5, Xbox Series X|S, PlayStation 4, Xbox One, Nintendo Switch e PC, pela Epic Games Store e GOG.",
+    "excerpt": "A Team17 e a Catchweight Studio lançaram a atualização Director’s Cut de CONSCRIPT para PlayStation 5, Xbox Séries X|S, PlayStation 4, Xbox One, Nintendo Switch e PC, pela Epic Games Store e GOG.",
     "source": "Critical Hits",
     "source_br": true,
     "category": "Games",
@@ -1679,8 +1735,8 @@
   },
   {
     "id": 4525,
-    "title": "Storybook Series: The Liar Princess / The Cruel King é anunciado para PS5",
-    "excerpt": "A Nippon Ichi Software anunciou Storybook Series: The Liar Princess / The Cruel King, um pacote que inclui The Liar Princess and the Blind Prince e The Cruel King and the Great Hero.",
+    "title": "Storybook Séries: The Liar Princess / The Cruel King é anunciado para PS5",
+    "excerpt": "A Nippon Ichi Software anunciou Storybook Séries: The Liar Princess / The Cruel King, um pacote que inclui The Liar Princess and the Blind Prince e The Cruel King and the Great Hero.",
     "source": "PSX Brasil",
     "source_br": true,
     "category": "Games",
@@ -2149,7 +2205,7 @@
   },
   {
     "id": 4372,
-    "title": "Gungrave G. O. R. E: Blood Heat, versão refeita do jogo de tiro, chega em 25 de março de 2027 ao PS5 e ao Xbox Series",
+    "title": "Gungrave G. O. R. E: Blood Heat, versão refeita do jogo de tiro, chega em 25 de março de 2027 ao PS5 e ao Xbox Séries",
     "excerpt": "A nova versão foi reconstruída na Unreal Engine 5, com combate refeito, controles em 360 graus e personagens novos. O lançamento também inclui PC.",
     "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Gungrave-GORE-Date_12-17-26.jpg",
     "link": "https://www.gematsu.com/2026/12/gungrave-gore-blood-heat-launches-march-25-2027",
@@ -2440,7 +2496,7 @@
   {
     "id": 4278,
     "title": "Intel prepara processador de 28 núcleos com 144 MB de cache para desafiar Ryzen X3D",
-    "excerpt": "Nova Lake-S vs Arrow Lake-S: compare núcleos, cache, soquete e as litografias Intel 18A-P e TSMC N2P na linha Core Ultra Series 4!",
+    "excerpt": "Nova Lake-S vs Arrow Lake-S: compare núcleos, cache, soquete e as litografias Intel 18A-P e TSMC N2P na linha Core Ultra Séries 4!",
     "source": "Adrenaline",
     "source_br": true,
     "category": "Games",
@@ -2590,7 +2646,7 @@
   {
     "id": 4247,
     "title": "Após 30 anos, Ridge Racer 2 finalmente vai chegar aos consoles",
-    "excerpt": "A Hamster Corporation vai trazer Ridge Racer 2 para Nintendo Switch, PS5 e Xbox Series X|S",
+    "excerpt": "A Hamster Corporation vai trazer Ridge Racer 2 para Nintendo Switch, PS5 e Xbox Séries X|S",
     "source": "Adrenaline",
     "source_br": true,
     "category": "Games",
@@ -3186,7 +3242,7 @@
   {
     "id": 4121,
     "title": "DokeV recebe gameplay e será lançado em 2028 para PS5",
-    "excerpt": "Título chega em uma data não revelada de 2028 ao PS5, Xbox Series e PC",
+    "excerpt": "Título chega em uma data não revelada de 2028 ao PS5, Xbox Séries e PC",
     "source": "MeuPS",
     "source_br": true,
     "category": "Games",
@@ -3228,7 +3284,7 @@
   {
     "id": 4126,
     "title": "Pearl Abyss confirma DokeV para 2028; novo gameplay",
-    "excerpt": "A Pearl Abyss divulgou hoje (16) um novo vídeo dos desenvolvedores de DokeV no canal oficial do jogo no YouTube, com imagens inéditas do gameplay. Além disso, o título foi confirmado para 2028 no PS5, Xbox Series e PC.",
+    "excerpt": "A Pearl Abyss divulgou hoje (16) um novo vídeo dos desenvolvedores de DokeV no canal oficial do jogo no YouTube, com imagens inéditas do gameplay. Além disso, o título foi confirmado para 2028 no PS5, Xbox Séries e PC.",
     "source": "PSX Brasil",
     "source_br": true,
     "category": "Games",
@@ -3468,7 +3524,7 @@
   {
     "id": 4088,
     "title": "Into the Dead: Our Darkest Days será lançado em 10 de março para PS5",
-    "excerpt": "A desenvolvedora PikPok anunciou que Into the Dead: Our Darkest Days será lançado em 10 de março para PS5, Xbox Series, Switch 2 e PC (via Steam e Epic Games Store). Veja uma descrição: Texas, 1980.",
+    "excerpt": "A desenvolvedora PikPok anunciou que Into the Dead: Our Darkest Days será lançado em 10 de março para PS5, Xbox Séries, Switch 2 e PC (via Steam e Epic Games Store). Veja uma descrição: Texas, 1980.",
     "source": "PSX Brasil",
     "source_br": true,
     "category": "Games",
@@ -3482,7 +3538,7 @@
   {
     "id": 4089,
     "title": "Ever After Again: A Stories Adventure será lançado em 28 de janeiro",
-    "excerpt": "A Spearhead Games anunciou que Ever After Again: A Stories Adventure será lançado para PS5, Xbox Series e PC em 28 de janeiro de 2027.",
+    "excerpt": "A Spearhead Games anunciou que Ever After Again: A Stories Adventure será lançado para PS5, Xbox Séries e PC em 28 de janeiro de 2027.",
     "source": "PSX Brasil",
     "source_br": true,
     "category": "Games",
@@ -3510,7 +3566,7 @@
   {
     "id": 4092,
     "title": "Finalmente! Jogabilidade de DokeV",
-    "excerpt": "A Pearl Abyss conquistou os jogadores com Crimson Desert, mas agora está a preparar a chegada de DokeV, um novo jogo PS5, Xbox Series e PC focado na coleção e combate com criaturas.",
+    "excerpt": "A Pearl Abyss conquistou os jogadores com Crimson Desert, mas agora está a preparar a chegada de DokeV, um novo jogo PS5, Xbox Séries e PC focado na coleção e combate com criaturas.",
     "source": "Eurogamer PT",
     "source_br": true,
     "category": "Games",
@@ -3612,48 +3668,6 @@
     "has_gallery": false
   },
   {
-    "id": 4074,
-    "title": "Vampire Survivors terá última atualização em 2027",
-    "excerpt": "Poncle prepara ciclo de updates finais para Vampire Survivors",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T14:10:42.000Z",
-    "link": "https://flowgames.gg/vampire-survivors-tera-ultima-atualizacao-em-2027",
-    "image": "https://i.ytimg.com/vi/1w0hekdsJDo/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4075,
-    "title": "Muramasa: Revenant Blades revela Kisuke em novo trailer",
-    "excerpt": "Um novo trailer de Muramasa: Revenant Blades apresenta Kisuke, um dos seis protagonistas jogáveis do RPG de ação, que chega em 4 de fevereiro de 2027 ao PlayStation 5, Nintendo Switch, Nintendo Switch 2 e PC, via Steam.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-16T14:08:53.000Z",
-    "link": "https://criticalhits.com.br/games/muramasa-revenant-blades-revela-kisuke-em-novo-trailer",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/muramasa-revenant-blades-revela-kisuke-em-novo-trailer-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4076,
-    "title": "The Blood of Dawnwalker recebe update com foco em eliminar crashes",
-    "excerpt": "Patch 1.2.1 já está disponível para download",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T14:07:06.000Z",
-    "link": "https://meups.com.br/noticias/the-blood-of-dawnwalker-update-eliminar-crashes",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/The-Blood-of-Dawnwalker.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Games",
     "excerpt": "Em entrevista após o The Game Awards 2026, diretores de The Witcher 4 disseram que a recepção de GTA 6 e a defesa dos jogos single-player mostraram que a equipe está no caminho certo.",
     "has_body": true,
@@ -3712,7 +3726,7 @@
   {
     "id": 3836,
     "title": "Persona 4 Revival ganha trailer de roupas alternativas do grupo e chega em fevereiro de 2027, também no Game Pass",
-    "excerpt": "A Atlus soltou o trailer Costume Change Vol. 1, que mostra o primeiro conjunto de visuais alternativos da party. O remake sai em 18 de fevereiro de 2027 no PS5, Xbox Series e PC, e em 20 de maio no Switch 2.",
+    "excerpt": "A Atlus soltou o trailer Costume Change Vol. 1, que mostra o primeiro conjunto de visuais alternativos da party. O remake sai em 18 de fevereiro de 2027 no PS5, Xbox Séries e PC, e em 20 de maio no Switch 2.",
     "source": "VEXGAME NEWS",
     "source_br": false,
     "category": "Trailers",
@@ -3795,7 +3809,7 @@
   },
   {
     "category": "Games",
-    "excerpt": "Taylor Kurosaki, veterano da Naughty Dog e da Infinity Ward, afirmou que o estúdio That's No Moon não tem nada a perder com Crossfire, jogo tático single-player previsto para 2027 no PS5, Xbox Series e PC.",
+    "excerpt": "Taylor Kurosaki, veterano da Naughty Dog e da Infinity Ward, afirmou que o estúdio That's No Moon não tem nada a perder com Crossfire, jogo tático single-player previsto para 2027 no PS5, Xbox Séries e PC.",
     "has_body": true,
     "has_summary": true,
     "image": "https://assets-prd.ignimgs.com/2026/12/11/crossfire-1796974864341.jpg",
@@ -3837,7 +3851,7 @@
   },
   {
     "id": 3614,
-    "title": "Monster Jam Mania chega em 18 de fevereiro de 2027 ao PS5, Xbox Series, Switch 2, Switch e PC",
+    "title": "Monster Jam Mania chega em 18 de fevereiro de 2027 ao PS5, Xbox Séries, Switch 2, Switch e PC",
     "excerpt": "A Milestone anunciou Monster Jam Mania com 65 caminhões oficiais, mundo explorável, crossplay online e tela dividida local para jogar no sofá.",
     "source": "VEXGAME NEWS",
     "source_br": false,
@@ -4048,7 +4062,7 @@
   {
     "id": 3151,
     "title": "CEO da Bandai Namco explica crossplay inédito da FromSoftware e fala do filme de Elden Ring",
-    "excerpt": "Nao Udagawa detalhou por que Armored Core: Prisoner's Vigil terá crossplay, comentou o remake de Tales of the Abyss e disse que o filme de Elden Ring, previsto para 2028, pode ser visto por quem nunca jogou.",
+    "excerpt": "Não Udagawa detalhou por que Armored Core: Prisoner's Vigil terá crossplay, comentou o remake de Tales of the Abyss e disse que o filme de Elden Ring, previsto para 2028, pode ser visto por quem nunca jogou.",
     "category": "Filmes",
     "source": "VEXGAME NEWS",
     "source_br": false,
@@ -4314,7 +4328,7 @@
   {
     "id": 2702,
     "title": "Kingdom Hearts IV: Vincent Valentine luta ao lado de Sora, Mansão Mal-Assombrada vira mundo jogável e Zootopia transforma Sora em lobo",
-    "excerpt": "O trailer da The Game Awards 2026 confirmou dois mundos novos, o retorno de Final Fantasy à série e a janela de lançamento: fim de 2027 para PS5, Xbox Series, Switch 2 e PC.",
+    "excerpt": "O trailer da The Game Awards 2026 confirmou dois mundos novos, o retorno de Final Fantasy à série e a janela de lançamento: fim de 2027 para PS5, Xbox Séries, Switch 2 e PC.",
     "source": "VEXGAME NEWS",
     "source_br": false,
     "category": "Games",
@@ -4370,7 +4384,7 @@
   {
     "id": 2620,
     "title": "Crimson Desert libera contratar 100 Greymanes e finalmente enche seu casamento de convidados",
-    "excerpt": "A atualização 2.07.00 de Crimson Desert mais que triplica o limite de Greymanes honorários, traz NPCs importantes para a cerimônia de casamento e melhora as ferramentas de moradia no PS5, Xbox Series X|S e PC.",
+    "excerpt": "A atualização 2.07.00 de Crimson Desert mais que triplica o limite de Greymanes honorários, traz NPCs importantes para a cerimônia de casamento e melhora as ferramentas de moradia no PS5, Xbox Séries X|S e PC.",
     "source": "VEXGAME NEWS",
     "source_br": false,
     "category": "Games",
