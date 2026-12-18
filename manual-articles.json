@@ -2442,5 +2442,47 @@
     "published_at": "2026-12-18T18:14:01Z",
     "has_body": true,
     "has_summary": true
+  },
+  {
+    "body": "Ken Levine, criador de BioShock e diretor de Judas, explicou como a Ghost Story Games usa inteligência artificial no desenvolvimento do novo jogo. Em entrevista ao IGN, ele afirmou que a tecnologia pode ajudar em testes e no controle de erros, mas deixou claro que não quer usá-la para criar conteúdo.\n\nSegundo Levine, a equipe desenvolveu uma ferramenta capaz de jogar fases sem exibir a imagem na tela, repetindo o percurso dezenas de vezes por hora para encontrar alguns tipos de problema. Para ele, esse tipo de automação ajuda a alcançar situações que seriam difíceis de testar apenas com pessoas, já que Judas pode chegar a muitos estados diferentes durante uma partida.\n\nO limite, na visão do diretor, está na avaliação da experiência. Levine afirmou que uma ferramenta pode identificar um erro objetivo, montar um relatório e até ajudar a investigar a causa, mas não consegue dizer se uma parte do jogo está divertida. Nas palavras dele, a IA não sabe o que é diversão, porque não vivencia o jogo como uma pessoa.\n\nEle também citou o uso da tecnologia para pesquisar e resumir roteiros já escritos pela equipe, como uma forma de consultar rapidamente o que aconteceu em textos anteriores durante o trabalho. Levine reforçou que, nesse caso, a ferramenta apenas resume material humano e não escreve nada para o estúdio.\n\nA posição do diretor é tratar a inteligência artificial somente como instrumento de apoio. Ele disse que não quer a opinião da tecnologia sobre a sua escrita e que prefere dar instruções diretas, sem sugestões criativas. Judas voltou a aparecer no The Game Awards deste mês, com um novo trailer e lançamento previsto para 2027.\n\nFonte de origem: IGN.",
+    "category": "Games",
+    "excerpt": "Ken Levine afirmou que a inteligência artificial pode ajudar nos testes e na organização do desenvolvimento de Judas, mas não deve participar das decisões criativas do jogo.",
+    "image": "https://assets-prd.ignimgs.com/2026/12/17/ss-e9927eea07ac57dc512aa87a5cc525864d77d1d9-1920x1080-1797534571951.jpg",
+    "key_points": [
+      "Ken Levine defende IA apenas como ferramenta de apoio em Judas",
+      "Ferramenta da Ghost Story Games joga fases para encontrar erros",
+      "Diretor afirma que a IA não sabe avaliar o que é diversão",
+      "Judas tem lançamento previsto para 2027"
+    ],
+    "link": "https://www.ign.com/articles/judas-director-ken-levine-on-ai-in-game-development-it-has-no-fcking-idea-what-fun-is",
+    "summary": "Ken Levine afirmou ao IGN que a Ghost Story Games usa inteligência artificial em Judas para testes, relatórios de erros e resumos de roteiros escritos pela equipe. O diretor defendeu que a tecnologia não deve participar das decisões criativas, porque não consegue avaliar se o jogo está divertido. Judas tem lançamento previsto para 2027.",
+    "title": "Criador de BioShock diz que IA não sabe o que é diversão e defende uso só como ferramenta em Judas",
+    "id": 5151,
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-18T20:17:54Z",
+    "has_body": true,
+    "has_summary": true
+  },
+  {
+    "body": "A 1047 Games, estúdio conhecido por Splitgate, afirmou que está prototipando vários jogos de gêneros diferentes e que nenhum deles seguirá o modelo de tiro competitivo como serviço ao vivo. Segundo comunicado citado pelo GameSpot, os novos projetos serão muito menores do que os trabalhos anteriores da empresa.\n\nA proposta é lançar jogos independentes que provavelmente custarão menos de US$ 10, com compra única e sem roteiro de conteúdo típico de live service. A empresa afirmou que os títulos funcionarão em conexão ponto a ponto entre jogadores e não dependerão de uma base grande de público para serem divertidos.\n\nA mudança acontece depois das dificuldades da série Splitgate, que levaram a demissões e a uma redução da estrutura do estúdio. A 1047 Games afirmou que hoje trabalha com uma equipe pequena e sem custos de servidor, o que, segundo a empresa, significa que os próximos lançamentos não precisarão vender milhões de cópias. O estúdio já havia divulgado que os servidores de Splitgate 2 custavam US$ 280 mil por mês, e US$ 700 mil mensais no lançamento, valores apresentados pela própria empresa como parte do contexto dessa virada.\n\nMais detalhes sobre os novos projetos devem ser revelados em 2027. Enquanto isso, Empulse, jogo mais recente do estúdio, continuará no ar em conexão ponto a ponto e ficará gratuito em 16 de março de 2027. Até lá, ele seguirá custando US$ 10 por causa da exigência de algumas plataformas de aviso com 90 dias de antecedência para a mudança para gratuito. Quem comprar Empulse antes dessa data receberá o próximo jogo da 1047 Games sem custo adicional, com os detalhes de resgate prometidos para depois.\n\nFonte de origem: GameSpot.",
+    "category": "Games",
+    "excerpt": "A 1047 Games afirmou que seus próximos projetos serão jogos independentes menores, vendidos uma única vez e sem depender de uma base grande de jogadores.",
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/empulse.jpg",
+    "key_points": [
+      "1047 Games prototipa jogos menores e de gêneros diferentes",
+      "Novos projetos não serão live service e devem custar menos de US$ 10",
+      "Estúdio divulgou custos de servidor de Splitgate 2 de US$ 280 mil por mês",
+      "Empulse ficará gratuito em 16 de março de 2027"
+    ],
+    "link": "https://www.gamespot.com/articles/spligate-dev-teases-new-games-after-last-projects-failed-and-they-wont-be-live-service/",
+    "summary": "A 1047 Games afirmou que está prototipando jogos menores de gêneros diferentes, sem modelo live service e provavelmente por menos de US$ 10. O estúdio citou as dificuldades de Splitgate e os custos de servidor divulgados pela própria empresa, de US$ 280 mil por mês e US$ 700 mil mensais no lançamento de Splitgate 2. Empulse ficará gratuito em 16 de março de 2027, e quem comprá-lo antes receberá o próximo jogo do estúdio.",
+    "title": "Estúdio de Splitgate abandona o live service e prepara jogos menores que devem custar menos de US$ 10",
+    "id": 5152,
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-18T20:17:54Z",
+    "has_body": true,
+    "has_summary": true
   }
 ]
