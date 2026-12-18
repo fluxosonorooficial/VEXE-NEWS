@@ -1,0 +1,40 @@
+name: Discord - Jogos grátis da Epic
+
+# Posta 1 vez cada jogo grátis atual da Epic no canal de jogos grátis.
+# Requer o segredo DISCORD_WEBHOOK_FREE_GAMES_URL (webhook criado
+# nesse canal). Sem o segredo, o script avisa e não posta nada.
+# Roda 5 min depois do update-deals (07/22/37/52), que atualiza o deals.js.
+on:
+  schedule:
+    - cron: '12,27,42,57 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: discord-free-games
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Conferir sintaxe do script
+        run: node --check scripts/post-free-games-discord.mjs
+      - name: Postar jogo grátis novo no Discord
+        env:
+          DISCORD_WEBHOOK_FREE_GAMES_URL: ${{ secrets.DISCORD_WEBHOOK_FREE_GAMES_URL }}
+        run: node scripts/post-free-games-discord.mjs
+      - name: Salvar estado anti-duplicata
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add discord-posted-free-games.json
+          git diff --cached --quiet || git commit -m "Discord jogos grátis: estado anti-duplicata"
+          git pull --rebase --autostash || true
+          git push || true
