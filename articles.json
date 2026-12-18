@@ -1,5 +1,89 @@
 [
   {
+    "title": "GTA 5 subiu do 18º para o 9º lugar nos EUA no mês de lançamento de GTA 6",
+    "excerpt": "Dados da Circana mostram GTA 5 de volta ao top 10 dos Estados Unidos em novembro, com preço médio de venda de 23 dólares no período.",
+    "category": "Lançamentos",
+    "link": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month/",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/271590/capsule_616x353.jpg",
+    "id": 5079,
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-18T16:15:00Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "title": "Chefe da IO Interactive não descarta encontro de James Bond com Lara Croft, mas diz que não há conversas concretas",
+    "excerpt": "Hakan Abrak afirmou que um crossover entre 007 e Tomb Raider poderia ser legal, sem confirmar qualquer projeto ou negociação em andamento.",
+    "category": "Games",
+    "link": "https://www.gamespot.com/articles/james-bond-and-lara-croft-in-the-same-game-never-say-never-io-says/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/43c8cf3875cb6643ac7d8244e9fd39381609814a/ss_43c8cf3875cb6643ac7d8244e9fd39381609814a.1920x1080.jpg?t=1796919836",
+    "id": 5080,
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-18T16:15:00Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5081,
+    "title": "Público dá 84% a Avengers: Doomsday no Rotten Tomatoes",
+    "excerpt": "As primeiras notas do público a Avengers: Doomsday no Rotten Tomatoes são muito melhores do que as da crítica. O filme tem 84% no Popcornmeter, com mais de 5 mil avaliações verificadas e uma média de 4,3 em 5.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T16:11:00.000Z",
+    "link": "https://www.eurogamer.pt/publico-da-84-a-avengers-doomsday-no-rotten-tomatoes",
+    "image": "https://assetsio.gnwcdn.com/Avengers-Doomsday.webp?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5082,
+    "title": "Epic Games Store libera o seu 3º jogo de Natal grátis",
+    "excerpt": "Veja qual é o novo jogo gratuito liberado pela Epic Games Store no final de ano de 2026",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-18T16:09:05.000Z",
+    "link": "https://flowgames.gg/epic-games-store-libera-seu-3o-jogo-de-natal-gratis",
+    "image": "https://i.ytimg.com/vi/xuTnNP1KRo8/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5083,
+    "title": "Ray Gunn chega à Netflix sem dublagem em português",
+    "excerpt": "Na estreia de Ray Gunn na Netflix, o longa animado ficou disponível apenas com áudio em inglês.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-18T16:04:11.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/ray-gunn-chega-a-netflix-sem-dublagem-em-portugues",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ray-gunn-chega-a-netflix-sem-dublagem-em-portugues-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5084,
+    "title": "SANDISK SSD Optimus GX PRO 8100 é um dos melhores presentes de Natal",
+    "excerpt": "Mais armazenamento e mais velocidade",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T15:57:18.000Z",
+    "link": "https://br.ign.com/optimus-gx-pro-8100/158685/sandisk-ssd-optimus-gx-pro-8100-e-um-dos-melhores-presentes-de-natal",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/screenshot-2026-12-18-124943_c1kc.png",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 5073,
     "title": "PlayStation Blog: vencedores dos melhores de 2026 segundo os leitores",
     "excerpt": "O PlayStation Blog divulgou a lista com os melhores de 2026, com votos do próprio público. Caso tenha perdido, veja os vencedores de 2022, 2023, 2024 e 2025.",
@@ -3551,74 +3635,6 @@
     "published_at": "2026-12-16T18:41:06.000Z",
     "link": "https://br.ign.com/descontos/158595/o-livro-que-inspirou-o-novo-jogos-vorazes-esta-com-42-de-desconto-na-amazon-por-tempo-limitado",
     "image": "https://sm.ign.com/ign_br/screenshot/default/01-capa-amanhecer-na-colheita_d785.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4167,
-    "title": "Bungie anuncia versão gratuita de Marathon",
-    "excerpt": "A Bungie anunciou uma versão gratuita de Marathon. Veja os detalhes a seguir (via site oficial): Anúncio da Edição Inicial Gratuita de Marathon Agradecemos a todos que participaram da Semana de Jogo Aberto no lançamento.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T18:40:20.000Z",
-    "link": "https://psxbrasil.com.br/bungie-anuncia-versao-gratuita-de-marathon",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/06/Marathon.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Eurogamer PT",
-        "url": "https://www.eurogamer.pt/marathon-tera-versao-gratuita"
-      }
-    ]
-  },
-  {
-    "id": 4168,
-    "title": "Stranger Than Heaven surpreende com requisitos no PC",
-    "excerpt": "Exigências de Stranger Than Heaven são indicativos de salto técnico das tecnologias do estúdio japonês",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T18:37:53.000Z",
-    "link": "https://flowgames.gg/stranger-than-heaven-surpreende-com-requisitos-no-pc",
-    "image": "https://flowgames.gg/wp-content/uploads/2026/03/strangerthanheaven.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4183,
-    "title": "Gothic 1 Remake alcança 1 milhão de unidades vendidas",
-    "excerpt": "A publisher THQ Nordic e a desenvolvedora Alkimia Interactive anunciaram que as vendas totais de Gothic 1 Remake ultrapassaram 1 milhão de unidades.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T18:30:47.000Z",
-    "link": "https://psxbrasil.com.br/gothic-1-remake-alcanca-1-milhao-de-unidades-vendidas",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/gothic1million.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Eurogamer PT",
-        "url": "https://www.eurogamer.pt/gothic-1-remake-vendeu-1-milhao-de-copias"
-      }
-    ]
-  },
-  {
-    "id": 4151,
-    "title": "Detroit: Become Human alcança marca de 20 milhões de unidades vendidas",
-    "excerpt": "A desenvolvedora Quantic Dream anunciou que as vendas totais de Detroit: Become Human no PS4 e PC ultrapassaram a marca de 20 milhões de unidades.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T18:15:33.000Z",
-    "link": "https://psxbrasil.com.br/detroit-become-human-alcanca-a-marca-de-20-milhoes-de-unidades-vendidas",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/detroit20mi.jpg",
     "has_body": false,
     "has_summary": true,
     "has_gallery": false
