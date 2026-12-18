@@ -1,5 +1,47 @@
 [
   {
+    "id": 5120,
+    "title": "Tokyo Revengers mostra como Mitsuya homenageia Draken no episódio 12",
+    "excerpt": "Mitsuya homenageia Draken em uma competição de moda no episódio 12 de Tokyo Revengers: War of the Three Titans Arc.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-18T18:58:18.000Z",
+    "link": "https://criticalhits.com.br/anime/tokyo-revengers-mostra-como-mitsuya-homenageia-draken-no-episodio-12",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/tokyo-revengers-mostra-como-mitsuya-homenageia-draken-no-episodio-12-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5122,
+    "title": "7 melhores DLCs grátis nos jogos em 2026",
+    "excerpt": "7 melhores DLCs grátis nos jogos em 2026 Expansões de jogos já são uma realidade, mas muitos desconhecem que nem todas as adições de conteúdo são pagas.",
+    "source": "Canaltech",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-18T18:30:00.000Z",
+    "link": "https://canaltech.com.br/games/melhores-dlcs-gratis-jogos-2026",
+    "image": "https://tl.ctcdn.com.br/WQSiK9hekZFJ0lpKlDuru5ucrYY=/1200x675/smart/filters:format(webp):quality(85)/f1db6c94-a498-46ec-9f0e-a01fc8e2c7b6.png",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5123,
+    "title": "Novos trailers de gameplay de Muramasa: Revenant Blades",
+    "excerpt": "A publisher Marvelous e a desenvolvedora Vanillaware divulgaram novos trailers de gameplay de Muramasa: Revenant Blades, um RPG de ação com progressão lateral, apresentando algumas das seis histórias jogáveis.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T18:17:40.000Z",
+    "link": "https://psxbrasil.com.br/novos-trailers-de-gameplay-de-muramasa-revenant-blades",
+    "image": "https://i.ytimg.com/vi/NT6s_-5pamQ/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "category": "Games",
     "excerpt": "Hugo Martin afirmou que a id Software tem ideias para um novo ciclo de combate em Doom. O estúdio, porém, não confirmou qual será o seu próximo jogo.",
     "image": "https://assets1.ignimgs.com/2019/06/10/e32019-bethesda-doom-eternal-screenshot-46-1560133178369.jpg",
@@ -28,15 +70,15 @@
     "has_gallery": false
   },
   {
-    "id": 5109,
-    "title": "Dave the Diver supera 10 milhões e prepara DLC de Subnautica 2",
-    "excerpt": "Dave the Diver ultrapassou 10 milhões de cópias vendidas, e a Mintrocket já trabalha em uma DLC de Subnautica 2 para o jogo.",
-    "source": "Critical Hits",
+    "id": 5125,
+    "title": "Jogos da Capcom para Xbox em oferta com até 85% de desconto – veja lista!",
+    "excerpt": "Os interessados já podem aproveitar as ofertas na loja do Xbox por tempo limitado e adquirir os jogos da lista de desejos",
+    "source": "Adrenaline",
     "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T18:11:28.000Z",
-    "link": "https://criticalhits.com.br/games/dave-the-diver-supera-10-milhoes-e-prepara-dlc-de-subnautica-2",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dave-the-diver-supera-10-milhoes-e-prepara-dlc-de-subnautica-2-featured.jpg",
+    "category": "Ofertas",
+    "published_at": "2026-12-18T18:03:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/xbox/jogos-da-capcom-para-xbox-em-oferta-com-ate-85-de-desconto-veja-lista-2",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -67,7 +109,13 @@
     "image": "https://i.ytimg.com/vi/ZBTis8f0VAc/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/dave-the-diver-supera-10-milhoes-e-prepara-dlc-de-subnautica-2"
+      }
+    ]
   },
   {
     "id": 5095,
@@ -140,6 +188,20 @@
     "has_gallery": false
   },
   {
+    "id": 5126,
+    "title": "Anbernic RG 47G1, portátil para emulação no estilo Game Boy Color, chega por US$ 150",
+    "excerpt": "Novo portátil retrô da Anbernic chega com duas opções de memória e armazenamento, em três cores diferentes",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T17:29:38.000Z",
+    "link": "https://www.adrenaline.com.br/mobile/anbernic-rg-47g1-portatil-para-emulacao-no-estilo-game-boy-color-chega-por-us-150",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/anbernic-rg-47g1-venda-preco-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 5100,
     "title": "Duna: Parte Três: Final explicado",
     "excerpt": "O fim da trilogia de Muad'dib Esta matéria contém SPOILERS COMPLETOS de Duna: Parte Três.",
@@ -149,6 +211,34 @@
     "published_at": "2026-12-18T17:28:57.000Z",
     "link": "https://br.ign.com/duna-parte-3/158662/duna-parte-tres-final-explicado",
     "image": "https://sm.ign.com/ign_br/feature/d/dune-part-/dune-part-3-ending-explained_6t5z.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5127,
+    "title": "Moon Studios libera teste de classes para No Rest for the Wicked",
+    "excerpt": "Beta traz uma versão prévia do que virá no lançamento do jogo, sendo o útlimo teste antes da versão 1.0.",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T17:27:40.000Z",
+    "link": "https://www.adrenaline.com.br/games/moon-studios-libera-teste-de-classes-para-no-rest-for-the-wicked",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/48-beta-no-rest-for-the-wicked-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5128,
+    "title": "Vingadores: quem são as bruxas do Doutor Destino?",
+    "excerpt": "O mistério que alimentou teorias desde a San Diego Comic-Con finalmente ganhou resposta nos cinemas. A...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T17:26:00.000Z",
+    "link": "https://www.einerd.com/bruxas-latverianas-doutor-destino",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/12/bruxas-dr-destino.jpg",
     "has_body": false,
     "has_summary": true,
     "has_gallery": false
@@ -275,20 +365,6 @@
     "published_at": "2026-12-18T16:11:00.000Z",
     "link": "https://www.eurogamer.pt/publico-da-84-a-avengers-doomsday-no-rotten-tomatoes",
     "image": "https://assetsio.gnwcdn.com/Avengers-Doomsday.webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5118,
-    "title": "Epic Games Store libera o seu 3º jogo de Natal grátis",
-    "excerpt": "Veja qual é o novo jogo gratuito liberado pela Epic Games Store no final de ano de 2026",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-18T16:09:05.000Z",
-    "link": "https://flowgames.gg/epic-games-store-libera-seu-3o-jogo-de-natal-gratis",
-    "image": "https://i.ytimg.com/vi/xuTnNP1KRo8/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3580,76 +3656,6 @@
     "link": "https://criticalhits.com.br/games/rockstar-pode-encurtar-o-ciclo-de-desenvolvimento-apos-gta-6",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/rockstar-pode-encurtar-o-ciclo-de-desenvolvimento-apos-gta-6-featured-scaled.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4206,
-    "title": "Modder roda GTA: Vice City Stories na TV de Jason em GTA 6",
-    "excerpt": "Sword testou o emulador em um PS5 Pro desbloqueado e publicou o código no GitHub.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T21:52:30.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/gta-6-vice-city-stories-tv-jason-emulador-ps2",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/modder-ps6sx2-emulador-ps2-dentro-gta-6.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4199,
-    "title": "Rand Miller deixa cargo de CEO da Cyan Worlds em 2027",
-    "excerpt": "Rand Miller deixará o cargo de CEO da Cyan Worlds em 1º de janeiro de 2027, quando Hannah Gamiel assumirá a liderança do estúdio. A mudança ocorrerá no ano em que a empresa completa 40 anos.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T21:42:22.000Z",
-    "link": "https://criticalhits.com.br/games/rand-miller-deixa-cargo-de-ceo-da-cyan-worlds-em-2027",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/rand-miller-deixa-cargo-de-ceo-da-cyan-worlds-em-2027-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4200,
-    "title": "Criador do TGA teria pedido que a Saber pagasse para manter trailer de KOTOR na premiação",
-    "excerpt": "O trailer foi o penúltimo anúncio, e a Saber diz que ainda não pagou.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-16T21:33:53.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/kotor-remake-vazamento-the-game-awards-pagamento",
-    "image": "https://i.ytimg.com/vi/NmhPnuzCcqk/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4213,
-    "title": "Marathon vai ganhar Starter Edition gratuita em março",
-    "excerpt": "A Bungie promete lançar o novo método de acesso a Marathon junto à grande atualização Evolved",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T21:24:45.000Z",
-    "link": "https://www.adrenaline.com.br/games/marathon-vai-ganhar-starter-edition-gratuita-em-marco",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Marathon-Starter-Edition-Gratuita-640x400.jpeg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4201,
-    "title": "Ex-líder criativo da Bungie retorna a Halo pela Methodical Games, da Activision",
-    "excerpt": "De volta ao lar Um ex-líder criativo da Bungie está retornando à franquia Halo por meio do novo estúdio da Activision, a Methodical Games.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T21:19:17.000Z",
-    "link": "https://br.ign.com/halo-campaign-evolved/158601/ex-lider-criativo-da-bungie-retorna-a-halo-pela-methodical-games-da-activision",
-    "image": "https://sm.ign.com/ign_br/news/e/ex-bungie-/ex-bungie-creative-lead-returns-to-halo-under-activisions-me_r4ej.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
