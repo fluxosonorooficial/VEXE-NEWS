@@ -1,5 +1,19 @@
 [
   {
+    "id": 5069,
+    "title": "25 anos de Final Fantasy X: PlayStation Blog entrevista Yoshinori Kitase",
+    "excerpt": "O texto abaixo foi publicado no PlayStation. Blog. Vinte e cinco anos após seu lançamento para PlayStation 2, Final Fantasy X permanece um título marcante na consagrada série de RPG.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T15:20:41.000Z",
+    "link": "https://psxbrasil.com.br/25-anos-de-final-fantasy-x-playstation-blog-entrevista-yoshinori-kitase",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/FFX-Tidus.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 5056,
     "title": "Demo de Fate/EXTRA Record está disponível",
     "excerpt": "A publisher Aniplex e as desenvolvedoras Meteorise e TYPE-MOON anunciaram que uma demo de Fate/EXTRA Record está disponível. Aparentemente, a demo só está disponível no PS5 – não há uma versão para PS4.",
@@ -39,7 +53,21 @@
     "image": "https://i.ytimg.com/vi/cWqNsMmugoI/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/veja-o-trailer-de-lancamento-do-dlc-insurreicao-sangrenta-de-nioh-3-patch-notes"
+      },
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/veja-o-trailer-de-lancamento-de-armatus"
+      },
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/veja-o-trailer-de-lancamento-de-sanitarium-enhanced-ja-disponivel"
+      }
+    ]
   },
   {
     "id": 5059,
@@ -2750,30 +2778,6 @@
     "source_br": false,
     "title": "Adam Scott, de Ruptura, vai dar voz a um droide em Star Wars: Starfighter",
     "has_gallery": false
-  },
-  {
-    "id": 4340,
-    "title": "Veja o trailer de lançamento do DLC “Insurreição Sangrenta” de Nioh 3; patch notes",
-    "excerpt": "A Koei Tecmo anunciou que o DLC “Insurreição Sangrenta” (Bloody Insurrection) de Nioh 3 está disponível. Veja o trailer de lançamento e os detalhes a seguir.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-17T05:21:45.000Z",
-    "link": "https://psxbrasil.com.br/veja-o-trailer-de-lancamento-do-dlc-insurreicao-sangrenta-de-nioh-3-patch-notes",
-    "image": "https://i.ytimg.com/vi/NrDQ6tjhc9E/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "PSX Brasil",
-        "url": "https://psxbrasil.com.br/veja-o-trailer-de-lancamento-de-armatus"
-      },
-      {
-        "source": "PSX Brasil",
-        "url": "https://psxbrasil.com.br/veja-o-trailer-de-lancamento-de-sanitarium-enhanced-ja-disponivel"
-      }
-    ]
   },
   {
     "id": 4343,
