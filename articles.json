@@ -1,5 +1,47 @@
 [
   {
+    "id": 5129,
+    "title": "Chefe do RGG Studio diz que aceitaria perder todas as fãs se as vendas não caíssem",
+    "excerpt": "A declaração foi feita em novembro, mas só ganhou repercussão internacional nesta semana.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T19:15:43.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/chefe-yakuza-aceitaria-perder-publico-feminino",
+    "image": "https://times-abema.ismcdn.jp/mwimgs/8/2/724w/img_82b6468551196ad19bb167ef17dc2d9e355642.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5130,
+    "title": "PS Store oferece acesso antecipado para PS Plus à Promoção de Férias",
+    "excerpt": "A PS Store vai oferecer a Promoção de Férias a partir da próxima quarta (23). No entanto, usuários PS Plus já podem aproveitar alguns dos descontos de forma exclusiva temporariamente (até o dia 20 de dezembro).",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T19:14:54.000Z",
+    "link": "https://psxbrasil.com.br/ps-store-oferece-acesso-antecipado-para-ps-plus-a-promocao-de-ferias",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/PS-Store-Ferias.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5131,
+    "title": "Final Fantasy X completa 25 anos e produtor relembra momentos marcantes",
+    "excerpt": "Clássico de PS2 foi lançado na América do Norte em 18 de dezembro de 2001",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T19:14:29.000Z",
+    "link": "https://meups.com.br/noticias/final-fantasy-x-completa-25-anos-e-produtor-relembra",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/Final-Fantasy-X-1.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 5120,
     "title": "Tokyo Revengers mostra como Mitsuya homenageia Draken no episódio 12",
     "excerpt": "Mitsuya homenageia Draken em uma competição de moda no episódio 12 de Tokyo Revengers: War of the Three Titans Arc.",
@@ -9,6 +51,20 @@
     "published_at": "2026-12-18T18:58:18.000Z",
     "link": "https://criticalhits.com.br/anime/tokyo-revengers-mostra-como-mitsuya-homenageia-draken-no-episodio-12",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/tokyo-revengers-mostra-como-mitsuya-homenageia-draken-no-episodio-12-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5133,
+    "title": "Yoshinori Kitase relembra escolhas que marcaram Final Fantasy X",
+    "excerpt": "Yoshinori Kitase voltou às decisões de desenvolvimento que ajudaram Final Fantasy X a definir a franquia no início dos anos 2000.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T18:57:17.000Z",
+    "link": "https://criticalhits.com.br/games/yoshinori-kitase-relembra-escolhas-que-marcaram-final-fantasy-x",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/yoshinori-kitase-relembra-escolhas-que-marcaram-final-fantasy-x-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -39,7 +95,13 @@
     "image": "https://i.ytimg.com/vi/NT6s_-5pamQ/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/muramasa-revenant-blades-mostra-gonbe-e-rajaki-em-novo-trailer"
+      }
+    ]
   },
   {
     "category": "Games",
@@ -230,20 +292,6 @@
     "has_gallery": false
   },
   {
-    "id": 5128,
-    "title": "Vingadores: quem são as bruxas do Doutor Destino?",
-    "excerpt": "O mistério que alimentou teorias desde a San Diego Comic-Con finalmente ganhou resposta nos cinemas. A...",
-    "source": "EiNerd",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T17:26:00.000Z",
-    "link": "https://www.einerd.com/bruxas-latverianas-doutor-destino",
-    "image": "https://www.einerd.com/wp-content/uploads/2026/12/bruxas-dr-destino.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 5102,
     "title": "Teste beta aberto de Vindictus: Defying Fate acontece em 6 de janeiro",
     "excerpt": "A NEXON anunciou que um teste beta aberto de seu RPG de ação e fantasia medieval Vindictus: Defying Fate acontecerá a partir de 6 de janeiro de 2027.",
@@ -314,15 +362,15 @@
     "has_gallery": false
   },
   {
-    "id": 5087,
-    "title": "Muramasa: Revenant Blades mostra Gonbe e Rajaki em novo trailer",
-    "excerpt": "Gonbe e Rajaki são os destaques do novo trailer de Muramasa: Revenant Blades, que apresenta o estilo de combate de duas das seis personagens jogáveis.",
-    "source": "Critical Hits",
+    "id": 5138,
+    "title": "PlateUp! para PC de graça hoje – resgate agora!",
+    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-os até o dia 19 de dezembro",
+    "source": "Adrenaline",
     "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-18T16:19:34.000Z",
-    "link": "https://criticalhits.com.br/games/muramasa-revenant-blades-mostra-gonbe-e-rajaki-em-novo-trailer",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/muramasa-revenant-blades-mostra-gonbe-e-rajaki-em-novo-trailer-featured.jpg",
+    "category": "Games",
+    "published_at": "2026-12-18T16:38:22.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/plateup-para-pc-de-graca-hoje-resgate-agora",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/plateup-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3590,34 +3638,6 @@
     "has_gallery": false
   },
   {
-    "id": 4225,
-    "title": "Haruka Kaburagi morre, e light novel que escrevia será encerrada",
-    "excerpt": "Haruka Kaburagi morreu, e a light novel Majingoroshi no Kikan Yūsha, Gendai Dungeon demo Musō-suru, escrita por Kaburagi, será encerrada.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-16T22:24:13.000Z",
-    "link": "https://criticalhits.com.br/anime/haruka-kaburagi-morre-e-light-novel-que-escrevia-sera-encerrada",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/haruka-kaburagi-morre-e-light-novel-que-escrevia-sera-encerrada-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4217,
-    "title": "6 Jogos de Star Wars em Desenvolvimento Para 2027 e Além",
-    "excerpt": "Seis jogos de Star Wars estão em desenvolvimento ou foram apontados como projetos em andamento, mas nenhum deles tem lançamento confirmado para 2027.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T22:18:24.000Z",
-    "link": "https://criticalhits.com.br/games/6-jogos-de-star-wars-em-desenvolvimento-para-2027-e-alem",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/6-jogos-de-star-wars-em-desenvolvimento-para-2027-e-alem-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Games",
     "excerpt": "O streamer English_Ben terminou a história de GTA 6 em 21 horas, 38 minutos e 6 segundos na categoria Any%, a primeira marca verificada abaixo de um dia e o recorde mundial atual.",
     "has_body": true,
@@ -3643,20 +3663,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Fortnite ganha nova skin do Paul Atreides para Duna: Parte Três, e visual mais realista divide opiniões",
-    "has_gallery": false
-  },
-  {
-    "id": 4212,
-    "title": "Rockstar pode encurtar o ciclo de desenvolvimento após GTA 6",
-    "excerpt": "As declarações do CEO da Take-Two Interactive, Strauss Zelnick, indicam que a Rockstar pode reduzir o ciclo de desenvolvimento de seus próximos jogos após GTA 6.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-16T22:11:36.000Z",
-    "link": "https://criticalhits.com.br/games/rockstar-pode-encurtar-o-ciclo-de-desenvolvimento-apos-gta-6",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/rockstar-pode-encurtar-o-ciclo-de-desenvolvimento-apos-gta-6-featured-scaled.jpg",
-    "has_body": true,
-    "has_summary": true,
     "has_gallery": false
   },
   {
