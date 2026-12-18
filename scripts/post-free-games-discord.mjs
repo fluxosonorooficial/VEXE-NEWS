@@ -1,0 +1,78 @@
+// Posta 1 vez cada jogo grátis atual da Epic (deals.js > free_games)
+// no canal de jogos grátis do Discord. Anti-duplicata:
+// discord-posted-free-games.json (chave: loja + link oficial + prazo).
+// Segredo necessário: DISCORD_WEBHOOK_FREE_GAMES_URL
+// (webhook criado NO canal de jogos grátis; sem ele, nada é postado
+// e nada é marcado como postado).
+import { readFile, writeFile } from 'node:fs/promises';
+const WEBHOOK = process.env.DISCORD_WEBHOOK_FREE_GAMES_URL;
+const SITE = 'https://vexgamenews.com.br/?aba=deals';
+const STATE = 'discord-posted-free-games.json';
+const MAX_PER_RUN = 3;
+if (!WEBHOOK) {
+console.log('::warning::DISCORD_WEBHOOK_FREE_GAMES_URL não configurado: nenhum jogo postado e nenhum marcado como postado.');
+process.exit(0);
+}
+const raw = await readFile('deals.js', 'utf8');
+const json = raw.replace(/^\s*window\.DEALS\s*=\s*/, '').replace(/;\s*$/, '');
+const deals = JSON.parse(json);
+const games = Array.isArray(deals.free_games) ? deals.free_games : [];
+let state = { posted: [] };
+try { state = JSON.parse(await readFile(STATE, 'utf8')); } catch {}
+if (!Array.isArray(state.posted)) state.posted = [];
+const done = new Set(state.posted.map((p) => p.key));
+const now = Date.now();
+const keyOf = (g) => `${g.store || 'epic'}|${g.url}|${g.until || ''}`.toLowerCase();
+const pending = games.filter((g) => {
+if (!g || !g.title || !g.url) return false;
+if ((g.store || 'epic') !== 'epic') return false;
+if (/misterioso|mystery/i.test(g.title)) return false;
+const start = g.start ? Date.parse(g.start) : NaN;
+const until = g.until ? Date.parse(g.until) : NaN;
+const current = g.status === 'current' || (Number.isFinite(start) && Number.isFinite(until) && start <= now && now < until);
+if (!current) return false;
+if (Number.isFinite(until) && now >= until) return false;
+return !done.has(keyOf(g));
+}).slice(0, MAX_PER_RUN);
+if (!pending.length) {
+console.log('Nenhum jogo grátis novo para postar.');
+process.exit(0);
+}
+async function post(payload) {
+for (let attempt = 0; attempt < 2; attempt++) {
+const res = await fetch(WEBHOOK, {
+method: 'POST',
+headers: { 'Content-Type': 'application/json' },
+body: JSON.stringify(payload),
+});
+if (res.ok) return;
+if (res.status === 429 && attempt === 0) {
+const data = await res.json().catch(() => ({}));
+await new Promise((r) => setTimeout(r, (data.retry_after || 2) * 1000));
+continue;
+}
+throw new Error(`Discord HTTP ${res.status}`);
+}
+}
+for (const g of pending) {
+const embed = {
+title: `🎮 Jogo grátis na Epic: ${g.title}`,
+url: g.url,
+description: [
+g.untilLabel ? `**Resgate até ${g.untilLabel}**` : '**Grátis por tempo limitado**',
+g.originalPrice ? `Preço original: ~~${g.originalPrice}~~ → **Grátis**` : '**Grátis**',
+'',
+`🎁 [Resgatar na Epic Games](${g.url})`,
+`📰 [Ver no VEXGAME NEWS](${SITE})`,
+].join('\n'),
+color: 0x00c853,
+footer: { text: 'VEXGAME NEWS • Jogos grátis' },
+};
+if (g.image) embed.image = { url: g.image };
+await post({ username: 'VEXGAME NEWS', embeds: [embed] });
+state.posted.push({ key: keyOf(g), title: g.title, url: g.url, until: g.until || null, postedAt: new Date().toISOString() });
+state.posted = state.posted.slice(-200);
+await writeFile(STATE, JSON.stringify(state, null, 2) + '\n');
+console.log(`Postado: ${g.title}`);
+await new Promise((r) => setTimeout(r, 1500));
+}
