@@ -58,7 +58,7 @@ async function writeSharePages(fs, path, outDir, deals) {
     used.add(slug);
     live.add(slug);
     const meta = shareMeta(d);
-    const img = d.image || "https://vexgamenews.com.br/capa-site.jpg";
+    let img = d.image || "https://vexgamenews.com.br/capa-site.jpg"; if (/epicgames\.com/.test(img) && !/[?&]w=/.test(img)) img += (img.includes('?') ? '&' : '?') + 'resize=1&w=1200';
     const url = `https://vexgamenews.com.br/promocao/${slug}/`;
     const html = `<!DOCTYPE html>
 <html lang="pt-BR">
@@ -72,7 +72,7 @@ async function writeSharePages(fs, path, outDir, deals) {
 <meta property="og:site_name" content="VEXGAME NEWS">
 <meta property="og:title" content="${escHtml(meta.ogTitle)}">
 <meta property="og:description" content="${escHtml(meta.desc)}">
-<meta property="og:image" content="${escHtml(img)}">
+<meta property="og:image" content="${escHtml(img)}"><meta property="og:image:secure_url" content="${escHtml(img)}"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675"><meta property="og:image:alt" content="${escHtml(d.title)}">
 <meta property="og:url" content="${url}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${escHtml(meta.ogTitle)}">
