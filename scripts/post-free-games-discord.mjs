@@ -1,18 +1,18 @@
 // Posta 1 vez cada jogo grátis atual da Epic (deals.js > free_games)
-// no canal de jogos grátis do Discord, com uma frase top curta e
+// no canal 『📲』jogos-gratuitos do Discord, com uma frase top curta e
 // específica de cada jogo (pelo título/descrição do deals.js).
 // Anti-duplicata: discord-posted-free-games.json
 // (chave: loja + link oficial + prazo).
-// Segredo necessário: DISCORD_WEBHOOK_FREE_GAMES_URL
-// (webhook criado NO canal de jogos grátis; sem ele, nada é postado
-// e nada é marcado como postado).
+// Webhook "Jogos Grátis" desse canal: segredo DISCORD_WEBHOOK_URL
+// (confirmado em 11/12/2026). Se um dia existir
+// DISCORD_WEBHOOK_FREE_GAMES_URL, ele tem preferência.
 import { readFile, writeFile } from 'node:fs/promises';
-const WEBHOOK = process.env.DISCORD_WEBHOOK_FREE_GAMES_URL;
+const WEBHOOK = process.env.DISCORD_WEBHOOK_FREE_GAMES_URL || process.env.DISCORD_WEBHOOK_URL;
 const SITE = 'https://vexgamenews.com.br/?aba=deals';
 const STATE = 'discord-posted-free-games.json';
 const MAX_PER_RUN = 3;
 if (!WEBHOOK) {
-console.log('::warning::DISCORD_WEBHOOK_FREE_GAMES_URL não configurado: nenhum jogo postado e nenhum marcado como postado.');
+console.log('::warning::Nenhum webhook de jogos grátis configurado: nenhum jogo postado e nenhum marcado como postado.');
 process.exit(0);
 }
 function fraseTop(g) {
