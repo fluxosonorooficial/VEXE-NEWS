@@ -1,14 +1,56 @@
 [
   {
-    "id": 5640,
-    "title": "Remake de BioShock ultrapassa 1 milhão de wishlists menos de uma semana",
-    "excerpt": "Retorno a Rapture está previsto para o início de 2028.",
+    "id": 5646,
+    "title": "Yokoyama pede desculpas por declarações polêmicas sobre o público feminino",
+    "excerpt": "Chefe do RGG Studio reafirma que os jogos continuarão voltados ao público masculino adulto.",
     "source": "GameVicio",
     "source_br": true,
     "category": "Games",
-    "published_at": "2026-12-19T17:02:56.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/remake-bioshock-1-milhao-wishlists",
-    "image": "https://i.ytimg.com/vi/MY6Kkd5XR3Q/maxresdefault.jpg",
+    "published_at": "2026-12-19T17:45:20.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/yokoyama-desculpas-publico-feminino",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/yokoyama-like-a-dragon-desculpas-publico-feminino-2.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5647,
+    "title": "6 erros que você precisa evitar no competitivo 6v6 de Overwatch",
+    "excerpt": "Quer melhorar no competitivo 6v6 de Overwatch? Conheça seis erros que podem prejudicar suas partidas e saiba como evitá-los.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-19T17:26:07.000Z",
+    "link": "https://br.ign.com/descontos/158675/6-erros-que-voce-precisa-evitar-no-competitivo-6v6-de-overwatch",
+    "image": "https://sm.ign.com/ign_br/blogroll/b/blizzcon-2/blizzcon-2017-new-overwatch-hero-moira-revealed_uv38.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5648,
+    "title": "QuackShot completa 35 anos no Mega Drive",
+    "excerpt": "A aventura de QuackShot no Mega Drive chega aos 35 anos neste dezembro, celebrando uma das viagens mais curiosas do Pato Donald nos videogames.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-19T17:24:26.000Z",
+    "link": "https://criticalhits.com.br/games/quackshot-completa-35-anos-no-mega-drive",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/quackshot-completa-35-anos-no-mega-drive-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5649,
+    "title": "Veja os lançamentos da PlayStation Store entre 20 e 26 de dezembro de 2026",
+    "excerpt": "Confira a seguir os vários lançamentos da PlayStation Store (PS Store) entre os dias 20 e 26 de dezembro de 2026.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Lançamentos",
+    "published_at": "2026-12-19T17:21:29.000Z",
+    "link": "https://psxbrasil.com.br/veja-os-lancamentos-da-playstation-store-entre-20-e-26-de-dezembro-de-2026",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/PlayStation-Store-Lancamentos-Fim-Dezembro.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -65,20 +107,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "published_at": "2026-12-19T16:13:30Z",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5645,
-    "title": "Jogo de aventura sci-fi para PC de graça hoje – resgate agora!",
-    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-os até o dia 20 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T16:09:46.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-de-aventura-sci-fi-para-pc-de-graca-hoje-resgate-agora",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/1000xresist-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -1629,7 +1657,13 @@
     "image": "https://i.ytimg.com/vi/pu-ofqVOFwU/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "GameVicio",
+        "url": "https://www.gamevicio.com/noticias/2026/12/remake-bioshock-1-milhao-wishlists"
+      }
+    ]
   },
   {
     "id": 5078,
@@ -2580,6 +2614,10 @@
       {
         "source": "Adrenaline",
         "url": "https://www.adrenaline.com.br/games/pc-games/jogo-de-estrategia-para-pc-de-graca-hoje-resgate-agora"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogo-de-aventura-sci-fi-para-pc-de-graca-hoje-resgate-agora"
       }
     ]
   },
@@ -3545,40 +3583,6 @@
     "published_at": "2026-12-17T16:16:37.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/house-of-ashur-ganha-segunda-temporada-no-mgm",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/house-of-ashur-ganha-segunda-temporada-no-mgm-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4544,
-    "title": "Registro reforça ligação de Lies of P 2 com O Mágico de Oz",
-    "excerpt": "Um novo registro de marca na Coreia do Sul reforça possibilidade de que Lies of P 2 seja inspirado em O Mágico de Oz.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T16:13:04.000Z",
-    "link": "https://criticalhits.com.br/games/registro-reforca-ligacao-de-lies-of-p-2-com-o-magico-de-oz",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/registro-reforca-ligacao-de-lies-of-p-2-com-o-magico-de-oz-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "MeuPS",
-        "url": "https://meups.com.br/noticias/lies-of-p-2-deve-ser-baseado-o-magico-de-oz-registro"
-      }
-    ]
-  },
-  {
-    "id": 4545,
-    "title": "DokeV finalmente ganha gameplay e mais detalhes",
-    "excerpt": "Após anos sem novidades, DokeV ganhou gameplay e até uma janela de lançamento para 2028",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T16:11:13.000Z",
-    "link": "https://flowgames.gg/dokev-finalmente-ganha-gameplay-e-mais-detalhes",
-    "image": "https://i.ytimg.com/vi/wFZ0w9mhCec/maxresdefault.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
