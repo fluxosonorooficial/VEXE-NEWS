@@ -1,0 +1,78 @@
+// Posta 1x/dia as melhores promoções de deals.js no canal 『🎮』promoções.
+// Top 2 por plataforma (PC, Xbox, PlayStation, Nintendo), sem repetir a
+// mesma oferta no mesmo preço (estado em discord-posted-promos.json).
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+
+const WEBHOOK = process.env.DISCORD_WEBHOOK_PROMOS_URL;
+const DRY = process.env.DRY_RUN === '1';
+if (!WEBHOOK && !DRY) { console.log('Sem DISCORD_WEBHOOK_PROMOS_URL; nada a fazer.'); process.exit(0); }
+
+const raw = readFileSync('deals.js', 'utf8');
+const data = JSON.parse(raw.slice(raw.indexOf('{'), raw.lastIndexOf('}') + 1));
+const GROUPS = [
+  ['🖥️ PC', [['steam_br','Steam'],['nuuvem_br','Nuuvem'],['gog_br','GOG'],['epic_br','Epic Games']]],
+  ['🟢 Xbox', [['xbox_br','Xbox']]],
+  ['🔵 PlayStation', [['psn_br','PlayStation']]],
+  ['🔴 Nintendo', [['nintendo_br','Nintendo']]],
+];
+const brl = v => 'R$ ' + Number(v).toFixed(2).replace('.', ',');
+const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const phrase = d => d >= 90 ? 'Quase de graça — esse preço não dura! 😱' : d >= 75 ? 'Descontão daqueles que a gente ama! 🔥' : d >= 60 ? 'Preço caiu forte, vale conferir! 👀' : 'Oferta boa pra garantir na biblioteca! 🎮';
+const deadline = d => {
+  const v = d.ends_at || d.deadline || d.endsAt || d.sale_end;
+  if (!v) return '';
+  const t = new Date(v);
+  return isNaN(t) ? '' : `\n⏰ Até ${t.toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo' })}`;
+};
+
+const STATE = 'discord-posted-promos.json';
+const state = existsSync(STATE) ? JSON.parse(readFileSync(STATE, 'utf8')) : { lastDate: '', posted: {} };
+const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Sao_Paulo' });
+if (state.lastDate === today && !DRY) { console.log('Já postou hoje (' + today + '); anti-flood.'); process.exit(0); }
+
+const picked = [];
+const seenTitles = new Set();
+for (const [label, stores] of GROUPS) {
+  const pool = [];
+  for (const [key, store] of stores) for (const d of (data[key] || [])) {
+    const price = Number(d.price), old = Number(d.old_price), disc = Number(d.discount);
+    if (!(price > 0 && old > price && disc >= 50) || !d.title || !d.url) continue;
+    if (/\b(dlc|season pass|moedas|coins|creditos|créditos)\b/i.test(d.title)) continue;
+    pool.push({ ...d, price, old, disc, store, label, id: key + '|' + norm(d.title) });
+  }
+  pool.sort((a, b) => b.disc - a.disc || a.price - b.price);
+  let n = 0;
+  for (const d of pool) {
+    if (n >= 2) break;
+    if (seenTitles.has(norm(d.title))) continue;
+    if (state.posted[d.id] === d.price) continue; // mesma oferta, mesmo preço
+    seenTitles.add(norm(d.title)); picked.push(d); n++;
+  }
+}
+if (!picked.length) { console.log('Nenhuma oferta nova elegível hoje.'); process.exit(0); }
+console.log('Selecionadas:', picked.map(d => `${d.label} ${d.title} ${d.disc}% ${brl(d.price)}`).join(' | '));
+
+if (DRY) { console.log('DRY_RUN: nada postado.'); process.exit(0); }
+
+const embeds = picked.map(d => ({
+  title: `${d.label} · ${d.title}`.slice(0, 256),
+  url: d.url,
+  description: `${phrase(d.disc)}\n~~${brl(d.old)}~~ → **${brl(d.price)}** (-${d.disc}%) na ${d.store}${deadline(d)}\n🛒 [Ver na loja](${d.url}) · 🌐 [Promoções no site](https://vexgamenews.com.br/#promocoes)`,
+  color: 0x8b5cf6,
+  ...(d.image ? { image: { url: d.image } } : {}),
+  footer: { text: 'VEXGAME NEWS · preço conferido na loja, pode mudar' },
+}));
+const res = await fetch(WEBHOOK + '?wait=true', {
+  method: 'POST', headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({
+    username: 'VEXGAME NEWS Promoções',
+    avatar_url: 'https://vexgamenews.com.br/icon-512-v3.png',
+    content: '🔥 **Melhores promoções do dia** — PC, Xbox, PlayStation e Nintendo. Corre que preço de promoção voa! 🎮',
+    embeds,
+  }),
+});
+if (!res.ok) { console.error('Discord respondeu', res.status, await res.text()); process.exit(1); }
+for (const d of picked) state.posted[d.id] = d.price;
+state.lastDate = today;
+writeFileSync(STATE, JSON.stringify(state, null, 2) + '\n');
+console.log('Postado no canal de promoções:', picked.length, 'ofertas em', today);
