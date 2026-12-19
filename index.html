@@ -1694,7 +1694,7 @@ function dealCard(d){
       ${dealExtraLines(d)}
       <a class="deal-link" href="${esc(d.link)}" target="_blank" rel="noopener">Ver oferta na ${esc(d.store)} ↗</a>
       ${alertBtnHtml(d)}
-      <button class="share-toggle" type="button" onclick="event.stopPropagation();toggleDealShare('${slug}',this)">📤 Compartilhar</button>
+      <button class="share-toggle copy-link-direct" type="button" onclick="event.stopPropagation();copyDealLink('${slug}',this)">🔗 Copiar link</button><button class="share-toggle" type="button" onclick="event.stopPropagation();toggleDealShare('${slug}',this)">📤 Compartilhar</button>
       <div class="deal-share" id="deal-share-${slug}">${dealShareRow(d)}</div>
     </div>
   </article>`;
@@ -1711,7 +1711,7 @@ function topDealCard(d, rank){
       ${dealExtraLines(d)}
       <a class="deal-link" href="${esc(d.link)}" target="_blank" rel="noopener">Ver oferta na ${esc(d.store)} ↗</a>
       ${alertBtnHtml(d)}
-      <button class="share-toggle" type="button" onclick="event.stopPropagation();toggleDealShare('${slug}',this)">📤 Compartilhar</button>
+      <button class="share-toggle copy-link-direct" type="button" onclick="event.stopPropagation();copyDealLink('${slug}',this)">🔗 Copiar link</button><button class="share-toggle" type="button" onclick="event.stopPropagation();toggleDealShare('${slug}',this)">📤 Compartilhar</button>
       <div class="deal-share" id="deal-share-${slug}">${dealShareRow(d)}</div>
     </div>
   </article>`;
@@ -1729,7 +1729,7 @@ function freeCard(d, soon){
       ${d.originalLabel?`<p style="color:var(--muted);font-size:13px">De <s>${esc(d.originalLabel)}</s> por <b style="color:#4ade80">R$ 0,00</b></p>`:''}
       <a class="deal-link" href="${esc(d.link)}" target="_blank" rel="noopener">${soon?'Ver na Epic Games ↗':'Resgatar grátis ↗'}</a>
       ${alertBtnHtml(d)}
-      <button class="share-toggle" type="button" onclick="event.stopPropagation();toggleDealShare('${slug}',this)">📤 Compartilhar</button>
+      <button class="share-toggle copy-link-direct" type="button" onclick="event.stopPropagation();copyDealLink('${slug}',this)">🔗 Copiar link</button><button class="share-toggle" type="button" onclick="event.stopPropagation();toggleDealShare('${slug}',this)">📤 Compartilhar</button>
       <div class="deal-share" id="deal-share-${slug}">${dealShareRow(d)}</div>
     </div>
   </article>`;
