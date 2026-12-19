@@ -115,14 +115,14 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
 @media(max-width:600px){.plat-row{gap:6px}.plat-btn{min-height:82px;padding:10px 2px 8px;border-radius:12px}.plat-btn .plat-ico svg{width:26px;height:26px}.plat-btn .plat-name{font-size:11px;letter-spacing:-.2px;white-space:nowrap}.plat-btn .plat-count{font-size:11px}}
 /* 🎮 CONTAGEM DO JOGO GRÁTIS (Epic) na home, lê o jogo grátis atual de
    deals.js e mostra quanto falta para acabar. */
-.epic-cd{display:flex;gap:14px;align-items:center;background:linear-gradient(135deg,#3a0a12,#2a0a4a);border:2px solid #f5b301;border-radius:16px;padding:14px 18px;margin:16px 0;cursor:pointer}
-.epic-cd img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:10px;flex:0 0 auto}
+.epic-cd{display:flex;gap:10px;align-items:center;background:linear-gradient(135deg,#3a0a12,#2a0a4a);border:1px solid #f5b301;border-radius:12px;padding:7px 10px;margin:10px 0 2px;cursor:pointer;min-height:54px;box-sizing:border-box}
+.epic-cd img{width:64px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:0 0 auto}
 .epic-cd-info{min-width:0;flex:1}
-.epic-cd-kicker{font-size:12px;font-weight:800;letter-spacing:1px;color:#ffd76a}
-.epic-cd h3{font-size:20px;margin:4px 0}
-.epic-cd-timer{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums;color:#fff}
-.epic-cd-timer small{font-size:12px;color:var(--muted);font-weight:700}
-.epic-cd .btn{flex:0 0 auto}
+.epic-cd-kicker{font-size:10px;font-weight:800;letter-spacing:.8px;color:#ffd76a;white-space:nowrap}
+.epic-cd h3{font-size:15px;margin:1px 0;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.epic-cd-timer{font-size:13px;font-weight:800;font-variant-numeric:tabular-nums;color:#fff;line-height:1.25}
+.epic-cd-timer small{font-size:11px;color:var(--muted);font-weight:700}
+.epic-cd .btn{flex:0 0 auto;padding:8px 12px;font-size:13px;white-space:nowrap}
 /* 🗓️ PRÓXIMOS LANÇAMENTOS na home, os 3 próximos jogos com data. */
 .next-rel{margin:16px 0}
 .next-rel h2{font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:1px;text-shadow:0 2px 8px rgba(0,0,0,.7);margin-bottom:10px}
@@ -134,7 +134,7 @@ nav.tabs button.active{background:var(--red);border-color:var(--red)}
 .next-rel-card .nr-meta{font-size:13px;color:var(--muted)}
 .next-rel-card .nr-count{display:inline-block;margin-top:8px;font-size:13px;font-weight:800;color:#ffd76a}
 .next-rel-more{margin-top:10px}
-@media(max-width:600px){.epic-cd{flex-wrap:wrap}.epic-cd img{width:100%}.next-rel-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.epic-cd{flex-wrap:nowrap}.epic-cd img{width:52px}.next-rel-grid{grid-template-columns:1fr}}
 .hero{background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,.78)),linear-gradient(135deg,#3a0a12,#2a0a4a);border:1px solid var(--line);border-radius:14px;padding:22px;margin:14px 0;cursor:pointer}
 .hero .kicker{color:#ffc2cd;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.9)}
 .hero h2{font-family:Anton,Impact,sans-serif;font-size:30px;line-height:1.15;margin:8px 0;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.65),0 4px 16px rgba(0,0,0,.9)}
@@ -1333,8 +1333,7 @@ img{max-width:100%}
 <main class="wrap">
   <div id="news-view">
     <div class="filters" id="filters"></div>
-    <div id="destaque"></div>
-    <div id="epic-countdown"></div>
+    <div id="epic-countdown"></div><div id="destaque"></div>
     <div id="next-rel"></div>
     <div class="grid" id="grid"></div>
     <div id="load-more-wrap" style="text-align:center;margin:18px 0 6px"><button class="btn" id="load-more-btn" type="button" onclick="loadMoreNews()">Carregar mais notícias ↓</button></div>
@@ -2081,10 +2080,10 @@ function renderEpicCountdown(overview){
   if(isNaN(end) || end<=Date.now()){ el.innerHTML=''; return; }
   el.innerHTML=`<div class="epic-cd" onclick="showTab('deals')">
     ${g.image?`<img src="${esc(g.image)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">`:''}
-    <div class="epic-cd-info"><span class="epic-cd-kicker">🎮 GRÁTIS NA EPIC GAMES</span><h3>${esc(g.title)}</h3><div class="epic-cd-timer"><span id="epic-cd">${epicCdText(end-Date.now())}</span> <small>para acabar • até ${esc(g.untilLabel||'')}</small></div></div>
+    <div class="epic-cd-info"><span class="epic-cd-kicker">🎮 GRÁTIS NA EPIC GAMES</span><h3>${esc(g.title)}</h3><div class="epic-cd-timer"><span id="epic-cd">${epicCdText(end-Date.now())}</span> <small>• até ${esc(g.untilLabel||'')}</small></div></div>
     <a class="btn" href="${esc(g.link||'#')}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Resgatar ↗</a>
   </div>`;
-  if(!epicCdTimer){ epicCdTimer=setInterval(function(){ var t=document.getElementById('epic-cd'); if(!t) return; var fg2=(DEALS.free_games||{}).epic_current||[]; var g2=fg2[0]; if(!g2||!g2.until){ t.textContent='encerrado'; return; } var ms=new Date(g2.until).getTime()-Date.now(); if(ms<=0){ t.textContent='encerrado'; return; } t.textContent=epicCdText(ms); },1000); }
+  if(!epicCdTimer){ epicCdTimer=setInterval(function(){ var t=document.getElementById('epic-cd'); if(!t) return; var fg2=(DEALS.free_games||{}).epic_current||[]; var g2=fg2[0]; if(!g2||!g2.until){ document.getElementById('epic-countdown').innerHTML=''; return; } var ms=new Date(g2.until).getTime()-Date.now(); if(ms<=0){ document.getElementById('epic-countdown').innerHTML=''; return; } t.textContent=epicCdText(ms); },1000); }
 }
 /* 🗓️ PRÓXIMOS LANÇAMENTOS na home, os 3 próximos jogos com data
    confirmada, com a contagem de dias (reaproveita relDaysLeft). */
