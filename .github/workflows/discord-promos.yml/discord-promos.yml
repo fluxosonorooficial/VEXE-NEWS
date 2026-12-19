@@ -1,0 +1,40 @@
+name: Discord - Promoções
+
+on:
+  schedule:
+    - cron: '0 15 * * *' # 12h em Brasília, 1 post/dia
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Só listar as ofertas, sem postar'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: discord-promos
+  cancel-in-progress: false
+
+jobs:
+  promos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Conferir sintaxe e postar promoções
+        env:
+          DISCORD_WEBHOOK_PROMOS_URL: ${{ secrets.DISCORD_WEBHOOK_PROMOS_URL }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
+        run: |
+          node --check scripts/post-promos-discord.mjs
+          node scripts/post-promos-discord.mjs
+      - name: Salvar estado anti-duplicata
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add discord-posted-promos.json 2>/dev/null || true
+          git diff --cached --quiet || { git commit -m 'chore: estado anti-duplicata promoções Discord [skip ci]'; git push; }
