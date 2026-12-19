@@ -1,5 +1,61 @@
 [
   {
+    "title": "Naruto: Ninja Duel chega ao mundo todo em 2027 para iOS e Android",
+    "excerpt": "A Bandai Namco confirmou o nome e a janela de lançamento global do jogo de luta mobile de Naruto. Naruto: Ninja Duel sai em 2027 para iOS e Android, com esquadrões de três ninjas e modo história do clássico ao Shippuden.",
+    "category": "Animes",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Naruto-Ninja-Duel-Release_12-18-26.jpg",
+    "link": "https://www.gematsu.com/2026/12/naruto-ninja-duel-launches-in-2027-worldwide",
+    "id": 5557,
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-19T10:12:52Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5558,
+    "title": "Jujutsu Kaisen marca retorno da 4ª temporada para outubro de 2027",
+    "excerpt": "A 4ª temporada de Jujutsu Kaisen estreia em outubro de 2027. A janela de lançamento foi anunciada em 19 de dezembro, durante o palco da série na Jump Festa 2027, junto com a divulgação do primeiro trailer oficial.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-19T10:10:01.000Z",
+    "link": "https://criticalhits.com.br/anime/jujutsu-kaisen-marca-retorno-da-4a-temporada-para-outubro-de-2027",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/jujutsu-kaisen-marca-retorno-da-4a-temporada-para-outubro-de-2027-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5559,
+    "title": "Armas de Metro 2039 oferecerão um nível inédito de realismo, segundo a 4A Games",
+    "excerpt": "A desenvolvedora consultou especialistas em engenharia mecânica antes de desenhar as armas.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-19T10:09:33.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/metro-2039-armas",
+    "image": "https://i.ytimg.com/vi/qGTlQqHNCRE/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5560,
+    "title": "GTA 6: Como acariciar, alimentar e adotar cães e gatos",
+    "excerpt": "Interagir com os bichinhos melhora o foco e o perfil criminal Além de assaltos e perseguições de carro, dedicar tempo a cuidar dos animais de Leonida oferece vantagens reais no jogo.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-19T10:00:29.000Z",
+    "link": "https://br.ign.com/grand-theft-auto-vi/158643/gta-6-como-acariciar-alimentar-e-adotar-caes-e-gatos",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_9aqd.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 5553,
     "title": "Capcom não quer que os fãs esperem mais 20 anos pelo próximo Onimusha",
     "excerpt": "Produtor defende lançamentos mais frequentes, incluindo filmes e animações.",
@@ -11,7 +67,13 @@
     "image": "https://www.gamevicio.com/wp-content/uploads/2026/08/Onimusha_-Way-of-the-Sword_20260828173301-scaled-e1797673442632.png",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/capcom-tempo-lancar-o-proximo-onimusha"
+      }
+    ]
   },
   {
     "category": "Animes",
@@ -51,20 +113,6 @@
     "published_at": "2026-12-19T06:17:15.000Z",
     "link": "https://criticalhits.com.br/anime/manga-de-boruto-fica-gratuito-no-manga-million-ate-o-fim-de-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/manga-de-boruto-fica-gratuito-no-manga-million-ate-o-fim-de-2027-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5556,
-    "title": "Jogo de estratégia para PC de graça hoje – resgate agora!",
-    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na GOG e resgate-o para a sua conta até o dia 21 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T03:43:40.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-de-estrategia-para-pc-de-graca-hoje-resgate-agora",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/circle-empires-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -519,20 +567,6 @@
     "published_at": "2026-12-18T21:15:03.000Z",
     "link": "https://criticalhits.com.br/games/carx-street-troca-corridas-por-torneios-de-elite-em-atualizacao-gratis",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/carx-street-troca-corridas-por-torneios-de-elite-em-atualizacao-gratis-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5166,
-    "title": "Capcom não quer demorar tanto para lançar o próximo Onimusha",
-    "excerpt": "Último jogo levou seis anos para desenvolvimento e estúdio acredita que foi \"tempo até demais\"",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T20:51:20.000Z",
-    "link": "https://meups.com.br/noticias/capcom-tempo-lancar-o-proximo-onimusha",
-    "image": "https://meups.com.br/wp-content/uploads/2026/08/Onimusha-Way-of-the-Sword-4.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3589,20 +3623,6 @@
     "published_at": "2026-12-17T11:46:50.000Z",
     "link": "https://www.eurogamer.pt/primeiras-imagens-do-motorola-razr-flex-27",
     "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-12-17%2C-a%CC%80s-11.34.19.png?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4464,
-    "title": "Emulador PPSSPP ganha suporte ao PlayStation original e filmes em UMD",
-    "excerpt": "A atualização 2.0 do PPSSPP trouxe diversos recursos interessantes para o software",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-17T11:41:50.000Z",
-    "link": "https://www.adrenaline.com.br/games/emulador-ppsspp-ganha-suporte-ao-playstation-original-e-filmes-em-umd",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Emulador-PPSSPP-Atualizacao-01-640x400.jpeg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
