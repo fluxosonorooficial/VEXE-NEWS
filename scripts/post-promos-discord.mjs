@@ -16,7 +16,7 @@ const GROUPS = [
   ['🔴 Nintendo', [['nintendo_br','Nintendo']]],
 ];
 const brl = v => 'R$ ' + Number(v).toFixed(2).replace('.', ',');const money = s => Number(String(s || '').replace(/[^0-9,]/g, '').replace(',', '.')) || 0;
-const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\((xbox|nintendo|playstation|ps4|ps5|steam|pc)\)/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 const phrase = d => d >= 90 ? 'Quase de graça — esse preço não dura! 😱' : d >= 75 ? 'Descontão daqueles que a gente ama! 🔥' : d >= 60 ? 'Preço caiu forte, vale conferir! 👀' : 'Oferta boa pra garantir na biblioteca! 🎮';
 const deadline = d => {
   const v = d.until || d.untilLabel || d.ends_at || d.deadline;
