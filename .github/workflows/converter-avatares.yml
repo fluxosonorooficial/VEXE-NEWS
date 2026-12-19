@@ -11,24 +11,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Converter webp aprovados para png
+      - name: Converter mascote final promoções para png
         run: |
           python3 -m pip install --quiet Pillow
           python3 - <<'PY'
           from PIL import Image
-          pares = [
-            ('og/media-generation-vex-icone-discord-0-208db841-42f7-4f98-8cc3-d1c94ecd3f8e.webp', 'og/vex-avatar-promocoes.png'),
-            ('og/media-generation-cone-quadrado-de-perfil-para-0-172265dd-50e8-42bf-9c4c-ee343a7ed66a.webp', 'og/vex-avatar-jogos-gratis.png'),
-          ]
-          for origem, destino in pares:
-              im = Image.open(origem).convert('RGBA')
-              im.save(destino, 'PNG', optimize=True)
-              print(destino, im.size)
+          origem = 'og/media-generation-cone-quadrado-de-perfil-para-0-ecabd58a-4eda-4625-88eb-6b8bf8f09712.webp'
+          destino = 'og/vex-avatar-promocoes.png'
+          im = Image.open(origem).convert('RGBA')
+          im.save(destino, 'PNG', optimize=True)
+          print(destino, im.size)
           PY
-          rm og/media-generation-vex-icone-discord-0-208db841-42f7-4f98-8cc3-d1c94ecd3f8e.webp og/media-generation-cone-quadrado-de-perfil-para-0-172265dd-50e8-42bf-9c4c-ee343a7ed66a.webp
+          rm og/media-generation-cone-quadrado-de-perfil-para-0-ecabd58a-4eda-4625-88eb-6b8bf8f09712.webp .github/workflows/converter-avatares.yml
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add og/vex-avatar-promocoes.png og/vex-avatar-jogos-gratis.png
-          git add -u og/
-          git commit -m 'feat: avatares Discord promoções e jogos grátis em PNG'
+          git add og/vex-avatar-promocoes.png
+          git add -u og/ .github/workflows/converter-avatares.yml
+          git commit -m 'fix: mascote promoções aprovado final em PNG'
           git push
