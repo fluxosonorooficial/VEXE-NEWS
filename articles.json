@@ -1,5 +1,47 @@
 [
   {
+    "category": "Games",
+    "excerpt": "O chefe da IO Interactive afirmou que o jogo de James Bond foi produzido sem inteligência artificial. Ao mesmo tempo, o estúdio pesquisa formas de usar a tecnologia nos processos internos, sem abrir mão do trabalho humano.",
+    "has_body": true,
+    "has_summary": true,
+    "id": 5284,
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/12/firstlightbond.jpg",
+    "link": "https://www.gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games/",
+    "published_at": "2026-12-19T02:13:53Z",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "007 First Light foi feito sem IA, mas estúdio estuda usar a tecnologia para acelerar o trabalho",
+    "has_gallery": false
+  },
+  {
+    "category": "Games",
+    "excerpt": "Feito por uma equipe de apenas quatro pessoas, o jogo coloca a protagonista para explorar uma Terra oca com alabarda e pistola. O lançamento está previsto para 2027 no Steam, e terá verificação para o Steam Deck.",
+    "has_body": true,
+    "has_summary": true,
+    "id": 5285,
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Moonblade-Ann_12-18-26.jpg",
+    "link": "https://www.gematsu.com/2026/12/3d-metroidvania-moonblade-the-goddess-of-the-abyss-announced-for-pc",
+    "published_at": "2026-12-19T02:13:53Z",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "Moonblade: metroidvania 3D com visual de 3DS é anunciado para PC e chega em 2027",
+    "has_gallery": false
+  },
+  {
+    "id": 5286,
+    "title": "Xbox Game Pass libera seis DLCs da Bethesda para assinantes",
+    "excerpt": "Seis DLCs da Bethesda chegaram ao Game Pass sem custo adicional para os assinantes, incluindo expansões de Starfield, DOOM Eternal e Prey.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-19T02:08:32.000Z",
+    "link": "https://criticalhits.com.br/games/xbox-game-pass-libera-seis-dlcs-da-bethesda-para-assinantes",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/xbox-game-pass-libera-seis-dlcs-da-bethesda-para-assinantes-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 5265,
     "title": "Samsung leva HDR10+ Gaming ao NVIDIA GeForce NOW no primeiro semestre de 2027",
     "excerpt": "Samsung e NVIDIA levam HDR10+ GAMING e HDR10+ ADAPTIVE ao GeForce NOW em 2027; saiba como funcionam as tecnologias!",
@@ -384,6 +426,20 @@
     "has_gallery": false
   },
   {
+    "id": 5291,
+    "title": "Jogos da Ubisoft para PlayStation em oferta com até 80% de desconto",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Fim de Ano na PS Store, válida até 22 de dezembro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-18T21:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-da-ubisoft-para-playstation-em-oferta-com-ate-80-de-desconto",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/assassins-creed-valhalla-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 5166,
     "title": "Capcom não quer demorar tanto para lançar o próximo Onimusha",
     "excerpt": "Último jogo levou seis anos para desenvolvimento e estúdio acredita que foi \"tempo até demais\"",
@@ -482,20 +538,6 @@
     "has_gallery": false
   },
   {
-    "id": 5283,
-    "title": "Demo de Stranger Than Heaven é duramente criticada pelos fãs",
-    "excerpt": "Dublagem, gráficos, combate, direção das cenas, roteiro e mixagem de áudio são algumas das áreas criticadas",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T19:44:11.000Z",
-    "link": "https://meups.com.br/noticias/demo-de-stranger-than-heaven-e-criticada-fas",
-    "image": "https://meups.com.br/wp-content/uploads/2026/06/Stranger-Than-Heaven-Destacada.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 5142,
     "title": "Verdun reabre evento da trégua de Natal no PC",
     "excerpt": "O jogo de tiro Verdun voltou a receber o evento da trégua de Natal no PC, com atividades pacíficas inspiradas no cessar-fogo informal entre soldados britânicos e alemães em 1914.",
@@ -561,6 +603,20 @@
     "published_at": "2026-12-18T19:15:43.000Z",
     "link": "https://www.gamevicio.com/noticias/2026/12/chefe-yakuza-aceitaria-perder-publico-feminino",
     "image": "https://times-abema.ismcdn.jp/mwimgs/8/2/724w/img_82b6468551196ad19bb167ef17dc2d9e355642.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5295,
+    "title": "PS Store oferece acesso antecipado para PS Plus à Promoção de Férias",
+    "excerpt": "A PS Store vai oferecer a Promoção de Férias a partir da próxima quarta (23). No entanto, usuários PS Plus já podem aproveitar alguns dos descontos de forma exclusiva temporariamente (até o dia 20 de dezembro).",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T19:14:54.000Z",
+    "link": "https://psxbrasil.com.br/ps-store-oferece-acesso-antecipado-para-ps-plus-a-promocao-de-ferias",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/PS-Store-Ferias.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3540,20 +3596,6 @@
     "has_gallery": false
   },
   {
-    "id": 4438,
-    "title": "Crimson Desert recebe update com decorações natalinas e mudanças no Comércio Real",
-    "excerpt": "Comércio Real também ganhou muitos ajustes",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T10:50:12.000Z",
-    "link": "https://meups.com.br/noticias/crimson-desert-recebe-update-com-decoracoes-natalinas",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/CRIMSON-DESERT.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Games",
     "excerpt": "A carta Crasher Wake's Fervor, da coleção Flowing Fists, é a segunda ilustração de Tetsuo Hara no Pokémon TCG. A coleção chega em 6 de fevereiro de 2027.",
     "has_body": true,
@@ -3566,26 +3608,6 @@
     "source_br": false,
     "title": "Pokémon TCG revela carta ilustrada por Tetsuo Hara, cocriador de Fist of the North Star",
     "has_gallery": false
-  },
-  {
-    "id": 4416,
-    "title": "Mega Man Dual Override terá preço reduzido",
-    "excerpt": "A Capcom revelou um novo trailer, a data de lançamento, as edições e os preços para Mega Man: Dual Override.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T10:02:40.000Z",
-    "link": "https://www.eurogamer.pt/mega-man-dual-override-tera-preco-reduzido",
-    "image": "https://assetsio.gnwcdn.com/MM-Dual-Override-Date_12-16-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Flow Games",
-        "url": "https://flowgames.gg/mega-man-dual-override-ganha-data-para-abril-de-2027"
-      }
-    ]
   },
   {
     "category": "Games",
