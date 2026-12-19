@@ -4,7 +4,7 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const WEBHOOK = process.env.DISCORD_WEBHOOK_PROMOS_URL;
-const DRY = process.env.DRY_RUN === '1';
+const DRY = process.env.DRY_RUN === '1';const SINGLE = process.env.SINGLE_TOP === '1';const PROMO_TITLE = process.env.PROMO_TITLE || '';
 if (!WEBHOOK && !DRY) { console.log('Sem DISCORD_WEBHOOK_PROMOS_URL; nada a fazer.'); process.exit(0); }
 
 const raw = readFileSync('deals.js', 'utf8');
@@ -28,9 +28,9 @@ const deadline = d => {
 const STATE = 'discord-posted-promos.json';
 const state = existsSync(STATE) ? JSON.parse(readFileSync(STATE, 'utf8')) : { lastDate: '', posted: {} };
 const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Sao_Paulo' });
-if (state.lastDate === today && !DRY) { console.log('Já postou hoje (' + today + '); anti-flood.'); process.exit(0); }
+if (state.lastDate === today && !DRY && !SINGLE) { console.log('Já postou hoje (' + today + '); anti-flood.'); process.exit(0); }
 
-const picked = [];
+const picked = []; const all = [];
 const seenTitles = new Set();
 for (const [label, stores] of GROUPS) {
   const pool = [];
@@ -49,7 +49,7 @@ for (const [label, stores] of GROUPS) {
     seenTitles.add(norm(d.title)); picked.push(d); n++;
   }
 }
-if (!picked.length) { console.log('Nenhuma oferta nova elegível hoje.'); process.exit(0); }
+if (SINGLE) { const want = norm(PROMO_TITLE); const cand = all.filter(d => !want || norm(d.title).includes(want)).sort((a, b) => b.disc - a.disc || b.old - a.old); picked.length = 0; if (cand[0]) picked.push(cand[0]); } if (!picked.length) { console.log('Nenhuma oferta nova elegível hoje.'); process.exit(0); }
 console.log('Selecionadas:', picked.map(d => `${d.label} ${d.title} ${d.disc}% ${brl(d.price)}`).join(' | '));
 
 if (DRY) { console.log('DRY_RUN: nada postado.'); process.exit(0); }
@@ -73,6 +73,6 @@ const res = await fetch(WEBHOOK + '?wait=true', {
 });
 if (!res.ok) { console.error('Discord respondeu', res.status, await res.text()); process.exit(1); }
 for (const d of picked) state.posted[d.id] = d.price;
-state.lastDate = today;
+if (!SINGLE) state.lastDate = today;
 writeFileSync(STATE, JSON.stringify(state, null, 2) + '\n');
 console.log('Postado no canal de promoções:', picked.length, 'ofertas em', today);
