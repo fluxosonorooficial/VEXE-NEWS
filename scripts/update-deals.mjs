@@ -58,7 +58,7 @@ async function writeSharePages(fs, path, outDir, deals) {
     used.add(slug);
     live.add(slug);
     const meta = shareMeta(d);
-    let img = d.image || "https://vexgamenews.com.br/capa-site.jpg"; if (/epicgames\.com/.test(img) && !/[?&]w=/.test(img)) img += (img.includes('?') ? '&' : '?') + 'resize=1&w=1200'; if (/epicgames\.com/.test(img)) { try { const r = await fetch(img, { headers: { 'User-Agent': 'Mozilla/5.0' } }); if (r.ok) { const buf = Buffer.from(await r.arrayBuffer()); if (buf.length > 5000) { await fs.mkdir(path.join(process.cwd(), 'og'), { recursive: true }); await fs.writeFile(path.join(process.cwd(), 'og', slug + '.jpg'), buf); img = 'https://vexgamenews.com.br/og/' + slug + '.jpg?v=' + buf.length; } } } catch (e) { console.warn('OG capa local falhou', slug, e.message); } }
+    let img = d.image || "https://vexgamenews.com.br/capa-site.jpg"; if (/epicgames\.com/.test(img) && !/[?&]w=/.test(img)) img += (img.includes('?') ? '&' : '?') + 'resize=1&w=1200'; if (/epicgames\.com/.test(img)) { try { const r = await fetch(img, { headers: { 'User-Agent': 'Mozilla/5.0' } }); if (r.ok) { const buf = Buffer.from(await r.arrayBuffer()); if (buf.length > 5000) { fs.mkdirSync(path.join(process.cwd(), 'og'), { recursive: true }); fs.writeFileSync(path.join(process.cwd(), 'og', slug + '.jpg'), buf); img = 'https://vexgamenews.com.br/og/' + slug + '.jpg?v=' + buf.length; } } } catch (e) { console.warn('OG capa local falhou', slug, e.message); } }
     const url = `https://vexgamenews.com.br/promocao/${slug}/`;
     const html = `<!DOCTYPE html>
 <html lang="pt-BR">
