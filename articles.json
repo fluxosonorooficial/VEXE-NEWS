@@ -1,5 +1,33 @@
 [
   {
+    "id": 5598,
+    "title": "Super Mario Galaxy 2 ganha port para PC com path tracing e DLSS",
+    "excerpt": "Super Mario Galaxy 2 ganhou um port para PC não oficial que roda sem emulação e adiciona tecnologias gráficas modernas, como path tracing, DLSS e suporte a HDR.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-19T13:44:26.000Z",
+    "link": "https://criticalhits.com.br/games/super-mario-galaxy-2-ganha-port-para-pc-com-path-tracing-e-dlss",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/super-mario-galaxy-2-ganha-port-para-pc-com-path-tracing-e-dlss-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5601,
+    "title": "Alundra ressurge de forma suspeita no Steam e pode desaparecer em breve",
+    "excerpt": "A versão de Alundra da loja chama a atenção pela baixa qualidade e pela maneira suspeita como é divulgada",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-19T13:17:46.000Z",
+    "link": "https://www.adrenaline.com.br/games/alundra-ressurge-de-forma-suspeita-no-steam-e-pode-desaparecer-em-breve",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Alundra-Steam-Port-IA-02-640x400.jpeg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 5581,
     "title": "Lucy e Rebecca, de Cyberpunk: Mercenários, voltam a Wuthering Waves na versão 4.0",
     "excerpt": "Banners das personagens, equipamentos especiais e mais até fevereiro de 2027",
@@ -65,6 +93,20 @@
     "published_at": "2026-12-19T12:47:10.000Z",
     "link": "https://www.eurogamer.pt/avengers-doomsday-alcanca-estreia-historica",
     "image": "https://assetsio.gnwcdn.com/doctor-doom.webp?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5602,
+    "title": "Xbox e Skydance preparam filme de Halo e nova série de Warcraft",
+    "excerpt": "A Xbox não brincou quando afirmou que pretendia expandir suas principais franquias para além do mundo dos games",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-19T12:43:35.000Z",
+    "link": "https://www.adrenaline.com.br/games/xbox-e-skydance-preparam-filme-de-halo-e-nova-serie-de-warcraft",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Xbox-Skydance-Halo-Warcraft-02-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -281,20 +323,6 @@
     "published_at": "2026-12-19T06:17:15.000Z",
     "link": "https://criticalhits.com.br/anime/manga-de-boruto-fica-gratuito-no-manga-million-ate-o-fim-de-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/manga-de-boruto-fica-gratuito-no-manga-million-ate-o-fim-de-2027-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5597,
-    "title": "Jogo de estratégia para PC de graça hoje – resgate agora!",
-    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na GOG e resgate-o para a sua conta até o dia 21 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T03:43:40.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-de-estrategia-para-pc-de-graca-hoje-resgate-agora",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/circle-empires-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3552,20 +3580,6 @@
     "has_gallery": false
   },
   {
-    "id": 4494,
-    "title": "GTA VI e Zelda fizeram mercado de games bater recordes",
-    "excerpt": "GTA VI e The Legend of Zelda: Ocarina of Time foram responsáveis por uma verdadeira reviravolta no mercado de games.",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T14:22:25.000Z",
-    "link": "https://meups.com.br/noticias/gta-vi-e-zelda-fizeram-mercado-de-games-bater-recordes",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/GTA-VI-e-Zelda-Ocarina-of-Time.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Lançamentos",
     "excerpt": "O jogo da Rockstar foi o mais vendido de novembro nos Estados Unidos e já lidera o ano de 2026 no país. O mês ainda bateu recorde de gasto com games: US$ 7,14 bilhões.",
     "has_body": true,
@@ -3592,26 +3606,6 @@
     "source_br": false,
     "title": "Iorveth volta em The Witcher 4 como personagem-chave, confirma diretor do jogo",
     "has_gallery": false
-  },
-  {
-    "id": 4495,
-    "title": "Queen’s Domain vende 500 mil cópias em todo o mundo",
-    "excerpt": "O RPG de fantasia retrô Queen’s Domain ultrapassou a marca de 500 mil cópias vendidas desde o lançamento, somando as versões para PS5, Xbox, Nintendo Switch 2 e PC, onde está disponível na Steam.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T14:20:36.000Z",
-    "link": "https://criticalhits.com.br/games/queens-domain-vende-500-mil-copias-em-todo-o-mundo",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/queens-domain-vende-500-mil-copias-em-todo-o-mundo-featured.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "PSX Brasil",
-        "url": "https://psxbrasil.com.br/queens-domain-alcanca-mais-de-500-mil-unidades-vendidas"
-      }
-    ]
   },
   {
     "category": "Games",
