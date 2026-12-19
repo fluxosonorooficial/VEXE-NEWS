@@ -33,7 +33,7 @@ for (const [re, frase] of temas) if (re.test(t)) return frase;
 return `${g.title} de graça é aquele resgate que você faz agora e agradece depois! 🎮`;
 }
 const raw = await readFile('deals.js', 'utf8');
-const json = raw.replace(/^\s*window\.DEALS\s*=\s*/, '').replace(/;\s*$/, '');
+const json = raw.replace(/^\s*window\.VEX_DEALS\s*=\s*/, '').replace(/;\s*$/, '');
 const deals = JSON.parse(json);
 const games = Array.isArray(deals.free_games) ? deals.free_games : [];
 let state = { posted: [] };
