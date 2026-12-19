@@ -37,7 +37,7 @@ const json = raw.replace(/^\s*window\.VEX_DEALS\s*=\s*/, '').replace(/;\s*$/, ''
 const deals = JSON.parse(json);
 const lista = deals.free_games && Array.isArray(deals.free_games.epic_current)
 ? deals.free_games.epic_current : [];
-const games = lista.map((g) => ({
+const dealsGames = lista.map((g) => ({
 title: g.title,
 url: g.link || g.url,
 image: g.image,
@@ -46,10 +46,10 @@ untilLabel: g.untilLabel,
 originalPrice: g.originalLabel || g.originalPrice,
 description: g.description || '',
 }));
-let state = { posted: [] };
+/* Raiz do atraso: buscar direto na Epic, sem depender de deals.js velho. deals.js so entra de reserva se a Epic falhar e ele tiver menos de 2h. */ async function epicDireto() { const url = 'https://store-site-backend-static-ipv4.ak.epicgames.com/freeGamesPromotions?locale=pt-BR&country=BR&allowCountries=BR'; const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0' } }); if (!res.ok) throw new Error('Epic HTTP ' + res.status); const json = await res.json(); const elements = json?.data?.Catalog?.searchStore?.elements || []; const agora = Date.now(); const out = []; for (const el of elements) { const offers = el?.promotions?.promotionalOffers?.[0]?.promotionalOffers || []; const offer = offers.find((o) => o?.discountSetting?.discountPercentage === 0 && Date.parse(o.startDate) <= agora && agora < Date.parse(o.endDate)); if (!offer || !el.title) continue; const slug = el?.catalogNs?.mappings?.[0]?.pageSlug || el?.offerMappings?.[0]?.pageSlug || el?.productSlug || el?.urlSlug; if (!slug) continue; const imgs = el.keyImages || []; const image = imgs.find((i) => i.type === 'OfferImageWide')?.url || imgs.find((i) => i.type === 'Thumbnail')?.url || imgs[0]?.url || ''; out.push({ title: el.title, description: el.description || '', url: 'https://store.epicgames.com/pt-BR/p/' + slug, image, until: offer.endDate }); } return out; } let games = []; for (let tentativa = 1; tentativa <= 3 && !games.length; tentativa++) { try { games = await epicDireto(); } catch (e) { console.warn('Epic direto falhou (tentativa ' + tentativa + '): ' + e.message); } if (!games.length && tentativa < 3) await new Promise((r) => setTimeout(r, 20000)); } if (games.length) { console.log('Fonte: Epic direto, ' + games.length + ' jogo(s) gratis vigente(s).'); } else { const m = String(deals.generated_at || '').match(/(\d{2})\/(\d{2})\/(\d{4}),\s*(\d{2}):(\d{2}):(\d{2})/); const gerado = m ? Date.UTC(+m[3], +m[2] - 1, +m[1], +m[4] + 3, +m[5], +m[6]) : 0; const idadeMin = gerado ? Math.round((Date.now() - gerado) / 60000) : Infinity; if (idadeMin <= 120) { games = dealsGames; console.log('Fonte: deals.js de reserva (' + idadeMin + ' min).'); } else { console.warn('Epic sem resposta e deals.js velho (' + idadeMin + ' min): nada postado; proxima execucao tenta de novo.'); } } let state = { posted: [] };
 try { state = JSON.parse(await readFile(STATE, 'utf8')); } catch {}
 if (!Array.isArray(state.posted)) state.posted = [];
-const done = new Set(state.posted.map((p) => p.key));
+const done = new Set(state.posted.map((p) => p.key)); const doneTitulos = new Set(state.posted.filter((p) => Date.now() - Date.parse(p.postedAt || p.at || 0) < 14 * 864e5).map((p) => String(p.title || '').toLowerCase()));
 const now = Date.now();
 const keyOf = (g) => `epic|${g.url}|${g.until || ''}`.toLowerCase();
 const pending = games.filter((g) => {
@@ -57,7 +57,7 @@ if (!g.title || !g.url) return false;
 if (/misterioso|mystery/i.test(g.title)) return false;
 const until = g.until ? Date.parse(g.until) : NaN;
 if (Number.isFinite(until) && now >= until) return false;
-return !done.has(keyOf(g));
+return !done.has(keyOf(g)) && !doneTitulos.has(g.title.toLowerCase());
 }).slice(0, MAX_PER_RUN);
 if (!pending.length) {
 console.log('Nenhum jogo grátis novo para postar.');
