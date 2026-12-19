@@ -66,7 +66,7 @@ const res = await fetch(WEBHOOK + '?wait=true', {
   method: 'POST', headers: { 'Content-Type': 'application/json' },
   body: JSON.stringify({
     username: 'VEXGAME NEWS Promoções',
-    avatar_url: 'https://vexgamenews.com.br/icon-512-v3.png',
+    avatar_url: 'https://vexgamenews.com.br/og/vex-avatar-promocoes.png',
     content: '🔥 **Melhores promoções do dia** — PC, Xbox, PlayStation e Nintendo. Corre que preço de promoção voa! 🎮',
     embeds,
   }),
