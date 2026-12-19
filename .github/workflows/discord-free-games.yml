@@ -1,8 +1,9 @@
 name: Discord - Jogos grátis da Epic
 
-# Posta 1 vez cada jogo grátis atual da Epic no canal de jogos grátis.
-# Requer o segredo DISCORD_WEBHOOK_FREE_GAMES_URL (webhook criado
-# nesse canal). Sem o segredo, o script avisa e não posta nada.
+# Posta 1 vez cada jogo grátis atual da Epic no canal 『📲』jogos-gratuitos.
+# Webhook "Jogos Grátis" desse canal, salvo como segredo
+# DISCORD_WEBHOOK_URL (confirmado em 11/12/2026). Se um dia existir
+# DISCORD_WEBHOOK_FREE_GAMES_URL, ele tem preferência.
 # Roda 5 min depois do update-deals (07/22/37/52), que atualiza o deals.js.
 on:
   schedule:
@@ -29,6 +30,7 @@ jobs:
       - name: Postar jogo grátis novo no Discord
         env:
           DISCORD_WEBHOOK_FREE_GAMES_URL: ${{ secrets.DISCORD_WEBHOOK_FREE_GAMES_URL }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: node scripts/post-free-games-discord.mjs
       - name: Salvar estado anti-duplicata
         run: |
