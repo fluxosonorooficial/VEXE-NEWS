@@ -9,6 +9,14 @@ on:
         description: 'Só listar as ofertas, sem postar'
         type: boolean
         default: false
+      single_top:
+        description: 'Postar só 1 promoção top'
+        type: boolean
+        default: false
+      promo_title:
+        description: 'Título da promoção (vazio = maior desconto)'
+        type: string
+        default: ''
 
 permissions:
   contents: write
@@ -29,10 +37,13 @@ jobs:
         env:
           DISCORD_WEBHOOK_PROMOS_URL: ${{ secrets.DISCORD_WEBHOOK_PROMOS_URL }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
+          SINGLE_TOP: ${{ inputs.single_top }}
+          PROMO_TITLE: ${{ inputs.promo_title }}
         run: |
           node --check scripts/post-promos-discord.mjs
           node scripts/post-promos-discord.mjs
       - name: Salvar estado anti-duplicata
+        if: always()
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
