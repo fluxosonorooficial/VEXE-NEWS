@@ -10,16 +10,16 @@ if (!WEBHOOK && !DRY) { console.log('Sem DISCORD_WEBHOOK_PROMOS_URL; nada a faze
 const raw = readFileSync('deals.js', 'utf8');
 const data = JSON.parse(raw.slice(raw.indexOf('{'), raw.lastIndexOf('}') + 1));
 const GROUPS = [
-  ['🖥️ PC', [['steam_br','Steam'],['nuuvem_br','Nuuvem'],['gog_br','GOG'],['epic_br','Epic Games']]],
-  ['🟢 Xbox', [['xbox_br','Xbox']]],
-  ['🔵 PlayStation', [['psn_br','PlayStation']]],
-  ['🔴 Nintendo', [['nintendo_br','Nintendo']]],
+  ['🖥️ PC', [['steam','Steam'],['nuuvem','Nuuvem'],['ig_br','Instant Gaming'],['gog','GOG']]],
+  ['🟢 Xbox', [['xbox','Xbox']]],
+  ['🔵 PlayStation', [['playstation_br','PlayStation']]],
+  ['🔴 Nintendo', [['nintendo','Nintendo']]],
 ];
-const brl = v => 'R$ ' + Number(v).toFixed(2).replace('.', ',');
+const brl = v => 'R$ ' + Number(v).toFixed(2).replace('.', ',');const money = s => Number(String(s || '').replace(/[^0-9,]/g, '').replace(',', '.')) || 0;
 const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 const phrase = d => d >= 90 ? 'Quase de graça — esse preço não dura! 😱' : d >= 75 ? 'Descontão daqueles que a gente ama! 🔥' : d >= 60 ? 'Preço caiu forte, vale conferir! 👀' : 'Oferta boa pra garantir na biblioteca! 🎮';
 const deadline = d => {
-  const v = d.ends_at || d.deadline || d.endsAt || d.sale_end;
+  const v = d.until || d.untilLabel || d.ends_at || d.deadline;
   if (!v) return '';
   const t = new Date(v);
   return isNaN(t) ? '' : `\n⏰ Até ${t.toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo' })}`;
@@ -35,8 +35,8 @@ const seenTitles = new Set();
 for (const [label, stores] of GROUPS) {
   const pool = [];
   for (const [key, store] of stores) for (const d of (data[key] || [])) {
-    const price = Number(d.price), old = Number(d.old_price), disc = Number(d.discount);
-    if (!(price > 0 && old > price && disc >= 50) || !d.title || !d.url) continue;
+    const price = money(d.saleLabel || d.price), old = money(d.normalLabel || d.old_price), disc = Number(d.discount);
+    if (!(price > 0 && old > price && disc >= 50) || !d.title || !(d.link || d.url)) continue;
     if (/\b(dlc|season pass|moedas|coins|creditos|créditos)\b/i.test(d.title)) continue;
     pool.push({ ...d, price, old, disc, store, label, id: key + '|' + norm(d.title) });
   }
@@ -56,8 +56,8 @@ if (DRY) { console.log('DRY_RUN: nada postado.'); process.exit(0); }
 
 const embeds = picked.map(d => ({
   title: `${d.label} · ${d.title}`.slice(0, 256),
-  url: d.url,
-  description: `${phrase(d.disc)}\n~~${brl(d.old)}~~ → **${brl(d.price)}** (-${d.disc}%) na ${d.store}${deadline(d)}\n🛒 [Ver na loja](${d.url}) · 🌐 [Promoções no site](https://vexgamenews.com.br/#promocoes)`,
+  url: (d.link || d.url),
+  description: `${phrase(d.disc)}\n~~${brl(d.old)}~~ → **${brl(d.price)}** (-${d.disc}%) na ${d.store}${deadline(d)}\n🛒 [Ver na loja](${(d.link || d.url)}) · 🌐 [Promoções no site](https://vexgamenews.com.br/?aba=deals)`,
   color: 0x8b5cf6,
   ...(d.image ? { image: { url: d.image } } : {}),
   footer: { text: 'VEXGAME NEWS · preço conferido na loja, pode mudar' },
