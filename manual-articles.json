@@ -2575,7 +2575,7 @@
   "excerpt": "O chefe da IO Interactive afirmou que o jogo de James Bond foi produzido sem inteligência artificial. Ao mesmo tempo, o estúdio pesquisa formas de usar a tecnologia nos processos internos, sem abrir mão do trabalho humano.",
   "has_body": true,
   "has_summary": true,
-  "id": 5284,
+  "discord_force": true, "id": 5284,
   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/firstlightbond.jpg",
   "key_points": [
    "Segundo a IO Interactive, 007 First Light foi feito totalmente sem inteligência artificial",
