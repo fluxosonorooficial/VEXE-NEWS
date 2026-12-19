@@ -56,20 +56,6 @@
     "has_gallery": false
   },
   {
-    "id": 5666,
-    "title": "James Gunn nega treta com Matt Reeves: “Eu amo o Matt”",
-    "excerpt": "Reportagem sobre os bastidores da DC Studios levantou rumores de atrito entre os dois cineastas. No...",
-    "source": "EiNerd",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T18:18:00.000Z",
-    "link": "https://www.einerd.com/james-gunn-nega-treta-matt-reeves",
-    "image": "https://www.einerd.com/wp-content/uploads/2026/10/Capa-Site-2026-10-29T214828.942.png",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 5646,
     "title": "Yokoyama pede desculpas por declarações polêmicas sobre o público feminino",
     "excerpt": "Chefe do RGG Studio reafirma que os jogos continuarão voltados ao público masculino adulto.",
@@ -140,6 +126,20 @@
     "has_gallery": false
   },
   {
+    "id": 5670,
+    "title": "Remake de BioShock ultrapassa 1 milhão de wishlists menos de uma semana",
+    "excerpt": "Retorno a Rapture está previsto para o início de 2028.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-19T17:02:56.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/remake-bioshock-1-milhao-wishlists",
+    "image": "https://i.ytimg.com/vi/MY6Kkd5XR3Q/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 5641,
     "title": "Final de Ray Gunn explicado: o segredo de Venus e os planos de Vogel",
     "excerpt": "A animação Ray Gunn transforma o segredo de Venus Nova em peça central de um mistério que também envolve vigilância em massa e exploração comercial.",
@@ -191,6 +191,20 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "published_at": "2026-12-19T16:13:30Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5672,
+    "title": "Jogo de aventura sci-fi para PC de graça hoje – resgate agora!",
+    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-os até o dia 20 de dezembro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-19T16:09:46.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-de-aventura-sci-fi-para-pc-de-graca-hoje-resgate-agora",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/1000xresist-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3538,20 +3552,6 @@
         "url": "https://meups.com.br/noticias/colecao-tekken-x-nike-chega-as-lojas"
       }
     ]
-  },
-  {
-    "id": 4564,
-    "title": "Giant Ojō-sama anuncia novo dublador e música de encerramento",
-    "excerpt": "A adaptação em anime de Giant Ojō-sama escalou Hiroki Tōchi para interpretar Orihito Fujido, pai de Oriko e chefe do conglomerado Fujido.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-17T17:10:59.000Z",
-    "link": "https://criticalhits.com.br/anime/giant-ojo-sama-anuncia-novo-dublador-e-musica-de-encerramento",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/giant-ojo-sama-anuncia-novo-dublador-e-musica-de-encerramento-featured.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Games",
