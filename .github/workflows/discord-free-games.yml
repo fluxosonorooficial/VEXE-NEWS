@@ -4,9 +4,12 @@ name: Discord - Jogos grátis da Epic
 # Webhook "Jogos Grátis" desse canal, salvo como segredo
 # DISCORD_WEBHOOK_URL (confirmado em 11/12/2026). Se um dia existir
 # DISCORD_WEBHOOK_FREE_GAMES_URL, ele tem preferência.
-# Roda 5 min depois do update-deals (07/22/37/52), que atualiza o deals.js.
+# Virada da Epic às 13h BRT (16h UTC): roda 13:05 e 13:10 BRT buscando
+# direto na Epic (não depende do deals.js). Os demais horários são
+# rede de segurança a cada 15 min; o estado anti-duplicata evita repetir.
 on:
   schedule:
+    - cron: '5,10 16 * * *'
     - cron: '12,27,42,57 * * * *'
   workflow_dispatch:
 
