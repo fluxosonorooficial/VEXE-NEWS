@@ -10,10 +10,10 @@ if (!WEBHOOK && !DRY) { console.log('Sem DISCORD_WEBHOOK_PROMOS_URL; nada a faze
 const raw = readFileSync('deals.js', 'utf8');
 const data = JSON.parse(raw.slice(raw.indexOf('{'), raw.lastIndexOf('}') + 1));
 const GROUPS = [
-  ['🖥️ PC', [['steam','Steam'],['nuuvem','Nuuvem'],['ig_br','Instant Gaming'],['gog','GOG']]],
-  ['🟢 Xbox', [['xbox','Xbox']]],
+  ['🖥️ PC', [['steam_br','Steam'],['nuuvem_br','Nuuvem'],['ig_br','Instant Gaming'],['gog_br','GOG']]],
+  ['🟢 Xbox', [['xbox_br','Xbox']]],
   ['🔵 PlayStation', [['playstation_br','PlayStation']]],
-  ['🔴 Nintendo', [['nintendo','Nintendo']]],
+  ['🔴 Nintendo', [['nintendo_br','Nintendo']]],
 ];
 const brl = v => 'R$ ' + Number(v).toFixed(2).replace('.', ',');const money = s => Number(String(s || '').replace(/[^0-9,]/g, '').replace(',', '.')) || 0;
 const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
@@ -37,7 +37,7 @@ for (const [label, stores] of GROUPS) {
   for (const [key, store] of stores) for (const d of (data[key] || [])) {
     const price = money(d.saleLabel || d.price), old = money(d.normalLabel || d.old_price), disc = Number(d.discount);
     if (!(price > 0 && old > price && disc >= 50) || !d.title || !(d.link || d.url)) continue;
-    if (/\b(dlc|season pass|moedas|coins|creditos|créditos)\b/i.test(d.title)) continue;
+    if (/\b(dlc|season pass|moedas|coins|creditos|créditos|office|windows|antivirus|microsoft 365)\b/i.test(d.title)) continue;
     pool.push({ ...d, price, old, disc, store, label, id: key + '|' + norm(d.title) });
   }
   pool.sort((a, b) => b.disc - a.disc || a.price - b.price);
