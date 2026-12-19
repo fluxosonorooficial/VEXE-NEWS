@@ -96,7 +96,7 @@ color: 0x00c853,
 footer: { text: 'VEXGAME NEWS • Jogos grátis' },
 };
 if (g.image) embed.image = { url: g.image };
-await post({ username: 'VEXGAME NEWS', avatar_url: 'https://vexgamenews.com.br/icon-512-v3.png', embeds: [embed] });
+await post({ username: 'VEXGAME NEWS', avatar_url: 'https://vexgamenews.com.br/og/vex-avatar-jogos-gratis.png', embeds: [embed] });
 state.posted.push({ key: keyOf(g), title: g.title, url: g.url, until: g.until || null, postedAt: new Date().toISOString() });
 state.posted = state.posted.slice(-200);
 await writeFile(STATE, JSON.stringify(state, null, 2) + '\n');
