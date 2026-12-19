@@ -1,8 +1,8 @@
-// Posta 1 vez cada jogo grátis atual da Epic (deals.js > free_games)
-// no canal 『📲』jogos-gratuitos do Discord, com uma frase top curta e
-// específica de cada jogo (pelo título/descrição do deals.js).
+// Posta 1 vez cada jogo grátis atual da Epic
+// (deals.js > free_games.epic_current) no canal
+// 『📲』jogos-gratuitos do Discord, com frase top específica.
 // Anti-duplicata: discord-posted-free-games.json
-// (chave: loja + link oficial + prazo).
+// (chave: link oficial + prazo). Só marca após o Discord aceitar.
 // Webhook "Jogos Grátis" desse canal: segredo DISCORD_WEBHOOK_URL
 // (confirmado em 11/12/2026). Se um dia existir
 // DISCORD_WEBHOOK_FREE_GAMES_URL, ele tem preferência.
@@ -18,7 +18,7 @@ process.exit(0);
 function fraseTop(g) {
 const t = `${g.title} ${g.description || ''}`.toLowerCase();
 const temas = [
-[/restaurante|cozinha|culin|chef|comida/, 'Chama a galera, monta a cozinha e serve todo mundo antes que o relógio — e o prazo do resgate — acabe! 🍽️'],
+[/plateup|restaurante|cozinha|culin|chef|comida/, 'Chama a galera, monta a cozinha e serve todo mundo antes que o relógio — e o prazo do resgate — acabe! 🍽️'],
 [/corrida|carro|velocidade|pista|racing/, `Pé no fundo: ${g.title} de graça é largada que não se perde! 🏎️`],
 [/terror|horror|medo|assombr|zumbi|zombie/, `Apaga a luz e segura o coração: ${g.title} de graça é susto garantido! 👻`],
 [/espaço|espaco|galáxia|galaxia|planeta|nave|ficção científica/, `Prepare a nave: ${g.title} de graça é viagem que vale cada estrela! 🚀`],
@@ -35,21 +35,27 @@ return `${g.title} de graça é aquele resgate que você faz agora e agradece de
 const raw = await readFile('deals.js', 'utf8');
 const json = raw.replace(/^\s*window\.VEX_DEALS\s*=\s*/, '').replace(/;\s*$/, '');
 const deals = JSON.parse(json);
-const games = Array.isArray(deals.free_games) ? deals.free_games : [];
+const lista = deals.free_games && Array.isArray(deals.free_games.epic_current)
+? deals.free_games.epic_current : [];
+const games = lista.map((g) => ({
+title: g.title,
+url: g.link || g.url,
+image: g.image,
+until: g.until,
+untilLabel: g.untilLabel,
+originalPrice: g.originalLabel || g.originalPrice,
+description: g.description || '',
+}));
 let state = { posted: [] };
 try { state = JSON.parse(await readFile(STATE, 'utf8')); } catch {}
 if (!Array.isArray(state.posted)) state.posted = [];
 const done = new Set(state.posted.map((p) => p.key));
 const now = Date.now();
-const keyOf = (g) => `${g.store || 'epic'}|${g.url}|${g.until || ''}`.toLowerCase();
+const keyOf = (g) => `epic|${g.url}|${g.until || ''}`.toLowerCase();
 const pending = games.filter((g) => {
-if (!g || !g.title || !g.url) return false;
-if ((g.store || 'epic') !== 'epic') return false;
+if (!g.title || !g.url) return false;
 if (/misterioso|mystery/i.test(g.title)) return false;
-const start = g.start ? Date.parse(g.start) : NaN;
 const until = g.until ? Date.parse(g.until) : NaN;
-const current = g.status === 'current' || (Number.isFinite(start) && Number.isFinite(until) && start <= now && now < until);
-if (!current) return false;
 if (Number.isFinite(until) && now >= until) return false;
 return !done.has(keyOf(g));
 }).slice(0, MAX_PER_RUN);
