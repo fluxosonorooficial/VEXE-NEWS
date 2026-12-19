@@ -1,5 +1,47 @@
 [
   {
+    "id": 5655,
+    "title": "Mod MGSM2Fix 4.0 permite jogar Metal Gear Solid a 60 FPS no PC",
+    "excerpt": "A atualização permite controlar Solid Snake em primeira pessoa e corrige distorções na interface.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-19T18:31:36.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/metal-gear-solid-60-fps-pc-mod",
+    "image": "https://i.ytimg.com/vi/wDcFumpXiOA/maxresdefault.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5656,
+    "title": "Black Clover marca final da 2ª temporada para 26 de dezembro",
+    "excerpt": "Black Clover exibirá o final da 2ª temporada em 26 de dezembro, no Japão. O episódio 13 encerrará a adaptação do arco do Reino de Espadas, que voltou a levar o anime às telas após cinco anos de espera.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-19T18:23:10.000Z",
+    "link": "https://criticalhits.com.br/anime/black-clover-marca-final-da-2a-temporada-para-26-de-dezembro",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/black-clover-marca-final-da-2a-temporada-para-26-de-dezembro-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5657,
+    "title": "James Gunn nega treta com Matt Reeves: “Eu amo o Matt”",
+    "excerpt": "Reportagem sobre os bastidores da DC Studios levantou rumores de atrito entre os dois cineastas. No...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-19T18:18:00.000Z",
+    "link": "https://www.einerd.com/james-gunn-nega-treta-matt-reeves",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/10/Capa-Site-2026-10-29T214828.942.png",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 5646,
     "title": "Yokoyama pede desculpas por declarações polêmicas sobre o público feminino",
     "excerpt": "Chefe do RGG Studio reafirma que os jogos continuarão voltados ao público masculino adulto.",
@@ -70,20 +112,6 @@
     "has_gallery": false
   },
   {
-    "id": 5652,
-    "title": "Remake de BioShock ultrapassa 1 milhão de wishlists menos de uma semana",
-    "excerpt": "Retorno a Rapture está previsto para o início de 2028.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T17:02:56.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/remake-bioshock-1-milhao-wishlists",
-    "image": "https://i.ytimg.com/vi/MY6Kkd5XR3Q/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 5641,
     "title": "Final de Ray Gunn explicado: o segredo de Venus e os planos de Vogel",
     "excerpt": "A animação Ray Gunn transforma o segredo de Venus Nova em peça central de um mistério que também envolve vigilância em massa e exploração comercial.",
@@ -135,20 +163,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "published_at": "2026-12-19T16:13:30Z",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5654,
-    "title": "Jogo de aventura sci-fi para PC de graça hoje – resgate agora!",
-    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-os até o dia 20 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T16:09:46.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-de-aventura-sci-fi-para-pc-de-graca-hoje-resgate-agora",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/1000xresist-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3532,26 +3546,6 @@
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 4553,
-    "title": "Nintendo Switch 2 assume 5º lugar em ritmo de vendas nos EUA",
-    "excerpt": "Com vendas 19% mais rápidas que as do primeiro Switch no mesmo período, o Nintendo Switch 2 alcançou o quinto lugar em ritmo de vendas nos EUA.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T16:24:03.000Z",
-    "link": "https://criticalhits.com.br/games/nintendo-switch-2-assume-5o-lugar-em-ritmo-de-vendas-nos-eua",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/nintendo-switch-2-assume-5o-lugar-em-ritmo-de-vendas-nos-eua-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Eurogamer PT",
-        "url": "https://www.eurogamer.pt/nintendo-switch-2-e-a-5a-consola-que-mais-rapidamente-vende-nos-eua"
-      }
-    ]
   },
   {
     "category": "Games",
