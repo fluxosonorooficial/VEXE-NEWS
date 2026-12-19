@@ -4,7 +4,7 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const WEBHOOK = process.env.DISCORD_WEBHOOK_PROMOS_URL;
-const DRY = process.env.DRY_RUN === '1';const SINGLE = process.env.SINGLE_TOP === '1';const PROMO_TITLE = process.env.PROMO_TITLE || '';
+const DRY = process.env.DRY_RUN === '1';const SINGLE = ['1', 'true'].includes(String(process.env.SINGLE_TOP || '').toLowerCase());const PROMO_TITLE = process.env.PROMO_TITLE || '';
 if (!WEBHOOK && !DRY) { console.log('Sem DISCORD_WEBHOOK_PROMOS_URL; nada a fazer.'); process.exit(0); }
 
 const raw = readFileSync('deals.js', 'utf8');
@@ -40,7 +40,7 @@ for (const [label, stores] of GROUPS) {
     if (/\b(dlc|season pass|moedas|coins|creditos|créditos|office|windows|antivirus|microsoft 365)\b/i.test(d.title)) continue;
     pool.push({ ...d, price, old, disc, store, label, id: key + '|' + norm(d.title) });
   }
-  pool.sort((a, b) => b.disc - a.disc || a.price - b.price);
+  pool.sort((a, b) => b.disc - a.disc || a.price - b.price); all.push(...pool);
   let n = 0;
   for (const d of pool) {
     if (n >= 2) break;
@@ -67,7 +67,7 @@ const res = await fetch(WEBHOOK + '?wait=true', {
   body: JSON.stringify({
     username: 'VEXGAME NEWS Promoções',
     avatar_url: 'https://vexgamenews.com.br/og/vex-avatar-promocoes.png?v=2',
-    content: '🔥 **Melhores promoções do dia** — PC, Xbox, PlayStation e Nintendo. Corre que preço de promoção voa! 🎮',
+    content: SINGLE ? '🔥 **Promoção top do dia** — corre que preço de promoção voa! 🎮' : '🔥 **Melhores promoções do dia** — PC, Xbox, PlayStation e Nintendo. Corre que preço de promoção voa! 🎮',
     embeds,
   }),
 });
