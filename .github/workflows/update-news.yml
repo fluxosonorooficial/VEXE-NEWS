@@ -72,8 +72,8 @@ jobs:
           DISCORD_WEBHOOK_NEWS_URL: ${{ secrets.DISCORD_WEBHOOK_NEWS_URL }}
           # Notificações push (OneSignal): App ID público + chave secreta.
           # Sem os segredos, o robô só registra e não dispara nada.
-          ONESIGNAL_APP_ID: ${{ secrets.ONESIGNAL_APP_ID }}
-          ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+          # Push NÃO roda neste passo (antes do commit a página ainda dá 404).
+          # O envio roda depois do commit (passo --push-only, com espera por HTTP 200).
         run: node scripts/update-news.mjs
 
       - name: Publicar mudanças (se houver)
@@ -107,6 +107,26 @@ jobs:
       # (ex.: push rejeitado em 14/12/2026 18:36), o estado ja gravado no
       # arquivo pelo script e commitado aqui, mesclado com o da main.
       # Sem isso a rodada seguinte reposta o mesmo resumo (slot nao gravado).
+      - name: Enviar push (só com a página no ar, HTTP 200)
+        env:
+          ONESIGNAL_APP_ID: ${{ secrets.ONESIGNAL_APP_ID }}
+          ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+        run: node scripts/update-news.mjs --push-only
+      - name: Registrar push enviado (push-posted.json)
+        run: |
+          git config user.name "vexgame-bot"
+          git config user.email "bot@vexgamenews.com.br"
+          [ -f push-posted.json ] && git add push-posted.json || true
+          if git diff --cached --quiet; then
+            echo "Nenhum push novo para registrar."
+          else
+            git commit -m "Registrar push enviado (página já no ar)"
+            for i in 1 2 3 4 5; do
+              if git push; then break; fi
+              git pull --rebase origin main || { git rebase --abort || true; break; }
+              sleep 5
+            done
+          fi
       - name: Salvar estado Discord/push (se a rodada falhar)
         if: failure()
         run: |

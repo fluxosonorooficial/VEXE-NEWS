@@ -2218,6 +2218,25 @@ function brtParts(date = new Date()){
   const get = (t) => parts.find((x) => x.type === t).value;
   return { day: `${get("year")}-${get("month")}-${get("day")}`, hour: parseInt(get("hour"), 10) % 24 };
 }
+// Push só depois da página /noticia/<id>/ responder HTTP 200 ao vivo (deploy do Pages leva 1-3 min).
+// Sem 200 dentro do prazo, NÃO envia e NÃO marca em push-posted.json: a próxima rodada tenta de novo.
+async function waitForLivePage(url, articleId){
+  const timeoutMs = Number(process.env.PUSH_LIVE_TIMEOUT_MS || 8*60*1000);
+  const intervalMs = Number(process.env.PUSH_LIVE_INTERVAL_MS || 15000);
+  const deadline = Date.now() + timeoutMs;
+  let attempt = 0;
+  while (true) {
+    attempt++;
+    try {
+      const r = await fetch(url + "?push-check=" + Date.now(), { headers: { "cache-control": "no-cache" }, redirect: "follow" });
+      const body = await r.text();
+      console.log("[push] checagem ao vivo " + attempt + ": GET " + url + " -> HTTP " + r.status);
+      if (r.status === 200 && body.includes("/noticia/" + articleId + "/")) return true;
+    } catch (e) { console.log("[push] checagem ao vivo " + attempt + " falhou: " + (e && e.message)); }
+    if (Date.now() + intervalMs > deadline) return false;
+    await new Promise((res) => setTimeout(res, intervalMs));
+  }
+}
 async function sendPushTopNews(merged, full){
   const cleanSecret = (v) => (v || "").replace(/[\s\u200b-\u200d\ufeff]+/g, "").replace(/^["']+|["']+$/g, "");
   const appId = cleanSecret(process.env.ONESIGNAL_APP_ID);
@@ -2269,6 +2288,7 @@ async function sendPushTopNews(merged, full){
     }
   }
   const url = `${DISCORD_SITE_URL}/noticia/${article.id}/`;
+  if (!(await waitForLivePage(url, article.id))) { console.log("[push] página ainda não respondeu 200 ao vivo; push adiado para a próxima rodada (sem marcar como enviado): " + url); return; }
   const payload = {
     app_id: appId,
     /* Segmento real do app (conferido no painel em 12/12/2026): o grupo
@@ -3027,7 +3047,7 @@ async function main() {
     }
     await ensureOgImages(mergedPublic);
     writeSharePages(mergedPublic, full);
-    await sendPushTopNews(merged, full);
+    console.log("[push] adiado: envio só após commit/deploy, no passo --push-only (espera HTTP 200).");
     return;
   }
   writeFileSync(join(ROOT, "articles.js"), articlesJs);
@@ -3052,7 +3072,7 @@ async function main() {
   // em --dry-run (o retorno do dry-run fica antes daqui) e nunca falha
   // a rodada por causa do Discord (erros são registrados e ignorados).
   await postTopNewsToDiscord(translated, merged, full);
-  await sendPushTopNews(merged, full);
+  console.log("[push] adiado: envio só após commit/deploy, no passo --push-only (espera HTTP 200).");
 }
 
 if (process.argv.includes("--share-pages-only")) {
@@ -3065,5 +3085,12 @@ if (process.argv.includes("--share-pages-only")) {
   const r = writeSharePages(articles, full);
   console.log("share-pages-only:", r);
 } else {
-  main().catch((e) => { console.error("ERRO FATAL:", e); process.exit(1); });
+  if (process.argv.includes("--push-only")) {
+  // Roda DEPOIS do commit/push no workflow: a página já está no ar (ou a espera por HTTP 200 segura o envio).
+  const articles = JSON.parse(readFileSync("articles.json", "utf8"));
+  const fullSrc = readFileSync("full-articles.js", "utf8");
+  const full = JSON.parse(fullSrc.slice(fullSrc.indexOf("{"), fullSrc.lastIndexOf("}") + 1));
+  try { const manual = JSON.parse(readFileSync("manual-articles.json", "utf8")); const list = Array.isArray(manual) ? manual : (manual.articles || []); const byId = new Map(list.map((a) => [a.id, a])); for (const a of articles) { const m = byId.get(a.id); if (m && m.push_force) a.push_force = true; } } catch {}
+  sendPushTopNews(articles, full).catch((e) => { console.error("[push] erro:", e); process.exit(1); });
+} else main().catch((e) => { console.error("ERRO FATAL:", e); process.exit(1); });
 }

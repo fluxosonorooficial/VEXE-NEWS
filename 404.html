@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-vex-espera="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Quase lá — VEXGAME NEWS</title>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0b0e14;color:#e8ecf3;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
+  main{max-width:520px}
+  h1{font-size:28px;margin:16px 0 8px}
+  p{color:#a9b4c6;line-height:1.55;margin:8px 0}
+  .spinner{width:44px;height:44px;margin:0 auto;border-radius:50%;border:4px solid #26304a;border-top-color:#7ee787;animation:gira 0.9s linear infinite}
+  @keyframes gira{to{transform:rotate(360deg)}}
+  .acoes{margin-top:22px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  button,a.botao{background:#1c6b3a;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-size:16px;cursor:pointer;text-decoration:none}
+  a.botao{background:#26304a}
+  #status{font-size:14px;color:#7ee787;min-height:20px}
+</style>
+</head>
+<body>
+<main>
+  <div class="spinner" id="spinner" aria-hidden="true"></div>
+  <h1 id="titulo">Essa notícia está quase no ar</h1>
+  <p id="texto">Você clicou bem na hora em que ela estava sendo publicada. Não precisa fazer nada: estamos tentando de novo automaticamente e a página abre sozinha assim que ficar pronta (costuma levar menos de 3 minutos).</p>
+  <p id="status" role="status">Tentando de novo…</p>
+  <div class="acoes">
+    <button type="button" id="tentar">Tentar agora</button>
+    <a class="botao" href="/">Ir para a página inicial</a>
+  </div>
+</main>
+<script>
+(function () {
+  var m = location.pathname.match(/^\/noticia\/([A-Za-z0-9_-]+)\/?$/);
+  var titulo = document.getElementById("titulo");
+  var texto = document.getElementById("texto");
+  var status = document.getElementById("status");
+  var spinner = document.getElementById("spinner");
+  if (!m) {
+    spinner.style.display = "none";
+    titulo.textContent = "Página não encontrada";
+    texto.textContent = "Esse endereço não existe (ou saiu do ar). Volte para a página inicial para ver as notícias mais recentes.";
+    status.textContent = "";
+    document.getElementById("tentar").style.display = "none";
+    return;
+  }
+  var destino = "/noticia/" + m[1] + "/";
+  var tentativas = 0;
+  var inicio = Date.now();
+  var timer = null;
+  function agendar() {
+    var espera = Date.now() - inicio < 3 * 60 * 1000 ? 5000 : 15000;
+    timer = setTimeout(tentar, espera);
+  }
+  function tentar() {
+    tentativas++;
+    status.textContent = "Tentando de novo… (tentativa " + tentativas + ")";
+    fetch(destino + "?espera=" + Date.now(), { cache: "no-store", redirect: "follow" })
+      .then(function (r) {
+        return r.text().then(function (corpo) {
+          if (r.status === 200 && corpo.indexOf("data-vex-espera") === -1) {
+            status.textContent = "Pronto! Abrindo a notícia…";
+            location.replace(destino);
+            return;
+          }
+          throw new Error("ainda não");
+        });
+      })
+      .catch(function () {
+        if (Date.now() - inicio > 3 * 60 * 1000) {
+          texto.textContent = "Está demorando mais que o normal. Continuamos tentando automaticamente — ou volte para a página inicial e procure a notícia por lá.";
+        }
+        agendar();
+      });
+  }
+  document.getElementById("tentar").addEventListener("click", function () {
+    if (timer) clearTimeout(timer);
+    tentar();
+  });
+  tentar();
+})();
+</script>
+</body>
+</html>
