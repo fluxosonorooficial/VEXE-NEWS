@@ -3091,6 +3091,6 @@ if (process.argv.includes("--share-pages-only")) {
   const fullSrc = readFileSync("full-articles.js", "utf8");
   const full = JSON.parse(fullSrc.slice(fullSrc.indexOf("{"), fullSrc.lastIndexOf("}") + 1));
   try { const manual = JSON.parse(readFileSync("manual-articles.json", "utf8")); const list = Array.isArray(manual) ? manual : (manual.articles || []); const byId = new Map(list.map((a) => [a.id, a])); for (const a of articles) { const m = byId.get(a.id); if (m && m.push_force) a.push_force = true; } } catch {}
-  sendPushTopNews(articles, full).catch((e) => { console.error("[push] erro:", e); process.exit(1); });
+  if (process.env.PUSH_DRY_RUN) { const latest = articles.slice().sort((a, b) => Number(b.id) - Number(a.id))[0]; const u = DISCORD_SITE_URL + "/noticia/" + latest.id + "/"; console.log("[push] dry-run (sem enviar nada): esperando 200 ao vivo de " + u); waitForLivePage(u, latest.id).then((ok) => { console.log("[push] dry-run resultado: " + (ok ? "HTTP 200 confirmado — o push só seria enviado agora" : "sem 200 — o push NÃO seria enviado")); if (!ok) process.exit(1); }); } else sendPushTopNews(articles, full).catch((e) => { console.error("[push] erro:", e); process.exit(1); });
 } else main().catch((e) => { console.error("ERRO FATAL:", e); process.exit(1); });
 }
