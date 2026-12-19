@@ -426,20 +426,6 @@
     "has_gallery": false
   },
   {
-    "id": 5291,
-    "title": "Jogos da Ubisoft para PlayStation em oferta com até 80% de desconto",
-    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Fim de Ano na PS Store, válida até 22 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-18T21:00:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/jogos-da-ubisoft-para-playstation-em-oferta-com-ate-80-de-desconto",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/assassins-creed-valhalla-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 5166,
     "title": "Capcom não quer demorar tanto para lançar o próximo Onimusha",
     "excerpt": "Último jogo levou seis anos para desenvolvimento e estúdio acredita que foi \"tempo até demais\"",
@@ -538,6 +524,20 @@
     "has_gallery": false
   },
   {
+    "id": 5305,
+    "title": "Demo de Stranger Than Heaven é duramente criticada pelos fãs",
+    "excerpt": "Dublagem, gráficos, combate, direção das cenas, roteiro e mixagem de áudio são algumas das áreas criticadas",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-18T19:44:11.000Z",
+    "link": "https://meups.com.br/noticias/demo-de-stranger-than-heaven-e-criticada-fas",
+    "image": "https://meups.com.br/wp-content/uploads/2026/06/Stranger-Than-Heaven-Destacada.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 5142,
     "title": "Verdun reabre evento da trégua de Natal no PC",
     "excerpt": "O jogo de tiro Verdun voltou a receber o evento da trégua de Natal no PC, com atividades pacíficas inspiradas no cessar-fogo informal entre soldados britânicos e alemães em 1914.",
@@ -603,20 +603,6 @@
     "published_at": "2026-12-18T19:15:43.000Z",
     "link": "https://www.gamevicio.com/noticias/2026/12/chefe-yakuza-aceitaria-perder-publico-feminino",
     "image": "https://times-abema.ismcdn.jp/mwimgs/8/2/724w/img_82b6468551196ad19bb167ef17dc2d9e355642.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5295,
-    "title": "PS Store oferece acesso antecipado para PS Plus à Promoção de Férias",
-    "excerpt": "A PS Store vai oferecer a Promoção de Férias a partir da próxima quarta (23). No entanto, usuários PS Plus já podem aproveitar alguns dos descontos de forma exclusiva temporariamente (até o dia 20 de dezembro).",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T19:14:54.000Z",
-    "link": "https://psxbrasil.com.br/ps-store-oferece-acesso-antecipado-para-ps-plus-a-promocao-de-ferias",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/PS-Store-Ferias.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3178,26 +3164,6 @@
     "has_gallery": false
   },
   {
-    "id": 4509,
-    "title": "DLC Invasive Species é anunciado para Village in the Shade",
-    "excerpt": "A Nippon Ichi Software anunciou o DLC “Invasive Species” para o jogo de simulação de vida no campo Village in the Shade. O lançamento ocorrerá mundialmente no outono brasileiro de 2027.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T15:12:34.000Z",
-    "link": "https://psxbrasil.com.br/dlc-invasive-species-e-anunciado-para-village-in-the-shade",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/Village-in-the-Shade_2026_12-17-26_003.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/games/village-in-the-shade-anuncia-dlc-invasive-species-para-2027"
-      }
-    ]
-  },
-  {
     "id": 4524,
     "title": "Disgaea 7 recebe DLC de história; detalhes e trailer",
     "excerpt": "A NIS America anunciou que novos DLCs de história estão disponíveis para Disgaea 7.",
@@ -3250,20 +3216,6 @@
     "link": "https://www.eurogamer.pt/tizen-os-da-samsung-lidera-na-europa",
     "image": "https://assetsio.gnwcdn.com/image_K8eQWlH.jpeg?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4525,
-    "title": "Storybook Séries: The Liar Princess / The Cruel King é anunciado para PS5",
-    "excerpt": "A Nippon Ichi Software anunciou Storybook Séries: The Liar Princess / The Cruel King, um pacote que inclui The Liar Princess and the Blind Prince e The Cruel King and the Great Hero.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Séries",
-    "published_at": "2026-12-17T14:56:22.000Z",
-    "link": "https://psxbrasil.com.br/storybook-series-the-liar-princess-the-cruel-king-e-anunciado-para-ps5",
-    "image": "https://i.ytimg.com/vi/pjpbCkoQMUM/maxresdefault.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
