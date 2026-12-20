@@ -1879,8 +1879,7 @@ function toggleShareMore(btn){const wrap=btn.closest('.share-pill-wrap');if(!wra
    Instagram e manda no direct); Story gera arte 1080x1920 da matéria
    e compartilha a imagem, com o link copiado para a figurinha. */
 let igCurrent=null;
-function igMenu(id){
-  function openArticle(id){ const a=ARTICLES.find(x=>x.id===id); if(!a) return;
+function igMenu(id){ const a=ARTICLES.find(x=>x.id===id); if(!a) return;
   igCurrent={title:a.title,url:articleUrl(id),image:a.image||''};
   igShowMenu();
 }
