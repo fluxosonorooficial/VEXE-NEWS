@@ -1,5 +1,19 @@
 [
   {
+    "id": 5736,
+    "title": "Sega reúne bastidores de Phantasy Star em box de quatro livros",
+    "excerpt": "A Sega anunciou um box de quatro livros sobre os primeiros jogos de Phantasy Star, com mais de 1.200.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-20T01:56:18.000Z",
+    "link": "https://criticalhits.com.br/games/sega-reune-bastidores-de-phantasy-star-em-box-de-quatro-livros",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/sega-reune-bastidores-de-phantasy-star-em-box-de-quatro-livros-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 5733,
     "title": "Trilogia Avatar faz sucesso no Disney+ enquanto futuro da saga segue incerto",
     "excerpt": "A trilogia Avatar está entre os maiores sucessos recentes do Disney+, mesmo com dúvidas sobre a continuidade da franquia.",
@@ -410,6 +424,21 @@
     "has_gallery": false
   },
   {
+    "id": 5740,
+    "title": "Remake de BioShock ultrapassa 1 milhão de wishlists menos de uma semana",
+    "excerpt": "Retorno a Rapture está previsto para o início de 2028.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-19T17:02:56.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/remake-bioshock-1-milhao-wishlists",
+    "image": "https://i.ytimg.com/vi/MY6Kkd5XR3Q/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "MY6Kkd5XR3Q",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 5641,
     "title": "Final de Ray Gunn explicado: o segredo de Venus e os planos de Vogel",
     "excerpt": "A animação Ray Gunn transforma o segredo de Venus Nova em peça central de um mistério que também envolve vigilância em massa e exploração comercial.",
@@ -462,6 +491,20 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "published_at": "2026-12-19T16:13:30Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5742,
+    "title": "Jogo de aventura sci-fi para PC de graça hoje – resgate agora!",
+    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-os até o dia 20 de dezembro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-19T16:09:46.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-de-aventura-sci-fi-para-pc-de-graca-hoje-resgate-agora",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/1000xresist-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3519,50 +3562,6 @@
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 4606,
-    "title": "“Precisa ser algo especial”: CEO da Sony parece cético com IA",
-    "excerpt": "Hiroki Totoki parece defender a criatividade humana contra a IA, mas não descarta a tecnologia",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T19:25:46.000Z",
-    "link": "https://meups.com.br/noticias/precisa-ser-algo-especial-ceo-sony-parece-cetico-ia",
-    "image": "https://meups.com.br/wp-content/uploads/2025/01/Hiroki-Totoki-1.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4607,
-    "title": "Após vazamento de Star Wars KOTOR, TGA teria cobrado pelo trailer",
-    "excerpt": "Star Wars KOTOR Remake seria o último anúncio da TGA, mas após vazamento, trailer quase foi removido",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-17T19:25:37.000Z",
-    "link": "https://flowgames.gg/apos-vazar-star-wars-kotor-pagado-trailer-tga",
-    "image": "https://i.ytimg.com/vi/7EHxyNogJ5U/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "video_id": "7EHxyNogJ5U"
-  },
-  {
-    "id": 4619,
-    "title": "DLC de The Witcher 3: Wild Hunt está disponível para Maestro",
-    "excerpt": "A Double Jack anunciou que Maestro de PS VR2 recebeu o DLC de The Witcher 3: Wild Hunt chamado “Songs of the Path”. Veja o trailer e os detalhes a seguir.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T19:18:29.000Z",
-    "link": "https://psxbrasil.com.br/dlc-de-the-witcher-3-wild-hunt-esta-disponivel-para-maestro",
-    "image": "https://i.ytimg.com/vi/BNwCP5yyVSE/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "video_id": "BNwCP5yyVSE"
   },
   {
     "category": "Games",
