@@ -432,7 +432,7 @@ function proxyImageUrl(url) {
 // nunca URL quebrada guardada).
 const IMAGE_EXT_RE = /\.(jpg|jpeg|png|webp|gif|avif|bmp)(\?|#|$)/i;
 
-function youtubeVideoId(raw) {
+function extractVideoId(html){ if(!html) return ""; const s=String(html).split("&amp;").join("&"); const pats=[/youtube(-nocookie)?[.]com[/]embed[/]([A-Za-z0-9_-]{6,})/i,/youtube[.]com[/]watch[?][^"<> ]*v=([A-Za-z0-9_-]{6,})/i,/youtu[.]be[/]([A-Za-z0-9_-]{6,})/i,/i[.]ytimg[.]com[/]vi[/]([A-Za-z0-9_-]{6,})[/]/i,/youtube[.]com[/]shorts[/]([A-Za-z0-9_-]{6,})/i]; for(const p of pats){ const m=s.match(p); if(m) return m[2]||m[1]; } return ""; } function youtubeVideoId(raw) {
   if (!raw) return null;
   const s = String(raw).trim();
   const m = s.match(/(?:youtube\.com\/(?:embed\/|shorts\/|watch\?(?:[^#]*&)?v=)|youtu\.be\/)([A-Za-z0-9_-]{6,20})/i);
@@ -814,7 +814,7 @@ function parseFeed(xml, source, opts = {}) {
       // description). Nas fontes BR ele já traz o corpo da matéria em
       // português — o texto completo pode vir daqui sem nem abrir a
       // página original.
-      rawHtml: rawBodyHtml || null,
+      video_id: ytId || extractVideoId(rawBodyHtml || "") || undefined, rawHtml: rawBodyHtml || null,
     });
   }
   return items;
@@ -2733,7 +2733,7 @@ async function main() {
       link: item.link,
       image: coverImg || null,
       has_body: false,
-      has_summary: true,
+      video_id: item.video_id || youtubeVideoId(item.link) || extractVideoId(item.image) || undefined, has_summary: true,
     });
     console.log(`    -> OK (BR): "${titleFinal.slice(0, 70)}..." | capa: ${coverVia}`);
   }
