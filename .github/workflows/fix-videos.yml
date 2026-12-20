@@ -24,13 +24,14 @@ jobs:
           cp index.html /tmp/index-antes.html
           python3 - <<'PY'
           h=open('index.html').read()
-          old='vex-rel-video">'
-          print('ocorrencias:', h.count(old))
-          assert h.count(old)==1
-          probe='<img src="https://i.ytimg.com/vi/'+"'"+best.id+"'"+'/hqdefault.jpg" alt="" style="display:none" onload="if(this.naturalWidth<=120)this.closest(\'.vex-rel-video\').remove()" onerror="this.closest(\'.vex-rel-video\').remove()">'
-          h=h.replace(old, old+probe, 1)
+          assert 'vex-rel-video-check' not in h
+          script='''<script id="vex-rel-video-check">(function(){function check(){document.querySelectorAll('.vex-rel-video').forEach(function(b){if(b.dataset.vexChecked)return;b.dataset.vexChecked='1';var f=b.querySelector('iframe');var m=f&&String(f.src||'').match(/embed\\/([A-Za-z0-9_-]{11})/);if(!m){b.remove();return;}var i=new Image();i.onload=function(){if(i.naturalWidth<=120)b.remove();};i.onerror=function(){b.remove();};i.src='https://i.ytimg.com/vi/'+m[1]+'/hqdefault.jpg';});}new MutationObserver(check).observe(document.documentElement,{childList:true,subtree:true});check();})();</script>'''
+          print('fechamentos body:', h.count('</body>'))
+          assert h.count('</body>')>=1
+          pos=h.rfind('</body>')
+          h=h[:pos]+script+h[pos:]
           open('index.html','w').write(h)
-          print('bloco agora se remove se o video estiver indisponivel')
+          print('script de remocao do bloco vazio inserido')
           PY
           cat > /tmp/extract.py <<'PY'
           from html.parser import HTMLParser
