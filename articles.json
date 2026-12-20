@@ -1,5 +1,19 @@
 [
   {
+    "id": 5908,
+    "title": "Jogos lançados em 2026 recebem só 10% do tempo de jogo na Steam",
+    "excerpt": "Os jogos lançados em 2026 responderam por apenas 10% do tempo total de jogo na Steam ao longo do ano.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-20T17:26:42.000Z",
+    "link": "https://criticalhits.com.br/games/jogos-lancados-em-2026-recebem-so-10-do-tempo-de-jogo-na-steam",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/jogos-lancados-em-2026-recebem-so-10-do-tempo-de-jogo-na-steam-featured.png",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "category": "Ofertas",
     "excerpt": "Bebok Invasion, da Mediakomp, saiu de R$ 16,45 para grátis no Xbox, para PC, Xbox One e Xbox Séries X|S: plataforma e tiros retrô com 54 fases em seis capítulos.",
     "has_body": true,
@@ -479,20 +493,6 @@
     "link": "https://www.eurogamer.pt/primeiro-trailer-de-haikyu-vs-the-little-giant",
     "image": "https://assetsio.gnwcdn.com/filters_quality(95)format(webp)-(5)_YjGpc6B.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5907,
-    "title": "Trailer e data de Chainsaw Man Assassins Arc",
-    "excerpt": "Chainsaw Man marcou presença no Jump Fest 2027, com um novo trailer e uma previsão de estreia mais firme.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-20T11:19:50.000Z",
-    "link": "https://www.eurogamer.pt/trailer-e-data-de-chainsaw-man-assassins-arc",
-    "image": "https://assetsio.gnwcdn.com/filters_quality(95)format(webp)-(4).webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -1068,6 +1068,21 @@
     "link": "https://psxbrasil.com.br/veja-os-lancamentos-da-playstation-store-entre-20-e-26-de-dezembro-de-2026",
     "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/PlayStation-Store-Lancamentos-Fim-Dezembro.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5919,
+    "title": "Remake de BioShock ultrapassa 1 milhão de wishlists menos de uma semana",
+    "excerpt": "Retorno a Rapture está previsto para o início de 2028.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-19T17:02:56.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/remake-bioshock-1-milhao-wishlists",
+    "image": "https://i.ytimg.com/vi/MY6Kkd5XR3Q/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "MY6Kkd5XR3Q",
     "has_summary": true,
     "has_gallery": false
   },
