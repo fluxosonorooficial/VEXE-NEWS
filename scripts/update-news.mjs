@@ -1783,7 +1783,7 @@ const SHARE_IMAGE_FIX = {
 function photonImage(u,w){try{const x=new URL(u);if(!/^https?:$/.test(x.protocol)||x.hostname.endsWith('.wp.com'))return '';return 'https://i0.wp.com/'+x.hostname+x.pathname+'?w='+(w||1200)}catch{return ''}} function shareOgImage(a) {
   // Capa hospedada no próprio site (og/<id>.jpg): Threads/Facebook/X
   // buscam direto do vexgamenews.com.br, sem proxy de terceiros.
-  try { if ((existsSync(join(ROOT, "og", `${a.id}.jpg`)) && capaLocalValida(readFileSync(join(ROOT, "og", `${a.id}.jpg`))))) return `${SITE_URL}/og/${a.id}.jpg`; } catch {}
+  try { if ((existsSync(join(ROOT, "og", `${a.id}.jpg`)) && capaLocalValida(readFileSync(join(ROOT, "og", `${a.id}.jpg`))))) return `${SITE_URL}/og/${a.id}.jpg`; const p2 = join(ROOT, "og", `${a.id}.png`); if (existsSync(p2) && capaLocalValida(readFileSync(p2))) return `${SITE_URL}/og/${a.id}.png`; } catch {}
 
   if (SHARE_IMAGE_FIX[a.id]) return SHARE_IMAGE_FIX[a.id];
   const raw = String(a.image || "").trim();
@@ -1808,7 +1808,7 @@ function photonImage(u,w){try{const x=new URL(u);if(!/^https?:$/.test(x.protocol
 // X/Twitter: imagem DIRETA (sem proxy com query, que o card do X
 // rejeita e mostra placeholder quebrado — visto em 13/12/2026).
 function shareTwitterImage(a) {
-  try { if ((existsSync(join(ROOT, "og", `${a.id}.jpg`)) && capaLocalValida(readFileSync(join(ROOT, "og", `${a.id}.jpg`))))) return `${SITE_URL}/og/${a.id}.jpg`; } catch {}
+  try { if ((existsSync(join(ROOT, "og", `${a.id}.jpg`)) && capaLocalValida(readFileSync(join(ROOT, "og", `${a.id}.jpg`))))) return `${SITE_URL}/og/${a.id}.jpg`; const p2 = join(ROOT, "og", `${a.id}.png`); if (existsSync(p2) && capaLocalValida(readFileSync(p2))) return `${SITE_URL}/og/${a.id}.png`; } catch {}
   if (SHARE_IMAGE_FIX[a.id]) return SHARE_IMAGE_FIX[a.id];
   const raw = String(a.image || "").trim();
   if (!raw || isBrandCover(raw)) return `${SITE_URL}/vex-og.jpg`;
@@ -1912,7 +1912,7 @@ return `<!DOCTYPE html>
 <meta property="og:description" content="${d}">
 <meta property="og:image" content="${img}">
 <meta property="og:image:secure_url" content="${img}">
-<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:type" content="image/${image.endsWith(".png") ? "png" : "jpeg"}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="${t}">
@@ -1956,10 +1956,10 @@ function capaLocalValida(buf){try{if(buf.length>24&&buf[0]===0x89&&buf[1]===0x50
   async function ensureOgImages(articles) { // REGRA (16/12/2026): capa conferida APARECENDO antes de publicar = copia local og/<id>.jpg valida (JPEG decodificavel, >=600x300) que card/Destaque/leitor/pagina exibem; URL da origem respondendo (ou 403 mantido) nao basta. Baixa a capa convertida (JPG 1200x630) e guarda no repo em og/<id>.jpg
   // pras prévias de Threads/Facebook/X/WhatsApp nunca dependerem de proxy.
   let done = 0;
-  for (const a of articles) {
+  for (const a of [...articles].sort((x, y) => Number(y.source === "VEXGAME NEWS") - Number(x.source === "VEXGAME NEWS"))) {
     if (done >= 25) break;
     const file = join(ROOT, "og", `${a.id}.jpg`);
-    if (existsSync(file) && capaLocalValida(readFileSync(file))) continue;
+    if ((existsSync(file) && capaLocalValida(readFileSync(file))) || (existsSync(file.replace(/\.jpg$/, ".png")) && capaLocalValida(readFileSync(file.replace(/\.jpg$/, ".png"))))) continue;
     const url = shareOgImage(a);
     if (!url || url.includes("/og/")) continue;
     try {
@@ -1967,18 +1967,18 @@ function capaLocalValida(buf){try{if(buf.length>24&&buf[0]===0x89&&buf[1]===0x50
       if (!res || !res.ok) { // weserv pode bloquear o host (ex.: Nintendo Life, 14/12/2026): baixa a original e hospeda aqui
         const raw = String(a.image || "");
         if (!/^https?:[/][/]/i.test(raw)) continue;
-        let r2 = await fetch(photonImage(raw, 1200) || raw, { signal: AbortSignal.timeout(10000) }).catch(() => null);
+        const orig = raw.includes("images.weserv.nl") ? "https://" + (new URL(raw).searchParams.get("url") || "") : raw; let r2 = await fetch(photonImage(orig, 1200) || orig, { signal: AbortSignal.timeout(10000) }).catch(() => null); if (!r2 || !r2.ok) r2 = await fetch(orig, { signal: AbortSignal.timeout(10000) }).catch(() => null);
         if (!r2 || !r2.ok) continue;
         const buf2 = Buffer.from(await r2.arrayBuffer());
         if (!capaLocalValida(buf2)) continue;
         mkdirSync(join(ROOT, "og"), { recursive: true });
-        writeFileSync(file, buf2); done++; continue;
+        writeFileSync(buf2[0] === 0x89 ? file.replace(/\.jpg$/, ".png") : file, buf2); done++; continue;
       }
       if (!res.ok) continue;
       const buf = Buffer.from(await res.arrayBuffer());
       if (!capaLocalValida(buf)) continue;
       mkdirSync(join(ROOT, "og"), { recursive: true });
-      writeFileSync(file, buf);
+      writeFileSync(buf[0] === 0x89 ? file.replace(/\.jpg$/, ".png") : file, buf);
       done++;
     } catch {}
   }
