@@ -54,9 +54,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="preconnect" href="https://images.weserv.nl" crossorigin>
-<script src="articles.js?v=48"></script>
-<script src="vex-canal.js?v=48"></script>
-<script src="nostalgia-canal.js?v=48"></script>
+<script src="articles.js?v=49"></script>
+<script src="vex-canal.js?v=49"></script>
+<script src="nostalgia-canal.js?v=49"></script>
 <style>
 :root{--bg:#0b0b14;--card:#171724;--card2:#1f1f30;--text:#f2f2f8;--muted:#a9a9c0;--red:#e63946;--purple:#7b2ff7;--line:#2a2a40}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -2303,7 +2303,7 @@ function openArticle(id){
     <h2>${esc(a.title)}</h2>
     <button class="save-btn big${isSaved(a.id)?' saved':''}" id="reader-save-btn" type="button" onclick="toggleSave(${a.id})">${isSaved(a.id)?'★ Salvo':'☆ Salvar'}</button>
     ${a.image?`<div class="cover reader-cover"><img src="${coverSrc(a.id,a.image,1200)}" data-orig="${esc(a.image)}" alt="" loading="lazy" decoding="async" width="640" height="360" referrerpolicy="no-referrer" onerror="coverFallback(this,${a.id},this.dataset.orig)"></div>`:''}
-    ${videoHtml(a)}${summary}${kps}${body}${galleryHtml(f)}${vexOpinion(a,f)}${relatedVexVideo(a)}
+    ${summary}${kps}${body}${videoHtml(a)}${galleryHtml(f)}${vexOpinion(a,f)}${relatedVexVideo(a)}
     ${!body?'<p style="color:var(--muted)">Esta matéria está em resumo aqui no VEXGAME NEWS. Para ler o texto completo, toque no botão da fonte original abaixo.</p>':''}
     <div class="share-block"><div class="share-row">${shareRow(a.id, false)}</div><p class="share-note">No Instagram, toque no botão e escolha: mandar no Direct ou postar nos Stories 📸</p></div>
     <a class="btn" href="${esc(a.link)}" target="_blank" rel="noopener">Abrir matéria original (${esc(a.source==='VEXGAME NEWS'&&originalSourceName(a.link)?originalSourceName(a.link):a.source)}) ↗</a>
@@ -3251,7 +3251,7 @@ window.addEventListener('popstate', function(){ const r=document.getElementById(
 <script>
   if ('serviceWorker' in navigator) { var hadController=!!navigator.serviceWorker.controller; var swReloaded=false; navigator.serviceWorker.addEventListener('controllerchange',function(){ if(hadController&&!swReloaded){swReloaded=true;location.reload();} });
     window.addEventListener('load', function () {
-      navigator.serviceWorker.register('/sw.js?v=48',{updateViaCache:'none'})
+      navigator.serviceWorker.register('/sw.js?v=49',{updateViaCache:'none'})
         .then(function (reg) { reg.update(); console.log('[VEXGAME] Service Worker registrado:', reg.scope); })
         .catch(function (err) { console.warn('[VEXGAME] Falha ao registrar Service Worker:', err); });
     });

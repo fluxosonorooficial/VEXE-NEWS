@@ -1937,9 +1937,10 @@ return `<!DOCTYPE html>
 <h1>${t}</h1>
 <p class="byline">Por <strong>Redação VEXGAME NEWS</strong> • ${dateBrt} (Brasília)</p>${reviewedSealHtml}${rumorHtml}${updatedHtml}
 <img class="cover" src="${coverSrc}" fetchpriority="high" decoding="async" alt="${t}" width="1200" height="630"${coverOnError}>
-${videoHtml} ${summaryHtml}
+${summaryHtml}
 ${keyHtml}
 <div class="body">${bodyHtml}</div>
+${videoHtml}
 ${opinionHtml}
 ${sourceHtml}
 <p class="social-footer">📲 Receba as notícias do VEXGAME NEWS e compartilhe no WhatsApp e no Telegram.</p>${alsoHtml}${shareCleanHtml}<div class="actions"><a class="btn" href="../../">← Voltar para a home</a></div>
