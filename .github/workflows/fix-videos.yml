@@ -24,7 +24,7 @@ jobs:
           cp index.html /tmp/index-antes.html
           python3 - <<'PY'
           h=open('index.html').read()
-          old="return '<div class=\"vex-rel-video\">"
+          old='vex-rel-video">'
           print('ocorrencias:', h.count(old))
           assert h.count(old)==1
           probe='<img src="https://i.ytimg.com/vi/'+"'"+best.id+"'"+'/hqdefault.jpg" alt="" style="display:none" onload="if(this.naturalWidth<=120)this.closest(\'.vex-rel-video\').remove()" onerror="this.closest(\'.vex-rel-video\').remove()">'
