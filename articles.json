@@ -1,5 +1,34 @@
 [
   {
+    "id": 5842,
+    "title": "Quarto do Pânico é indicado ao Rose d’Or Latinos 2027",
+    "excerpt": "Com Isis Valverde no papel principal, Quarto do Pânico concorre ao Rose d’Or Latinos 2027.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-20T16:18:13.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/quarto-do-panico-e-indicado-ao-rose-dor-latinos-2027",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/quarto-do-panico-e-indicado-ao-rose-dor-latinos-2027-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "category": "Ofertas",
+    "excerpt": "O jogo misterioso de hoje da Epic Games Store é Graveyard Keeper, simulação de cemitério medieval da Lazy Bear Games. O resgate grátis vai só até segunda-feira, 21 de dezembro, às 13h no horário de Brasília.",
+    "has_body": true,
+    "has_summary": true,
+    "id": 5832,
+    "image": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png?resize=1&w=854&h=480&quality=medium",
+    "link": "https://store.epicgames.com/pt-BR/p/graveyard-keeper-fa5116",
+    "published_at": "2026-12-20T16:17:55Z",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "Graveyard Keeper, de R$ 52,99, está grátis na Epic Games Store só até segunda (21) às 13h",
+    "video_id": "Zd5S5rlKf_M",
+    "has_gallery": false
+  },
+  {
     "id": 5831,
     "title": "Segunda temporada de Tank Chair estreia em 2027",
     "excerpt": "A Bandai Namco Filmworks confirmou que a segunda temporada de Tank Chair será lançada em 2027.",
@@ -351,20 +380,6 @@
     "link": "https://www.eurogamer.pt/primeiro-trailer-de-haikyu-vs-the-little-giant",
     "image": "https://assetsio.gnwcdn.com/filters_quality(95)format(webp)-(5)_YjGpc6B.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5835,
-    "title": "Trailer e data de Chainsaw Man Assassins Arc",
-    "excerpt": "Chainsaw Man marcou presença no Jump Fest 2027, com um novo trailer e uma previsão de estreia mais firme.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-20T11:19:50.000Z",
-    "link": "https://www.eurogamer.pt/trailer-e-data-de-chainsaw-man-assassins-arc",
-    "image": "https://assetsio.gnwcdn.com/filters_quality(95)format(webp)-(4).webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -959,21 +974,6 @@
     "has_gallery": false
   },
   {
-    "id": 5841,
-    "title": "Remake de BioShock ultrapassa 1 milhão de wishlists menos de uma semana",
-    "excerpt": "Retorno a Rapture está previsto para o início de 2028.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T17:02:56.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/remake-bioshock-1-milhao-wishlists",
-    "image": "https://i.ytimg.com/vi/MY6Kkd5XR3Q/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "MY6Kkd5XR3Q",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 5641,
     "title": "Final de Ray Gunn explicado: o segredo de Venus e os planos de Vogel",
     "excerpt": "A animação Ray Gunn transforma o segredo de Venus Nova em peça central de um mistério que também envolve vigilância em massa e exploração comercial.",
@@ -1026,6 +1026,20 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "published_at": "2026-12-19T16:13:30Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5852,
+    "title": "Jogo de aventura sci-fi para PC de graça hoje – resgate agora!",
+    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-os até o dia 20 de dezembro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-19T16:09:46.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-de-aventura-sci-fi-para-pc-de-graca-hoje-resgate-agora",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/1000xresist-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -1422,7 +1436,7 @@
     "published_at": "2026-12-19T10:57:06.000Z",
     "link": "https://criticalhits.com.br/games/10-jogos-single-player-dos-ultimos-5-anos-que-merecem-destaque",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-jogos-single-player-dos-ultimos-5-anos-que-merecem-destaque-featured.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
