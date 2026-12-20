@@ -1,14 +1,86 @@
 [
   {
-    "id": 5799,
-    "title": "Gang of Frogs libera playtest grátis na Steam até 21 de dezembro",
-    "excerpt": "Gang of Frogs está com um playtest grátis na Steam para PC até segunda-feira, 21 de dezembro, às 13h30, no horário de Brasília.",
+    "title": "Queen's Domain, RPG indie feito por duas pessoas, chega a 500 mil cópias em menos de dois meses",
+    "excerpt": "O RPG de ação de fantasia retrô da Freshly Baked Games alcançou 500 mil cópias vendidas menos de dois meses depois do lançamento, segundo anúncio da própria desenvolvedora na Steam.",
+    "category": "Games",
+    "image": "https://assetsio.gnwcdn.com/queens-domain-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "link": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "has_body": true,
+    "has_summary": true,
+    "published_at": "2026-12-20T14:20:39Z",
+    "id": 5811,
+    "has_gallery": false
+  },
+  {
+    "title": "Tim Sweeney diz que conselhos do Kotaku sobre IA levariam desenvolvedores à ruína",
+    "excerpt": "O CEO da Epic Games defendeu o uso de inteligência artificial no desenvolvimento de jogos e criticou o Kotaku, em meio à polêmica sobre IA em Fortnite e a uma declaração de um ex-executivo da empresa sobre os críticos.",
+    "category": "Games",
+    "image": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&quality=85&format=jpg&auto=webp",
+    "link": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "has_body": true,
+    "has_summary": true,
+    "published_at": "2026-12-20T14:20:39Z",
+    "id": 5812,
+    "has_gallery": false
+  },
+  {
+    "title": "🖼️ Galeria: 8 séries gigantes na virada pra 2027, Harry Potter, Ahsoka e mais",
+    "excerpt": "Harry Potter estreia no Natal e janeiro de 2027 vem pesado: reunimos em galeria as 8 séries gigantes da virada do ano, com imagem, data e onde assistir.",
+    "category": "Séries",
+    "image": "https://trevordecker.com/wp-content/uploads/2026/11/featured-trio.jpg",
+    "image_credit": "Pôster oficial HBO, via Trevor Decker",
+    "link": "",
+    "source": "VEXGAME NEWS",
+    "source_br": true,
+    "published_at": "2026-12-20T14:18:00Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": true,
+    "id": 5810
+  },
+  {
+    "id": 5813,
+    "title": "Demo de Panzer Dragoon II Zwei: Remake está disponível",
+    "excerpt": "A publisher Forever Entertainment e as desenvolvedoras MegaPixel Studio e Storm Trident lançaram uma demo de Panzer Dragoon Zwei: Remake para PS5. Confira os detalhes a seguir.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-20T14:15:24.000Z",
+    "link": "https://psxbrasil.com.br/demo-de-panzer-dragoon-ii-zwei-remake-esta-disponivel",
+    "image": "https://i.ytimg.com/vi/HMdg9Q3O2j0/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "HMdg9Q3O2j0",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5814,
+    "title": "Detalhes e imagens de Romancing SaGa 3: Destinies United sobre Abyss Gates, War Mode e mais",
+    "excerpt": "A Square Enix divulgou novas informações e imagens de Romancing SaGa 3: Destinies United, apresentando os companheiros de jornada Paul, Tiberius, Zhi Ling, Bai Meiniang, Yang Fan e Rukh, os Four Sinistrals, os Abyss.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-20T13:56:39.000Z",
+    "link": "https://psxbrasil.com.br/detalhes-e-imagens-de-romancing-saga-3-destinies-united-sobre-abyss-gates-war-mode-e-mais",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/Romancing-SaGa-3-Destinies-United_2026_12-18-26_001.png",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5815,
+    "title": "Os 10 RPGs de PS2 Pouco Conhecidos de Desenvolvedores Famosos",
+    "excerpt": "Na geração do PlayStation 2, grandes estúdios também se aventuraram em RPGs de PS2 que acabaram ofuscados por séries mais populares.",
     "source": "Critical Hits",
     "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-20T13:41:24.000Z",
-    "link": "https://criticalhits.com.br/games/gang-of-frogs-libera-playtest-gratis-na-steam-ate-21-de-dezembro",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gang-of-frogs-libera-playtest-gratis-na-steam-ate-21-de-dezembro-featured.webp",
+    "category": "Games",
+    "published_at": "2026-12-20T13:56:28.000Z",
+    "link": "https://criticalhits.com.br/games/os-10-rpgs-de-ps2-pouco-conhecidos-de-desenvolvedores-famosos",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-10-rpgs-de-ps2-pouco-conhecidos-de-desenvolvedores-famosos-3.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -193,20 +265,6 @@
     "link": "https://www.eurogamer.pt/primeiro-trailer-de-haikyu-vs-the-little-giant",
     "image": "https://assetsio.gnwcdn.com/filters_quality(95)format(webp)-(5)_YjGpc6B.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5803,
-    "title": "Trailer e data de Chainsaw Man Assassins Arc",
-    "excerpt": "Chainsaw Man marcou presença no Jump Fest 2027, com um novo trailer e uma previsão de estreia mais firme.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-20T11:19:50.000Z",
-    "link": "https://www.eurogamer.pt/trailer-e-data-de-chainsaw-man-assassins-arc",
-    "image": "https://assetsio.gnwcdn.com/filters_quality(95)format(webp)-(4).webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -797,21 +855,6 @@
     "link": "https://psxbrasil.com.br/veja-os-lancamentos-da-playstation-store-entre-20-e-26-de-dezembro-de-2026",
     "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/PlayStation-Store-Lancamentos-Fim-Dezembro.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5809,
-    "title": "Remake de BioShock ultrapassa 1 milhão de wishlists menos de uma semana",
-    "excerpt": "Retorno a Rapture está previsto para o início de 2028.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T17:02:56.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/remake-bioshock-1-milhao-wishlists",
-    "image": "https://i.ytimg.com/vi/MY6Kkd5XR3Q/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "MY6Kkd5XR3Q",
     "has_summary": true,
     "has_gallery": false
   },
@@ -1636,6 +1679,10 @@
       {
         "source": "Flow Games",
         "url": "https://flowgames.gg/xbox-tem-nba-2k27-e-mais-jogos-gratis-fim-de-semana"
+      },
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/gang-of-frogs-libera-playtest-gratis-na-steam-ate-21-de-dezembro"
       }
     ],
     "video_id": "HvL6mwhTRGY"
