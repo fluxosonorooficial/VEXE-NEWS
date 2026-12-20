@@ -1,5 +1,20 @@
 [
   {
+    "category": "Ofertas",
+    "excerpt": "Bebok Invasion, da Mediakomp, saiu de R$ 16,45 para grátis no Xbox, para PC, Xbox One e Xbox Séries X|S: plataforma e tiros retrô com 54 fases em seis capítulos.",
+    "has_body": true,
+    "has_summary": true,
+    "id": 5900,
+    "image": "https://store-images.s-microsoft.com/image/apps.21213.13756323339110435.b5dc38d8-6b68-415c-a8ca-00636fe66253.9b0abf24-40a9-4366-9d96-171b143df8b5?q=90&w=800",
+    "link": "https://www.xbox.com/pt-BR/games/store/bebok-invasion/9nmsm9fhgqx4",
+    "published_at": "2026-12-20T16:44:00.000Z",
+    "source": "VEXGAME NEWS",
+    "source_br": true,
+    "title": "Bebok Invasion, de R$ 16,45, está grátis no Xbox para PC, Xbox One e Séries X|S",
+    "video_id": "R0vGVMFRQs4",
+    "has_gallery": false
+  },
+  {
     "id": 5878,
     "title": "Phantasy Star levou um RPG espacial ao Master System",
     "excerpt": "Lançado pela Sega em 20 de dezembro de 1987, Phantasy Star levou um RPG espacial ao Master System, combinando fantasia, ficção científica e exploração de labirintos em primeira pessoa.",
@@ -94,6 +109,20 @@
     "published_at": "2026-12-20T16:15:13.000Z",
     "link": "https://criticalhits.com.br/anime/hells-paradise-ganha-funko-pop-de-chobe-com-variante-rara",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/hells-paradise-ganha-funko-pop-de-chobe-com-variante-rara-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5901,
+    "title": "Masashi Kishimoto retoma mangá de Naruto apesar de problemas de saúde",
+    "excerpt": "Masashi Kishimoto vai voltar a desenhar o mangá de Naruto em uma nova série prevista para 2027, mesmo enfrentando piora na visão e dores no dedo médio da mão direita.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-20T16:13:11.000Z",
+    "link": "https://criticalhits.com.br/anime/masashi-kishimoto-retoma-manga-de-naruto-apesar-de-problemas-de-saude",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/masashi-kishimoto-retoma-manga-de-naruto-apesar-de-problemas-de-saude-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -450,20 +479,6 @@
     "link": "https://www.eurogamer.pt/primeiro-trailer-de-haikyu-vs-the-little-giant",
     "image": "https://assetsio.gnwcdn.com/filters_quality(95)format(webp)-(5)_YjGpc6B.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5882,
-    "title": "Trailer e data de Chainsaw Man Assassins Arc",
-    "excerpt": "Chainsaw Man marcou presença no Jump Fest 2027, com um novo trailer e uma previsão de estreia mais firme.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-20T11:19:50.000Z",
-    "link": "https://www.eurogamer.pt/trailer-e-data-de-chainsaw-man-assassins-arc",
-    "image": "https://assetsio.gnwcdn.com/filters_quality(95)format(webp)-(4).webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -1039,21 +1054,6 @@
     "link": "https://psxbrasil.com.br/veja-os-lancamentos-da-playstation-store-entre-20-e-26-de-dezembro-de-2026",
     "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/PlayStation-Store-Lancamentos-Fim-Dezembro.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5889,
-    "title": "Remake de BioShock ultrapassa 1 milhão de wishlists menos de uma semana",
-    "excerpt": "Retorno a Rapture está previsto para o início de 2028.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T17:02:56.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/remake-bioshock-1-milhao-wishlists",
-    "image": "https://i.ytimg.com/vi/MY6Kkd5XR3Q/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "MY6Kkd5XR3Q",
     "has_summary": true,
     "has_gallery": false
   },
@@ -4700,7 +4700,6 @@
   },
   {
     "category": "Games",
-    "excerpt": "O lançamento completo de Path of Exile 2 começou com multidão: mais de 200 mil jogadores já estavam com o jogo aberto esperando os servidores, e o número saltou para mais de 327 mil logo após a abertura.",
     "has_body": true,
     "has_summary": true,
     "id": 2395,
@@ -4710,7 +4709,8 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Path of Exile 2 lota antes mesmo de abrir: mais de 200 mil na fila só no Steam",
-    "has_gallery": false
+    "has_gallery": false,
+    "excerpt": ""
   },
   {
     "category": "Filmes",
