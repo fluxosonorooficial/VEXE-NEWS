@@ -1,5 +1,48 @@
 [
   {
+    "id": 5733,
+    "title": "Trilogia Avatar faz sucesso no Disney+ enquanto futuro da saga segue incerto",
+    "excerpt": "A trilogia Avatar está entre os maiores sucessos recentes do Disney+, mesmo com dúvidas sobre a continuidade da franquia.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-20T01:38:17.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/trilogia-avatar-faz-sucesso-no-disney-enquanto-futuro-da-saga-segue-incerto",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/trilogia-avatar-faz-sucesso-no-disney-enquanto-futuro-da-saga-segue-incerto-featured-scaled.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5734,
+    "title": "Halo: Xbox e Skydance anunciam primeiro filme da saga",
+    "excerpt": "A Xbox e a Skydance fecharam um acordo para desenvolver o primeiro longa-metragem oficial de Halo....",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-20T01:33:00.000Z",
+    "link": "https://www.einerd.com/filme-halo-xbox-skydance",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/12/filme-halo.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5735,
+    "title": "Avatar Legends: The Fighting Game recebe Tagah em 21 de dezembro; trailer",
+    "excerpt": "O Gameplay Group anunciou que o personagem DLC Tagah será lançado em 21 de dezembro para Avatar Legends: The Fighting Game.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Trailers",
+    "published_at": "2026-12-20T01:10:04.000Z",
+    "link": "https://psxbrasil.com.br/avatar-legends-the-fighting-game-recebe-tagah-em-21-de-dezembro-trailer",
+    "image": "https://i.ytimg.com/vi/hF62IQPJxJQ/maxresdefault.jpg",
+    "has_body": false,
+    "video_id": "hF62IQPJxJQ",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 5726,
     "title": "Uniqlo prepara camisetas de Final Fantasy para 2027",
     "excerpt": "A coleção de camisetas de Final Fantasy criada para os 40 anos da franquia deve chegar às lojas da Uniqlo em março de 2027.",
@@ -367,21 +410,6 @@
     "has_gallery": false
   },
   {
-    "id": 5730,
-    "title": "Remake de BioShock ultrapassa 1 milhão de wishlists menos de uma semana",
-    "excerpt": "Retorno a Rapture está previsto para o início de 2028.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T17:02:56.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/remake-bioshock-1-milhao-wishlists",
-    "image": "https://i.ytimg.com/vi/MY6Kkd5XR3Q/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "MY6Kkd5XR3Q",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 5641,
     "title": "Final de Ray Gunn explicado: o segredo de Venus e os planos de Vogel",
     "excerpt": "A animação Ray Gunn transforma o segredo de Venus Nova em peça central de um mistério que também envolve vigilância em massa e exploração comercial.",
@@ -434,20 +462,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "published_at": "2026-12-19T16:13:30Z",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5732,
-    "title": "Jogo de aventura sci-fi para PC de graça hoje – resgate agora!",
-    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-os até o dia 20 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T16:09:46.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-de-aventura-sci-fi-para-pc-de-graca-hoje-resgate-agora",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/1000xresist-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3551,21 +3565,6 @@
     "video_id": "BNwCP5yyVSE"
   },
   {
-    "id": 4631,
-    "title": "Fortnite recebe Festival Invernal 2026; detalhes",
-    "excerpt": "O texto abaixo foi publicado no site oficial do jogo. Puxe uma cadeira perto da lareira: você vai passar o Festival Invernal em casa (no Fortnite).",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T19:15:14.000Z",
-    "link": "https://psxbrasil.com.br/fortnite-recebe-festival-invernal-2026-detalhes",
-    "image": "https://i.ytimg.com/vi/D8MAMLUy9pI/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "video_id": "D8MAMLUy9pI"
-  },
-  {
     "category": "Games",
     "excerpt": "Os ingressos da apresentação final de A Painted Symphony acabaram rápido, e a Sandfall Interactive anunciou uma data extra em 28 de julho de 2028 no estádio francês.",
     "has_body": true,
@@ -3731,8 +3730,7 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Adam Scott, de Ruptura, vai dar voz a um droide em Star Wars: Starfighter",
-    "has_gallery": false,
-    "video_id": "-2--8j4JRcI"
+    "has_gallery": false
   },
   {
     "category": "Filmes",
@@ -4474,8 +4472,7 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Remake de Knights of the Old Republic não tem Game Pass no lançamento, e nem sai em 2027, diz a Saber",
-    "has_gallery": false,
-    "video_id": "93flISR5EWs"
+    "has_gallery": false
   },
   {
     "category": "Games",
@@ -4559,8 +4556,7 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "🖼️ Galeria: 10 jogos gigantes que chegam em 2027, veja as imagens",
-    "has_gallery": true,
-    "video_id": "HLMX2w3cwuE"
+    "has_gallery": true
   },
   {
     "category": "Games",
@@ -4630,8 +4626,7 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Kingdom Hearts IV: Vincent Valentine luta ao lado de Sora, Mansão Mal-Assombrada vira mundo jogável e Zootopia transforma Sora em lobo",
-    "has_gallery": false,
-    "video_id": "F2yrbkEypxU"
+    "has_gallery": false
   },
   {
     "category": "Games",
@@ -4645,8 +4640,7 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Você ouviu errado a vida toda: a abertura de Sonic X no Brasil não era a original, e o 'Gotta Go Fast' era o encerramento",
-    "has_gallery": false,
-    "video_id": "Z9G1Mf6TZRs"
+    "has_gallery": false
   },
   {
     "category": "Games",
