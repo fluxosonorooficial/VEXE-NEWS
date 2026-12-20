@@ -1,5 +1,19 @@
 [
   {
+    "id": 5799,
+    "title": "Gang of Frogs libera playtest grátis na Steam até 21 de dezembro",
+    "excerpt": "Gang of Frogs está com um playtest grátis na Steam para PC até segunda-feira, 21 de dezembro, às 13h30, no horário de Brasília.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-20T13:41:24.000Z",
+    "link": "https://criticalhits.com.br/games/gang-of-frogs-libera-playtest-gratis-na-steam-ate-21-de-dezembro",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gang-of-frogs-libera-playtest-gratis-na-steam-ate-21-de-dezembro-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 5792,
     "title": "Ken Levine resume sua participação em BioShock Remake a 30 minutos de conversa com a 2K",
     "excerpt": "Criador da franquia afirma não estar diretamente envolvido no desenvolvimento.",
@@ -183,6 +197,20 @@
     "has_gallery": false
   },
   {
+    "id": 5803,
+    "title": "Trailer e data de Chainsaw Man Assassins Arc",
+    "excerpt": "Chainsaw Man marcou presença no Jump Fest 2027, com um novo trailer e uma previsão de estreia mais firme.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-20T11:19:50.000Z",
+    "link": "https://www.eurogamer.pt/trailer-e-data-de-chainsaw-man-assassins-arc",
+    "image": "https://assetsio.gnwcdn.com/filters_quality(95)format(webp)-(4).webp?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 5768,
     "title": "Tite Kubo revela nova arte da exposição BLEACH EX. II, marcada para 2027",
     "excerpt": "Tite Kubo apresentou uma nova ilustração de Ichigo Kurosaki para a exposição BLEACH EX. II, que será realizada em Tóquio entre 17 de julho e 22 de agosto de 2027.",
@@ -242,7 +270,13 @@
     "image": "https://assetsio.gnwcdn.com/filters_quality(95)format(webp)_NdVMV8m.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/teaser-e-data-para-the-apothecary-diaries-season-3-cour-2"
+      }
+    ]
   },
   {
     "id": 5766,
@@ -767,6 +801,21 @@
     "has_gallery": false
   },
   {
+    "id": 5809,
+    "title": "Remake de BioShock ultrapassa 1 milhão de wishlists menos de uma semana",
+    "excerpt": "Retorno a Rapture está previsto para o início de 2028.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-19T17:02:56.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/remake-bioshock-1-milhao-wishlists",
+    "image": "https://i.ytimg.com/vi/MY6Kkd5XR3Q/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "MY6Kkd5XR3Q",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 5641,
     "title": "Final de Ray Gunn explicado: o segredo de Venus e os planos de Vogel",
     "excerpt": "A animação Ray Gunn transforma o segredo de Venus Nova em peça central de um mistério que também envolve vigilância em massa e exploração comercial.",
@@ -938,21 +987,6 @@
     "has_summary": true,
     "has_gallery": false,
     "video_id": "mBHmbRKY7LE"
-  },
-  {
-    "id": 5603,
-    "title": "Teaser e data para The Apothecary Diaries Season 3 Cour 2",
-    "excerpt": "Os fãs do anime Diários de uma Apotecária têm imensos motivos para festejar na primeira metade de 2027.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T14:35:30.000Z",
-    "link": "https://www.eurogamer.pt/teaser-e-data-para-the-apothecary-diaries-season-3-cour-2",
-    "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-12-12%2C-a%CC%80s-14.43.38.png?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false,
-    "video_id": "xz4oxoJD0JQ"
   },
   {
     "id": 5604,
@@ -3460,34 +3494,6 @@
         "url": "https://www.eurogamer.pt/pragmata-pode-ter-sequela-e-produtor-espera-que-nao-demore-seis-anos-a-sair"
       }
     ]
-  },
-  {
-    "id": 4679,
-    "title": "CEO da Sony não vê necessidade de forçar a transição do PS5 para o PS6",
-    "excerpt": "Mesmo após os aumentos de preço, as vendas do PS5 continuam fortes.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T23:42:02.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/sony-ps5-100-milhoes-vendas-sem-pressa-ps6",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/CEO-da-Sony-diz-que-PS5-vai-bem-demais-para-a-empresa-apressar-a-chegada-do-PS6-scaled-e1797550757482.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 4659,
-    "title": "Michael Gandolfini entra na 2ª temporada de Margô Está em Apuros",
-    "excerpt": "A série Margô Está em Apuros terá Michael Gandolfini no elenco recorrente de sua 2ª temporada, mas ainda não revelou qual personagem o ator vai interpretar.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Séries",
-    "published_at": "2026-12-17T23:16:18.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/michael-gandolfini-entra-na-2a-temporada-de-margo-esta-em-apuros",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/michael-gandolfini-entra-na-2a-temporada-de-margo-esta-em-apuros-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Filmes",
