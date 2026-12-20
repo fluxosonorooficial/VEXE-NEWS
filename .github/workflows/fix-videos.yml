@@ -19,19 +19,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - name: Remover bloco Vídeo do Vex quando o vídeo não existe
+      - name: Bloco Vídeo do Vex só com casamento forte
         run: |
           cp index.html /tmp/index-antes.html
           python3 - <<'PY'
           h=open('index.html').read()
-          assert 'vex-rel-video-check' not in h
-          script='''<script id="vex-rel-video-check">(function(){function check(){document.querySelectorAll('.vex-rel-video').forEach(function(b){if(b.dataset.vexChecked)return;b.dataset.vexChecked='1';var f=b.querySelector('iframe');var m=f&&String(f.src||'').match(/embed\\/([A-Za-z0-9_-]{11})/);if(!m){b.remove();return;}var i=new Image();i.onload=function(){if(i.naturalWidth<=120)b.remove();};i.onerror=function(){b.remove();};i.src='https://i.ytimg.com/vi/'+m[1]+'/hqdefault.jpg';});}new MutationObserver(check).observe(document.documentElement,{childList:true,subtree:true});check();})();</script>'''
-          print('fechamentos body:', h.count('</body>'))
-          assert h.count('</body>')>=1
-          pos=h.rfind('</body>')
-          h=h[:pos]+script+h[pos:]
+          print('bestHit>=2:', h.count('bestHit>=2'))
+          assert h.count('bestHit>=2')>=1
+          h=h.replace('bestHit>=2','bestHit>=3')
           open('index.html','w').write(h)
-          print('script de remocao do bloco vazio inserido')
+          print('limiar do bloco Vídeo do Vex subiu para 3 palavras')
           PY
           cat > /tmp/extract.py <<'PY'
           from html.parser import HTMLParser
@@ -63,7 +60,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "Nenhuma mudança para publicar."
           else
-            git commit -m "Remover bloco Vídeo do Vex quando não há vídeo"
+            git commit -m "Bloco Vídeo do Vex só com casamento forte"
             for i in 1 2 3 4 5; do
               if git push; then break; fi
               git pull --rebase origin main || { git rebase --abort || true; break; }
