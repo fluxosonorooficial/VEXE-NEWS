@@ -19,10 +19,10 @@ const brl = v => 'R$ ' + Number(v).toFixed(2).replace('.', ',');const money = s 
 const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\((xbox|nintendo|playstation|ps4|ps5|steam|pc)\)/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 const phrase = d => d >= 90 ? 'Quase de graça — esse preço não dura! 😱' : d >= 75 ? 'Descontão daqueles que a gente ama! 🔥' : d >= 60 ? 'Preço caiu forte, vale conferir! 👀' : 'Oferta boa pra garantir na biblioteca! 🎮';
 const deadline = d => {
-  const v = d.until || d.untilLabel || d.ends_at || d.deadline;
-  if (!v) return '';
+  const v = d.until|| d.ends_at || d.deadline;
+  if (!v) return String.fromCharCode(10) + 'Prazo nao informado pela loja';
   const t = new Date(v);
-  return isNaN(t) ? '' : `\n⏰ Até ${t.toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo' })}`;
+  return isNaN(t) ? '' : `\n⏰ Até ${t.toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo', day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' }) + ' (Brasilia)'}`;
 };
 
 const STATE = 'discord-posted-promos.json';
