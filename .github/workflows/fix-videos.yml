@@ -23,11 +23,12 @@ jobs:
         run: |
           cp index.html /tmp/index-antes.html
           python3 - <<'PY'
+          import re
           h=open('index.html').read()
-          print('bestHit>=2:', h.count('bestHit>=2'))
-          assert h.count('bestHit>=2')>=1
-          h=h.replace('bestHit>=2','bestHit>=3')
-          open('index.html','w').write(h)
+          h2,n=re.subn(r'bestHit\s*>=\s*2','bestHit>=3',h)
+          print('substituicoes:',n)
+          assert n>=1
+          open('index.html','w').write(h2)
           print('limiar do bloco Vídeo do Vex subiu para 3 palavras')
           PY
           cat > /tmp/extract.py <<'PY'
