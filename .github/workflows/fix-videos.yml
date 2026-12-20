@@ -31,7 +31,7 @@ jobs:
               def __init__(self):
                   super().__init__(); self.scripts=[]; self.cur=None
               def handle_starttag(self, tag, attrs):
-                  if tag=='script' and not dict(attrs).get('src'): self.cur=[]
+                  a=dict(attrs);  self.cur=[] if tag=='script' and not a.get('src') and a.get('type') in (None,'','text/javascript') else self.cur
               def handle_data(self, d):
                   if self.cur is not None: self.cur.append(d)
               def handle_endtag(self, tag):
