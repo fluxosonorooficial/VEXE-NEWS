@@ -19,18 +19,37 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - name: Checar sintaxe JS da home e dos dados
+      - name: Diagnosticar home (sintaxe e runtime)
         run: |
           python3 - <<'PY'
-          import re
-          h = open('index.html').read()
-          ss = re.findall(r'<script(?![^>]*src=)[^>]*>(.*?)</script>', h, re.S)
-          for i, s in enumerate(ss):
-              open('/tmp/s%d.js' % i, 'w').write(s)
-          print('scripts inline:', len(ss))
+          from html.parser import HTMLParser
+          class P(HTMLParser):
+              def __init__(self):
+                  super().__init__(); self.scripts=[]; self.cur=None
+              def handle_starttag(self, tag, attrs):
+                  if tag=='script' and not dict(attrs).get('src'): self.cur=[]
+              def handle_data(self, d):
+                  if self.cur is not None: self.cur.append(d)
+              def handle_endtag(self, tag):
+                  if tag=='script' and self.cur is not None:
+                      self.scripts.append(''.join(self.cur)); self.cur=None
+          p=P(); p.feed(open('index.html').read())
+          for i,s in enumerate(p.scripts): open('/tmp/s%d.js'%i,'w').write(s)
+          print('scripts inline:',len(p.scripts),[len(s) for s in p.scripts])
           PY
           for f in /tmp/s*.js articles.js full-articles.js; do echo "== $f"; node --check "$f" || true; done
-          node --check scripts/update-news.mjs
+          npm i --no-save --silent jsdom
+          node - <<'JS'
+          const fs=require('fs');
+          const {JSDOM,VirtualConsole}=require('jsdom');
+          const vc=new VirtualConsole();
+          vc.on('jsdomError',e=>console.log('JSDOMERROR:',e.detail&&e.detail.stack||e.message));
+          vc.on('error',(...a)=>console.log('CONSOLEERROR:',...a));
+          const html=fs.readFileSync('index.html','utf8');
+          const dom=new JSDOM(html,{url:'https://vexgamenews.com.br/',runScripts:'dangerously',resources:'usable',pretendToBeVisual:true,virtualConsole:vc});
+          dom.window.addEventListener('error',e=>console.log('WINDOWERROR:',e.message,e.filename,e.lineno));
+          setTimeout(()=>{const d=dom.window.document;console.log('grid filhos:',d.getElementById('grid')?d.getElementById('grid').children.length:'sem grid');console.log('contador:',d.getElementById('count')?d.getElementById('count').textContent:'sem count');console.log('VEX_ARTICLES:',dom.window.VEX_ARTICLES&&dom.window.VEX_ARTICLES.length);process.exit(0);},8000);
+          JS
       - name: Varrer matérias com vídeo/trailer e regenerar páginas
         run: node scripts/update-news.mjs --fix-videos
       - name: Publicar correções
