@@ -1,0 +1,38 @@
+name: Corrigir vídeos embutidos nas matérias
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vexgame-news-update
+  cancel-in-progress: false
+
+jobs:
+  fix-videos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Varrer matérias com vídeo/trailer e regenerar páginas
+        run: node scripts/update-news.mjs --fix-videos
+      - name: Publicar correções
+        run: |
+          git config user.name "vexgame-bot"
+          git config user.email "bot@vexgamenews.com.br"
+          git add -A articles.json articles.js noticia
+          if git diff --cached --quiet; then
+            echo "Nenhuma mudança para publicar."
+          else
+            git commit -m "Vídeo embutido nas matérias (varredura)"
+            for i in 1 2 3 4 5; do
+              if git push; then break; fi
+              git pull --rebase origin main || { git rebase --abort || true; break; }
+              sleep 5
+            done
+          fi
