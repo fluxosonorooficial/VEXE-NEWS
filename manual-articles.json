@@ -2758,39 +2758,120 @@
     "has_body": true,
     "has_summary": true,
     "id": 5745
+  },
+  {
+    "title": "🖼️ Galeria: 8 séries gigantes na virada pra 2027, Harry Potter, Ahsoka e mais",
+    "excerpt": "Harry Potter estreia no Natal e janeiro de 2027 vem pesado: reunimos em galeria as 8 séries gigantes da virada do ano, com imagem, data e onde assistir.",
+    "body": "A virada do ano tá lotada de série gigante. Tem estreia no Natal, retorno de Star Wars, cyberpunk da Apple TV e até o universo de The Boys voltando. Nesta galeria, a redação do VEXGAME NEWS separou 8 séries pra ficar de olho entre dezembro de 2026 e março de 2027. Desce a página, confere imagem por imagem e conta pra gente: qual dessas você vai maratonar primeiro?",
+    "summary": "Galeria com 8 séries da virada pra 2027: Harry Potter e a Pedra Filosofal, The Pitt (3ª temporada), O Problema dos 3 Corpos (2ª temporada), Ahsoka (2ª temporada), Neuromancer, Invencível (5ª temporada), O Cavaleiro dos Sete Reinos (2ª temporada) e Vought: A Origem, com imagem, data e plataforma.",
+    "key_points": [
+      "8 séries em galeria, com imagem grande e legenda de cada uma",
+      "Harry Potter estreia em 25 de dezembro de 2026 na HBO Max",
+      "Ahsoka, O Problema dos 3 Corpos e Neuromancer chegam em janeiro de 2027"
+    ],
+    "vex_opinion": "Harry Potter no Natal e Ahsoka em janeiro é covardia com quem queria descansar nas férias. Eu já separei a pipoca, e você, vai de Hogwarts ou de galáxia distante?",
+    "category": "Séries",
+    "image": "https://trevordecker.com/wp-content/uploads/2026/11/featured-trio.jpg",
+    "image_credit": "Pôster oficial HBO, via Trevor Decker",
+    "link": "",
+    "source": "VEXGAME NEWS",
+    "source_br": true,
+    "published_at": "2026-12-20T14:18:00Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": true,
+    "gallery": [
+      {
+        "title": "Harry Potter e a Pedra Filosofal",
+        "caption": "📅 25 de dezembro de 2026 • HBO Max. A série da HBO estreia no Natal contando o primeiro ano de Harry em Hogwarts, com o trio principal em nova versão.",
+        "image": "https://trevordecker.com/wp-content/uploads/2026/11/featured-trio.jpg",
+        "image_credit": "Pôster oficial HBO, via Trevor Decker"
+      },
+      {
+        "title": "The Pitt, 3ª temporada",
+        "caption": "📅 7 de janeiro de 2027 • HBO Max. O drama médico da HBO volta pra mais um plantão caótico no pronto-socorro de Pittsburgh.",
+        "image": "https://bleedingcool.com/wp-content/uploads/2026/12/HZ1S-iRawAARgna-2000x1125.jpg",
+        "image_credit": "Arte oficial HBO Max, via Bleeding Cool"
+      },
+      {
+        "title": "O Problema dos 3 Corpos, 2ª temporada",
+        "caption": "📅 14 de janeiro de 2027 • Netflix. A ficção científica baseada nos livros de Liu Cixin avança pra fase da Floresta Sombria, com a ameaça alienígena cada vez mais perto.",
+        "image": "https://sfcrowsnest.info/wp-content/uploads/2026/11/3-body-problem-season-2-key-art.jpg",
+        "image_credit": "Arte oficial Netflix, via SFcrowsnest"
+      },
+      {
+        "title": "Ahsoka, 2ª temporada",
+        "caption": "📅 20 de janeiro de 2027 • Disney+. Ahsoka Tano volta mais de três anos depois da primeira temporada, com o Grão-Almirante Thrawn no encalço.",
+        "image": "https://cdn.mos.cms.futurecdn.net/hr9gdRMtVuE3zFGEoRCDpn.jpg",
+        "image_credit": "Pôster oficial Disney+, via Space.com"
+      },
+      {
+        "title": "Neuromancer",
+        "caption": "📅 22 de janeiro de 2027 • Apple TV. A adaptação do clássico cyberpunk de William Gibson estreia com dois episódios, com Callum Turner no papel principal.",
+        "image": "https://creatorsfaire.com/storage/2026/07/neuromancer-series-starring-callum-turner-and-briana-middleton.jpg",
+        "image_credit": "Pôster oficial Apple TV, via Creators Faire"
+      },
+      {
+        "title": "Invencível, 5ª temporada",
+        "caption": "📅 17 de fevereiro de 2027 • Prime Video. Mark Grayson volta pra mais uma temporada da animação de herói mais sangrenta do streaming.",
+        "image": "https://www.movieversalfilm.online/wp-content/uploads/2026/11/invincible-season-5-teaser-official-artwork-1600x900-1.jpg",
+        "image_credit": "Arte oficial Prime Video, via Movieversalfilm"
+      },
+      {
+        "title": "O Cavaleiro dos Sete Reinos, 2ª temporada",
+        "caption": "📅 21 de fevereiro de 2027 • HBO e HBO Max. Dunk e Egg voltam ao universo de Game of Thrones depois da primeira temporada bem recebida.",
+        "image": "https://www.headstark.com/wp-content/uploads/2026/02/IsAKnightoftheSevenKingdomsRenewedforSeason2-scaled.jpeg",
+        "image_credit": "Arte oficial HBO, via HeadStark"
+      },
+      {
+        "title": "Vought: A Origem (Vought Rising)",
+        "caption": "📅 3 de março de 2027 • Prime Video. O prólogo de The Boys traz Jensen Ackles de volta como Soldier Boy, anunciado na CCXP26 em São Paulo.",
+        "image": "https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:600/h:750/q:75/https://bleedingcool.com/wp-content/uploads/2026/12/HYpo8qJbYAACj6y.jpg",
+        "image_credit": "Pôster oficial Prime Video, via Bleeding Cool"
+      }
+    ],
+    "id": 5810
+  },
+  {
+    "title": "Queen's Domain, RPG indie feito por duas pessoas, chega a 500 mil cópias em menos de dois meses",
+    "excerpt": "O RPG de ação de fantasia retrô da Freshly Baked Games alcançou 500 mil cópias vendidas menos de dois meses depois do lançamento, segundo anúncio da própria desenvolvedora na Steam.",
+    "body": "Queen's Domain alcançou a marca de 500 mil cópias vendidas menos de dois meses depois de chegar às lojas. O número foi anunciado pela própria desenvolvedora, a Freshly Baked Games, em uma publicação na Steam no dia 17 de dezembro, na qual a equipe agradeceu o apoio dos jogadores (steamcommunity.com/games/1799840/announcements/detail/1852363463729803).\n\nO desempenho chama atenção pelo tamanho da equipe: a Freshly Baked Games é um estúdio indie formado por apenas duas pessoas, os desenvolvedores Eric e Bradley. Segundo a publisher Future Friends Games, o jogo também entrou para as listas de mais vendidos da Steam e do Nintendo Switch 2, embora as posições exatas não tenham sido divulgadas.\n\nQueen's Domain foi lançado em 30 de outubro para PC, PlayStation 5, Xbox Series X|S e Nintendo Switch 2. A trajetória de vendas foi rápida desde o início: o jogo passou de 100 mil cópias em menos de cinco dias e, de acordo com o site RPG Site, já tinha superado 300 mil cópias em novembro, antes de chegar às 500 mil em dezembro.\n\nInspirado em King's Field, clássico da FromSoftware, Queen's Domain é um RPG de ação em primeira pessoa de fantasia sombria ambientado em uma ilha esquecida. O jogador explora o lugar, enfrenta inimigos e chefes, descobre segredos e fortalece o personagem em busca de uma rainha desaparecida há muito tempo. A Eurogamer deu ao jogo a nota máxima de cinco estrelas em sua análise.\n\nPara marcar o marco de vendas, a equipe lançou um novo trailer reunindo elogios da crítica. No momento do anúncio, Queen's Domain também estava com 20% de desconto na Steam.\n\nFonte de origem: Eurogamer.",
+    "summary": "Queen's Domain, RPG de ação de fantasia retrô do estúdio de duas pessoas Freshly Baked Games, chegou a 500 mil cópias vendidas menos de dois meses após o lançamento em 30 de outubro para PC, PS5, Xbox Series X|S e Switch 2. O número foi anunciado pela desenvolvedora na Steam em 17 de dezembro. Antes disso, o jogo já tinha passado de 100 mil cópias em menos de cinco dias e de 300 mil em novembro. Inspirado em King's Field, da FromSoftware, o título entrou para as listas de mais vendidos da Steam e do Switch 2, segundo a publisher Future Friends Games.",
+    "key_points": [
+      "Queen's Domain chegou a 500 mil cópias vendidas, segundo anúncio da Freshly Baked Games na Steam em 17 de dezembro",
+      "O jogo foi feito por um estúdio indie de apenas duas pessoas, Eric e Bradley",
+      "Lançado em 30 de outubro para PC, PS5, Xbox Series X|S e Switch 2, ele passou de 100 mil cópias em menos de cinco dias e de 300 mil em novembro",
+      "Inspirado em King's Field, o RPG entrou para as listas de mais vendidos da Steam e do Switch 2, segundo a publisher"
+    ],
+    "category": "Games",
+    "image": "https://assetsio.gnwcdn.com/queens-domain-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "link": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "has_body": true,
+    "has_summary": true,
+    "published_at": "2026-12-20T14:20:39Z",
+    "id": 5811
+  },
+  {
+    "title": "Tim Sweeney diz que conselhos do Kotaku sobre IA levariam desenvolvedores à ruína",
+    "excerpt": "O CEO da Epic Games defendeu o uso de inteligência artificial no desenvolvimento de jogos e criticou o Kotaku, em meio à polêmica sobre IA em Fortnite e a uma declaração de um ex-executivo da empresa sobre os críticos.",
+    "body": "Tim Sweeney, CEO da Epic Games, afirmou que os conselhos que sites como o Kotaku dão aos desenvolvedores sobre inteligência artificial, se forem seguidos, levariam esses estúdios à ruína em uma indústria competitiva. A declaração foi feita em resposta a uma publicação do Kotaku no X, no dia 19 de dezembro, sobre a controvérsia envolvendo o uso de IA em Fortnite.\n\nSegundo Sweeney, a Epic se manifesta publicamente sobre o tema porque viu os ganhos da tecnologia em primeira mão e quer compartilhar os benefícios criativos e de produtividade com desenvolvedores cujos negócios, nas palavras dele, precisam desesperadamente dessas melhorias. Ele também criticou os redatores do Kotaku por lamentarem as perdas de empregos na indústria e atribuírem o problema à ganância, argumentando que parte do problema está na defesa de tecnologias e processos que já não são competitivos. Sweeney acrescentou que muitos desenvolvedores de empresas menores têm medo de falar a favor da IA diante das críticas, mesmo adotando a tecnologia.\n\nA troca de declarações acontece depois de Daniel Vogel, chefe de criação da Epic, afirmar na mesma semana que os recursos de GTA 6 são decomponíveis e que nenhum deles está fora do alcance da IA, comentário que atraiu críticas. Em defesa de Vogel, Joe Kreiner, ex-vice-presidente de desenvolvimento de negócios da Epic, escreveu no X no dia 18 de dezembro que Vogel vinha recebendo críticas da chamada multidão de baixo QI e afirmou que ele é o responsável pela existência de Fortnite Battle Royale: segundo Kreiner, Vogel sugeriu em uma reunião que o modo poderia ser feito em duas semanas usando Fortnite, Sweeney autorizou a ideia e, uma semana depois, a equipe já jogava o protótipo. Sweeney republicou a postagem de Kreiner.\n\nCliff Bleszinski, cocriador de Gears of War, manifestou apoio a Sweeney nas redes sociais, classificando a resposta dele como direta e cirúrgica. Do outro lado do debate, jogadores de Fortnite têm se manifestado de forma cada vez mais vocal pedindo que o battle royale não receba conteúdo gerado por IA de baixa qualidade.\n\nA discussão também ocorre meses depois de a Epic demitir 1.000 funcionários em março, cortes que a empresa atribuiu ao fato de gastar significativamente mais do que arrecadava, mesmo com a adoção de IA generativa em seus processos.\n\nFonte de origem: Eurogamer.",
+    "summary": "Tim Sweeney, CEO da Epic Games, criticou o Kotaku e afirmou que os conselhos do site sobre inteligência artificial levariam desenvolvedores à ruína em uma indústria competitiva. A declaração, feita no X em 19 de dezembro, veio em meio à polêmica sobre IA em Fortnite, depois de Daniel Vogel, chefe de criação da Epic, dizer que nenhum recurso de GTA 6 está fora do alcance da IA. Joe Kreiner, ex-executivo da Epic, defendeu Vogel chamando os críticos de multidão de baixo QI, e Sweeney republicou a postagem. Cliff Bleszinski apoiou Sweeney, enquanto jogadores de Fortnite pedem que o jogo não receba conteúdo de IA de baixa qualidade.",
+    "key_points": [
+      "Tim Sweeney afirmou que conselhos de sites como o Kotaku sobre IA levariam desenvolvedores à ruína em uma indústria competitiva",
+      "A declaração responde a uma publicação do Kotaku sobre a controvérsia de IA em Fortnite",
+      "Joe Kreiner, ex-executivo da Epic, defendeu Daniel Vogel chamando os críticos de multidão de baixo QI, e Sweeney republicou a postagem",
+      "Cliff Bleszinski apoiou Sweeney, enquanto jogadores de Fortnite pedem o fim de conteúdo de IA de baixa qualidade no jogo"
+    ],
+    "category": "Games",
+    "image": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&quality=85&format=jpg&auto=webp",
+    "link": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "has_body": true,
+    "has_summary": true,
+    "published_at": "2026-12-20T14:20:39Z",
+    "id": 5812
   }
-,
-{
-"title": "🖼️ Galeria: 8 séries gigantes na virada pra 2027, Harry Potter, Ahsoka e mais",
-"excerpt": "Harry Potter estreia no Natal e janeiro de 2027 vem pesado: reunimos em galeria as 8 séries gigantes da virada do ano, com imagem, data e onde assistir.",
-"body": "A virada do ano tá lotada de série gigante. Tem estreia no Natal, retorno de Star Wars, cyberpunk da Apple TV e até o universo de The Boys voltando. Nesta galeria, a redação do VEXGAME NEWS separou 8 séries pra ficar de olho entre dezembro de 2026 e março de 2027. Desce a página, confere imagem por imagem e conta pra gente: qual dessas você vai maratonar primeiro?",
-"summary": "Galeria com 8 séries da virada pra 2027: Harry Potter e a Pedra Filosofal, The Pitt (3ª temporada), O Problema dos 3 Corpos (2ª temporada), Ahsoka (2ª temporada), Neuromancer, Invencível (5ª temporada), O Cavaleiro dos Sete Reinos (2ª temporada) e Vought: A Origem, com imagem, data e plataforma.",
-"key_points": [
-"8 séries em galeria, com imagem grande e legenda de cada uma",
-"Harry Potter estreia em 25 de dezembro de 2026 na HBO Max",
-"Ahsoka, O Problema dos 3 Corpos e Neuromancer chegam em janeiro de 2027"
-],
-"vex_opinion": "Harry Potter no Natal e Ahsoka em janeiro é covardia com quem queria descansar nas férias. Eu já separei a pipoca, e você, vai de Hogwarts ou de galáxia distante?",
-"category": "Séries",
-"image": "https://trevordecker.com/wp-content/uploads/2026/11/featured-trio.jpg",
-"image_credit": "Pôster oficial HBO, via Trevor Decker",
-"link": "https://vexgamenews.com.br/?aba=galerias",
-"source": "VEXGAME NEWS",
-"source_br": false,
-"published_at": "2026-12-20T14:18:00Z",
-"has_body": true,
-"has_summary": true,
-"has_gallery": true,
-"gallery": [
-{"title": "Harry Potter e a Pedra Filosofal", "caption": "📅 25 de dezembro de 2026 • HBO Max. A série da HBO estreia no Natal contando o primeiro ano de Harry em Hogwarts, com o trio principal em nova versão.", "image": "https://trevordecker.com/wp-content/uploads/2026/11/featured-trio.jpg", "image_credit": "Pôster oficial HBO, via Trevor Decker"},
-{"title": "The Pitt, 3ª temporada", "caption": "📅 7 de janeiro de 2027 • HBO Max. O drama médico da HBO volta pra mais um plantão caótico no pronto-socorro de Pittsburgh.", "image": "https://bleedingcool.com/wp-content/uploads/2026/12/HZ1S-iRawAARgna-2000x1125.jpg", "image_credit": "Arte oficial HBO Max, via Bleeding Cool"},
-{"title": "O Problema dos 3 Corpos, 2ª temporada", "caption": "📅 14 de janeiro de 2027 • Netflix. A ficção científica baseada nos livros de Liu Cixin avança pra fase da Floresta Sombria, com a ameaça alienígena cada vez mais perto.", "image": "https://sfcrowsnest.info/wp-content/uploads/2026/11/3-body-problem-season-2-key-art.jpg", "image_credit": "Arte oficial Netflix, via SFcrowsnest"},
-{"title": "Ahsoka, 2ª temporada", "caption": "📅 20 de janeiro de 2027 • Disney+. Ahsoka Tano volta mais de três anos depois da primeira temporada, com o Grão-Almirante Thrawn no encalço.", "image": "https://cdn.mos.cms.futurecdn.net/hr9gdRMtVuE3zFGEoRCDpn.jpg", "image_credit": "Pôster oficial Disney+, via Space.com"},
-{"title": "Neuromancer", "caption": "📅 22 de janeiro de 2027 • Apple TV. A adaptação do clássico cyberpunk de William Gibson estreia com dois episódios, com Callum Turner no papel principal.", "image": "https://creatorsfaire.com/storage/2026/07/neuromancer-series-starring-callum-turner-and-briana-middleton.jpg", "image_credit": "Pôster oficial Apple TV, via Creators Faire"},
-{"title": "Invencível, 5ª temporada", "caption": "📅 17 de fevereiro de 2027 • Prime Video. Mark Grayson volta pra mais uma temporada da animação de herói mais sangrenta do streaming.", "image": "https://www.movieversalfilm.online/wp-content/uploads/2026/11/invincible-season-5-teaser-official-artwork-1600x900-1.jpg", "image_credit": "Arte oficial Prime Video, via Movieversalfilm"},
-{"title": "O Cavaleiro dos Sete Reinos, 2ª temporada", "caption": "📅 21 de fevereiro de 2027 • HBO e HBO Max. Dunk e Egg voltam ao universo de Game of Thrones depois da primeira temporada bem recebida.", "image": "https://www.headstark.com/wp-content/uploads/2026/02/IsAKnightoftheSevenKingdomsRenewedforSeason2-scaled.jpeg", "image_credit": "Arte oficial HBO, via HeadStark"},
-{"title": "Vought: A Origem (Vought Rising)", "caption": "📅 3 de março de 2027 • Prime Video. O prólogo de The Boys traz Jensen Ackles de volta como Soldier Boy, anunciado na CCXP26 em São Paulo.", "image": "https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:600/h:750/q:75/https://bleedingcool.com/wp-content/uploads/2026/12/HYpo8qJbYAACj6y.jpg", "image_credit": "Pôster oficial Prime Video, via Bleeding Cool"}
-],
-"id": 5810
-}
 ]
