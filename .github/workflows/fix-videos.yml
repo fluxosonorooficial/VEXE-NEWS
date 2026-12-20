@@ -19,7 +19,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - name: Diagnosticar home (sintaxe e runtime)
+      - name: Diagnosticar home (sintaxe e chaves)
         run: |
           python3 - <<'PY'
           from html.parser import HTMLParser
@@ -38,17 +38,21 @@ jobs:
           print('scripts inline:',len(p.scripts),[len(s) for s in p.scripts])
           PY
           for f in /tmp/s*.js articles.js full-articles.js; do echo "== $f"; node --check "$f" || true; done
-          npm i --no-save --silent jsdom
+          npm i --no-save --silent acorn
           node - <<'JS'
           const fs=require('fs');
-          const {JSDOM,VirtualConsole}=require('jsdom');
-          const vc=new VirtualConsole();
-          vc.on('jsdomError',e=>console.log('JSDOMERROR:',e.detail&&e.detail.stack||e.message));
-          vc.on('error',(...a)=>console.log('CONSOLEERROR:',...a));
-          const html=fs.readFileSync('index.html','utf8');
-          const dom=new JSDOM(html,{url:'https://vexgamenews.com.br/',runScripts:'dangerously',resources:'usable',pretendToBeVisual:true,virtualConsole:vc});
-          dom.window.addEventListener('error',e=>console.log('WINDOWERROR:',e.message,e.filename,e.lineno));
-          setTimeout(()=>{const d=dom.window.document;console.log('grid filhos:',d.getElementById('grid')?d.getElementById('grid').children.length:'sem grid');console.log('contador:',d.getElementById('count')?d.getElementById('count').textContent:'sem count');console.log('VEX_ARTICLES:',dom.window.VEX_ARTICLES&&dom.window.VEX_ARTICLES.length);process.exit(0);},8000);
+          const acorn=require('acorn');
+          const src=fs.readFileSync('/tmp/s4.js','utf8');
+          let depth=0, prev=null;
+          for(const t of acorn.tokenizer(src,{ecmaVersion:'latest',locations:true})){
+            const label=t.type.label;
+            if(label==='function') console.log('linha',t.loc.start.line,'function, profundidade antes:',depth);
+            if(label==='{') depth++;
+            if(label==='}') depth--;
+            if(depth<0){console.log('profundidade negativa na linha',t.loc.start.line);break;}
+            prev=t;
+          }
+          console.log('profundidade final:',depth);
           JS
       - name: Varrer matérias com vídeo/trailer e regenerar páginas
         run: node scripts/update-news.mjs --fix-videos
