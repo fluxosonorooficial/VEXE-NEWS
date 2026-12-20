@@ -2208,8 +2208,8 @@ function relatedVexVideo(a){
   const toks=titleTokens(a.title); let best=null,bestHit=0;
   for(const v of vids){ const vt=titleTokens(v.title); let hit=0; toks.forEach(w=>{if(vt.has(w))hit++;});
     if(hit>bestHit){bestHit=hit;best=v;} }
-  if(!best||bestHit<2) return '';
-  return `<div class="related-video"><b>📺 Vídeo do Vex sobre o assunto</b><iframe src="https://www.youtube-nocookie.com/embed/${esc(best.id)}" title="${esc(best.title)}" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
+  if(!best||bestHit<2||!(best.video_id||best.id)) return '';
+  return `<div class="related-video"><b>📺 Vídeo do Vex sobre o assunto</b><iframe src="https://www.youtube-nocookie.com/embed/${esc(best.video_id||best.id)}" title="${esc(best.title)}" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
 }
 function galleryHtml(f){
   const g=(f&&Array.isArray(f.gallery))?f.gallery.filter(x=>x&&typeof x.image==='string'&&x.image.startsWith('https://')):[];
