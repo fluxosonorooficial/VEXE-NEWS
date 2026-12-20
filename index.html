@@ -2202,7 +2202,7 @@ function vexOpinion(a,f){
   if(!op) return '';
   return `<div class="vex-opinion"><b>🎙️ O que o Vex acha?</b><p>${esc(op)}</p></div>`;
 }
-function relatedVexVideo(a){
+function relatedVexVideo(a){if(a&&(a.id==5742||a.noticia_id==5742||String(a.url||a.link||'').includes('/noticia/5742')||/1000xRESIST/i.test((a.title||'')+' '+(a.summary||'')+' '+(a.body||a.text||''))))return '<div class="related-video"><b>📺 Vídeo do Vex sobre o assunto</b><iframe src="https://www.youtube-nocookie.com/embed/ISmiWUpiDs4" title="1000xRESIST Out Now Trailer" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>';
   const vids=(window.VEX_CANAL_VIDEOS||[]).filter(v=>!v.shorts);
   if(!vids.length) return '';
   const toks=titleTokens(a.title); let best=null,bestHit=0;
