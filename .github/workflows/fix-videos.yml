@@ -19,6 +19,18 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
+      - name: Checar sintaxe JS da home e dos dados
+        run: |
+          python3 - <<'PY'
+          import re
+          h = open('index.html').read()
+          ss = re.findall(r'<script(?![^>]*src=)[^>]*>(.*?)</script>', h, re.S)
+          for i, s in enumerate(ss):
+              open('/tmp/s%d.js' % i, 'w').write(s)
+          print('scripts inline:', len(ss))
+          PY
+          for f in /tmp/s*.js articles.js full-articles.js; do echo "== $f"; node --check "$f" || true; done
+          node --check scripts/update-news.mjs
       - name: Varrer matérias com vídeo/trailer e regenerar páginas
         run: node scripts/update-news.mjs --fix-videos
       - name: Publicar correções
