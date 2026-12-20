@@ -1,15 +1,72 @@
 [
   {
-    "id": 5767,
-    "title": "Trailer e data de Chainsaw Man Assassins Arc",
-    "excerpt": "Chainsaw Man marcou presença no Jump Fest 2027, com um novo trailer e uma previsão de estreia mais firme.",
+    "id": 5779,
+    "title": "Valve vem preparando Project Fex há 7 anos: uma ferramenta que poderá rodar jogos do Steam em qualquer lugar",
+    "excerpt": "Enquanto os fabricantes produzem cada vez mais máquinas para atrair jogadores, a Valve vem trabalhando há vários anos para derrubar as barreiras entre eles",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-20T12:00:30.000Z",
+    "link": "https://br.ign.com/steam/158633/valve-vem-preparando-project-fex-ha-7-anos-uma-ferramenta-que-podera-rodar-jogos-do-steam-em-qualque",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/blob_ec2k.png",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5781,
+    "title": "Roubo de contas PlayStation é \"um trabalho interno\"",
+    "excerpt": "O Youtuber SpawnPoint é o mais recente jogador PlayStation de alto perfil a perder o acesso à sua conta, algo que tem dado mais que falar devido ao roubo de contas de jogadores proeminentes na comunidade.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-20T11:54:10.000Z",
+    "link": "https://www.eurogamer.pt/roubo-de-contas-playstation-e-um-trabalho-interno",
+    "image": "https://assetsio.gnwcdn.com/70bb22030b29f4234fd812253bf1129b00609c4c.webp?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5782,
+    "title": "SPY x FAMILY terá Season 4 e filme em 2027",
+    "excerpt": "A Shueisha revelou que o próximo ano de 2027 vai terminar com grandes novidades para os fãs de Spy x Family.",
     "source": "Eurogamer PT",
     "source_br": true,
     "category": "Animes",
-    "published_at": "2026-12-20T11:19:50.000Z",
-    "link": "https://www.eurogamer.pt/trailer-e-data-de-chainsaw-man-assassins-arc",
-    "image": "https://assetsio.gnwcdn.com/filters_quality(95)format(webp)-(4).webp?width=690&quality=85&format=jpg&auto=webp",
+    "published_at": "2026-12-20T11:38:20.000Z",
+    "link": "https://www.eurogamer.pt/spy-x-family-tera-season-4-e-filme-em-2027",
+    "image": "https://assetsio.gnwcdn.com/filters_quality(95)format(webp)-(8).webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5783,
+    "title": "Segundo trailer de Mashle season 3",
+    "excerpt": "A Aniplex e a Crunchyroll revelaram um novo trailer para a terceira temporada do anime Mashle: Magic and Muscles, que regressa em 2027.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-20T11:33:50.000Z",
+    "link": "https://www.eurogamer.pt/segundo-trailer-de-mashle-season-3",
+    "image": "https://assetsio.gnwcdn.com/filters_quality(95)format(webp)-(6).webp?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 5784,
+    "title": "7 jogos que ficaram presos no Nintendo Wii",
+    "excerpt": "7 jogos que ficaram presos no Nintendo Wii Todas as fabricantes de consoles tiveram seus altos e baixos.",
+    "source": "Canaltech",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-20T11:30:04.000Z",
+    "link": "https://canaltech.com.br/games/jogos-ficaram-presos-nintendo-wii",
+    "image": "https://tl.ctcdn.com.br/HuZgauY07MWZ67DnfClKI5LJ7bw=/1200x675/smart/filters:format(webp):quality(85)/a7e25285-c803-412f-b102-4383713a9660.png",
+    "has_body": true,
+    "video_id": "lw-y7F6mgOU",
     "has_summary": true,
     "has_gallery": false
   },
@@ -39,7 +96,13 @@
     "image": "https://assetsio.gnwcdn.com/filters_quality(95)format(webp)-(2)_ZD0YkNr.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/halo-a-caminho-dos-cinemas-num-acordo-entre-xbox-e-skydance"
+      }
+    ]
   },
   {
     "id": 5770,
@@ -578,21 +641,6 @@
     "has_gallery": false
   },
   {
-    "id": 5776,
-    "title": "Remake de BioShock ultrapassa 1 milhão de wishlists menos de uma semana",
-    "excerpt": "Retorno a Rapture está previsto para o início de 2028.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T17:02:56.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/remake-bioshock-1-milhao-wishlists",
-    "image": "https://i.ytimg.com/vi/MY6Kkd5XR3Q/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "MY6Kkd5XR3Q",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 5641,
     "title": "Final de Ray Gunn explicado: o segredo de Venus e os planos de Vogel",
     "excerpt": "A animação Ray Gunn transforma o segredo de Venus Nova em peça central de um mistério que também envolve vigilância em massa e exploração comercial.",
@@ -645,20 +693,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "published_at": "2026-12-19T16:13:30Z",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5778,
-    "title": "Jogo de aventura sci-fi para PC de graça hoje – resgate agora!",
-    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-os até o dia 20 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T16:09:46.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-de-aventura-sci-fi-para-pc-de-graca-hoje-resgate-agora",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/1000xresist-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -821,7 +855,13 @@
     "has_body": false,
     "has_summary": true,
     "has_gallery": false,
-    "video_id": "p8uEJBTwXoc"
+    "video_id": "p8uEJBTwXoc",
+    "also_in": [
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/trailer-e-data-de-chainsaw-man-assassins-arc"
+      }
+    ]
   },
   {
     "id": 5606,
@@ -983,20 +1023,6 @@
         "url": "https://psxbrasil.com.br/filme-de-halo-e-serie-de-warcraft-estao-em-desenvolvimento-pela-skydance"
       }
     ]
-  },
-  {
-    "id": 5587,
-    "title": "Halo a caminho dos cinemas num acordo entre Xbox e Skydance",
-    "excerpt": "A Xbox e a Skydance anunciaram um novo acordo que resultará na adaptação de Halo para filme e Warcraft para série pela Kilter Films.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T12:38:40.000Z",
-    "link": "https://www.eurogamer.pt/halo-a-caminho-dos-cinemas-num-acordo-entre-xbox-e-skydance",
-    "image": "https://assetsio.gnwcdn.com/Xbox-Skydance_12-18-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 5588,
@@ -3525,31 +3551,6 @@
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 4634,
-    "title": "PlayStation lista os jogos de PS5 mais aguardados para 2027",
-    "excerpt": "A PlayStation liberou uma lista com os jogos de PlayStation 5 mais aguardados que serão lançados em 2027. Confira os detalhes a seguir.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-17T21:08:09.000Z",
-    "link": "https://psxbrasil.com.br/playstation-jogos-ps5-mais-aguardados-2027",
-    "image": "https://i.ytimg.com/vi/wBrkvY-mpi0/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "MeuPS",
-        "url": "https://meups.com.br/noticias/jogos-de-ps5-para-2027-destaques-video-da-sony"
-      },
-      {
-        "source": "Eurogamer PT",
-        "url": "https://www.eurogamer.pt/sony-mostra-lista-de-19-jogos-que-vao-chegar-a-ps5-em-2027"
-      }
-    ],
-    "video_id": "wBrkvY-mpi0"
   },
   {
     "category": "Games",
