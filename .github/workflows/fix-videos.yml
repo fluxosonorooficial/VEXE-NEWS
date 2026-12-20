@@ -43,16 +43,17 @@ jobs:
           const fs=require('fs');
           const acorn=require('acorn');
           const src=fs.readFileSync('/tmp/s4.js','utf8');
-          let depth=0, prev=null;
+          const stack=[];
           for(const t of acorn.tokenizer(src,{ecmaVersion:'latest',locations:true})){
             const label=t.type.label;
-            if(label==='function') console.log('linha',t.loc.start.line,'function, profundidade antes:',depth);
-            if(label==='{') depth++;
-            if(label==='}') depth--;
-            if(depth<0){console.log('profundidade negativa na linha',t.loc.start.line);break;}
-            prev=t;
+            if(label==='function') console.log('linha',t.loc.start.line,'function, pilha:',stack.length);
+            if(label==='{'||label==='${') stack.push(label+'@'+t.loc.start.line);
+            if(label==='}'){
+              if(!stack.length){console.log('fecha sem abrir na linha',t.loc.start.line);break;}
+              stack.pop();
+            }
           }
-          console.log('profundidade final:',depth);
+          console.log('pilha final:',stack);
           JS
       - name: Varrer matérias com vídeo/trailer e regenerar páginas
         run: node scripts/update-news.mjs --fix-videos
