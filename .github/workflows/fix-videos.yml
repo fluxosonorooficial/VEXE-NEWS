@@ -16,12 +16,16 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - name: Diagnosticar home (sintaxe e chaves)
+      - name: Restaurar home e reaplicar player no modal com checagem
         run: |
-          python3 - <<'PY'
+          git show 92c0c29^:index.html > /tmp/index-ok.html
+          cp /tmp/index-ok.html index.html
+          cat > /tmp/extract.py <<'PY'
           from html.parser import HTMLParser
           class P(HTMLParser):
               def __init__(self):
@@ -33,39 +37,43 @@ jobs:
               def handle_endtag(self, tag):
                   if tag=='script' and self.cur is not None:
                       self.scripts.append(''.join(self.cur)); self.cur=None
-          p=P(); p.feed(open('index.html').read())
+          import sys
+          p=P(); p.feed(open(sys.argv[1]).read())
           for i,s in enumerate(p.scripts): open('/tmp/s%d.js'%i,'w').write(s)
-          print('scripts inline:',len(p.scripts),[len(s) for s in p.scripts])
+          print('scripts inline:',len(p.scripts))
           PY
-          for f in /tmp/s*.js articles.js full-articles.js; do echo "== $f"; node --check "$f" || true; done
-          npm i --no-save --silent acorn
-          node - <<'JS'
-          const fs=require('fs');
-          const acorn=require('acorn');
-          const src=fs.readFileSync('/tmp/s4.js','utf8');
-          const stack=[];
-          for(const t of acorn.tokenizer(src,{ecmaVersion:'latest',locations:true})){
-            const label=t.type.label;
-            if(label==='function') console.log('linha',t.loc.start.line,'function, pilha:',stack.length);
-            if(label==='{'||label==='${') stack.push(label+'@'+t.loc.start.line);
-            if(label==='}'){
-              if(!stack.length){console.log('fecha sem abrir na linha',t.loc.start.line);break;}
-              stack.pop();
-            }
-          }
-          console.log('pilha final:',stack);
-          JS
+          python3 /tmp/extract.py index.html
+          for f in /tmp/s*.js; do echo "== $f"; node --check "$f"; done
+          echo "Home restaurada com sintaxe OK"
+          python3 - <<'PY'
+          h=open('index.html').read()
+          fn="function videoHtml(a){try{var src=[a.video_id||'',a.video||'',a.image||'',a.link||'',(window.VEX_FULL&&VEX_FULL[a.id]&&VEX_FULL[a.id].body)||''].join(' ');var m=src.match(/(?:youtube(?:-nocookie)?\\.com\\/(?:embed\\/|watch\\?[^\"' ]*v=|shorts\\/)|youtu\\.be\\/|i\\.ytimg\\.com\\/vi\\/)([A-Za-z0-9_-]{11})/);var id=a.video_id||(m&&m[1]);if(!id)return '';return '<div style=\"width:100%;aspect-ratio:16/9;margin:0 0 18px;border-radius:14px;overflow:hidden;background:#000\"><iframe src=\"https://www.youtube-nocookie.com/embed/'+id+'\" title=\"Vídeo da matéria\" loading=\"lazy\" allowfullscreen referrerpolicy=\"strict-origin-when-cross-origin\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" style=\"width:100%;height:100%;border:0\"></iframe></div>';}catch(e){return '';}}\n"
+          assert 'function videoHtml' not in h
+          assert h.count('function openArticle')==1, h.count('function openArticle')
+          h=h.replace('function openArticle', fn+'function openArticle', 1)
+          old='${summary}${kps}${body}'
+          print('ancora modal:', h.count(old))
+          assert h.count(old)==1
+          h=h.replace(old, '${videoHtml(a)}'+old, 1)
+          open('index.html','w').write(h)
+          print('player no modal reaplicado')
+          PY
+          rm -f /tmp/s*.js
+          python3 /tmp/extract.py index.html
+          ok=1
+          for f in /tmp/s*.js; do echo "== $f"; node --check "$f" || ok=0; done
+          if [ "$ok" != "1" ]; then echo "Sintaxe quebrou: mantendo home restaurada sem modal"; cp /tmp/index-ok.html index.html; fi
       - name: Varrer matérias com vídeo/trailer e regenerar páginas
         run: node scripts/update-news.mjs --fix-videos
       - name: Publicar correções
         run: |
           git config user.name "vexgame-bot"
           git config user.email "bot@vexgamenews.com.br"
-          git add -A articles.json articles.js noticia
+          git add -A index.html articles.json articles.js noticia
           if git diff --cached --quiet; then
             echo "Nenhuma mudança para publicar."
           else
-            git commit -m "Vídeo embutido nas matérias (varredura)"
+            git commit -m "Restaurar home e vídeo embutido nas matérias"
             for i in 1 2 3 4 5; do
               if git push; then break; fi
               git pull --rebase origin main || { git rebase --abort || true; break; }
