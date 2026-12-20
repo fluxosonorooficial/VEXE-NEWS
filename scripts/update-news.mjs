@@ -1745,7 +1745,7 @@ function buildRss(articles) {
   for (const a of valid) {
     const link = `${SITE_URL}/noticia/${a.id}/`;
     const desc = (a.excerpt || "").trim() || "Notícia de games no VEXGAME NEWS.";
-    const image = shareOgImage(a);
+    const image = shareOgImage(a) + (shareOgImage(a).includes("?") ? "&v=20261220b" : "?v=20261220b");
     lines.push("    <item>");
     lines.push(`      <title>${esc(a.title || "VEXGAME NEWS")}</title>`);
     lines.push(`      <link>${link}</link>`);
@@ -1869,10 +1869,10 @@ function buildSharePage(a, fullEntry, related) {
       .replace(/'/g, "&#39;");
   const title = a.title || "VEXGAME NEWS";
   const desc = (a.excerpt || "").trim() || "Notícia de games no VEXGAME NEWS.";
-  const image = shareOgImage(a);
+  const image = shareOgImage(a) + (shareOgImage(a).includes("?") ? "&v=20261220b" : "?v=20261220b");
   const pageUrl = `${SITE_URL}/noticia/${a.id}/`;
   const target = `${SITE_URL}/?noticia=${a.id}`;
-  const t = esc(title), d = esc(desc), img = esc(image), twImg = esc(shareTwitterImage(a));
+  const t = esc(title), d = esc(desc), img = esc(image), twImg = esc(shareTwitterImage(a) + (shareTwitterImage(a).includes("?") ? "&v=20261220b" : "?v=20261220b"));
   const rawImg = /^https?:[/][/]/i.test(String(a.image || "")) ? esc(String(a.image).replace(/'/g, "%27")) : ""; // fallback: se o proxy weserv falhar, a capa troca para a URL original
   const coverSrc = img ? "https://images.weserv.nl/?url=" + encodeURIComponent(String(image).replace(/^https?:\/\//, "")) + "&w=1200&h=675&fit=cover&output=webp&q=72" : ""; const photonImg=esc(photonImage(a.image,1200));const localImg=esc(SITE_URL+'/og/'+a.id+'.jpg');const coverOnError=img?` onerror="var s=this.dataset.s||'0';if(s==='0'){this.dataset.s='1';this.src='${localImg}'}else if(s==='1'&&'${photonImg}'){this.dataset.s='2';this.src='${photonImg}'}else if(s!=='3'){this.dataset.s='3';this.src='${rawImg}'}else{this.onerror=null;this.style.display='none'}"` : "";
   const f = fullEntry || {};
@@ -1912,7 +1912,7 @@ return `<!DOCTYPE html>
 <meta property="og:description" content="${d}">
 <meta property="og:image" content="${img}">
 <meta property="og:image:secure_url" content="${img}">
-<meta property="og:image:type" content="image/${image.endsWith(".png") ? "png" : "jpeg"}">
+<meta property="og:image:type" content="image/${image.includes(".png") ? "png" : "jpeg"}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="${t}">
