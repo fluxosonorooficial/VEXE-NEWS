@@ -1,5 +1,34 @@
 [
   {
+    "id": 6379,
+    "title": "Chefe da id Software confirma conceito de Perfect Dark e nega FPS de Fallout no estúdio",
+    "excerpt": "Marty Stratton disse que artistas conceituais exploraram uma ideia de Perfect Dark na id Software, mas o trabalho nunca chegou ao gameplay. Um jogo de tiro de Fallout também não está em produção no estúdio.",
+    "category": "Games",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "link": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
+    "image": "https://assetsio.gnwcdn.com/close-up-of-Joanna-Dark-from-Perfect-Dark.jfif?width=1200&quality=85&format=jpg&auto=webp",
+    "video_id": "QN-329qFaF4",
+    "has_body": true,
+    "has_summary": true,
+    "published_at": "2026-12-21T20:14:56Z",
+    "has_gallery": false
+  },
+  {
+    "id": 6380,
+    "title": "Dungeon Crawler Carl vai virar filme com Taika Waititi, além da série já anunciada",
+    "excerpt": "A NBCUniversal está expandindo a adaptação da série de livros LitRPG: além da série de TV no Peacock, a história de Carl e da gata Princesa Donut será contada em um filme dirigido por Taika Waititi.",
+    "category": "Filmes",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "link": "https://www.ign.com/articles/dungeon-crawler-carl-is-getting-a-feature-film-directed-by-taika-waititi",
+    "image": "https://assets-prd.ignimgs.com/2026/10/09/dungeon-crawler-carl-deal-ign-1791541768751.png",
+    "has_body": true,
+    "has_summary": true,
+    "published_at": "2026-12-21T20:14:56Z",
+    "has_gallery": false
+  },
+  {
     "id": 6371,
     "title": "Os 10 piores jogos de 2026, segundo o Metacritic",
     "excerpt": "Entre survival horrors e jogos de ação, Metacritic lista os desastres de 2026",
@@ -25,6 +54,20 @@
     "link": "https://www.einerd.com/letitia-wright-cenas-cortadas-shur",
     "image": "https://www.einerd.com/wp-content/uploads/2026/12/avengers-doomsday-star-letitia-wright-takes-another-shot-at-marvel-studios-over-shuris-cut-fight-scenes.jpg",
     "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6383,
+    "title": "Novo vazamento do Xbox Elite Controller 3 revela visuais de Halo e Fable",
+    "excerpt": "O Xbox Elite Controller 3 deve ter sistema de faces intercambiáveis para aumentar sua personalização",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T19:39:59.000Z",
+    "link": "https://www.adrenaline.com.br/games/xbox/novo-vazamento-do-xbox-elite-controller-3-revela-visuais-de-halo-e-fable",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Xbox-Elite-Controller-3-Visual-Personalizado-640x400.jpeg",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -322,6 +365,20 @@
     "has_gallery": false
   },
   {
+    "id": 6389,
+    "title": "PlayStation apaga post de Natal sobre os jogos da nossa infância",
+    "excerpt": "A conta alemã da PlayStation no X apagou um post de Natal depois de receber críticas sobre o futuro dos jogos em disco.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T16:57:50.000Z",
+    "link": "https://www.eurogamer.pt/playstation-apaga-post-de-natal-sobre-os-jogos-da-nossa-infancia",
+    "image": "https://assetsio.gnwcdn.com/PS5_IQoRxYz.png?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6336,
     "title": "Relógio da Marvel muda e pode indicar Guerras Secretas",
     "excerpt": "A transmissão ao vivo de Vingadores: Doutor Destino ganhou um novo visual enigmático no YouTube. Entre...",
@@ -456,6 +513,21 @@
     "link": "https://br.ign.com/descontos/158705/game-boy-de-lego-chega-ao-menor-preco-do-ano-na-amazon",
     "image": "https://sm.ign.com/ign_br/screenshot/default/lego-game-boy-72046-capa-1280x720_s81d.jpg",
     "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6391,
+    "title": "S. T. A. L. K. E. R. 2: Heart of Chornobyl recebe suporte a mods no PS5",
+    "excerpt": "O texto abaixo foi publicado no PlayStation. Blog. Hoje, estamos lançando o suporte oficial a mods para S. T. A. L. K. E. R. 2: Heart of Chornobyl no PS5 através do Navegador de Mods do jogo.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T15:35:40.000Z",
+    "link": "https://psxbrasil.com.br/s-t-a-l-k-e-r-2-heart-of-chornobyl-recebe-suporte-a-mods-no-ps5",
+    "image": "https://i.ytimg.com/vi/VRMTEPDWgBE/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "VRMTEPDWgBE",
     "has_summary": true,
     "has_gallery": false
   },
@@ -3339,26 +3411,6 @@
     "has_gallery": false
   },
   {
-    "id": 5553,
-    "title": "Capcom não quer que os fãs esperem mais 20 anos pelo próximo Onimusha",
-    "excerpt": "Produtor defende lançamentos mais frequentes, incluindo filmes e animações.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T09:50:27.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/onimusha-proximo-jogo-espera-20-anos",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2026/08/Onimusha_-Way-of-the-Sword_20260828173301-scaled-e1797673442632.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "MeuPS",
-        "url": "https://meups.com.br/noticias/capcom-tempo-lancar-o-proximo-onimusha"
-      }
-    ]
-  },
-  {
     "category": "Animes",
     "excerpt": "Panda e Aoi Todo entram para o elenco jogável de Jujutsu Kaisen Rumble: Survivaton, novo jogo da poncle com a Shueisha Games. O lançamento está marcado para 2027 no PS5, Xbox Séries, Switch 2 e PC.",
     "has_body": true,
@@ -3370,40 +3422,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Jujutsu Kaisen Rumble: Survivaton confirma Panda e Aoi Todo como personagens jogáveis",
-    "has_gallery": false
-  },
-  {
-    "id": 5429,
-    "title": "James Gunn nega briga com Matt Reeves por Batman de Pattinson",
-    "excerpt": "James Gunn negou que uma briga com Matt Reeves tenha atrasado a renovação do contrato do diretor com a Warner ou prejudicado a produção de Batman: Parte II.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Séries",
-    "published_at": "2026-12-19T06:17:44.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/james-gunn-nega-briga-com-matt-reeves-por-batman-de-pattinson",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/james-gunn-confirma-papel-de-roteirista-e-diretor-na-dc-studios-3.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "EiNerd",
-        "url": "https://www.einerd.com/james-gunn-nega-treta-matt-reeves"
-      }
-    ]
-  },
-  {
-    "id": 5440,
-    "title": "Mangá de Boruto fica gratuito no Manga Million até o fim de 2027",
-    "excerpt": "O mangá de Boruto: Naruto Next Generations está disponível de graça no Manga Million, plataforma que manterá o acesso liberado até o fim de dezembro de 2027.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-19T06:17:15.000Z",
-    "link": "https://criticalhits.com.br/anime/manga-de-boruto-fica-gratuito-no-manga-million-ate-o-fim-de-2027",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/manga-de-boruto-fica-gratuito-no-manga-million-ate-o-fim-de-2027-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
     "has_gallery": false
   },
   {
