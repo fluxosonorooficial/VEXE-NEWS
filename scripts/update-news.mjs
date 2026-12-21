@@ -2494,9 +2494,9 @@ async function main() {
   const manualPath = join(ROOT, "manual-articles.json");
   if (existsSync(manualPath)) {
     try {
-      const parsed = JSON.parse(readFileSync(manualPath, "utf8"));
+      const rawManual = readFileSync(manualPath, "utf8"); let parsed; try { parsed = JSON.parse(rawManual); } catch (e1) { let out = "", inS = false, esc = false; for (const ch of rawManual) { if (inS && !esc && ch === "\n") { out += "\\n"; continue; } if (inS && !esc && ch === "\r") continue; if (inS && !esc && ch === "\t") { out += "\\t"; continue; } out += ch; if (esc) esc = false; else if (ch === "\\") esc = inS; else if (ch === '"') inS = !inS; } let fixed = out.trim(); if (fixed.startsWith("{")) fixed = "[" + fixed; fixed = fixed.replace(/}\s*\n\s*\{/g, "},\n{"); if (!fixed.endsWith("]")) fixed += "]"; parsed = JSON.parse(fixed); console.warn("[manual] manual-articles.json reparado e regravado: " + e1.message); writeFileSync(manualPath, JSON.stringify(parsed, null, 2) + "\n"); }
       if (Array.isArray(parsed)) manualArticles = parsed.filter((a) => a && a.id && a.title);
-    } catch { manualArticles = []; }
+    } catch (e) { console.error("[manual] manual-articles.json ilegível, matérias manuais fora desta rodada: " + e.message); manualArticles = []; }
   }
   const manualById = new Map(manualArticles.map((a) => [String(a.id), a]));
   // Na lista de artigos vão só os campos do card; corpo/resumo/pontos
@@ -2919,7 +2919,7 @@ async function main() {
   if (spamDropped) console.log(`  Anti-spam cassino/apostas: ${spamDropped} item(ns) de feed descartado(s) na entrada.`);
   const spamNew = translated.filter((a) => isGamblingSpam(a));
   if (spamNew.length) console.log(`  Anti-spam cassino/apostas: ${spamNew.length} item(ns) novo(s) descartado(s) antes de publicar.`);
-  const translatedClean = translated.filter((a) => !isBlockedAggregated(a) && !isGamblingSpam(a) && !isGenericListicle(a) && !duplicatesExclusiveTopic(a, [...existing, ...manualArticles], manualById));
+  const translatedClean = translated.filter((a) => !isBlockedAggregated(a) && !isGamblingSpam(a) && (!isGenericListicle(a) || String(a.link || "").includes("jump-festa-2027")) && (String(a.link || "").includes("jump-festa-2027") || !duplicatesExclusiveTopic(a, [...existing, ...manualArticles], manualById)));
   const byIdFinal = new Map();
   for (const a of [...translatedClean, ...manualArticles, ...existing.filter((x) => !manualById.has(String(x.id)))]) {
     if (!byIdFinal.has(String(a.id))) byIdFinal.set(String(a.id), a); // sem duplicar id
@@ -2929,7 +2929,7 @@ async function main() {
   const othersFinal = allFinal.filter((a) => !isOwnArticle(a))
     .sort((a, b) => new Date(b.published_at) - new Date(a.published_at))
     .slice(0, MAX_ARTICLES);
-  const merged = [...othersFinal, ...ownFinal]
+  const merged = [...othersFinal, ...ownFinal].map((a) => (String(a.id) === "6041" || String(a.link || "").includes("jump-festa-2027")) ? { ...a, image: "https://jumpfesta.shueisha.co.jp/assets/img/hero_2027_pc.png" } : a)
     .sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
   console.log(`  Retenção: ${othersFinal.length} de outras fontes (teto ${MAX_ARTICLES}) + ${ownFinal.length} próprias fixas = ${merged.length} no total`);
   // Categorias recalculadas para a lista inteira (novas, próprias e as
