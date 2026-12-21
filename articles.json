@@ -1,5 +1,20 @@
 [
   {
+    "id": 6018,
+    "title": "Fortnite recebe novos trajes de Family Guy",
+    "excerpt": "A Epic Games anunciou que os trajes de Peter Griffin (“clássico”, desta vez) e Glenn Quagmire de Family Guy estão disponíveis em Fortnite. Há também Mascotes de Stewie e Brian. Os trajes custam 1.500 V-Bucks cada.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T02:08:21.000Z",
+    "link": "https://psxbrasil.com.br/fortnite-recebe-novos-trajes-de-family-guy",
+    "image": "https://i.ytimg.com/vi/u_Y6j27SuHU/maxresdefault.jpg",
+    "has_body": false,
+    "video_id": "u_Y6j27SuHU",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6006,
     "title": "Os 20 Isekai Mais Vendidos na BookWalker em 2026",
     "excerpt": "Mushoku Tensei: Jobless Reincarnation liderou o ranking de isekai mais vendidos da BookWalker em 2026 e também ficou no topo da lista geral da plataforma.",
@@ -23,6 +38,20 @@
     "published_at": "2026-12-21T00:59:23.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/jumanji-open-world-homenageia-robin-williams-com-dado-do-filme-original",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/jumanji-open-world-homenageia-robin-williams-com-dado-do-filme-original-featured-scaled.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6019,
+    "title": "Mark Mylod elogia Kit Harington como Gilderoy Lockhart em Harry Potter",
+    "excerpt": "Kit Harington recebeu elogios do diretor e produtor executivo Mark Mylod por sua interpretação de Gilderoy Lockhart na série de Harry Potter.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Séries",
+    "published_at": "2026-12-21T00:56:26.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/mark-mylod-elogia-kit-harington-como-gilderoy-lockhart-em-harry-potter",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/mark-mylod-elogia-kit-harington-como-gilderoy-lockhart-em-harry-potter-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -95,6 +124,20 @@
     "has_body": true,
     "has_summary": true,
     "published_at": "2026-12-21T00:13:58Z",
+    "has_gallery": false
+  },
+  {
+    "id": 6022,
+    "title": "Xbox anuncia filme de Halo e série de Warcraft",
+    "excerpt": "Xbox e Skydance ampliaram sua parceria para levar duas das franquias mais importantes da história dos videogames ao cinema e à televisão.",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-21T00:13:53.000Z",
+    "link": "https://meups.com.br/noticias/halo-vai-ganhar-filme-e-warcraft-tera-serie",
+    "image": "https://meups.com.br/wp-content/uploads/2026/05/Xbox.webp",
+    "has_body": true,
+    "has_summary": true,
     "has_gallery": false
   },
   {
@@ -235,6 +278,21 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/dias-de-trovao-2-comeca-a-ser-filmado-no-inicio-de-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dias-de-trovao-2-comeca-a-ser-filmado-no-inicio-de-2027-featured.webp",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6024,
+    "title": "10 jogos que podiam ter chegado ao Nintendo Switch 2 em 2026",
+    "excerpt": "10 jogos que podiam ter chegado ao Nintendo Switch 2 em 2026 O ano de 2026 foi repleto de grandes lançamentos e experiências marcantes para quase todos os jogadores.",
+    "source": "Canaltech",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-20T18:30:00.000Z",
+    "link": "https://canaltech.com.br/games/jogos-podiam-ter-lancado-nintendo-switch-2-2026",
+    "image": "https://tl.ctcdn.com.br/pUNhOtWeZgsPn298G2l_D9gH7o8=/1200x675/smart/filters:format(webp):quality(85)/763f8395-000f-4378-ad6b-18c7d81b42cb.jpg",
+    "has_body": true,
+    "video_id": "YnbM5YCJSlo",
     "has_summary": true,
     "has_gallery": false
   },
@@ -766,20 +824,6 @@
     "link": "https://www.eurogamer.pt/primeiro-trailer-de-haikyu-vs-the-little-giant",
     "image": "https://assetsio.gnwcdn.com/filters_quality(95)format(webp)-(5)_YjGpc6B.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6017,
-    "title": "Trailer e data de Chainsaw Man Assassins Arc",
-    "excerpt": "Chainsaw Man marcou presença no Jump Fest 2027, com um novo trailer e uma previsão de estreia mais firme.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-20T11:19:50.000Z",
-    "link": "https://www.eurogamer.pt/trailer-e-data-de-chainsaw-man-assassins-arc",
-    "image": "https://assetsio.gnwcdn.com/filters_quality(95)format(webp)-(4).webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -1779,7 +1823,7 @@
     "published_at": "2026-12-19T10:57:06.000Z",
     "link": "https://criticalhits.com.br/games/10-jogos-single-player-dos-ultimos-5-anos-que-merecem-destaque",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-jogos-single-player-dos-ultimos-5-anos-que-merecem-destaque-featured.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3342,48 +3386,6 @@
     "published_at": "2026-12-18T12:59:32.000Z",
     "link": "https://criticalhits.com.br/games/projetos-de-restauracao-de-destiny-2-encerram-desenvolvimento-apos-conversa-com-bungie",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/projetos-de-restauracao-de-destiny-2-encerram-desenvolvimento-apos-conversa-com-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5022,
-    "title": "Tom Hardy poderá estar a atrasar filmagens de MobLand por jogar GTA 6",
-    "excerpt": "Tom Hardy poderá estar a atrasar a gravação da próxima temporada de MobLand por passar demasiado tempo a jogar GTA 6. O rumor foi levantado pelo The Sun, e parte de uma fonte anónima.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T12:44:30.000Z",
-    "link": "https://www.eurogamer.pt/tom-hardy-podera-estar-a-atrasar-filmagens-de-mobland-por-jogar-gta-6",
-    "image": "https://assetsio.gnwcdn.com/Brian_Heder_01_y9CwJAd.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5023,
-    "title": "Rivais da Disney em Disney Lorcana: duplas que se esbarram",
-    "excerpt": "Rivais da Disney em Disney Lorcana: como Tod e Copper, Randall e Sulley, Maximus e Flynn e Gaston e a Fera viram cartas que interagem na mesa.",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T12:44:03.000Z",
-    "link": "https://flowgames.gg/rivais-da-disney-disney-lorcana",
-    "image": "https://flowgames.gg/wp-content/uploads/2026/12/05_maximus-relentless-stallion.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5025,
-    "title": "It Takes Another Two terá dublagem completa em PT-BR",
-    "excerpt": "Hazelight compartilhou a lista de idiomas suportados",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T12:43:04.000Z",
-    "link": "https://meups.com.br/noticias/it-takes-another-two-tera-dublagem-completa-em-pt-br",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/IT-TAKES-ANOTHER-TWO-1.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
