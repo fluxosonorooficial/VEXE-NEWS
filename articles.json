@@ -1,5 +1,120 @@
 [
   {
+    "id": 6309,
+    "title": "Ubisoft corta US$ 1 milhão da premiação do mundial de Rainbow Six Siege",
+    "excerpt": "A América do Sul perde uma vaga garantida nos Majors de 2027.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T15:58:30.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/ubisoft-reducao-premiacoes-rainbow-six-siege-2027",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2026/01/rainbow-six-siege-2.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6310,
+    "title": "Game Boy de LEGO chega ao menor preço do ano na Amazon",
+    "excerpt": "Réplica de 421 peças vem com cartuchos de Super Mario Land e Zelda",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T15:42:21.000Z",
+    "link": "https://br.ign.com/descontos/158705/game-boy-de-lego-chega-ao-menor-preco-do-ano-na-amazon",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/lego-game-boy-72046-capa-1280x720_s81d.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6311,
+    "title": "S. T. A. L. K. E. R. 2: Heart of Chornobyl recebe suporte a mods no PS5",
+    "excerpt": "O texto abaixo foi publicado no PlayStation. Blog. Hoje, estamos lançando o suporte oficial a mods para S. T. A. L. K. E. R. 2: Heart of Chornobyl no PS5 através do Navegador de Mods do jogo.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T15:35:40.000Z",
+    "link": "https://psxbrasil.com.br/s-t-a-l-k-e-r-2-heart-of-chornobyl-recebe-suporte-a-mods-no-ps5",
+    "image": "https://i.ytimg.com/vi/VRMTEPDWgBE/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "VRMTEPDWgBE",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6312,
+    "title": "Jogadores de PS5 querem games de Xbox em 2027",
+    "excerpt": "Jogadores de PS5 querem games de Xbox em 2027 Uma pesquisa divulgada pelo Alinea Analytics aponta que, dos dez títulos com o maior número de pré-vendas no PS5 em 2027, dois deles são do Xbox.",
+    "source": "Canaltech",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T15:28:00.000Z",
+    "link": "https://canaltech.com.br/games/jogadores-de-ps5-querem-games-de-xbox-em-2027",
+    "image": "https://tl.ctcdn.com.br/MmYEpwd-gxliG33q4wHpgVaQmcg=/1200x675/smart/filters:format(webp):quality(85)/bb12c474-d968-4659-8194-1932e6b1f9ff.png",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6313,
+    "title": "Silver em Sonic 4: O Filme? Atriz curte comentário e rumores esquentam",
+    "excerpt": "Kristen Bell, dubladora de Amy Rose, pode ter indicado a participação de Silver no novo filme",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-21T15:24:02.000Z",
+    "link": "https://meups.com.br/noticias/silver-em-sonic-4-o-filme-rumores-esquentam",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/Sonic-4.jpeg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6314,
+    "title": "Control Resonant contém pistas ocultas de um novo Alan Wake",
+    "excerpt": "Um easter egg em Control Resonant sugere o retorno de Barry Wheeler, de Alan Wake, e levanta novas questões sobre o futuro da série.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T15:23:33.000Z",
+    "link": "https://psxbrasil.com.br/control-resonant-contem-pistas-ocultas-de-um-novo-alan-wake",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/Screenshot-2026-12-19-122047.png",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6315,
+    "title": "S. T. A. L. K. E. R. 2 recebe suporte oficial a mods no PS5",
+    "excerpt": "Presente de fim de ano para os jogadores",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T15:18:49.000Z",
+    "link": "https://meups.com.br/noticias/s-t-a-l-k-e-r-2-recebe-suporte-oficial-a-mods-no-ps5",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/STALKER-2.jpg",
+    "has_body": true,
+    "video_id": "VRMTEPDWgBE",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6316,
+    "title": "Jogos lançados em 2026 que estão em oferta na PS Store",
+    "excerpt": "Chegou a hora de aproveitar as férias de fim de ano",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-21T15:10:08.000Z",
+    "link": "https://meups.com.br/promocoes/jogos-lancados-em-2026-em-oferta-na-ps-store",
+    "image": "https://i.ytimg.com/vi/H0UOggLIU84/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "H0UOggLIU84",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6297,
     "title": "Jogos lançados em 2026 que estão em oferta na PS Store",
     "excerpt": "Chegou a hora de aproveitar as férias de fim de ano",
@@ -12,7 +127,13 @@
     "has_body": true,
     "video_id": "H0UOggLIU84",
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/jogos-lancados-em-2026-recebem-so-10-do-tempo-de-jogo-na-steam"
+      }
+    ]
   },
   {
     "id": 6298,
@@ -108,6 +229,20 @@
     "published_at": "2026-12-21T14:35:03.000Z",
     "link": "https://psxbrasil.com.br/ranking-de-vendas-entre-13-e-19-de-dezembro-no-reino-unido",
     "image": "https://psxbrasil.com.br/wp-content/uploads/2026/11/Grand-Theft-Auto-VI-14.jpeg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6319,
+    "title": "Mod faz GTA 6 atingir até 120FPS no PS5 Pro com geração de quadros",
+    "excerpt": "Modders levam geração de frames para GTA 6 no PS5 com FGNG, usando AMD FSR 3.1 ou até Lossless Scaling",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T14:28:07.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/mod-faz-gta-6-atingir-ate-120fps-no-ps5-pro-com-geracao-de-quadros",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/gta-6-fgng-ps5-gerar-frames-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -1290,20 +1425,6 @@
         "url": "https://www.adrenaline.com.br/games/pc-games/jogo-de-aventura-sci-fi-para-pc-de-graca-hoje-resgate-agora"
       }
     ]
-  },
-  {
-    "id": 5908,
-    "title": "Jogos lançados em 2026 recebem só 10% do tempo de jogo na Steam",
-    "excerpt": "Os jogos lançados em 2026 responderam por apenas 10% do tempo total de jogo na Steam ao longo do ano.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-20T17:26:42.000Z",
-    "link": "https://criticalhits.com.br/games/jogos-lancados-em-2026-recebem-so-10-do-tempo-de-jogo-na-steam",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/jogos-lancados-em-2026-recebem-so-10-do-tempo-de-jogo-na-steam-featured.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Ofertas",
@@ -3315,34 +3436,6 @@
     "has_gallery": false
   },
   {
-    "id": 5168,
-    "title": "ADATA lança SSD de Chainsaw Man e pendrives temáticos no Japão",
-    "excerpt": "A ADATA Japan lança no Japão, em 18 de dezembro de 2026, um SSD de Chainsaw Man e um conjunto de pendrives inspirados no filme Chainsaw Man – The Movie: Reze Arc.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-18T20:39:53.000Z",
-    "link": "https://criticalhits.com.br/anime/adata-lanca-ssd-de-chainsaw-man-e-pendrives-tematicos-no-japao",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/adata-lanca-ssd-de-chainsaw-man-e-pendrives-tematicos-no-japao-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5171,
-    "title": "Palworld é removido da loja da Epic Games, que cancela parceria com Fortnite",
-    "excerpt": "Poucos dias após sua estreia, Palworld sumiu da loja graças a um erro da Epic Games",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T20:29:40.000Z",
-    "link": "https://www.adrenaline.com.br/games/palworld-e-removido-da-loja-da-epic-games-que-cancela-parceria-com-fortnite",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Palworld-Epic-Games-Store-Fortnite-01-640x400.jpeg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Games",
     "excerpt": "Ken Levine afirmou que a inteligência artificial pode ajudar nos testes e na organização do desenvolvimento de Judas, mas não deve participar das decisões criativas do jogo.",
     "has_body": true,
@@ -3368,90 +3461,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Estúdio de Splitgate abandona o live service e prepara jogos menores que devem custar menos de US$ 10",
-    "has_gallery": false
-  },
-  {
-    "id": 5155,
-    "title": "Doutor Destino ganha visual monstruoso em nova HQ do Quarteto Fantástico",
-    "excerpt": "Doutor Destino aparece como uma criatura de horror em Midnight Fantastic Four #3, edição da Marvel lançada em 16 de dezembro de 2026.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-18T19:59:54.000Z",
-    "link": "https://criticalhits.com.br/quadrinhos/doutor-destino-ganha-visual-monstruoso-em-nova-hq-do-quarteto-fantastico",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/doutor-destino-ganha-visual-monstruoso-em-nova-hq-do-quarteto-fantastico-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5156,
-    "title": "Jogos de PS5 recebem cupons com bons descontos no KaBuM; aproveite!",
-    "excerpt": "Jogos da PlayStation Studios estão com boas ofertas no KaBuM",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T19:55:30.000Z",
-    "link": "https://meups.com.br/promocoes/jogos-de-ps5-recebem-cupons-descontos-kabum-18-12",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/Jogos-de-PS5-4.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5142,
-    "title": "Verdun reabre evento da trégua de Natal no PC",
-    "excerpt": "O jogo de tiro Verdun voltou a receber o evento da trégua de Natal no PC, com atividades pacíficas inspiradas no cessar-fogo informal entre soldados britânicos e alemães em 1914.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T19:39:28.000Z",
-    "link": "https://criticalhits.com.br/games/verdun-reabre-evento-da-tregua-de-natal-no-pc",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/verdun-reabre-evento-da-tregua-de-natal-no-pc-featured-scaled.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5144,
-    "title": "Jujutsu Kaisen é o anime mais visto de 2026 no Japão",
-    "excerpt": "A terceira temporada liderou os rankings anuais de Netflix, ABEMA e U-NEXT no mercado japonês. O...",
-    "source": "EiNerd",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-18T19:30:00.000Z",
-    "link": "https://www.einerd.com/jujutsu-kaisen-anime-mais-visto-2026-japao",
-    "image": "https://www.einerd.com/wp-content/uploads/2026/12/jujutsu-kaisen-japao.png",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5145,
-    "title": "Paradox torna obrigatório o uso de IA generativa após polêmica em Crusader Kings 3",
-    "excerpt": "Funcionários foram alertados de que a recusa em adotar a tecnologia pode trazer consequências.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T19:25:19.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/paradox-ia-obrigatoria",
-    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4232910/85e4b5af4602a6bc965ac2cddec2cb1347737ded/capsule_616x353.jpg?t=1794935063",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5146,
-    "title": "Filme de Zelda terá Nintendo Direct na semana que vem",
-    "excerpt": "Empolgado para ver o novo filme de Zelda? Primeiros detalhes serão revelados em breve",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-18T19:22:33.000Z",
-    "link": "https://flowgames.gg/filme-de-zelda-tera-nintendo-direct-na-semana-que-vem",
-    "image": "https://flowgames.gg/wp-content/uploads/2025/11/Screenshot_2025-11-17_at_9.53.54-AM.jpg",
-    "has_body": true,
-    "has_summary": true,
     "has_gallery": false
   },
   {
