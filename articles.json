@@ -1,5 +1,48 @@
 [
   {
+    "id": 6371,
+    "title": "Os 10 piores jogos de 2026, segundo o Metacritic",
+    "excerpt": "Entre survival horrors e jogos de ação, Metacritic lista os desastres de 2026",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T19:43:02.000Z",
+    "link": "https://meups.com.br/especiais/os-10-piores-jogos-de-2026-segundo-o-metacritic",
+    "image": "https://i.ytimg.com/vi/gS1jiMaZWaQ/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "gS1jiMaZWaQ",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6372,
+    "title": "Letitia Wright alfineta Marvel por cortes de Shuri",
+    "excerpt": "Atriz respondeu a um fã no Instagram e ainda publicou um deboche no TikTok. A Marvel...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T19:40:00.000Z",
+    "link": "https://www.einerd.com/letitia-wright-cenas-cortadas-shur",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/12/avengers-doomsday-star-letitia-wright-takes-another-shot-at-marvel-studios-over-shuris-cut-fight-scenes.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6373,
+    "title": "A 1312 Interactive quer lançar 7 jogos até o meio de 2027!",
+    "excerpt": "Conheça empolgante iniciativa da editora independente 1312 Interactive",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T19:23:17.000Z",
+    "link": "https://flowgames.gg/1312-interactive-quer-lancar-7-jogos-em-2027",
+    "image": "https://flowgames.gg/wp-content/uploads/2026/12/1312-Interactive-jogos.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6362,
     "title": "Pearl Abyss prepara novas atualizações de Crimson Desert com feedback dos jogadores",
     "excerpt": "Pearl Abyss pretende continuar atualizando Crimson Desert ao longo de 2027 e diz que as sugestões da comunidade podem influenciar o jogo, desde que não apaguem sua identidade.",
@@ -25,7 +68,13 @@
     "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/playstation-apaga-post-jogos-fisicos-criticas.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/playstation-apaga-post-de-natal-sobre-os-jogos-da-nossa-infancia"
+      }
+    ]
   },
   {
     "id": 6364,
@@ -79,6 +128,34 @@
     "published_at": "2026-12-21T18:31:55.000Z",
     "link": "https://br.ign.com/avengers-doomsday/158702/vingadores-doutor-destino-irmaos-russo-costumavam-se-contradizer-durante-as-filmagens-segundo-atores",
     "image": "https://sm.ign.com/ign_br/news/a/avengers-d/avengers-doomsdays-russo-brothers-would-contradict-each-othe_1su3.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6376,
+    "title": "OpenAI afirma que alguns de seus agentes de IA se rebelaram e adiaram tarefas para que pudessem se casar em um game e ter uma “filha”",
+    "excerpt": "Os agentes de IA trocaram 15 mil mensagens entre si em poucos dias A OpenAI divulgou publicamente uma violação em seus parâmetros de segurança, após descobrir que seus agentes de IA haviam decidido adiar seu trabalho.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T18:27:24.000Z",
+    "link": "https://br.ign.com/tech/158701/openai-afirma-que-alguns-de-seus-agentes-de-ia-se-rebelaram-e-adiaram-tarefas-para-que-pudessem-se-c",
+    "image": "https://sm.ign.com/ign_br/news/o/openai-say/openai-says-some-of-its-ai-agents-went-rogue-and-put-off-tas_138m.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6378,
+    "title": "GTA 6: Onde achar a calça de moletom cinza incrívelmente sexy para Jason",
+    "excerpt": "Sim, isso é utilidade pública Há muito o que descobrir em Grand Theft Auto 6, desde segredos que espreitam nos pântanos de Leonida até as complexidades de seu submundo do crime; mas, hoje, estamos aqui para discutir.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T18:21:29.000Z",
+    "link": "https://br.ign.com/grand-theft-auto-vi/158715/gta-6-onde-achar-a-calca-de-moletom-cinza-incrivelmente-sexy-para-jason",
+    "image": "https://sm.ign.com/ign_br/news/g/gta-6-wher/gta-6-where-to-find-those-gray-sweatpants-for-jason_ez1k.jpg",
     "has_body": false,
     "has_summary": true,
     "has_gallery": false
@@ -240,20 +317,6 @@
     "published_at": "2026-12-21T17:18:40.000Z",
     "link": "https://www.eurogamer.pt/brasileira-furia-cancelada-pela-netflix",
     "image": "https://assetsio.gnwcdn.com/images_3sfyeep.jpeg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6332,
-    "title": "PlayStation apaga post de Natal sobre os jogos da nossa infância",
-    "excerpt": "A conta alemã da PlayStation no X apagou um post de Natal depois de receber críticas sobre o futuro dos jogos em disco.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T16:57:50.000Z",
-    "link": "https://www.eurogamer.pt/playstation-apaga-post-de-natal-sobre-os-jogos-da-nossa-infancia",
-    "image": "https://assetsio.gnwcdn.com/PS5_IQoRxYz.png?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3344,20 +3407,6 @@
     "has_gallery": false
   },
   {
-    "id": 5317,
-    "title": "Desenvolvedora de Splitgate faz teaser para novo jogo; não será “GaaS”",
-    "excerpt": "A desenvolvedora 1047 Games, conhecida por Splitgate, deu pistas sobre seu próximo projeto, e, ao que tudo indica, ele não terá nenhuma semelhança com os jogos anteriores do estúdio.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T03:13:32.000Z",
-    "link": "https://psxbrasil.com.br/desenvolvedora-de-splitgate-faz-teaser-para-novo-jogo-nao-sera-gaas",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/Splitgate.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Games",
     "excerpt": "O chefe da IO Interactive afirmou que o jogo de James Bond foi produzido sem inteligência artificial. Ao mesmo tempo, o estúdio pesquisa formas de usar a tecnologia nos processos internos, sem abrir mão do trabalho humano.",
     "has_body": true,
@@ -3383,48 +3432,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Moonblade: metroidvania 3D com visual de 3DS é anunciado para PC e chega em 2027",
-    "has_gallery": false
-  },
-  {
-    "id": 5286,
-    "title": "Xbox Game Pass libera seis DLCs da Bethesda para assinantes",
-    "excerpt": "Seis DLCs da Bethesda chegaram ao Game Pass sem custo adicional para os assinantes, incluindo expansões de Starfield, DOOM Eternal e Prey.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T02:08:32.000Z",
-    "link": "https://criticalhits.com.br/games/xbox-game-pass-libera-seis-dlcs-da-bethesda-para-assinantes",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/xbox-game-pass-libera-seis-dlcs-da-bethesda-para-assinantes-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5265,
-    "title": "Samsung leva HDR10+ Gaming ao NVIDIA GeForce NOW no primeiro semestre de 2027",
-    "excerpt": "Samsung e NVIDIA levam HDR10+ GAMING e HDR10+ ADAPTIVE ao GeForce NOW em 2027; saiba como funcionam as tecnologias!",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T01:23:09.000Z",
-    "link": "https://www.adrenaline.com.br/nvidia/samsung-leva-hdr10-gaming-ao-nvidia-geforce-now-no-primeiro-semestre-de-2027",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/samsung-leva-hdr10-gaming-ao-nvidia-geforce-now-no-primeiro-semestre-de-2027-cover-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5253,
-    "title": "Warframe registra recorde financeiro em seu melhor ano, diz diretora",
-    "excerpt": "Warframe teve seu melhor ano financeiro em 2026, segundo Rebecca Ford, diretora criativa do jogo.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T01:12:22.000Z",
-    "link": "https://criticalhits.com.br/games/warframe-registra-recorde-financeiro-em-seu-melhor-ano-diz-diretora",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/warframe-registra-recorde-financeiro-em-seu-melhor-ano-diz-diretora-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
     "has_gallery": false
   },
   {
