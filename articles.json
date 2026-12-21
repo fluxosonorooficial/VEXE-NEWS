@@ -1,5 +1,105 @@
 [
   {
+    "id": 6273,
+    "title": "Os lançamentos da Netflix desta semana (21 a 27/12)",
+    "excerpt": "Para esta semana, o destaque da Netflix fica com a chegada do filme \"Missão Cruzada 2\". Confira os demais lançamentos!",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Lançamentos",
+    "published_at": "2026-12-21T14:18:42.000Z",
+    "link": "https://flowgames.gg/os-lancamentos-da-netflix-desta-semana-21-a-27-12",
+    "image": "https://i.ytimg.com/vi/SI7iVa5LIt4/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "SI7iVa5LIt4",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6272,
+    "title": "Sequência de 007 First Light é confirmada e não terá ligação com o filme de Robert Pattinson, diz IO Interactive",
+    "excerpt": "O chefe da IO Interactive afirmou que o novo jogo e o próximo filme de James Bond são projetos completamente diferentes, mesmo com os dois nas mãos da Amazon.",
+    "category": "Filmes",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "link": "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies",
+    "image": "https://assetsio.gnwcdn.com/007-first-light-bond-mountains.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "video_id": "6Yv0k6a1F5E",
+    "published_at": "2026-12-21T14:16:47Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6274,
+    "title": "Dragon Ball Super Beerus melhorou a luta Vegeta SSJ Blue vs Golden Frieza",
+    "excerpt": "O mais recente episódio de Dragon Ball Super: Beerus mostrou mais uma luta em versão melhorada, dando continuidade aos esforços da Toei Animation para elevar a qualidade geral do anime de 2015.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-21T14:12:20.000Z",
+    "link": "https://www.eurogamer.pt/dragon-ball-super-beerus-melhorou-a-luta-vegeta-ssj-blue-vs-golden-frieza",
+    "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-12-21%2C-a%CC%80s-14.06.17.png?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6275,
+    "title": "Armored Core 4 marca estreia de Hidetaka Miyazaki na direção",
+    "excerpt": "Lançado no Japão para PlayStation 3 em 21 de dezembro de 2006, Armored Core 4 marcou a estreia de Hidetaka Miyazaki como diretor de um jogo.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T14:11:50.000Z",
+    "link": "https://criticalhits.com.br/games/armored-core-4-marca-estreia-de-hidetaka-miyazaki-na-direcao",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/armored-core-4-marca-estreia-de-hidetaka-miyazaki-na-direcao-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6276,
+    "title": "Magalu no AliExpress oferece descontos em várias cores do DualSense",
+    "excerpt": "Os modelos branco padrão, \"Midnight Black\" e \"Galactic Purple\" entraram em boas promoções na AliExpress",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T14:06:04.000Z",
+    "link": "https://meups.com.br/promocoes/magalu-no-aliexpress-descontos-varias-cores-do-dualsense",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/DualSense-2.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6277,
+    "title": "Confira 10 jogos por menos de R$ 50 na Promoção de Férias da PS Store",
+    "excerpt": "Títulos AAA aparecem no precinho na nova Promoção de Férias da PS Store",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T13:48:13.000Z",
+    "link": "https://meups.com.br/promocoes/10-jogos-menos-50-promocao-ferias-ps-store",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/PS-Store-3.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6278,
+    "title": "Vice Guide: onde encontrar o Grotti Itali RSX em GTA VI",
+    "excerpt": "Um dos carrões mais irados do game",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T13:32:22.000Z",
+    "link": "https://meups.com.br/noticias/vice-guide-onde-encontrar-o-grotti-itali-rsx-em-gta-vi",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/GTA-VI-GROTTI-RSX.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6260,
     "title": "Akihiko Kondo é homenageado pelo imperador após doação a Sapporo",
     "excerpt": "A doação a Sapporo feita por Akihiko Kondo, conhecido por ter se casado com a personagem virtual Hatsune Miku, rendeu ao japonês uma honraria concedida pelo imperador do Japão.",
@@ -160,21 +260,6 @@
     "has_gallery": false
   },
   {
-    "id": 6268,
-    "title": "One Piece Film God Valley tem teaser e data de estreia revelados",
-    "excerpt": "Mais detalhes do longa foram divulgados na Jump Festa 27 O filme One Piece God Valley ganhou mais detalhes durante a Jump Festa 27, incluindo uma data de lançamento nos cinemas e um teaser.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-21T12:20:49.000Z",
-    "link": "https://br.ign.com/one-piece-2/158696/one-piece-film-god-valley-tem-teaser-e-data-de-estreia-revelados",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/re-20261221-091313-0000_eres.jpg",
-    "has_body": false,
-    "video_id": "civowa4OAF8",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 6234,
     "title": "Remake de Knights of the Old Republic vai mudar a história com base em KOTOR 2 e nos livros, dizem diretores",
     "excerpt": "A Saber Interactive explicou que as mudanças de roteiro do remake vão olhar para tudo que expandiu o universo depois do jogo original de 2003, incluindo a sequência de 2004.",
@@ -204,20 +289,6 @@
     "has_gallery": false
   },
   {
-    "id": 6269,
-    "title": "Masashi Kishimoto revela mais informações da história do novo mangá de Naruto e promete janela de lançamento para 2027",
-    "excerpt": "Mais detalhes de Shadow Rising foram revelados Masashi Kishimoto revelou os primeiros detalhes da trama do novo mangá de Naruto, ao mesmo tempo em que prometeu um plano de lançamento para 2027.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-21T12:11:22.000Z",
-    "link": "https://br.ign.com/naruto-2/158694/masashi-kishimoto-revela-mais-informacoes-da-historia-do-novo-manga-de-naruto-e-promete-janela-de-la",
-    "image": "https://sm.ign.com/ign_br/news/n/naruto-cre/naruto-creator-reveals-story-details-for-new-manga-promises_cmef.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 6236,
     "title": "Sony revela como testa a resistência do PS5 à poeira, quedas e temperaturas extremas",
     "excerpt": "Mesmo coberto de sujeira, o console continuou funcionando normalmente durante o teste.",
@@ -229,20 +300,6 @@
     "image": "https://i.ytimg.com/vi/co6G81wOYhY/maxresdefault.jpg",
     "has_body": true,
     "video_id": "co6G81wOYhY",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6270,
-    "title": "Jogos da PlayStation em oferta na Nuuvem; até 80% de desconto",
-    "excerpt": "",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-21T12:09:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-playstation-em-oferta-na-nuuvem-ate-80-de-desconto-3",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2025/02/spider-man-2-chamada-640x400.jpg",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -439,6 +496,21 @@
     "link": "https://www.eurogamer.pt/dune-3-perde-sem-misercordia-para-vingadores-doomsday",
     "image": "https://assetsio.gnwcdn.com/zendaya-dune-3.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6284,
+    "title": "Após cinco anos, DokeV reaparece com novo trailer de gameplay e lançamento previsto para 2028",
+    "excerpt": "Novo vídeo destaca os combates, a exploração e os diversos minigames.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Trailers",
+    "published_at": "2026-12-21T10:47:35.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/dokev-pearl-abyss-lancamento-2028",
+    "image": "https://i.ytimg.com/vi/wFZ0w9mhCec/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "wFZ0w9mhCec",
     "has_summary": true,
     "has_gallery": false
   },
@@ -919,7 +991,13 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/kishimoto-revela-a-trama-do-novo-manga-de-naruto-featured.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "IGN Brasil",
+        "url": "https://br.ign.com/naruto-2/158694/masashi-kishimoto-revela-mais-informacoes-da-historia-do-novo-manga-de-naruto-e-promete-janela-de-la"
+      }
+    ]
   },
   {
     "id": 5977,
@@ -1635,6 +1713,10 @@
       {
         "source": "Eurogamer PT",
         "url": "https://www.eurogamer.pt/teaser-e-data-para-the-apothecary-diaries-season-3-cour-2"
+      },
+      {
+        "source": "IGN Brasil",
+        "url": "https://br.ign.com/one-piece-2/158696/one-piece-film-god-valley-tem-teaser-e-data-de-estreia-revelados"
       }
     ]
   },
@@ -3362,6 +3444,10 @@
       {
         "source": "Adrenaline",
         "url": "https://www.adrenaline.com.br/games/playstation/jogos-da-ubisoft-para-playstation-em-oferta-com-ate-80-de-desconto"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-playstation-em-oferta-na-nuuvem-ate-80-de-desconto-3"
       }
     ]
   },
@@ -3410,63 +3496,6 @@
     "published_at": "2026-12-18T17:49:31.000Z",
     "link": "https://criticalhits.com.br/games/vampire-party-chega-de-graca-ao-steam-ate-20-de-dezembro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vampire-party-chega-de-graca-ao-steam-ate-20-de-dezembro-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5096,
-    "title": "Dragon Ball Super: Beerus atualizou um dos maiores memes do original",
-    "excerpt": "Durante o mais recente episódio de Dragon Ball Super: Beerus, Goku SS Blue enfrentou Golden Frieza e um dos maiores memes da versão original desapareceu, tal como prometido pela Toei Animation.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-18T17:49:20.000Z",
-    "link": "https://www.eurogamer.pt/dragon-ball-super-beerus-atualizou-um-dos-maiores-memes-do-original",
-    "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-12-18%2C-a%CC%80s-17.41.17.png?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5097,
-    "title": "Poeira, fumaça e quedas: Sony mostra as provas de fogo que o PS5 enfrenta antes de chegar às lojas",
-    "excerpt": "Console é submetido a vários testes para checagem de durabilidade",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T17:39:13.000Z",
-    "link": "https://meups.com.br/noticias/poeira-fumaca-e-quedas-sony-mostra-as-provas",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/TESTES-DE-QUALIDADE-PS5-1.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5098,
-    "title": "Novo trailer da facção Torre de Heroes of Might and Magic III Remake",
-    "excerpt": "A Ubisoft divulgou um trailer da facção Torre de Heroes of Might and Magic III Remake, o remake do jogo de estratégia por turnos. Caso tenha perdido, veja o trailer da facção Castelo.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-18T17:38:33.000Z",
-    "link": "https://psxbrasil.com.br/novo-trailer-da-faccao-torre-de-heroes-of-might-and-magic-iii-remake",
-    "image": "https://i.ytimg.com/vi/4fDuq_-qD3M/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "video_id": "4fDuq_-qD3M"
-  },
-  {
-    "id": 5099,
-    "title": "Dune 3 cancelado na China após comentário de designer",
-    "excerpt": "Duna: Parte 3 está envolto em controvérsia num dos seus principais mercados, após os comentários de um designer de fatos mergulhar a estreia numa inesperada sensibilidade política.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T17:35:00.000Z",
-    "link": "https://www.eurogamer.pt/dune-3-cancelado-na-china-apos-comentario-de-designer",
-    "image": "https://assetsio.gnwcdn.com/zendaya-dune-3.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
