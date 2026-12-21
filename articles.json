@@ -1,5 +1,131 @@
 [
   {
+    "id": 6225,
+    "title": "Ananta terá três passes mensais",
+    "excerpt": "Ananta da NetEase Games chega a 15 de janeiro para o PS5, PC, iOS, e Android, como uma espécie de GTA anime.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T12:04:40.000Z",
+    "link": "https://www.eurogamer.pt/ananta-tera-tres-passes-mensais",
+    "image": "https://assetsio.gnwcdn.com/Ananta-Trailer_12-04-24-1280x720.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6226,
+    "title": "Hub de Boas-vindas do PS5 recebe novo wallpaper temático de Natal",
+    "excerpt": "Wallpaper mostra animação de uma lareira e emite sons de ASMR",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T12:03:19.000Z",
+    "link": "https://meups.com.br/noticias/hub-de-boas-vindas-do-ps5-recebe-wallpaper-de-natal",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/Hub-de-Boas-vindas-do-PS5-2.jpeg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6227,
+    "title": "Dois jogos da Xbox estão entre os mais reservados no PS5 para 2027",
+    "excerpt": "Dois jogos da Xbox estão entre os cinco títulos de 2027 com mais pré-reservas no PS5. Segundo estimativas da Alinea Analytics, Forza Horizon 6 está em segundo lugar e Fable em quinto.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T11:59:10.000Z",
+    "link": "https://www.eurogamer.pt/dois-jogos-da-xbox-estao-entre-os-mais-reservados-na-ps5-para-2027",
+    "image": "https://assetsio.gnwcdn.com/Forza-Horizon-6_BS1HQnI.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6228,
+    "title": "Black Clover lança vídeo de recapitulação antes do fim da temporada",
+    "excerpt": "A produção de Black Clover divulgou um vídeo de recapitulação antes do encerramento da segunda temporada, marcado para este sábado (26).",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-21T11:58:42.000Z",
+    "link": "https://criticalhits.com.br/anime/black-clover-lanca-video-de-recapitulacao-antes-do-fim-da-temporada",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/black-clover-lanca-video-de-recapitulacao-antes-do-fim-da-temporada-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6229,
+    "title": "Destiny Rising tem os dias contados",
+    "excerpt": "A NetEase Games anunciou o encerramento do jogo Destiny: Rising, um esforço para iOS, Android e PC no universo da Bungie.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T11:52:40.000Z",
+    "link": "https://www.eurogamer.pt/destiny-rising-tem-os-dias-contados",
+    "image": "https://assetsio.gnwcdn.com/destiny-rising-codes-list.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6230,
+    "title": "iPhone 16e de 128 GB despenca de preço em oferta de Natal na Amazon",
+    "excerpt": "Smartphone da Apple tem tela OLED de 6,1 polegadas, chip A18 e câmera Fusion de 48 MP",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-21T11:43:27.000Z",
+    "link": "https://br.ign.com/descontos/158691/iphone-16e-de-128-gb-despenca-de-preco-em-oferta-de-natal-na-amazon",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_8gmv.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6231,
+    "title": "Remake de BioShock supera 1 milhão de interessados",
+    "excerpt": "O remake de BioShock precisou de menos de uma semana para alcançar uma marca expressiva junto à comunidade gamer.",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T11:43:27.000Z",
+    "link": "https://meups.com.br/noticias/remake-de-bioshock-supera-1-milhao-de-interessados",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/bioshock.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6232,
+    "title": "É o fim! Destiny Rising anuncia encerramento dos servidores em 2027",
+    "excerpt": "Compras in-game e novos cadastros foram encerrados ontem (20)",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T11:32:09.000Z",
+    "link": "https://flowgames.gg/e-o-fim-destiny-rising-sera-encerrado-em-2027",
+    "image": "https://flowgames.gg/wp-content/uploads/2024/10/image-3-2-2048x1152.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6233,
+    "title": "Epic vai proibir que Fortnite seja usado para treinar inteligência artificial",
+    "excerpt": "Em um momento no qual Fortnite usa cada vez mais IA, a Epic Games quer protegê-lo de ser copiado",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T11:16:53.000Z",
+    "link": "https://www.adrenaline.com.br/games/epic-vai-proibir-que-fortnite-seja-usado-para-treinar-inteligencia-artificial",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Epic-Fortnite-Treinamento-IA-01-640x400.jpeg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6219,
     "title": "Soul Blade completa 30 anos no PlayStation e relembra a origem de Soulcalibur",
     "excerpt": "Soul Blade completou 30 anos no PlayStation em 20 de dezembro, data em que a Namco lançou no Japão a versão doméstica de Soul Edge.",
@@ -38,21 +164,6 @@
     "link": "https://www.eurogamer.pt/dune-3-perde-sem-misercordia-para-vingadores-doomsday",
     "image": "https://assetsio.gnwcdn.com/zendaya-dune-3.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6222,
-    "title": "Após cinco anos, DokeV reaparece com novo trailer de gameplay e lançamento previsto para 2028",
-    "excerpt": "Novo vídeo destaca os combates, a exploração e os diversos minigames.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-21T10:47:35.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/dokev-pearl-abyss-lancamento-2028",
-    "image": "https://i.ytimg.com/vi/wFZ0w9mhCec/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "wFZ0w9mhCec",
     "has_summary": true,
     "has_gallery": false
   },
@@ -604,7 +715,13 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dokev-reaparece-com-novas-cenas-e-janela-de-lancamento-para-2028-featured.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "GameVicio",
+        "url": "https://www.gamevicio.com/noticias/2026/12/dokev-pearl-abyss-lancamento-2028"
+      }
+    ]
   },
   {
     "category": "Games",
@@ -1313,7 +1430,7 @@
     "published_at": "2026-12-20T09:00:27.000Z",
     "link": "https://br.ign.com/divinity/158623/maior-rpg-de-todos-os-tempos-600-desenvolvedores-anos-de-trabalho-5-coisas-que-voce-precisa-saber-so",
     "image": "https://sm.ign.com/ign_br/screenshot/default/blob_f7ya.png",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -1613,7 +1730,7 @@
     "published_at": "2026-12-19T20:08:40.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/vingadores-guerras-secretas-pode-gravar-cenas-na-espanha-em-fevereiro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-guerras-secretas-pode-gravar-cenas-na-espanha-em-fevereiro-featured.webp",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3353,135 +3470,6 @@
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 5057,
-    "title": "Sony ganha apenas 2 troféus nos seus próprios prémios",
-    "excerpt": "A PlayStation convidou os jogadores a votar nos seus jogos PS5 e PS4 favoritos de 2026, o que resultou em mais uma fortíssima vitória de GTA 6 da Rockstar Games nos Prémios do PS Blogue.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T15:02:40.000Z",
-    "link": "https://www.eurogamer.pt/sony-ganha-apenas-2-trofeus-nos-seus-proprios-premios",
-    "image": "https://assetsio.gnwcdn.com/HWx_c7wW4AA0E9M.jpeg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5058,
-    "title": "Veja o trailer de lançamento do DLC Genesis Maidens de Echoes of Aincrad; já disponível",
-    "excerpt": "A Bandai Namco e a Game Studio anunciaram que o DLC “Genesis Maidens” de Echoes of Aincrad está disponível.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-18T14:53:32.000Z",
-    "link": "https://psxbrasil.com.br/veja-o-trailer-de-lancamento-do-dlc-genesis-maidens-de-echoes-of-aincrad-ja-disponivel",
-    "image": "https://i.ytimg.com/vi/cWqNsMmugoI/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "PSX Brasil",
-        "url": "https://psxbrasil.com.br/veja-o-trailer-de-lancamento-do-dlc-insurreicao-sangrenta-de-nioh-3-patch-notes"
-      },
-      {
-        "source": "PSX Brasil",
-        "url": "https://psxbrasil.com.br/veja-o-trailer-de-lancamento-de-armatus"
-      },
-      {
-        "source": "PSX Brasil",
-        "url": "https://psxbrasil.com.br/veja-o-trailer-de-lancamento-de-sanitarium-enhanced-ja-disponivel"
-      }
-    ],
-    "video_id": "cWqNsMmugoI"
-  },
-  {
-    "id": 5059,
-    "title": "Uma das maiores vozes dos animes estreia no Brasil com show no Anime Friends 2027",
-    "excerpt": "LiSa estreia no país marcando presença no evento A cantora e compositora LiSA está oficialmente confirmada como o grande destaque do Anime Friends 2027.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-18T14:49:38.000Z",
-    "link": "https://br.ign.com/anime-friends/158674/uma-das-maiores-vozes-dos-animes-estreia-no-brasil-com-show-no-anime-friends-2027",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/lisa-loud-portrait-mid_321s.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5060,
-    "title": "Lag ou queda de FPS? Descubra o que está prejudicando suas partidas no Fortnite Infinite",
-    "excerpt": "Fortnite Infinite está travando? Entenda as diferenças entre lag, FPS e perda de pacotes para identificar a origem do problema",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T14:48:41.000Z",
-    "link": "https://br.ign.com/descontos/158670/lag-ou-queda-de-fps-descubra-o-que-esta-prejudicando-suas-partidas-no-fortnite-infinite",
-    "image": "https://sm.ign.com/ign_br/photo/default/fortnite-infinite-launch-8up-social-share-en-1796501228814_1814.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5061,
-    "title": "Dispatch terá versão sem censura no Switch em 2027",
-    "excerpt": "Dispatch receberá uma versão sem censura para Nintendo Switch e Nintendo Switch 2 em 2027, após a Nintendo solicitar a mudança à AdHoc Studio. A equipe não informou uma data específica para o lançamento.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T14:40:08.000Z",
-    "link": "https://criticalhits.com.br/games/dispatch-tera-versao-sem-censura-no-switch-em-2027",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dispatch-tera-versao-sem-censura-no-switch-em-2027-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5062,
-    "title": "007: First Light terá continuação",
-    "excerpt": "A IO Interactive e a Amazon MGM Studios anunciaram que estão a trabalhar numa continuação para 007 First Light, jogo que já vendeu mais de 5 milhões de unidades.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T14:39:40.000Z",
-    "link": "https://www.eurogamer.pt/007-first-light-tera-continuacao",
-    "image": "https://assetsio.gnwcdn.com/unnamed_qrYu8ns.png?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5064,
-    "title": "Novo trailer de Forza Horizon 6: Racers Paradise mostra os quatro biomas de Okinawa",
-    "excerpt": "Racers Paradise terá o maior mapa já criado para uma expansão da série.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-18T14:34:42.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/forza-horizon-6-racers-paradise-biomas-okinawa",
-    "image": "https://i.ytimg.com/vi/A3lFPyKbgUo/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "video_id": "A3lFPyKbgUo"
-  },
-  {
-    "id": 5065,
-    "title": "Atualização de Heroes of Might and Magic: Olden Era traz quatro dragões, mapas clássicos e artefatos",
-    "excerpt": "O novo update também traz um cenário inédito e reformula as classes de elite.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T14:26:59.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/heroes-might-magic-olden-era-dragoes-mapas-classicos",
-    "image": "https://i.ytimg.com/vi/4tps3_gTe9Q/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "video_id": "4tps3_gTe9Q"
   },
   {
     "category": "Filmes",
