@@ -2929,7 +2929,7 @@ async function main() {
   const othersFinal = allFinal.filter((a) => !isOwnArticle(a))
     .sort((a, b) => new Date(b.published_at) - new Date(a.published_at))
     .slice(0, MAX_ARTICLES);
-  const merged = [...othersFinal, ...ownFinal].map((a) => (String(a.id) === "6041" || String(a.link || "").includes("jump-festa-2027")) ? { ...a, image: "https://jumpfesta.shueisha.co.jp/assets/img/hero_2027_pc.png" } : a)
+  const merged = [...othersFinal, ...ownFinal].map((a) => (String(a.id) === "6041" || String(a.link || "").includes("jump-festa-2027")) ? { ...a, image: "https://www.jumpfesta.com/assets/images/hero_2027_pc.png" } : a)
     .sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
   console.log(`  Retenção: ${othersFinal.length} de outras fontes (teto ${MAX_ARTICLES}) + ${ownFinal.length} próprias fixas = ${merged.length} no total`);
   // Categorias recalculadas para a lista inteira (novas, próprias e as
