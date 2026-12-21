@@ -1,5 +1,19 @@
 [
   {
+    "id": 6285,
+    "title": "Jogos de PS5 em mídia física aparecem por até R$ 150 no AliExpress",
+    "excerpt": "Games da PlayStation Studios aparecem com bons preços no AliExpress",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T14:23:54.000Z",
+    "link": "https://meups.com.br/promocoes/jogos-de-ps5-midia-fisica-aparecem-150-aliexpress",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/Jogos-de-PS5-5.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6273,
     "title": "Os lançamentos da Netflix desta semana (21 a 27/12)",
     "excerpt": "Para esta semana, o destaque da Netflix fica com a chegada do filme \"Missão Cruzada 2\". Confira os demais lançamentos!",
@@ -23,7 +37,7 @@
     "source_br": false,
     "link": "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies",
     "image": "https://assetsio.gnwcdn.com/007-first-light-bond-mountains.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "video_id": "6Yv0k6a1F5E",
+    "video_id": "au2-tWLVd18",
     "published_at": "2026-12-21T14:16:47Z",
     "has_body": true,
     "has_summary": true,
@@ -58,6 +72,34 @@
     "has_gallery": false
   },
   {
+    "id": 6286,
+    "title": "Frankie Valli, vocalista do The Four Seasons, morre aos 92 anos",
+    "excerpt": "Frankie Valli, vocalista principal do The Four Seasons e intérprete de “Can’t Take My Eyes Off You”, morreu nesta segunda-feira (21), aos 92 anos.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T14:10:43.000Z",
+    "link": "https://criticalhits.com.br/musica/frankie-valli-vocalista-do-the-four-seasons-morre-aos-92-anos",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/frankie-valli-vocalista-do-the-four-seasons-morre-aos-92-anos-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6287,
+    "title": "Designer de Destiny afirma que estúdios devem ignorar sugestões do Reddit",
+    "excerpt": "Segundo um dos criadores de Destiny, o Reddit e outras comunidades tendem a concentrar tipos muito específicos de fãs",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T14:08:10.000Z",
+    "link": "https://www.adrenaline.com.br/games/designer-de-destiny-afirma-que-estudios-devem-ignorar-sugestoes-do-reddit",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Designer-Destiny-Reddit-Feedback-640x400.jpeg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6276,
     "title": "Magalu no AliExpress oferece descontos em várias cores do DualSense",
     "excerpt": "Os modelos branco padrão, \"Midnight Black\" e \"Galactic Purple\" entraram em boas promoções na AliExpress",
@@ -67,20 +109,6 @@
     "published_at": "2026-12-21T14:06:04.000Z",
     "link": "https://meups.com.br/promocoes/magalu-no-aliexpress-descontos-varias-cores-do-dualsense",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/DualSense-2.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6277,
-    "title": "Confira 10 jogos por menos de R$ 50 na Promoção de Férias da PS Store",
-    "excerpt": "Títulos AAA aparecem no precinho na nova Promoção de Férias da PS Store",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T13:48:13.000Z",
-    "link": "https://meups.com.br/promocoes/10-jogos-menos-50-promocao-ferias-ps-store",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/PS-Store-3.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -260,6 +288,21 @@
     "has_gallery": false
   },
   {
+    "id": 6294,
+    "title": "One Piece Film God Valley tem teaser e data de estreia revelados",
+    "excerpt": "Mais detalhes do longa foram divulgados na Jump Festa 27 O filme One Piece God Valley ganhou mais detalhes durante a Jump Festa 27, incluindo uma data de lançamento nos cinemas e um teaser.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-21T12:20:49.000Z",
+    "link": "https://br.ign.com/one-piece-2/158696/one-piece-film-god-valley-tem-teaser-e-data-de-estreia-revelados",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/re-20261221-091313-0000_eres.jpg",
+    "has_body": false,
+    "video_id": "civowa4OAF8",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6234,
     "title": "Remake de Knights of the Old Republic vai mudar a história com base em KOTOR 2 e nos livros, dizem diretores",
     "excerpt": "A Saber Interactive explicou que as mudanças de roteiro do remake vão olhar para tudo que expandiu o universo depois do jogo original de 2003, incluindo a sequência de 2004.",
@@ -289,6 +332,20 @@
     "has_gallery": false
   },
   {
+    "id": 6295,
+    "title": "Masashi Kishimoto revela mais informações da história do novo mangá de Naruto e promete janela de lançamento para 2027",
+    "excerpt": "Mais detalhes de Shadow Rising foram revelados Masashi Kishimoto revelou os primeiros detalhes da trama do novo mangá de Naruto, ao mesmo tempo em que prometeu um plano de lançamento para 2027.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-21T12:11:22.000Z",
+    "link": "https://br.ign.com/naruto-2/158694/masashi-kishimoto-revela-mais-informacoes-da-historia-do-novo-manga-de-naruto-e-promete-janela-de-la",
+    "image": "https://sm.ign.com/ign_br/news/n/naruto-cre/naruto-creator-reveals-story-details-for-new-manga-promises_cmef.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6236,
     "title": "Sony revela como testa a resistência do PS5 à poeira, quedas e temperaturas extremas",
     "excerpt": "Mesmo coberto de sujeira, o console continuou funcionando normalmente durante o teste.",
@@ -300,6 +357,20 @@
     "image": "https://i.ytimg.com/vi/co6G81wOYhY/maxresdefault.jpg",
     "has_body": true,
     "video_id": "co6G81wOYhY",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6296,
+    "title": "Jogos da PlayStation em oferta na Nuuvem; até 80% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-21T12:09:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-playstation-em-oferta-na-nuuvem-ate-80-de-desconto-3",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2025/02/spider-man-2-chamada-640x400.jpg",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -496,21 +567,6 @@
     "link": "https://www.eurogamer.pt/dune-3-perde-sem-misercordia-para-vingadores-doomsday",
     "image": "https://assetsio.gnwcdn.com/zendaya-dune-3.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6284,
-    "title": "Após cinco anos, DokeV reaparece com novo trailer de gameplay e lançamento previsto para 2028",
-    "excerpt": "Novo vídeo destaca os combates, a exploração e os diversos minigames.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-21T10:47:35.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/dokev-pearl-abyss-lancamento-2028",
-    "image": "https://i.ytimg.com/vi/wFZ0w9mhCec/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "wFZ0w9mhCec",
     "has_summary": true,
     "has_gallery": false
   },
@@ -2481,7 +2537,13 @@
     "image": "https://flowgames.gg/wp-content/uploads/2026/12/Captura-de-Tela-2026-12-03-a%CC%80s-12.16.53.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/promocoes/10-jogos-menos-50-promocao-ferias-ps-store"
+      }
+    ]
   },
   {
     "id": 5583,
@@ -3425,79 +3487,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "The Witcher 4 vai aprofundar as escolas de bruxos, conceito que Sapkowski não reconhece nos livros",
-    "has_gallery": false
-  },
-  {
-    "id": 5125,
-    "title": "Jogos da Capcom para Xbox em oferta com até 85% de desconto – veja lista!",
-    "excerpt": "Os interessados já podem aproveitar as ofertas na loja do Xbox por tempo limitado e adquirir os jogos da lista de desejos",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-18T18:03:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/xbox/jogos-da-capcom-para-xbox-em-oferta-com-ate-85-de-desconto-veja-lista-2",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Adrenaline",
-        "url": "https://www.adrenaline.com.br/games/playstation/jogos-da-ubisoft-para-playstation-em-oferta-com-ate-80-de-desconto"
-      },
-      {
-        "source": "Adrenaline",
-        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-playstation-em-oferta-na-nuuvem-ate-80-de-desconto-3"
-      }
-    ]
-  },
-  {
-    "id": 5111,
-    "title": "Teaser de Spyro: A Realm Beyond destaca skin rechonchuda do herói",
-    "excerpt": "Skin foi originalmente criada por um modder de Spyro: Reignited Trilogy e, agora, virou oficial para o novo jogo",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T18:01:32.000Z",
-    "link": "https://meups.com.br/noticias/teaser-spyro-a-realm-beyond-destaca-skin-rechonchuda",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/Spyro-A-Realm-Beyond-2.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5112,
-    "title": "Dave the Diver: retrospectiva de 2026, DLC de Subnautica 2 e mais",
-    "excerpt": "A Mintrocket, desenvolvedora por trás de Dave the Diver, revelou um novo episódio de sua série “Dev Dive”, trazendo as últimas novidades do estúdio, projetos futuros e algumas surpresas para as festas de fim de ano.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T17:57:30.000Z",
-    "link": "https://psxbrasil.com.br/dave-the-diver-retrospectiva-de-2026-dlc-de-subnautica-2-e-mais",
-    "image": "https://i.ytimg.com/vi/ZBTis8f0VAc/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/games/dave-the-diver-supera-10-milhoes-e-prepara-dlc-de-subnautica-2"
-      }
-    ],
-    "video_id": "ZBTis8f0VAc"
-  },
-  {
-    "id": 5095,
-    "title": "Vampire Party chega de graça ao Steam até 20 de dezembro",
-    "excerpt": "O jogo Vampire Party, projeto dos criadores de Vampire Survivors, foi lançado gratuitamente no Steam no dia 18.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T17:49:31.000Z",
-    "link": "https://criticalhits.com.br/games/vampire-party-chega-de-graca-ao-steam-ate-20-de-dezembro",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vampire-party-chega-de-graca-ao-steam-ate-20-de-dezembro-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
     "has_gallery": false
   },
   {
