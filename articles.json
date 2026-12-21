@@ -1,5 +1,19 @@
 [
   {
+    "id": 6260,
+    "title": "Akihiko Kondo é homenageado pelo imperador após doação a Sapporo",
+    "excerpt": "A doação a Sapporo feita por Akihiko Kondo, conhecido por ter se casado com a personagem virtual Hatsune Miku, rendeu ao japonês uma honraria concedida pelo imperador do Japão.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-21T13:25:59.000Z",
+    "link": "https://criticalhits.com.br/anime/akihiko-kondo-e-homenageado-pelo-imperador-apos-doacao-a-sapporo",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/akihiko-kondo-e-homenageado-pelo-imperador-apos-doacao-a-sapporo-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6248,
     "title": "Filme de Diários de uma Apotecária supera 2,14 bilhões de ienes em 10 dias",
     "excerpt": "O filme de Diários de uma Apotecária arrecadou mais de 2,14 bilhões de ienes e levou 1,45 milhão de pessoas aos cinemas japoneses nos primeiros dez dias em cartaz.",
@@ -56,6 +70,20 @@
     "has_gallery": false
   },
   {
+    "id": 6265,
+    "title": "Ananta tem microtransações reveladas antes do lançamento; veja preços",
+    "excerpt": "O jogo não é definido uma experiência gacha",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Lançamentos",
+    "published_at": "2026-12-21T12:35:26.000Z",
+    "link": "https://meups.com.br/noticias/ananta-tem-microtransacoes-reveladas",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/Ananta.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6254,
     "title": "Personagens da Disney em Disney Lorcana e suas versões",
     "excerpt": "Mickey tem 30 versões em Disney Lorcana e Simba tem 14. Contamos as cartas dos personagens da Disney em Disney Lorcana para entender quem dura décadas.",
@@ -81,7 +109,13 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Remake-Zelda-Ocarina-Time-Industria-640x400.jpeg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "GameVicio",
+        "url": "https://www.gamevicio.com/noticias/2026/12/zelda-ocarina-of-time-design-industria-games"
+      }
+    ]
   },
   {
     "id": 6257,
@@ -126,6 +160,21 @@
     "has_gallery": false
   },
   {
+    "id": 6268,
+    "title": "One Piece Film God Valley tem teaser e data de estreia revelados",
+    "excerpt": "Mais detalhes do longa foram divulgados na Jump Festa 27 O filme One Piece God Valley ganhou mais detalhes durante a Jump Festa 27, incluindo uma data de lançamento nos cinemas e um teaser.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-21T12:20:49.000Z",
+    "link": "https://br.ign.com/one-piece-2/158696/one-piece-film-god-valley-tem-teaser-e-data-de-estreia-revelados",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/re-20261221-091313-0000_eres.jpg",
+    "has_body": false,
+    "video_id": "civowa4OAF8",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6234,
     "title": "Remake de Knights of the Old Republic vai mudar a história com base em KOTOR 2 e nos livros, dizem diretores",
     "excerpt": "A Saber Interactive explicou que as mudanças de roteiro do remake vão olhar para tudo que expandiu o universo depois do jogo original de 2003, incluindo a sequência de 2004.",
@@ -155,6 +204,20 @@
     "has_gallery": false
   },
   {
+    "id": 6269,
+    "title": "Masashi Kishimoto revela mais informações da história do novo mangá de Naruto e promete janela de lançamento para 2027",
+    "excerpt": "Mais detalhes de Shadow Rising foram revelados Masashi Kishimoto revelou os primeiros detalhes da trama do novo mangá de Naruto, ao mesmo tempo em que prometeu um plano de lançamento para 2027.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-21T12:11:22.000Z",
+    "link": "https://br.ign.com/naruto-2/158694/masashi-kishimoto-revela-mais-informacoes-da-historia-do-novo-manga-de-naruto-e-promete-janela-de-la",
+    "image": "https://sm.ign.com/ign_br/news/n/naruto-cre/naruto-creator-reveals-story-details-for-new-manga-promises_cmef.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6236,
     "title": "Sony revela como testa a resistência do PS5 à poeira, quedas e temperaturas extremas",
     "excerpt": "Mesmo coberto de sujeira, o console continuou funcionando normalmente durante o teste.",
@@ -166,6 +229,20 @@
     "image": "https://i.ytimg.com/vi/co6G81wOYhY/maxresdefault.jpg",
     "has_body": true,
     "video_id": "co6G81wOYhY",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6270,
+    "title": "Jogos da PlayStation em oferta na Nuuvem; até 80% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-21T12:09:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-playstation-em-oferta-na-nuuvem-ate-80-de-desconto-3",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2025/02/spider-man-2-chamada-640x400.jpg",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -236,6 +313,20 @@
     "link": "https://www.eurogamer.pt/destiny-rising-tem-os-dias-contados",
     "image": "https://assetsio.gnwcdn.com/destiny-rising-codes-list.jpg?width=690&quality=85&format=jpg&auto=webp",
     "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6271,
+    "title": "Funcionários da PlayStation são suspeitos de ajudar no roubo de contas",
+    "excerpt": "Ao canal SpawnPoinnt, a PlayStation afirmou que está investigando alguns de seus agentes internos",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T11:47:24.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/funcionarios-da-playstation-sao-suspeitos-de-ajudar-no-roubo-de-contas",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/PlayStation-Roubo-Contas-Backend-Suspeita-640x400.jpeg",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -841,21 +932,6 @@
     "link": "https://criticalhits.com.br/games/you-me-level-up-e-um-mmorpg-gratis-no-navegador",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/you-me-level-up-e-um-mmorpg-gratis-no-navegador-featured.webp",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5973,
-    "title": "Zelda: Ocarina of Time representa uma “arte perdida” nos jogos atuais, diz designer de Metroid Prime",
-    "excerpt": "Kynan Pearson critica a obsessão da indústria por mundos cada vez maiores.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-20T22:59:06.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/zelda-ocarina-of-time-design-industria-games",
-    "image": "https://i.ytimg.com/vi/Jx7LcyQR5co/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "Jx7LcyQR5co",
     "has_summary": true,
     "has_gallery": false
   },
@@ -3391,77 +3467,6 @@
     "published_at": "2026-12-18T17:35:00.000Z",
     "link": "https://www.eurogamer.pt/dune-3-cancelado-na-china-apos-comentario-de-designer",
     "image": "https://assetsio.gnwcdn.com/zendaya-dune-3.webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5126,
-    "title": "Anbernic RG 47G1, portátil para emulação no estilo Game Boy Color, chega por US$ 150",
-    "excerpt": "Novo portátil retrô da Anbernic chega com duas opções de memória e armazenamento, em três cores diferentes",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T17:29:38.000Z",
-    "link": "https://www.adrenaline.com.br/mobile/anbernic-rg-47g1-portatil-para-emulacao-no-estilo-game-boy-color-chega-por-us-150",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/anbernic-rg-47g1-venda-preco-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5100,
-    "title": "Duna: Parte Três: Final explicado",
-    "excerpt": "O fim da trilogia de Muad'dib Esta matéria contém SPOILERS COMPLETOS de Duna: Parte Três.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T17:28:57.000Z",
-    "link": "https://br.ign.com/duna-parte-3/158662/duna-parte-tres-final-explicado",
-    "image": "https://sm.ign.com/ign_br/feature/d/dune-part-/dune-part-3-ending-explained_6t5z.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5127,
-    "title": "Moon Studios libera teste de classes para No Rest for the Wicked",
-    "excerpt": "Beta traz uma versão prévia do que virá no lançamento do jogo, sendo o útlimo teste antes da versão 1.0.",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T17:27:40.000Z",
-    "link": "https://www.adrenaline.com.br/games/moon-studios-libera-teste-de-classes-para-no-rest-for-the-wicked",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/48-beta-no-rest-for-the-wicked-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5102,
-    "title": "Teste beta aberto de Vindictus: Defying Fate acontece em 6 de janeiro",
-    "excerpt": "A NEXON anunciou que um teste beta aberto de seu RPG de ação e fantasia medieval Vindictus: Defying Fate acontecerá a partir de 6 de janeiro de 2027.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T17:25:54.000Z",
-    "link": "https://psxbrasil.com.br/teste-beta-aberto-de-vindictus-defying-fate-acontece-em-6-de-janeiro",
-    "image": "https://i.ytimg.com/vi/1vq8MpMoGoo/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "video_id": "1vq8MpMoGoo"
-  },
-  {
-    "id": 5114,
-    "title": "Konami foi alvo de ataque informático",
-    "excerpt": "A Konami comunicou que foi alvo de um ataque informático na sua loja digital Konami Style no Japão. A companhia ainda não confirmou, mas admite que as informações pessoais dos clientes estão em risco.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T17:07:20.000Z",
-    "link": "https://www.eurogamer.pt/konami-foi-alvo-de-ataque-informatico",
-    "image": "https://assetsio.gnwcdn.com/konami_large_header.jpg?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
