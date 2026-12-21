@@ -1,5 +1,49 @@
 [
   {
+    "id": 6234,
+    "title": "Remake de Knights of the Old Republic vai mudar a história com base em KOTOR 2 e nos livros, dizem diretores",
+    "excerpt": "A Saber Interactive explicou que as mudanças de roteiro do remake vão olhar para tudo que expandiu o universo depois do jogo original de 2003, incluindo a sequência de 2004.",
+    "category": "Games",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "link": "https://www.ign.com/articles/kotor-remake-writing-changes-kotor-2-books",
+    "image": "https://assets-prd.ignimgs.com/2026/12/13/kotor-2-1797139975596.jpg",
+    "published_at": "2026-12-21T12:12:48Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6235,
+    "title": "Cliff Bleszinski diz que maioria dos devs que conhece usa IA, mas ninguém admite por medo da reação",
+    "excerpt": "O designer de Gears of War afirmou que o uso de IA no desenvolvimento já é comum nos bastidores, mas virou um tema que os profissionais evitam assumir em público.",
+    "category": "Games",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "link": "https://www.videogameschronicle.com/news/cliff-bleszinski-says-the-vast-majority-of-devs-he-knows-use-ai-but-its-a-scarlet-letter-so-nobody-admits-it/",
+    "image": "https://www.videogameschronicle.com/files/2026/07/cliff-bleszinski-cliffy-b.jpg",
+    "video_id": "iNdP_w-tEoc",
+    "published_at": "2026-12-21T12:12:48Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6236,
+    "title": "Sony revela como testa a resistência do PS5 à poeira, quedas e temperaturas extremas",
+    "excerpt": "Mesmo coberto de sujeira, o console continuou funcionando normalmente durante o teste.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T12:09:32.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/sony-teste-ps5-resistencia-poeira",
+    "image": "https://i.ytimg.com/vi/co6G81wOYhY/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "co6G81wOYhY",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6225,
     "title": "Ananta terá três passes mensais",
     "excerpt": "Ananta da NetEase Games chega a 15 de janeiro para o PS5, PC, iOS, e Android, como uma espécie de GTA anime.",
@@ -70,6 +114,20 @@
     "has_gallery": false
   },
   {
+    "id": 6238,
+    "title": "Jogos de 2026 representam apenas 10% do tempo a jogar no Steam",
+    "excerpt": "O novo relatório anual da Valve para a atividade no Steam mostra que esmagadora maioria dos jogadores prefere passar o seu tempo com jogos já lançados.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T11:46:40.000Z",
+    "link": "https://www.eurogamer.pt/jogos-de-2026-representam-apenas-10-do-tempo-a-jogar-no-steam",
+    "image": "https://assetsio.gnwcdn.com/SteamDB.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6230,
     "title": "iPhone 16e de 128 GB despenca de preço em oferta de Natal na Amazon",
     "excerpt": "Smartphone da Apple tem tela OLED de 6,1 polegadas, chip A18 e câmera Fusion de 48 MP",
@@ -84,20 +142,6 @@
     "has_gallery": false
   },
   {
-    "id": 6231,
-    "title": "Remake de BioShock supera 1 milhão de interessados",
-    "excerpt": "O remake de BioShock precisou de menos de uma semana para alcançar uma marca expressiva junto à comunidade gamer.",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T11:43:27.000Z",
-    "link": "https://meups.com.br/noticias/remake-de-bioshock-supera-1-milhao-de-interessados",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/bioshock.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 6232,
     "title": "É o fim! Destiny Rising anuncia encerramento dos servidores em 2027",
     "excerpt": "Compras in-game e novos cadastros foram encerrados ontem (20)",
@@ -107,6 +151,20 @@
     "published_at": "2026-12-21T11:32:09.000Z",
     "link": "https://flowgames.gg/e-o-fim-destiny-rising-sera-encerrado-em-2027",
     "image": "https://flowgames.gg/wp-content/uploads/2024/10/image-3-2-2048x1152.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6240,
+    "title": "Netflix fatura mais com o anime do que qualquer outra",
+    "excerpt": "A Netflix tornou-se numa das companhias mais importantes para a indústria do anime, representando mais de 60% do dinheiro ganho pelas empresas japonesas com o streaming das suas produções.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-21T11:24:10.000Z",
+    "link": "https://www.eurogamer.pt/netflix-fatura-mais-com-o-anime-do-que-qualquer-outra",
+    "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-12-02%2C-a%CC%80s-18.11.09.png?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -164,6 +222,21 @@
     "link": "https://www.eurogamer.pt/dune-3-perde-sem-misercordia-para-vingadores-doomsday",
     "image": "https://assetsio.gnwcdn.com/zendaya-dune-3.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6241,
+    "title": "Após cinco anos, DokeV reaparece com novo trailer de gameplay e lançamento previsto para 2028",
+    "excerpt": "Novo vídeo destaca os combates, a exploração e os diversos minigames.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Trailers",
+    "published_at": "2026-12-21T10:47:35.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/dokev-pearl-abyss-lancamento-2028",
+    "image": "https://i.ytimg.com/vi/wFZ0w9mhCec/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "wFZ0w9mhCec",
     "has_summary": true,
     "has_gallery": false
   },
@@ -776,6 +849,21 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/dias-de-trovao-2-comeca-a-ser-filmado-no-inicio-de-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dias-de-trovao-2-comeca-a-ser-filmado-no-inicio-de-2027-featured.webp",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6247,
+    "title": "10 jogos que podiam ter chegado ao Nintendo Switch 2 em 2026",
+    "excerpt": "10 jogos que podiam ter chegado ao Nintendo Switch 2 em 2026 O ano de 2026 foi repleto de grandes lançamentos e experiências marcantes para quase todos os jogadores.",
+    "source": "Canaltech",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-20T18:30:00.000Z",
+    "link": "https://canaltech.com.br/games/jogos-podiam-ter-lancado-nintendo-switch-2-2026",
+    "image": "https://tl.ctcdn.com.br/pUNhOtWeZgsPn298G2l_D9gH7o8=/1200x675/smart/filters:format(webp):quality(85)/763f8395-000f-4378-ad6b-18c7d81b42cb.jpg",
+    "has_body": true,
+    "video_id": "YnbM5YCJSlo",
     "has_summary": true,
     "has_gallery": false
   },
@@ -1430,7 +1518,7 @@
     "published_at": "2026-12-20T09:00:27.000Z",
     "link": "https://br.ign.com/divinity/158623/maior-rpg-de-todos-os-tempos-600-desenvolvedores-anos-de-trabalho-5-coisas-que-voce-precisa-saber-so",
     "image": "https://sm.ign.com/ign_br/screenshot/default/blob_f7ya.png",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -1730,7 +1818,7 @@
     "published_at": "2026-12-19T20:08:40.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/vingadores-guerras-secretas-pode-gravar-cenas-na-espanha-em-fevereiro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-guerras-secretas-pode-gravar-cenas-na-espanha-em-fevereiro-featured.webp",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3404,69 +3492,6 @@
     "published_at": "2026-12-18T15:43:19.000Z",
     "link": "https://meups.com.br/noticias/fate-extra-record-demo-ps5-introducao-expansiva",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/Fate-Extra-Record.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5076,
-    "title": "Remake de BioShock celebra marca de 1 milhão de lista de desejos",
-    "excerpt": "A 2K anunciou que atingiu a marca de mais de 1 milhão de lista de desejos para BioShock. Ou seja, mais de 1 milhão de usuários colocaram o novo jogo da série em suas listas de desejos na PS Store, Xbox Store ou Steam.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T15:32:15.000Z",
-    "link": "https://psxbrasil.com.br/remake-de-bioshock-celebra-marca-de-1-milhao-de-lista-de-desejos",
-    "image": "https://i.ytimg.com/vi/pu-ofqVOFwU/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "GameVicio",
-        "url": "https://www.gamevicio.com/noticias/2026/12/remake-bioshock-1-milhao-wishlists"
-      }
-    ],
-    "video_id": "pu-ofqVOFwU"
-  },
-  {
-    "id": 5078,
-    "title": "Monitor gamer em oferta-relâmpago! LG UltraGear de 24” com 144Hz fica 20% OFF na Amazon",
-    "excerpt": "Com tela IPS Full HD, o monitor da LG oferece tempo de resposta de 1ms, compatibilidade com AMD FreeSync e NVIDIA G-SYNC, além de HDR10 para melhorar a reprodução de cores",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-18T15:26:02.000Z",
-    "link": "https://br.ign.com/descontos/158683/monitor-gamer-em-oferta-relampago-lg-ultragear-de-24-com-144hz-fica-20-off-na-amazon",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_heyf.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5069,
-    "title": "25 anos de Final Fantasy X: PlayStation Blog entrevista Yoshinori Kitase",
-    "excerpt": "O texto abaixo foi publicado no PlayStation. Blog. Vinte e cinco anos após seu lançamento para PlayStation 2, Final Fantasy X permanece um título marcante na consagrada série de RPG.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T15:20:41.000Z",
-    "link": "https://psxbrasil.com.br/25-anos-de-final-fantasy-x-playstation-blog-entrevista-yoshinori-kitase",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/FFX-Tidus.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5056,
-    "title": "Demo de Fate/EXTRA Record está disponível",
-    "excerpt": "A publisher Aniplex e as desenvolvedoras Meteorise e TYPE-MOON anunciaram que uma demo de Fate/EXTRA Record está disponível. Aparentemente, a demo só está disponível no PS5 – não há uma versão para PS4.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T15:04:42.000Z",
-    "link": "https://psxbrasil.com.br/demo-de-fate-extra-record-esta-disponivel",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/fatedemo.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
