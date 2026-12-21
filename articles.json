@@ -1,5 +1,62 @@
 [
   {
+    "id": 6421,
+    "title": "Rhea Seehorn confirma 10 episódios na segunda temporada de Pluribus",
+    "excerpt": "Rhea Seehorn confirmou que a segunda temporada de Pluribus terá 10 episódios, um a mais que a primeira.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Séries",
+    "published_at": "2026-12-21T23:43:43.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/rhea-seehorn-confirma-10-episodios-na-segunda-temporada-de-pluribus",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/rhea-seehorn-confirma-10-episodios-na-segunda-temporada-de-pluribus-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6422,
+    "title": "Doutor Destino: quem vive e quem cai rumo a Guerras Secretas",
+    "excerpt": "Filme dos Irmãos Russo redesenha o tabuleiro do MCU e deixa heróis mortos, presos ou desaparecidos....",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T23:41:00.000Z",
+    "link": "https://www.einerd.com/vingadores-doutor-destino-status-herois-guerras-secretas",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/11/doomsday3.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6423,
+    "title": "WWE lança seu primeiro jogo standalone no Roblox com The Undertaker como vilão principal",
+    "excerpt": "No WWE: Fight or Ride até quatro jogadores podem se unir para recuperar os cinturões roubados.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T23:17:08.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/wwe-fight-or-ride-roblox",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/wwe-fight-or-ride-roblox-the-undertaker.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6424,
+    "title": "Vazamento do trailer de KOTOR Remake “deixou a equipe devastada”, diz atriz",
+    "excerpt": "O protagonista no Remake terá dublagem com escolha entre as vozes de Alix Wilton Regan e Ben Starr.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Trailers",
+    "published_at": "2026-12-21T23:10:15.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/star-wars-kotor-remake-vazamento-trailer-equipe",
+    "image": "https://i.ytimg.com/vi/11Y81Wm1efk/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "11Y81Wm1efk",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6413,
     "title": "GSC Game World lança suporte oficial a mods em S. T. A. L. K. E. R. 2 no PS5 com a atualização 2.1.5",
     "excerpt": "Jogadores que ativarem mods não poderão desbloquear troféus no PS5.",
@@ -26,7 +83,13 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2025/04/Witch-Hat-Atelier-manga.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/anime/os-20-isekai-mais-vendidos-na-bookwalker-em-2026"
+      }
+    ]
   },
   {
     "id": 6415,
@@ -1777,20 +1840,6 @@
     "has_gallery": false
   },
   {
-    "id": 6006,
-    "title": "Os 20 Isekai Mais Vendidos na BookWalker em 2026",
-    "excerpt": "Mushoku Tensei: Jobless Reincarnation liderou o ranking de isekai mais vendidos da BookWalker em 2026 e também ficou no topo da lista geral da plataforma.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-21T01:26:16.000Z",
-    "link": "https://criticalhits.com.br/anime/os-20-isekai-mais-vendidos-na-bookwalker-em-2026",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/10/Mushoku-Tensei-Jobless-Reincarnation-vol.-14-cover-2.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 5999,
     "title": "Jumanji: Open World homenageia Robin Williams com dado do filme original",
     "excerpt": "Jumanji: Open World vai incluir no colar de Dr. Smolder Bravestone um dos dados usados no fim do filme original, como homenagem a Robin Williams e ao elenco que iniciou a franquia.",
@@ -3377,54 +3426,6 @@
     "has_summary": true,
     "has_gallery": false,
     "video_id": "0bpXFeEkAoM"
-  },
-  {
-    "id": 5582,
-    "title": "PS Store: 20 jogos por menos de R$ 50 para você garantir até o Natal",
-    "excerpt": "Bora turbinar seu backlog? Veja as ofertas da PS Store",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T13:00:43.000Z",
-    "link": "https://flowgames.gg/ps-store-veja-20-jogos-por-menos-de-r-50",
-    "image": "https://flowgames.gg/wp-content/uploads/2026/12/Captura-de-Tela-2026-12-03-a%CC%80s-12.16.53.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "MeuPS",
-        "url": "https://meups.com.br/promocoes/10-jogos-menos-50-promocao-ferias-ps-store"
-      }
-    ]
-  },
-  {
-    "id": 5583,
-    "title": "Indústria dos games teme futuro pós-GTA 6: é provável que os próximos jogos de mundo aberto sejam insossos",
-    "excerpt": "Enquanto GTA 6 dominava o The Game Awards, os rivais prendiam a respiração Estúdios que desenvolvem jogos de mundo aberto terão que redobrar esforços em um período em que os custos precisam ser mantidos sob controle.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T13:00:30.000Z",
-    "link": "https://br.ign.com/grand-theft-auto-vi/158647/industria-dos-games-teme-futuro-pos-gta-6-e-provavel-que-os-proximos-jogos-de-mundo-aberto-sejam-ins",
-    "image": "https://sm.ign.com/ign_br/news/g/gta-6-soun/gta-6-soundtrack-the-first-video-game-album-ever-to-hit-offi_rfdr.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5584,
-    "title": "IGN Awards 2026: The Best Game of the Year",
-    "excerpt": "Confira a matéria completa na fonte original, o link está no final desta página.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T13:00:30.000Z",
-    "link": "https://br.ign.com/grand-theft-auto-vi/158352/ign-awards-2026-the-best-game-of-the-year",
-    "image": "https://sm.ign.com/ign_br/gallery/i/ign-awards/ign-awards-2026-the-best-game-of-the-year_w71n.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Animes",
