@@ -1,5 +1,34 @@
 [
   {
+    "id": 6392,
+    "title": "Netflix pediu a Ben Affleck para recolocar IA em Sobrevivência",
+    "excerpt": "Ben Affleck contou que a Netflix primeiro pediu a retirada de recursos de inteligência artificial de Sobrevivência e, depois, solicitou que a tecnologia fosse incluída novamente no filme.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-21T20:58:09.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/netflix-pediu-a-ben-affleck-para-recolocar-ia-em-sobrevivencia",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/netflix-pediu-a-ben-affleck-para-recolocar-ia-em-sobrevivencia-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6394,
+    "title": "Rainbow Six Siege ganha collab com Doom e Tachanka vira o Slayer",
+    "excerpt": "Gadget e arma estão inclusos no crossover",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T20:36:15.000Z",
+    "link": "https://meups.com.br/noticias/rainbow-six-siege-ganha-collab",
+    "image": "https://i.ytimg.com/vi/1DIk-AHV9As/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "1DIk-AHV9As",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6379,
     "title": "Chefe da id Software confirma conceito de Perfect Dark e nega FPS de Fallout no estúdio",
     "excerpt": "Marty Stratton disse que artistas conceituais exploraram uma ideia de Perfect Dark na id Software, mas o trabalho nunca chegou ao gameplay. Um jogo de tiro de Fallout também não está em produção no estúdio.",
@@ -365,20 +394,6 @@
     "has_gallery": false
   },
   {
-    "id": 6389,
-    "title": "PlayStation apaga post de Natal sobre os jogos da nossa infância",
-    "excerpt": "A conta alemã da PlayStation no X apagou um post de Natal depois de receber críticas sobre o futuro dos jogos em disco.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T16:57:50.000Z",
-    "link": "https://www.eurogamer.pt/playstation-apaga-post-de-natal-sobre-os-jogos-da-nossa-infancia",
-    "image": "https://assetsio.gnwcdn.com/PS5_IQoRxYz.png?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 6336,
     "title": "Relógio da Marvel muda e pode indicar Guerras Secretas",
     "excerpt": "A transmissão ao vivo de Vingadores: Doutor Destino ganhou um novo visual enigmático no YouTube. Entre...",
@@ -513,21 +528,6 @@
     "link": "https://br.ign.com/descontos/158705/game-boy-de-lego-chega-ao-menor-preco-do-ano-na-amazon",
     "image": "https://sm.ign.com/ign_br/screenshot/default/lego-game-boy-72046-capa-1280x720_s81d.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6391,
-    "title": "S. T. A. L. K. E. R. 2: Heart of Chornobyl recebe suporte a mods no PS5",
-    "excerpt": "O texto abaixo foi publicado no PlayStation. Blog. Hoje, estamos lançando o suporte oficial a mods para S. T. A. L. K. E. R. 2: Heart of Chornobyl no PS5 através do Navegador de Mods do jogo.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T15:35:40.000Z",
-    "link": "https://psxbrasil.com.br/s-t-a-l-k-e-r-2-heart-of-chornobyl-recebe-suporte-a-mods-no-ps5",
-    "image": "https://i.ytimg.com/vi/VRMTEPDWgBE/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "VRMTEPDWgBE",
     "has_summary": true,
     "has_gallery": false
   },
