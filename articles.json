@@ -1,5 +1,48 @@
 [
   {
+    "id": 6343,
+    "title": "Vídeo dos bastidores de Tomb Raider: Legacy of Atlantis focado na camada narrativa",
+    "excerpt": "A Crystal Dynamics e a Flying Wild Hog divulgaram um novo vídeo dos bastidores de Tomb Raider: Legacy of Atlantis focado na camada narrativa.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T17:48:47.000Z",
+    "link": "https://psxbrasil.com.br/video-dos-bastidores-de-tomb-raider-legacy-of-atlantis-focado-na-camada-narrativa",
+    "image": "https://i.ytimg.com/vi/_UyYpUaD7ss/maxresdefault.jpg",
+    "has_body": false,
+    "video_id": "_UyYpUaD7ss",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6345,
+    "title": "Ahsoka: clipe da 2ª temporada revive a era Clone Wars",
+    "excerpt": "Prévia divulgada pelo Disney+ mostra Anakin Skywalker e uma jovem Ahsoka Tano em combate contra um...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Séries",
+    "published_at": "2026-12-21T17:47:00.000Z",
+    "link": "https://www.einerd.com/ahsoka-2-temporada-clipe-anakin-clone-wars",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/12/ahsoka-season-2.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6347,
+    "title": "Brasileira Fúria cancelada pela Netflix",
+    "excerpt": "A Netflix decidiu cancelar a série “Fúria”, uma produção brasileira que chegou ao serviço em julho de 2026.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T17:18:40.000Z",
+    "link": "https://www.eurogamer.pt/brasileira-furia-cancelada-pela-netflix",
+    "image": "https://assetsio.gnwcdn.com/images_3sfyeep.jpeg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6332,
     "title": "PlayStation apaga post de Natal sobre os jogos da nossa infância",
     "excerpt": "A conta alemã da PlayStation no X apagou um post de Natal depois de receber críticas sobre o futuro dos jogos em disco.",
@@ -95,7 +138,33 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Demo-Stranger-Than-Heaven-SEGA-01-640x400.jpeg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "GameVicio",
+        "url": "https://www.gamevicio.com/noticias/2026/12/stranger-than-heaven-demo-criticas"
+      },
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/demo-prologo-stranger-than-heaven-disponivel"
+      },
+      {
+        "source": "IGN Brasil",
+        "url": "https://br.ign.com/stranger-than-heaven/158638/demo-de-stranger-than-heaven-ja-esta-disponivel-sega-tambem-divulga-cancao-tema-completa-em-servicos"
+      },
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/stranger-than-heaven-recebe-demo-com-o-prologo"
+      },
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/demo-de-stranger-than-heaven-recebe-criticas-por-combate-e-dublagem"
+      },
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/demo-de-stranger-than-heaven-e-criticada-fas"
+      }
+    ]
   },
   {
     "id": 6309,
@@ -122,21 +191,6 @@
     "link": "https://br.ign.com/descontos/158705/game-boy-de-lego-chega-ao-menor-preco-do-ano-na-amazon",
     "image": "https://sm.ign.com/ign_br/screenshot/default/lego-game-boy-72046-capa-1280x720_s81d.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6342,
-    "title": "S. T. A. L. K. E. R. 2: Heart of Chornobyl recebe suporte a mods no PS5",
-    "excerpt": "O texto abaixo foi publicado no PlayStation. Blog. Hoje, estamos lançando o suporte oficial a mods para S. T. A. L. K. E. R. 2: Heart of Chornobyl no PS5 através do Navegador de Mods do jogo.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T15:35:40.000Z",
-    "link": "https://psxbrasil.com.br/s-t-a-l-k-e-r-2-heart-of-chornobyl-recebe-suporte-a-mods-no-ps5",
-    "image": "https://i.ytimg.com/vi/VRMTEPDWgBE/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "VRMTEPDWgBE",
     "has_summary": true,
     "has_gallery": false
   },
@@ -2132,7 +2186,7 @@
     "published_at": "2026-12-20T09:00:27.000Z",
     "link": "https://br.ign.com/divinity/158623/maior-rpg-de-todos-os-tempos-600-desenvolvedores-anos-de-trabalho-5-coisas-que-voce-precisa-saber-so",
     "image": "https://sm.ign.com/ign_br/screenshot/default/blob_f7ya.png",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3338,42 +3392,6 @@
     "video_id": "HvL6mwhTRGY"
   },
   {
-    "id": 5222,
-    "title": "Demo de Stranger Than Heaven recebe críticas pela dublagem e qualidade gráfica no PS5",
-    "excerpt": "Nem mesmo a participação de Snoop Dogg escapou das críticas dos jogadores.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T22:37:57.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/stranger-than-heaven-demo-criticas",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/stranger-than-heaven-demo-criticas-yokoyama-polemica.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "PSX Brasil",
-        "url": "https://psxbrasil.com.br/demo-prologo-stranger-than-heaven-disponivel"
-      },
-      {
-        "source": "IGN Brasil",
-        "url": "https://br.ign.com/stranger-than-heaven/158638/demo-de-stranger-than-heaven-ja-esta-disponivel-sega-tambem-divulga-cancao-tema-completa-em-servicos"
-      },
-      {
-        "source": "MeuPS",
-        "url": "https://meups.com.br/noticias/stranger-than-heaven-recebe-demo-com-o-prologo"
-      },
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/games/demo-de-stranger-than-heaven-recebe-criticas-por-combate-e-dublagem"
-      },
-      {
-        "source": "MeuPS",
-        "url": "https://meups.com.br/noticias/demo-de-stranger-than-heaven-e-criticada-fas"
-      }
-    ]
-  },
-  {
     "id": 5209,
     "title": "GTA 6 no PC já conta com mods de compra de imóveis, danças de Fortnite e multiplayer",
     "excerpt": "Ports não oficiais permitem até reproduzir coreografias com os NPCs.",
@@ -3440,20 +3458,6 @@
     "published_at": "2026-12-18T22:14:45.000Z",
     "link": "https://criticalhits.com.br/ofertas/electronic-arts-libera-descontos-de-ate-95-na-steam",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/electronic-arts-libera-descontos-de-ate-95-na-steam-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5188,
-    "title": "Alugar um PS5 ou um iPhone faz sentido? Veja o que está incluído em cada plano",
-    "excerpt": "Na allu, o PS5 Slim Digital tem planos a partir de três meses, e o iPhone 17 pode ser assinado por um ano",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-18T22:13:48.000Z",
-    "link": "https://br.ign.com/tech/158688/alugar-um-ps5-ou-um-iphone-faz-sentido-veja-o-que-esta-incluido-em-cada-plano",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/capa-ps5-iphone-por-assinatura-ign_6qvj.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
