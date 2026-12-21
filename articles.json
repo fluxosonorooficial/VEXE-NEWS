@@ -1,5 +1,33 @@
 [
   {
+    "id": 6217,
+    "title": "Avengers: Doomsday esmagou todas as previsões",
+    "excerpt": "“Avengers: Doomsday” chegou aos cinemas e os fãs responderam à invocação da Marvel Studios para comparecer.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T10:30:50.000Z",
+    "link": "https://www.eurogamer.pt/avengers-doomsday-esmagou-todas-as-previsoes",
+    "image": "https://assetsio.gnwcdn.com/doctor-doom.webp?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6218,
+    "title": "Lance Henriksen, ator de Detroit: Become Human, morre aos 86 anos",
+    "excerpt": "Lance Henriksen, conhecido por interpretar Carl Manfred em Detroit: Become Human e o general Shepherd em Call of Duty: Modern Warfare 2, morreu em 17 de dezembro de 2026, aos 86 anos.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T10:29:44.000Z",
+    "link": "https://criticalhits.com.br/games/lance-henriksen-ator-de-detroit-become-human-morre-aos-86-anos",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/lance-henriksen-ator-de-detroit-become-human-morre-aos-86-anos-featured.png",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6210,
     "title": "James Marsden apoia campanha pela volta do Ciclope em Vingadores: Guerras Secretas",
     "excerpt": "James Marsden curtiu um comentário de fã que pede a volta do Ciclope em Vingadores: Guerras Secretas, previsto para chegar aos cinemas em 16 de dezembro de 2027.",
@@ -218,7 +246,7 @@
     "category": "Animes",
     "published_at": "2026-12-21T06:14:01.000Z",
     "link": "https://criticalhits.com.br/anime/os-12-anuncios-de-anime-do-segundo-dia-da-jump-festa-2027",
-    "image": "https://jumpfesta.shueisha.co.jp/assets/img/hero_2027_pc.png",
+    "image": "https://www.jumpfesta.com/assets/images/hero_2027_pc.png",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -546,21 +574,6 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/dias-de-trovao-2-comeca-a-ser-filmado-no-inicio-de-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dias-de-trovao-2-comeca-a-ser-filmado-no-inicio-de-2027-featured.webp",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6216,
-    "title": "10 jogos que podiam ter chegado ao Nintendo Switch 2 em 2026",
-    "excerpt": "10 jogos que podiam ter chegado ao Nintendo Switch 2 em 2026 O ano de 2026 foi repleto de grandes lançamentos e experiências marcantes para quase todos os jogadores.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-20T18:30:00.000Z",
-    "link": "https://canaltech.com.br/games/jogos-podiam-ter-lancado-nintendo-switch-2-2026",
-    "image": "https://tl.ctcdn.com.br/pUNhOtWeZgsPn298G2l_D9gH7o8=/1200x675/smart/filters:format(webp):quality(85)/763f8395-000f-4378-ad6b-18c7d81b42cb.jpg",
-    "has_body": true,
-    "video_id": "YnbM5YCJSlo",
     "has_summary": true,
     "has_gallery": false
   },
