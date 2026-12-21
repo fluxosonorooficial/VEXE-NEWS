@@ -1,5 +1,19 @@
 [
   {
+    "id": 6320,
+    "title": "God Save Birmingham, survival de zumbis na Inglaterra medieval, agora será publicado pela Devolver Digital",
+    "excerpt": "O jogo da Ocean Drive Studio trocou de editora e segue previsto para chegar ao acesso antecipado no PC, via Steam, em março de 2027.",
+    "category": "Games",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "link": "https://www.gematsu.com/2026/12/god-save-birmingham-to-be-published-by-devolver-digital",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/God-Save-Birmingham-Devolver_12-21-26.jpg",
+    "published_at": "2026-12-21T16:13:16Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6309,
     "title": "Ubisoft corta US$ 1 milhão da premiação do mundial de Rainbow Six Siege",
     "excerpt": "A América do Sul perde uma vaga garantida nos Majors de 2027.",
@@ -28,21 +42,6 @@
     "has_gallery": false
   },
   {
-    "id": 6311,
-    "title": "S. T. A. L. K. E. R. 2: Heart of Chornobyl recebe suporte a mods no PS5",
-    "excerpt": "O texto abaixo foi publicado no PlayStation. Blog. Hoje, estamos lançando o suporte oficial a mods para S. T. A. L. K. E. R. 2: Heart of Chornobyl no PS5 através do Navegador de Mods do jogo.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T15:35:40.000Z",
-    "link": "https://psxbrasil.com.br/s-t-a-l-k-e-r-2-heart-of-chornobyl-recebe-suporte-a-mods-no-ps5",
-    "image": "https://i.ytimg.com/vi/VRMTEPDWgBE/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "VRMTEPDWgBE",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 6312,
     "title": "Jogadores de PS5 querem games de Xbox em 2027",
     "excerpt": "Jogadores de PS5 querem games de Xbox em 2027 Uma pesquisa divulgada pelo Alinea Analytics aponta que, dos dez títulos com o maior número de pré-vendas no PS5 em 2027, dois deles são do Xbox.",
@@ -54,7 +53,13 @@
     "image": "https://tl.ctcdn.com.br/MmYEpwd-gxliG33q4wHpgVaQmcg=/1200x675/smart/filters:format(webp):quality(85)/bb12c474-d968-4659-8194-1932e6b1f9ff.png",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/dois-jogos-da-xbox-estao-entre-os-mais-reservados-na-ps5-para-2027"
+      }
+    ]
   },
   {
     "id": 6313,
@@ -97,7 +102,13 @@
     "has_body": true,
     "video_id": "VRMTEPDWgBE",
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/s-t-a-l-k-e-r-2-heart-of-chornobyl-recebe-suporte-a-mods-no-ps5"
+      }
+    ]
   },
   {
     "id": 6316,
@@ -112,23 +123,12 @@
     "has_body": true,
     "video_id": "H0UOggLIU84",
     "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6297,
-    "title": "Jogos lançados em 2026 que estão em oferta na PS Store",
-    "excerpt": "Chegou a hora de aproveitar as férias de fim de ano",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-21T15:10:08.000Z",
-    "link": "https://meups.com.br/noticias/jogos-lancados-em-2026-em-oferta-na-ps-store",
-    "image": "https://i.ytimg.com/vi/H0UOggLIU84/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "H0UOggLIU84",
-    "has_summary": true,
     "has_gallery": false,
     "also_in": [
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/jogos-lancados-em-2026-em-oferta-na-ps-store"
+      },
       {
         "source": "Critical Hits",
         "url": "https://criticalhits.com.br/games/jogos-lancados-em-2026-recebem-so-10-do-tempo-de-jogo-na-steam"
@@ -229,6 +229,20 @@
     "published_at": "2026-12-21T14:35:03.000Z",
     "link": "https://psxbrasil.com.br/ranking-de-vendas-entre-13-e-19-de-dezembro-no-reino-unido",
     "image": "https://psxbrasil.com.br/wp-content/uploads/2026/11/Grand-Theft-Auto-VI-14.jpeg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6324,
+    "title": "Indústria dos games enfrenta uma “crise de monetização”",
+    "excerpt": "A indústria dos games deve encerrar 2026 com um faturamento global de US$ 282 bilhões, mas nem tudo são flores.",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T14:29:19.000Z",
+    "link": "https://meups.com.br/noticias/industria-dos-games-enfrenta-uma-crise-de-monetizacao",
+    "image": "https://meups.com.br/wp-content/uploads/2020/08/Ind%C3%BAstria-dos-games.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -357,6 +371,20 @@
     "published_at": "2026-12-21T14:06:04.000Z",
     "link": "https://meups.com.br/promocoes/magalu-no-aliexpress-descontos-varias-cores-do-dualsense",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/DualSense-2.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6325,
+    "title": "Confira 10 jogos por menos de R$ 50 na Promoção de Férias da PS Store",
+    "excerpt": "Títulos AAA aparecem no precinho na nova Promoção de Férias da PS Store",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T13:48:13.000Z",
+    "link": "https://meups.com.br/promocoes/10-jogos-menos-50-promocao-ferias-ps-store",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/PS-Store-3.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -536,6 +564,21 @@
     "has_gallery": false
   },
   {
+    "id": 6330,
+    "title": "One Piece Film God Valley tem teaser e data de estreia revelados",
+    "excerpt": "Mais detalhes do longa foram divulgados na Jump Festa 27 O filme One Piece God Valley ganhou mais detalhes durante a Jump Festa 27, incluindo uma data de lançamento nos cinemas e um teaser.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-21T12:20:49.000Z",
+    "link": "https://br.ign.com/one-piece-2/158696/one-piece-film-god-valley-tem-teaser-e-data-de-estreia-revelados",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/re-20261221-091313-0000_eres.jpg",
+    "has_body": false,
+    "video_id": "civowa4OAF8",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6234,
     "title": "Remake de Knights of the Old Republic vai mudar a história com base em KOTOR 2 e nos livros, dizem diretores",
     "excerpt": "A Saber Interactive explicou que as mudanças de roteiro do remake vão olhar para tudo que expandiu o universo depois do jogo original de 2003, incluindo a sequência de 2004.",
@@ -561,6 +604,20 @@
     "video_id": "iNdP_w-tEoc",
     "published_at": "2026-12-21T12:12:48Z",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6331,
+    "title": "Masashi Kishimoto revela mais informações da história do novo mangá de Naruto e promete janela de lançamento para 2027",
+    "excerpt": "Mais detalhes de Shadow Rising foram revelados Masashi Kishimoto revelou os primeiros detalhes da trama do novo mangá de Naruto, ao mesmo tempo em que prometeu um plano de lançamento para 2027.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-21T12:11:22.000Z",
+    "link": "https://br.ign.com/naruto-2/158694/masashi-kishimoto-revela-mais-informacoes-da-historia-do-novo-manga-de-naruto-e-promete-janela-de-la",
+    "image": "https://sm.ign.com/ign_br/news/n/naruto-cre/naruto-creator-reveals-story-details-for-new-manga-promises_cmef.jpg",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -617,20 +674,6 @@
     "published_at": "2026-12-21T12:03:19.000Z",
     "link": "https://meups.com.br/noticias/hub-de-boas-vindas-do-ps5-recebe-wallpaper-de-natal",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/Hub-de-Boas-vindas-do-PS5-2.jpeg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6227,
-    "title": "Dois jogos da Xbox estão entre os mais reservados no PS5 para 2027",
-    "excerpt": "Dois jogos da Xbox estão entre os cinco títulos de 2027 com mais pré-reservas no PS5. Segundo estimativas da Alinea Analytics, Forza Horizon 6 está em segundo lugar e Fable em quinto.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T11:59:10.000Z",
-    "link": "https://www.eurogamer.pt/dois-jogos-da-xbox-estao-entre-os-mais-reservados-na-ps5-para-2027",
-    "image": "https://assetsio.gnwcdn.com/Forza-Horizon-6_BS1HQnI.jpg?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3417,20 +3460,6 @@
     "published_at": "2026-12-18T21:27:01.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/duna-parte-tres-chega-aos-cinemas-com-91-de-aprovacao-do-publico",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/duna-parte-tres-chega-aos-cinemas-com-91-de-aprovacao-do-publico-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5180,
-    "title": "CarX Street troca corridas por torneios de elite em atualização grátis",
-    "excerpt": "A atualização gratuita Beyond the Limits transforma as Corridas de Elite de CarX Street em torneios de elite com várias provas.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-18T21:15:03.000Z",
-    "link": "https://criticalhits.com.br/games/carx-street-troca-corridas-por-torneios-de-elite-em-atualizacao-gratis",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/carx-street-troca-corridas-por-torneios-de-elite-em-atualizacao-gratis-featured.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
