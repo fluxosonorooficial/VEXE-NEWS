@@ -1,5 +1,35 @@
 [
   {
+    "category": "Games",
+    "excerpt": "Ken Levine afirmou que jogos de simulação imersiva são difíceis de vender para um público amplo, e citou Prey como exemplo de título elogiado que penou para achar audiência.",
+    "has_body": true,
+    "has_summary": true,
+    "id": 6400,
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/205100/ss_409bb8591d4c8278815510d9be737b57dfc57e06.1920x1080.jpg?t=1789050056",
+    "link": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
+    "published_at": "2026-12-21T22:16:05Z",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "Criador de BioShock diz que não se surpreendeu com a Microsoft se desfazendo da Arkane, de Dishonored",
+    "video_id": "V9khN5oR1Ew",
+    "has_gallery": false
+  },
+  {
+    "category": "Games",
+    "excerpt": "A equipe registrou a acústica do templo Kenninji, em Kyoto, de madrugada e depois do fechamento, para que cada golpe de espada soasse de acordo com o tamanho do lugar.",
+    "has_body": true,
+    "has_summary": true,
+    "id": 6401,
+    "image": "https://www.gamespot.com/wp-content/uploads/2026/08/onimusha.webp",
+    "link": "https://www.gamespot.com/articles/a-lot-went-into-making-onimusha-way-of-the-sword-sound-so-good/",
+    "published_at": "2026-12-21T22:16:05Z",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "Capcom gravou o som de templo de verdade no Japão para Onimusha: Way of the Sword",
+    "video_id": "ZS2akXXUIUM",
+    "has_gallery": false
+  },
+  {
     "id": 6396,
     "title": "Remake de KOTOR dificilmente chega de surpresa no Natal",
     "excerpt": "O remake de KOTOR dificilmente será lançado de surpresa no Natal, apesar de alguns fãs especularem sobre a possibilidade após a divulgação de um novo trailer.",
@@ -450,6 +480,20 @@
     "has_gallery": false
   },
   {
+    "id": 6410,
+    "title": "PlayStation apaga post de Natal sobre os jogos da nossa infância",
+    "excerpt": "A conta alemã da PlayStation no X apagou um post de Natal depois de receber críticas sobre o futuro dos jogos em disco.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T16:57:50.000Z",
+    "link": "https://www.eurogamer.pt/playstation-apaga-post-de-natal-sobre-os-jogos-da-nossa-infancia",
+    "image": "https://assetsio.gnwcdn.com/PS5_IQoRxYz.png?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6336,
     "title": "Relógio da Marvel muda e pode indicar Guerras Secretas",
     "excerpt": "A transmissão ao vivo de Vingadores: Doutor Destino ganhou um novo visual enigmático no YouTube. Entre...",
@@ -584,6 +628,21 @@
     "link": "https://br.ign.com/descontos/158705/game-boy-de-lego-chega-ao-menor-preco-do-ano-na-amazon",
     "image": "https://sm.ign.com/ign_br/screenshot/default/lego-game-boy-72046-capa-1280x720_s81d.jpg",
     "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6412,
+    "title": "S. T. A. L. K. E. R. 2: Heart of Chornobyl recebe suporte a mods no PS5",
+    "excerpt": "O texto abaixo foi publicado no PlayStation. Blog. Hoje, estamos lançando o suporte oficial a mods para S. T. A. L. K. E. R. 2: Heart of Chornobyl no PS5 através do Navegador de Mods do jogo.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T15:35:40.000Z",
+    "link": "https://psxbrasil.com.br/s-t-a-l-k-e-r-2-heart-of-chornobyl-recebe-suporte-a-mods-no-ps5",
+    "image": "https://i.ytimg.com/vi/VRMTEPDWgBE/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "VRMTEPDWgBE",
     "has_summary": true,
     "has_gallery": false
   },
@@ -3362,34 +3421,6 @@
     "published_at": "2026-12-19T12:12:00.000Z",
     "link": "https://criticalhits.com.br/games/o-cartucho-japones-roda-no-seu-switch-e-a-expansao-que-voce-ja-comprou",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/s-l1200.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5575,
-    "title": "\"Tivemos que reduzir nossas ambições naquela época\": remake de BioShock estava com dificuldades, mas a tecnologia atual é perfeita",
-    "excerpt": "Equipe atual também contatou Ken Levine para tirar dúvidas O remake de BioShock expandirá Rapture com novas áreas, novos inimigos e um sistema de combate modernizado.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T12:03:23.000Z",
-    "link": "https://br.ign.com/bioshock/158644/tivemos-que-reduzir-nossas-ambicoes-naquela-epoca-remake-de-bioshock-estava-com-dificuldades-mas-a-t",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_sqeu.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5571,
-    "title": "5 melhores jogos exclusivos de Xbox Séries para jogar agora",
-    "excerpt": "5 melhores jogos exclusivos de Xbox Séries para jogar agora A Microsoft mudou o rumo do Xbox totalmente ao anunciar que os exclusivos do sistema dariam as caras em outras plataformas em meados de 2023, com o chamado.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Séries",
-    "published_at": "2026-12-19T11:30:00.000Z",
-    "link": "https://canaltech.com.br/games/xbox-series-melhores-jogos-exclusivos-para-jogar-agora",
-    "image": "https://tl.ctcdn.com.br/NjAxLS0c1EFVx90l1axRbe_KorE=/1200x675/smart/filters:format(webp):quality(85)/1dd32a4d-250a-4ddf-a329-8b395e7721d3.png",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
