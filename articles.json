@@ -1,5 +1,89 @@
 [
   {
+    "id": 6362,
+    "title": "Pearl Abyss prepara novas atualizações de Crimson Desert com feedback dos jogadores",
+    "excerpt": "Pearl Abyss pretende continuar atualizando Crimson Desert ao longo de 2027 e diz que as sugestões da comunidade podem influenciar o jogo, desde que não apaguem sua identidade.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T19:01:01.000Z",
+    "link": "https://criticalhits.com.br/games/pearl-abyss-prepara-novas-atualizacoes-de-crimson-desert-com-feedback-dos-jogadores",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/pearl-abyss-prepara-novas-atualizacoes-de-crimson-desert-com-feedback-dos-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6363,
+    "title": "PlayStation apaga post de Natal nostálgico sobre jogos físicos após onda de críticas",
+    "excerpt": "A crítica do perfil Does It Play? a",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T19:00:16.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/playstation-apaga-post-jogos-fisicos-criticas",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/playstation-apaga-post-jogos-fisicos-criticas.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6364,
+    "title": "Enredo de Vingadores: Doomsday foi escrito ao longo das filmagens",
+    "excerpt": "“Vingadores: Doomsday” está a dividir a crítica e a audiência, com questões sobre a sua edição, cenas, argumento e a forma como é gerido um enorme elenco de personagens.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T18:49:40.000Z",
+    "link": "https://www.eurogamer.pt/enredo-de-vingadores-doomsday-foi-escrito-ao-longo-das-filmagens",
+    "image": "https://assetsio.gnwcdn.com/avengersdoomsday_lob_mas_mob_03.webp?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6365,
+    "title": "Talvez vejamos o PS6 e o Xbox Helix em 2027, mas com certeza vamos odiar o preço",
+    "excerpt": "Não há indícios de que a próxima geração vá oferecer uma “boa relação custo-benefício” De muitas maneiras, 2026 foi um pesadelo para o hardware de jogos, praticamente em todos os aspectos.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T18:43:23.000Z",
+    "link": "https://br.ign.com/playstation-5-2/158703/talvez-vejamos-o-ps6-e-o-xbox-helix-em-2027-mas-com-certeza-vamos-odiar-o-preco",
+    "image": "https://sm.ign.com/ign_br/feature/y/you-might-/you-might-see-the-ps6-and-xbox-helix-in-2027-but-youll-absol_k6c3.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6367,
+    "title": "Pokémon TCG Celebração 30 anos: Mini Latas aparecem disponíveis na loja oficial no Mercado Livre",
+    "excerpt": "A comemoração traz embalagens colecionáveis com Pokémon queridos pelos fãs e itens especiais para ampliar a coleção. Confira os modelos disponíveis e aproveite para garantir sua mini lata favorita!",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T18:38:31.000Z",
+    "link": "https://br.ign.com/descontos/158712/pokemon-tcg-celebracao-30-anos-mini-latas-aparecem-disponiveis-na-loja-oficial-no-mercado-livre",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/ign-3_3nz9.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6369,
+    "title": "Vingadores Doutor Destino: irmãos Russo costumavam se contradizer durante as filmagens, segundo atores",
+    "excerpt": "Complicado Os diretores de “Vingadores: Doutor Destino”, Joe e Anthony Russo, às vezes se contradiziam ao dar instruções aos atores, segundo algumas estrelas veteranas da Marvel.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T18:31:55.000Z",
+    "link": "https://br.ign.com/avengers-doomsday/158702/vingadores-doutor-destino-irmaos-russo-costumavam-se-contradizer-durante-as-filmagens-segundo-atores",
+    "image": "https://sm.ign.com/ign_br/news/a/avengers-d/avengers-doomsdays-russo-brothers-would-contradict-each-othe_1su3.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6350,
     "title": "PS Store recebe Promoção de Férias",
     "excerpt": "A PS Store está oferecendo a Promoção de Férias a partir de hoje (21). Os descontos ficam disponíveis até o dia 20 de janeiro. No total, a nova promoção de hoje possui 6.262 itens com desconto.",
@@ -81,7 +165,13 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/04/Assassins-Creed-Black-Flag-Resynced-1-640x400.jpeg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-playstation-em-oferta-na-nuuvem-ate-80-de-desconto-3"
+      }
+    ]
   },
   {
     "id": 6357,
@@ -303,21 +393,6 @@
     "link": "https://br.ign.com/descontos/158705/game-boy-de-lego-chega-ao-menor-preco-do-ano-na-amazon",
     "image": "https://sm.ign.com/ign_br/screenshot/default/lego-game-boy-72046-capa-1280x720_s81d.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6361,
-    "title": "S. T. A. L. K. E. R. 2: Heart of Chornobyl recebe suporte a mods no PS5",
-    "excerpt": "O texto abaixo foi publicado no PlayStation. Blog. Hoje, estamos lançando o suporte oficial a mods para S. T. A. L. K. E. R. 2: Heart of Chornobyl no PS5 através do Navegador de Mods do jogo.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T15:35:40.000Z",
-    "link": "https://psxbrasil.com.br/s-t-a-l-k-e-r-2-heart-of-chornobyl-recebe-suporte-a-mods-no-ps5",
-    "image": "https://i.ytimg.com/vi/VRMTEPDWgBE/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "VRMTEPDWgBE",
     "has_summary": true,
     "has_gallery": false
   },
@@ -870,20 +945,6 @@
     "image": "https://i.ytimg.com/vi/co6G81wOYhY/maxresdefault.jpg",
     "has_body": true,
     "video_id": "co6G81wOYhY",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6296,
-    "title": "Jogos da PlayStation em oferta na Nuuvem; até 80% de desconto",
-    "excerpt": "",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-21T12:09:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-playstation-em-oferta-na-nuuvem-ate-80-de-desconto-3",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2025/02/spider-man-2-chamada-640x400.jpg",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -2313,7 +2374,7 @@
     "published_at": "2026-12-20T09:00:27.000Z",
     "link": "https://br.ign.com/divinity/158623/maior-rpg-de-todos-os-tempos-600-desenvolvedores-anos-de-trabalho-5-coisas-que-voce-precisa-saber-so",
     "image": "https://sm.ign.com/ign_br/screenshot/default/blob_f7ya.png",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3367,49 +3428,6 @@
     "has_gallery": false
   },
   {
-    "id": 5254,
-    "title": "Fortnite recebe trajes de Duna: Parte Três; gato de Stray",
-    "excerpt": "A Epic Games anunciou que os trajes de Paul Atreides e Chani estão disponíveis em Fortnite. Os trajes custam 1.500 V-Bucks cada. É possível adquirir um pacotão com tudo por 2.400 V-Bucks.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T01:06:13.000Z",
-    "link": "https://psxbrasil.com.br/fortnite-recebe-trajes-de-duna-parte-tres-gato-de-stray",
-    "image": "https://i.ytimg.com/vi/SXH74yc3krY/maxresdefault.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false,
-    "video_id": "SXH74yc3krY"
-  },
-  {
-    "id": 5242,
-    "title": "Dean Hall lança Torpedia em acesso antecipado pela plataforma Ahwoo",
-    "excerpt": "A plataforma Ahwoo estreou junto com Torpedia, jogo de gerenciamento de submarino que chegou ao acesso antecipado após quase nove anos de desenvolvimento.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T00:24:08.000Z",
-    "link": "https://criticalhits.com.br/games/dean-hall-lanca-torpedia-em-acesso-antecipado-pela-plataforma-ahwoo",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dean-hall-lanca-torpedia-em-acesso-antecipado-pela-plataforma-ahwoo-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5243,
-    "title": "Roteiristas de X-Men entregam dois rascunhos do roteiro à Marvel",
-    "excerpt": "Lee Sung Jin afirmou que ele e Joanna Calo já entregaram dois rascunhos do roteiro do novo X-Men à Marvel. A informação não esclarece se os textos foram aprovados nem se a produção do filme já começou.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-19T00:23:34.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/roteiristas-de-x-men-entregam-dois-rascunhos-do-roteiro-a-marvel",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/roteiristas-de-x-men-entregam-dois-rascunhos-do-roteiro-a-marvel-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Games",
     "excerpt": "Vinil passou de US$ 1 bilhão em 2025 pela primeira vez desde 1983 e o CD também subiu em 2026, segundo dados citados pela NBC News. Mesmo assim, a Sony segue com o plano de encerrar os discos de jogos novos do PlayStation no começo de 2028.",
     "has_body": true,
@@ -3435,20 +3453,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Samuel L. Jackson diz não entender ausência de Nick Fury em Vingadores: Doutor Destino",
-    "has_gallery": false
-  },
-  {
-    "id": 5229,
-    "title": "Powerhouse Animation revela primeiro teaser de Hamlet animado",
-    "excerpt": "O primeiro teaser de Hamlet animado apresenta uma versão sombria da tragédia de William Shakespeare, produzida pelo estúdio responsável por Castlevania.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-18T23:43:53.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/powerhouse-animation-revela-primeiro-teaser-de-hamlet-animado",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/powerhouse-animation-revela-primeiro-teaser-de-hamlet-animado-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
     "has_gallery": false
   },
   {
