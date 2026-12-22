@@ -1,5 +1,77 @@
 [
   {
+    "title": "Filme de Zelda ganha primeiro trailer e revela Ganondorf, Impa e Rei Rhoam",
+    "excerpt": "A Nintendo exibiu as primeiras imagens do filme live-action de The Legend of Zelda em um Direct dedicado, com estreia marcada para 30 de abril de 2027.",
+    "category": "Filmes",
+    "image": "https://i.ytimg.com/vi/nij2SeF120M/maxresdefault.jpg",
+    "link": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/",
+    "video_id": "nij2SeF120M",
+    "id": 6611,
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-22T14:15:41Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "title": "Devs de Onimusha querem lançamentos mais frequentes e sem espera de anos",
+    "excerpt": "Diretor e produtor de Onimusha: Way of the Sword disseram que gostariam de ver a franquia aparecer com regularidade, em jogos, filmes ou animações.",
+    "category": "Lançamentos",
+    "image": "https://www.videogameschronicle.com/files/2026/08/Onimusha-.jpg",
+    "link": "https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/",
+    "id": 6612,
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-22T14:15:41Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6614,
+    "title": "Dissidia Duellum traz Tifa com visual moderno",
+    "excerpt": "O visual moderno de Tifa Lockhart já pode ser usado em Dissidia Duellum Final Fantasy, jogo mobile de ação que reúne personagens da franquia em uma versão contemporânea do Japão.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T14:13:19.000Z",
+    "link": "https://criticalhits.com.br/games/dissidia-duellum-traz-tifa-com-visual-moderno",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dissidia-duellum-traz-tifa-com-visual-moderno-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6615,
+    "title": "Os filmes mais pirateados da semana via torrent (14 a 20/12)",
+    "excerpt": "Veja quais são os 10 filmes que mais foram pirateados durante a última semana via torrent",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-22T14:13:08.000Z",
+    "link": "https://flowgames.gg/filmes-mais-pirateados-semana-via-torrent-14-a-20-12",
+    "image": "https://i.ytimg.com/vi/OCvR-nay2K0/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "OCvR-nay2K0",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6617,
+    "title": "Sony acerta venda de seu prédio icônico em Tóquio por US$ 1,7 bilhão",
+    "excerpt": "O comprador do imóvel não foi divulgado pela Sony",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T14:02:41.000Z",
+    "link": "https://meups.com.br/noticias/sony-acerta-venda-predio-iconico-toquio-17-bilhao",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/Sony-City.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6600,
     "title": "Tim Sweeney prevê demissões severas na indústria de games em 2027",
     "excerpt": "Tim Sweeney, CEO da Epic Games, prevê que as demissões severas na indústria de games em 2027 devem atingir principalmente estúdios que não incorporarem inteligência artificial ao desenvolvimento.",
@@ -14,6 +86,20 @@
     "has_gallery": false
   },
   {
+    "id": 6618,
+    "title": "Destiny também vai ser descontinuado no mundo mobile",
+    "excerpt": "Os servidores de Destiny: Rising só vão permanecer ligados até fevereiro de 2027",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T13:36:32.000Z",
+    "link": "https://www.adrenaline.com.br/games/destiny-tambem-vai-ser-descontinuado-no-mundo-mobile",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Destiny-Rising-Fim-Mobile-640x400.jpeg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6603,
     "title": "Listão: 130 jogos que farão seu PS5 ferver (no bom sentido) em 2027",
     "excerpt": "O ano de 2027 promete muitos lançamentos para PS5 e já está recheado de grandes nomes",
@@ -23,6 +109,20 @@
     "published_at": "2026-12-22T13:30:47.000Z",
     "link": "https://meups.com.br/especiais/listao-130-jogos-que-farao-seu-ps5-ferver-2027",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/Stranger-Than-Heaven-3.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6621,
+    "title": "Os 10 melhores jogos de PC em 2026, segundo o Metacritic",
+    "excerpt": "Remaster da CD Projekt lidera com 92 pontos, empatado com Resident Evil Requiem e Trails; confira notas, trailers e preços na Steam.",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T13:24:46.000Z",
+    "link": "https://www.adrenaline.com.br/games/10-melhores-jogos-pc-2026-metacritic-ranking-notas",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/10-melhores-jogos-pc-2026-metacritic-ranking-notas-12-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -70,15 +170,15 @@
     "has_gallery": false
   },
   {
-    "id": 6606,
-    "title": "Jogos da Warner Bros. em oferta na Nuuvem; até 95% de desconto",
-    "excerpt": "",
-    "source": "Adrenaline",
+    "id": 6622,
+    "title": "The Elder Scrolls 6 em 2028? Jason Schreier ironiza a possibilidade no Discord",
+    "excerpt": "Segundo o jornalista, lançar o RPG em 2028 seria apenas um desejo da Microsoft.",
+    "source": "GameVicio",
     "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-22T13:00:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-warner-bros-em-oferta-na-nuuvem-ate-95-de-desconto-11",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/01/mortal-kombat-conjunto-deus-ancestral-640x400.webp",
+    "category": "Games",
+    "published_at": "2026-12-22T12:52:16.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/the-elder-scrolls-6-2028-schreier",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/schreier-elder-scrolls-6-nao-sai-2028.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -313,20 +413,6 @@
     "link": "https://www.eurogamer.pt/sets-lego-marvel-para-fas-de-vingadores-doomsday",
     "image": "https://assetsio.gnwcdn.com/bltaa1f5d2205b08b15-76345_Lifestyle_Envr_02.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6610,
-    "title": "Pokémon Champions oferece Greninja",
-    "excerpt": "Os jogadores de Pokémon Champions podem redimir as suas recompensas gratuitas, incluindo Greninja.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T11:18:10.000Z",
-    "link": "https://www.eurogamer.pt/pokemon-champions-oferece-greninja",
-    "image": "https://assetsio.gnwcdn.com/Pokemon_Champions_Key_Art.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -1588,6 +1674,10 @@
       {
         "source": "Adrenaline",
         "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-playstation-em-oferta-na-nuuvem-ate-80-de-desconto-3"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-warner-bros-em-oferta-na-nuuvem-ate-95-de-desconto-11"
       }
     ]
   },
@@ -3468,62 +3558,6 @@
     "link": "https://www.gamevicio.com/noticias/2026/12/jogos-mobile-lancamentos-downloads-2026",
     "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/sensor-tower-mercado-mobile-2026-receita-queda.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5786,
-    "title": "Disney Lorcana em 2027: Into the Inkdark e Cosmic Quest",
-    "excerpt": "Disney Lorcana em 2027: datas de Into the Inkdark e Cosmic Quest, o Collector Booster com cartas numeradas e o que a temporada competitiva já confirmou.",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-20T12:29:46.000Z",
-    "link": "https://flowgames.gg/disney-lorcana-2027-colecoes-confirmadas",
-    "image": "https://flowgames.gg/wp-content/uploads/2026/12/Cosmic-Quest.jpeg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5788,
-    "title": "Though I Am an Inept Villainess revela trailer da segunda parte",
-    "excerpt": "A segunda parte de Though I Am an Inept Villainess ganhou um trailer que apresenta “enbu”, música de encerramento interpretada por Gocho Ren.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-20T12:27:00.000Z",
-    "link": "https://criticalhits.com.br/anime/though-i-am-an-inept-villainess-revela-trailer-da-segunda-parte",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/though-i-am-an-inept-villainess-revela-trailer-da-segunda-parte-featured.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5789,
-    "title": "“GTA 6 é um jogo que aparece uma vez por geração”, diz criador de Fable",
-    "excerpt": "Peter Molyneux elogiou a integração entre os sistemas do mundo aberto da Rockstar.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-20T12:08:37.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/peter-molyneux-elogio-gta-vi",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/peter-molyneux-elogio-gta-vi-geracao.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5779,
-    "title": "Valve vem preparando Project Fex há 7 anos: uma ferramenta que poderá rodar jogos do Steam em qualquer lugar",
-    "excerpt": "Enquanto os fabricantes produzem cada vez mais máquinas para atrair jogadores, a Valve vem trabalhando há vários anos para derrubar as barreiras entre eles",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-20T12:00:30.000Z",
-    "link": "https://br.ign.com/steam/158633/valve-vem-preparando-project-fex-ha-7-anos-uma-ferramenta-que-podera-rodar-jogos-do-steam-em-qualque",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/blob_ec2k.png",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
