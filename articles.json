@@ -1,5 +1,33 @@
 [
   {
+    "id": 6536,
+    "title": "Vingadores: Doomsday é um filme para provocar reações",
+    "excerpt": "“Vingadores: Doomsday” chegou aos cinemas dos Estados Unidos a 18 de dezembro, um momento que mereceu uma mensagem especial dos seus dois realizadores, os irmãos Joe e Anthony Russo, na qual revelam que voltam ao.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-22T09:17:40.000Z",
+    "link": "https://www.eurogamer.pt/vingadores-doomsday-e-um-filme-para-provocar-reacoes",
+    "image": "https://assetsio.gnwcdn.com/compose_Qh8uaVR.webp?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6537,
+    "title": "A LEGO tinha dois insetos na impressora; agora as pessoas estão encontrando contornos de moscas nos manuais de instrução",
+    "excerpt": "Deu bug, literalmente Quando a LEGO imprimiu as instruções para o conjunto atual do Bob Esponja, duas moscas causaram problemas e os fãs estão sentindo os efeitos.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T09:03:21.000Z",
+    "link": "https://br.ign.com/lego/158713/a-lego-tinha-dois-insetos-na-impressora-agora-as-pessoas-estao-encontrando-contornos-de-moscas-nos-m",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_wtm2.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "category": "Games",
     "excerpt": "Jogo de administrar uma pousada e fazer amizade com hóspedes monstros chega ao PC, via Steam, em 16 de fevereiro de 2027.",
     "has_body": true,
@@ -371,20 +399,6 @@
     "link": "https://criticalhits.com.br/games/honkai-star-rail-recebe-atualizacao-4-8-a-meia-noite-de-23-de-dezembro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/honkai-star-rail-recebe-atualizacao-4-8-a-meia-noite-de-23-de-dezembro-featured.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6534,
-    "title": "Divinity: Original Sin II recebe multiplayer entre PS4 e PS5 via atualização",
-    "excerpt": "A Larian Studios anunciou que uma atualização foi lançada para Divinity: Original Sin II no PS4 e PS5 (Switch e Switch 2 também) que permite o multiplayer entre gerações.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T00:51:01.000Z",
-    "link": "https://psxbrasil.com.br/divinity-original-sin-ii-recebe-multiplayer-entre-ps4-e-ps5-via-atualizacao",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/02/divinityoriginalsin2.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3458,7 +3472,7 @@
     "published_at": "2026-12-19T20:08:40.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/vingadores-guerras-secretas-pode-gravar-cenas-na-espanha-em-fevereiro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-guerras-secretas-pode-gravar-cenas-na-espanha-em-fevereiro-featured.webp",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3519,20 +3533,6 @@
     "has_summary": true,
     "has_gallery": false,
     "video_id": "Y8x_j-h_i3g"
-  },
-  {
-    "id": 5646,
-    "title": "Yokoyama pede desculpas por declarações polêmicas sobre o público feminino",
-    "excerpt": "Chefe do RGG Studio reafirma que os jogos continuarão voltados ao público masculino adulto.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T17:45:20.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/yokoyama-desculpas-publico-feminino",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/yokoyama-like-a-dragon-desculpas-publico-feminino-2.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Games",
