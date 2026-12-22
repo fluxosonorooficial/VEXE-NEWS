@@ -3761,5 +3761,47 @@
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230960/library_hero.jpg",
     "has_body": true,
     "has_summary": true
+  },
+  {
+    "id": 6687,
+    "title": "Modders de Crusader Kings 3 protestam contra uso de IA pela Paradox e prometem não usar a tecnologia",
+    "excerpt": "Equipes de mods populares de Crusader Kings 3 anunciaram que não vão usar IA generativa nos projetos, depois da polêmica com a expansão Silk and Silver.",
+    "summary": "Equipes responsáveis por mods de conversão total de Crusader Kings 3, como A Game of Thrones, Thedas at War e Elder Kings, se posicionaram contra o uso de IA generativa pela Paradox na expansão Silk and Silver. Segundo a IGN, os grupos prometeram não usar a tecnologia nos próprios projetos e, em alguns casos, substituir conteúdo de DLC gerado por IA por trabalho humano. As decisões variam: A Game of Thrones e Thedas at War pretendem continuar compatibilizando os mods com atualizações futuras, enquanto Elder Kings 2 fará isso pela última vez com Silk and Silver. A IGN também relata que o CEO da Paradox, Fredrik Wester, afirmou que o uso de IA se tornou obrigatório para os desenvolvedores da empresa.",
+    "key_points": [
+      "Mods A Game of Thrones, Thedas at War e Elder Kings se posicionaram contra o uso de IA generativa pela Paradox",
+      "Equipes prometeram não usar IA nos projetos e, em alguns casos, substituir conteúdo de DLC por trabalho humano",
+      "Elder Kings 2 será compatibilizado com Silk and Silver pela última vez, sem atualizações para DLCs futuras",
+      "Segundo a IGN, o CEO Fredrik Wester afirmou que o uso de IA se tornou obrigatório na Paradox"
+    ],
+    "body": "Equipes de mods populares de Crusader Kings 3 se posicionaram publicamente contra o uso de IA generativa pela Paradox. Segundo a IGN, a reação veio depois de vir à tona, no início deste mês, que a expansão Silk and Silver usou a tecnologia de forma intensa. A empresa teria confirmado depois que adotou a IA também em outros jogos, e a falta de divulgação prévia aumentou a reação negativa de parte da comunidade.\n\nUm dos projetos citados é A Game of Thrones, mod que transforma Crusader Kings 3 em um RPG de estratégia ambientado em Westeros. Questionada por um fã sobre os planos futuros, a equipe respondeu que mantém a política de não usar IA na criação do mod e que pretende continuar o trabalho de compatibilidade com as DLCs recentes, ainda que em ritmo lento.\n\nA equipe de Thedas at War, mod centrado no universo de Dragon Age, disse valorizar a integridade do trabalho humano e demonstrou decepção com a decisão da Paradox e com a demora na divulgação do uso de IA. O grupo decidiu continuar atualizando o mod para funcionar com versões futuras do jogo, mas prometeu substituir conteúdo de DLC gerado por IA por trabalho humano sempre que possível.\n\nJá a equipe de Elder Kings, baseada em The Elder Scrolls, tomou uma decisão mais dura. Elder Kings 2 ainda será compatibilizado com Silk and Silver, porque a maior parte do trabalho já estava feita antes da revelação, mas essa será a última atualização desse tipo. Segundo a IGN, o grupo já planeja remover o conteúdo gerado por IA e substituí-lo por material escrito por humanos, sem atualizações para DLCs futuras.\n\nA IGN relata ainda que fãs elogiaram as equipes nos Discords de modding, em fóruns e nas redes sociais. Do outro lado, o CEO da Paradox, Fredrik Wester, afirmou que a empresa tornou o uso de IA obrigatório para seus desenvolvedores, o que, na avaliação da publicação, torna improvável uma reversão da política.\n\nFonte de origem: IGN.",
+    "category": "Games",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/library_hero.jpg",
+    "link": "https://www.ign.com/articles/crusader-kings-3-overhaul-devs-no-ai",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-22T18:17:02Z",
+    "has_body": true,
+    "has_summary": true
+  },
+  {
+    "id": 6688,
+    "title": "Autor de clone feito com ChatGPT diz que quis dar lição em dev indie que passou cinco anos criando jogo de corrida",
+    "excerpt": "O desenvolvedor de SPGP Super Polygon Grand Prix disse que vai deixar a indústria depois de ver o jogo clonado com ChatGPT, e o autor do clone se pronunciou.",
+    "summary": "Rozz Games, desenvolvedor do jogo de corrida SPGP Super Polygon Grand Prix, afirmou que decidiu deixar a indústria depois que o projeto, feito ao longo de cinco anos sem IA, foi clonado com o ChatGPT. Segundo a IGN, o clone tinha apenas três das 48 pistas e quatro dos 75 carros do original. O autor do clone, conhecido como drhalto, disse que usou apenas um vídeo de oito segundos, sem baixar o jogo ou o código, e que a geração levou cerca de 30 minutos e custou 4,62 dólares em tokens. Ele afirmou que a intenção era mostrar ao desenvolvedor que a postura contra IA prejudicava o próprio trabalho, negou motivação por lucro ou ciúme e pediu desculpas por ter ferido sentimentos.",
+    "key_points": [
+      "Rozz Games passou cinco anos desenvolvendo SPGP Super Polygon Grand Prix sem usar IA",
+      "Segundo o desenvolvedor, o clone tinha três das 48 pistas e quatro dos 75 carros do jogo original",
+      "O autor do clone disse ter usado um vídeo de oito segundos, cerca de 30 minutos e 4,62 dólares em tokens",
+      "Rozz Games afirmou que decidiu deixar a indústria após o episódio e os ataques recebidos"
+    ],
+    "body": "Um desenvolvedor indie afirmou que vai deixar a indústria depois de ver o próprio jogo clonado com o ChatGPT. Segundo a IGN, Rozz Games passou cinco anos desenvolvendo SPGP Super Polygon Grand Prix, jogo de corrida em estilo low-poly, e havia publicado que tinha orgulho de ter feito o projeto sem usar IA. A publicação recebeu apoio de outros desenvolvedores, mas também chamou a atenção de um usuário conhecido como drhalto.\n\nDe acordo com Rozz Games, drhalto criou um clone a partir de vídeos do jogo e enviou uma mensagem questionando por que o desenvolvedor tinha gasto cinco anos no projeto. O clone, ainda segundo Rozz, era bem menor que o original: tinha três das 48 pistas e quatro dos 75 carros, sem o sistema de clima do jogo e com problemas de física e de oponentes controlados pelo computador.\n\nDrhalto se pronunciou no LinkedIn e negou que a motivação tenha sido lucro ou ciúme. No comunicado citado pela IGN, ele disse que não baixou o jogo nem o código-fonte, apenas um vídeo de oito segundos, e que pediu ao ChatGPT um jogo de corrida low-poly com recursos próprios, usando ferramentas de som e de geração 3D. Segundo ele, a geração levou cerca de 30 minutos, custou 4,62 dólares em tokens e foi publicada no GitHub como prova de conceito.\n\nEle afirmou ainda que o objetivo era mostrar a Rozz Games que a postura contra a IA prejudicava o próprio desenvolvedor, argumentando que a tecnologia já existe e que outras pessoas vão usá-la. Drhalto pediu desculpas se feriu sentimentos, mas manteve a posição de que quis ensinar uma lição. No mesmo texto, ele acusou Rozz de incentivar assédio ao divulgar seu perfil, acusação que a IGN apresenta como parte do comunicado dele.\n\nRozz Games disse ter recebido uma enxurrada de ataques da comunidade favorável à IA depois de reclamar do clone. Segundo a IGN, a combinação do episódio com os ataques levou o desenvolvedor a decidir abandonar o desenvolvimento de jogos.\n\nFonte de origem: IGN.",
+    "category": "Games",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2459860/library_hero.jpg",
+    "link": "https://www.ign.com/articles/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes-says-he-wanted-to-teach-him-a-lesson-for-being-anti-ai",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-22T18:17:02Z",
+    "has_body": true,
+    "has_summary": true
   }
 ]
