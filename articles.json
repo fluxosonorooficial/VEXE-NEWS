@@ -1,5 +1,75 @@
 [
   {
+    "id": 6687,
+    "title": "Modders de Crusader Kings 3 protestam contra uso de IA pela Paradox e prometem não usar a tecnologia",
+    "excerpt": "Equipes de mods populares de Crusader Kings 3 anunciaram que não vão usar IA generativa nos projetos, depois da polêmica com a expansão Silk and Silver.",
+    "category": "Games",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/library_hero.jpg",
+    "link": "https://www.ign.com/articles/crusader-kings-3-overhaul-devs-no-ai",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-22T18:17:02Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6688,
+    "title": "Autor de clone feito com ChatGPT diz que quis dar lição em dev indie que passou cinco anos criando jogo de corrida",
+    "excerpt": "O desenvolvedor de SPGP Super Polygon Grand Prix disse que vai deixar a indústria depois de ver o jogo clonado com ChatGPT, e o autor do clone se pronunciou.",
+    "category": "Games",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2459860/library_hero.jpg",
+    "link": "https://www.ign.com/articles/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes-says-he-wanted-to-teach-him-a-lesson-for-being-anti-ai",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-22T18:17:02Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6689,
+    "title": "Final Fantasy VII Revelation vira capa da próxima Game Informer",
+    "excerpt": "Final Fantasy VII Revelation será destaque da próxima edição da Game Informer, que prepara uma edição especial com mais de 130 páginas. A revista também confirmou que o jogo chega em 8 de abril de 2027.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T18:05:53.000Z",
+    "link": "https://criticalhits.com.br/games/final-fantasy-vii-revelation-vira-capa-da-proxima-game-informer",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/final-fantasy-vii-revelation-vira-capa-da-proxima-game-informer-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6691,
+    "title": "GTA 6 transforma cobertura de luxo em símbolo de falta de liberdade",
+    "excerpt": "A cobertura de luxo de GTA 6 oferece a Jason e Lucia tudo o que um jogador poderia desejar, mas também os mantém presos a uma missão.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T18:01:45.000Z",
+    "link": "https://criticalhits.com.br/games/gta-6-transforma-cobertura-de-luxo-em-simbolo-de-falta-de-liberdade",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gta-6-transforma-cobertura-de-luxo-em-simbolo-de-falta-de-liberdade-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6693,
+    "title": "Final Fantasy VII Revelation é capa da próxima Game Informer",
+    "excerpt": "A Game Informer anunciou que Final Fantasy VII Revelation é a matéria de capa da próxima edição da revista.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T17:54:57.000Z",
+    "link": "https://psxbrasil.com.br/final-fantasy-vii-revelation-e-capa-da-proxima-game-informer",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/ffgi3.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6679,
     "title": "Dying Light: The Beast era “300% diferente” nos planos originais",
     "excerpt": "Diretor do jogo explica que o conteúdo tinha outro protagonista",
@@ -26,7 +96,13 @@
     "has_body": true,
     "video_id": "11xwP8pDCL4",
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/video-dos-bastidores-de-tomb-raider-legacy-of-atlantis-focado-na-camada-narrativa"
+      }
+    ]
   },
   {
     "id": 6681,
@@ -2001,21 +2077,6 @@
     "has_gallery": false
   },
   {
-    "id": 6343,
-    "title": "Vídeo dos bastidores de Tomb Raider: Legacy of Atlantis focado na camada narrativa",
-    "excerpt": "A Crystal Dynamics e a Flying Wild Hog divulgaram um novo vídeo dos bastidores de Tomb Raider: Legacy of Atlantis focado na camada narrativa.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T17:48:47.000Z",
-    "link": "https://psxbrasil.com.br/video-dos-bastidores-de-tomb-raider-legacy-of-atlantis-focado-na-camada-narrativa",
-    "image": "https://i.ytimg.com/vi/_UyYpUaD7ss/maxresdefault.jpg",
-    "has_body": false,
-    "video_id": "_UyYpUaD7ss",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 6345,
     "title": "Ahsoka: clipe da 2ª temporada revive a era Clone Wars",
     "excerpt": "Prévia divulgada pelo Disney+ mostra Anakin Skywalker e uma jovem Ahsoka Tano em combate contra um...",
@@ -3525,34 +3586,6 @@
     "published_at": "2026-12-20T16:42:22.000Z",
     "link": "https://criticalhits.com.br/games/phantasy-star-levou-um-rpg-espacial-ao-master-system",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/phantasy-star-levou-um-rpg-espacial-ao-master-system-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5853,
-    "title": "10 Frases de Chainsaw Man Mais Marcantes e o Que Elas Revelam",
-    "excerpt": "As frases de Chainsaw Man mostram como a obra de Tatsuki Fujimoto mistura humor absurdo, violência e reflexões sobre desejos, perdas e liberdade.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-20T16:26:04.000Z",
-    "link": "https://criticalhits.com.br/anime/10-frases-de-chainsaw-man-mais-marcantes-e-o-que-elas-revelam",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-frases-de-chainsaw-man-mais-marcantes-e-o-que-elas-revelam-9.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5842,
-    "title": "Quarto do Pânico é indicado ao Rose d’Or Latinos 2027",
-    "excerpt": "Com Isis Valverde no papel principal, Quarto do Pânico concorre ao Rose d’Or Latinos 2027.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-20T16:18:13.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/quarto-do-panico-e-indicado-ao-rose-dor-latinos-2027",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/quarto-do-panico-e-indicado-ao-rose-dor-latinos-2027-featured.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
