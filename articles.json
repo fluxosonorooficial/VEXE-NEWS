@@ -15,6 +15,20 @@
     "has_gallery": false
   },
   {
+    "id": 6668,
+    "title": "A Vida Por Um Sonho: crítica aponta um dos filmes do ano",
+    "excerpt": "Drama esportivo com o astro de Superman estreia nos Estados Unidos no dia de Natal. Primeira...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-22T17:00:43.000Z",
+    "link": "https://www.einerd.com/a-vida-por-um-sonho-critica-david-corenswet",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/12/A-Vida-Por-Um-Sonho-data-de-estreia-do-filme-nos-cinemas-e-trailer-oficial.webp",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6658,
     "title": "A história do primeiro vídeo brasileiro de Minecraft no YouTube",
     "excerpt": "Jogo foi lançado em 2009 Este conteúdo foi feito em parceria com o Xbox Wire Brasil. Alguns anos atrás, os conteúdos sobre Minecraft alcançam 1 trilhão de visualizações no YouTube mundialmente.",
@@ -40,7 +54,13 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/cyberpunk-2077-640x400.webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-por-menos-de-15-reais-fim-de-ano"
+      }
+    ]
   },
   {
     "id": 6663,
@@ -142,20 +162,6 @@
     "has_gallery": false
   },
   {
-    "id": 6666,
-    "title": "Desenvolvedores japoneses escolhem Zelda: Ocarina of Time como jogo do ano",
-    "excerpt": "A Famitsu divulgou resultados preliminares do “Prêmio de Jogos Super Populares de 2026” (“Super Popular Game Awards 2026”), revelando os 5 melhores jogos do ano e destacando que The Legend of Zelda: Ocarina of Time.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T15:49:45.000Z",
-    "link": "https://psxbrasil.com.br/desenvolvedores-japoneses-escolhem-zelda-ocarina-of-time-como-jogo-do-ano",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/GTA-Zelda.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 6636,
     "title": "Nintendo presta homenagem a Sam Neill após trailer de Zelda",
     "excerpt": "A Nintendo prestou homenagem a Sam Neill após a divulgação do trailer do filme de The Legend of Zelda.",
@@ -194,6 +200,21 @@
     "link": "https://meups.com.br/noticias/tales-of-eternia-remastered-update-power-saver-ps5",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/Tales-of-Eternia-Remastered.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6678,
+    "title": "Os 10 piores jogos de 2026 segundo o Metacritic; veja a lista completa",
+    "excerpt": "Os 10 piores jogos de 2026 segundo o Metacritic; veja a lista completa O Metacritic divulgou nesta terça-feira (22) sua lista dos piores jogos de 2026, algo que muitos jogadores aguardam a cada decepção nos videogames.",
+    "source": "Canaltech",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T15:26:00.000Z",
+    "link": "https://canaltech.com.br/games/os-10-piores-jogos-de-2026-segundo-o-metacritic-veja-a-lista-completa",
+    "image": "https://tl.ctcdn.com.br/XDbwSCz4yflQRtSOgZ-Vkw6aGXE=/1200x675/smart/filters:format(webp):quality(85)/3216d5ac-b43e-4e12-bdaa-43bdc22f3974.jpg",
+    "has_body": true,
+    "video_id": "KtxiiD3IyAo",
     "has_summary": true,
     "has_gallery": false
   },
@@ -1202,20 +1223,6 @@
     "published_at": "2026-12-22T01:39:04.000Z",
     "link": "https://criticalhits.com.br/anime/dragon-ball-resgata-arte-da-forca-ginyu-criada-por-akira-toriyama",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dragon-ball-resgata-arte-da-forca-ginyu-criada-por-akira-toriyama-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6446,
-    "title": "Jogos de PC por menos de R$ 15 em oferta de fim de ano; até 95% de desconto",
-    "excerpt": "Os interessados podem aproveitar as ofertas para grandes jogos na Promoção de Fim de Ano da Epic Games por tempo limitado",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-22T01:24:58.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-por-menos-de-15-reais-fim-de-ano",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2025/09/control-ultimate-edition-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3532,7 +3539,7 @@
     "published_at": "2026-12-20T16:13:11.000Z",
     "link": "https://criticalhits.com.br/anime/masashi-kishimoto-retoma-manga-de-naruto-apesar-de-problemas-de-saude",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/masashi-kishimoto-retoma-manga-de-naruto-apesar-de-problemas-de-saude-featured.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
