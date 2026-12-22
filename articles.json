@@ -11,6 +11,26 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-melhores-jogos-de-sobrevivencia-em-mundo-aberto-de-todos-os-tempos-featured.jpg",
     "has_body": true,
     "has_summary": true,
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/os-10-melhores-jogos-distopicos-de-todos-os-tempos"
+      }
+    ]
+  },
+  {
+    "id": 6526,
+    "title": "The Elder Scrolls 6 dificilmente superará o legado de Skyrim",
+    "excerpt": "O legado de Skyrim pode ser um obstáculo para The Elder Scrolls 6 antes mesmo de o novo jogo chegar às lojas: o capítulo de 2011 vendeu mais de 65 milhões de cópias e se tornou a principal referência da franquia para.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T07:15:15.000Z",
+    "link": "https://criticalhits.com.br/games/the-elder-scrolls-6-dificilmente-superara-o-legado-de-skyrim",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/07/the-elder-scrolls-6-officially-in-early-development-but-dont_2jvf.jpg",
+    "has_body": true,
+    "has_summary": true,
     "has_gallery": false
   },
   {
@@ -336,6 +356,20 @@
     "link": "https://criticalhits.com.br/games/honkai-star-rail-recebe-atualizacao-4-8-a-meia-noite-de-23-de-dezembro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/honkai-star-rail-recebe-atualizacao-4-8-a-meia-noite-de-23-de-dezembro-featured.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6529,
+    "title": "Divinity: Original Sin II recebe multiplayer entre PS4 e PS5 via atualização",
+    "excerpt": "A Larian Studios anunciou que uma atualização foi lançada para Divinity: Original Sin II no PS4 e PS5 (Switch e Switch 2 também) que permite o multiplayer entre gerações.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T00:51:01.000Z",
+    "link": "https://psxbrasil.com.br/divinity-original-sin-ii-recebe-multiplayer-entre-ps4-e-ps5-via-atualizacao",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/02/divinityoriginalsin2.jpg",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -2393,20 +2427,6 @@
     "has_gallery": false
   },
   {
-    "id": 5964,
-    "title": "Os 10 Melhores Jogos Distópicos de Todos os Tempos",
-    "excerpt": "De cidades controladas por regimes autoritários a sociedades destruídas por guerras e desigualdade, os jogos distópicos transformam futuros sombrios em cenários marcantes.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-20T22:26:15.000Z",
-    "link": "https://criticalhits.com.br/games/os-10-melhores-jogos-distopicos-de-todos-os-tempos",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-10-melhores-jogos-distopicos-de-todos-os-tempos-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 5950,
     "title": "DokeV reaparece com novas cenas e janela de lançamento para 2028",
     "excerpt": "A Pearl Abyss voltou a mostrar DokeV com novas cenas de gameplay e confirmou que o jogo continua previsto para chegar em 2028.",
@@ -3496,20 +3516,6 @@
     "link": "https://www.gamevicio.com/noticias/2026/12/yokoyama-desculpas-publico-feminino",
     "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/yokoyama-like-a-dragon-desculpas-publico-feminino-2.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5647,
-    "title": "6 erros que você precisa evitar no competitivo 6v6 de Overwatch",
-    "excerpt": "Quer melhorar no competitivo 6v6 de Overwatch? Conheça seis erros que podem prejudicar suas partidas e saiba como evitá-los.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T17:26:07.000Z",
-    "link": "https://br.ign.com/descontos/158675/6-erros-que-voce-precisa-evitar-no-competitivo-6v6-de-overwatch",
-    "image": "https://sm.ign.com/ign_br/blogroll/b/blizzcon-2/blizzcon-2017-new-overwatch-hero-moira-revealed_uv38.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
