@@ -403,6 +403,20 @@
     "has_gallery": false
   },
   {
+    "id": 6542,
+    "title": "Divinity: Original Sin II recebe multiplayer entre PS4 e PS5 via atualização",
+    "excerpt": "A Larian Studios anunciou que uma atualização foi lançada para Divinity: Original Sin II no PS4 e PS5 (Switch e Switch 2 também) que permite o multiplayer entre gerações.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T00:51:01.000Z",
+    "link": "https://psxbrasil.com.br/divinity-original-sin-ii-recebe-multiplayer-entre-ps4-e-ps5-via-atualizacao",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/02/divinityoriginalsin2.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6440,
     "title": "Veja teaser trailer do traje crossover de Rainbow Six Siege com DOOM",
     "excerpt": "Como anunciado anteriormente, um traje do Doom Slayer de DOOM será lançado para Rainbow Six Siege amanhã, 22 de dezembro. O traje é para o operador Tachanka. Veja o teaser trailer a seguir.",
@@ -3472,7 +3486,7 @@
     "published_at": "2026-12-19T20:08:40.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/vingadores-guerras-secretas-pode-gravar-cenas-na-espanha-em-fevereiro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-guerras-secretas-pode-gravar-cenas-na-espanha-em-fevereiro-featured.webp",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3518,21 +3532,6 @@
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 5725,
-    "title": "GTA 6: a cobertura completa do Flow Games!",
-    "excerpt": "Confira a lista com todas as dezenas de matérias do Flow Games sobre GTA 6",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T18:00:44.000Z",
-    "link": "https://flowgames.gg/gta-6-tudo-sobre-o-jogo-ps5-xbox-series",
-    "image": "https://i.ytimg.com/vi/Y8x_j-h_i3g/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "video_id": "Y8x_j-h_i3g"
   },
   {
     "category": "Games",
