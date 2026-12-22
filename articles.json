@@ -1,5 +1,33 @@
 [
   {
+    "id": 6448,
+    "title": "Cena pós-créditos de Vingadores: Doutor Destino deve chegar a todas as sessões, diz reportagem",
+    "excerpt": "Depois de confirmar que a cena ficaria restrita às sessões Infinity Vision, a Disney teria autorizado os cinemas a exibi-la também nas sessões comuns, segundo fontes de exibição citadas pelo Deadline.",
+    "category": "Games",
+    "image": "https://assets-prd.ignimgs.com/2026/12/18/avengersdoomsday-blogroll-04-1797629431665.jpg",
+    "link": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-now-reportedly-included-in-all-showings-not-just-infinity-vision",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-22T02:14:07Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6449,
+    "title": "Blizzard diz que não tem planos de levar o WoW Token para World of Warcraft Forever",
+    "excerpt": "Referências encontradas nos arquivos do jogo levantaram o receio de uma chegada próxima do item, mas um diretor da Blizzard afirmou que os dados vêm da base de código compartilhada com outras versões de WoW.",
+    "category": "Games",
+    "image": "https://assets-prd.ignimgs.com/2026/09/15/wowoo-1789495563832.png",
+    "link": "https://www.ign.com/articles/no-the-wow-token-isnt-coming-to-world-of-warcraft-forever-not-yet-at-least",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-22T02:14:07Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6444,
     "title": "Os 10 Pokémon do Ash que Deveriam Ter Evoluído, mas Não Evoluíram",
     "excerpt": "Entre os Pokémon do Ash que poderiam ter evoluído durante a jornada, alguns tiveram tempo de sobra para mostrar sua força, enquanto outros chegaram tarde demais para avançar de estágio.",
@@ -10,6 +38,20 @@
     "link": "https://criticalhits.com.br/anime/os-10-pokemon-do-ash-que-deveriam-ter-evoluido-mas-nao-evoluiram",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-10-pokemon-do-ash-que-deveriam-ter-evoluido-mas-nao-evoluiram-featured.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6450,
+    "title": "Felicity Jones entra para o elenco de The Traveler com Chris Pratt",
+    "excerpt": "Felicity Jones se juntou ao elenco de The Traveler, aventura de ficção científica da Paramount Pictures estrelada por Chris Pratt. O filme adapta o romance homônimo de Joseph Eckert e ainda não tem data de lançamento.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-22T01:41:13.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/felicity-jones-entra-para-o-elenco-de-the-traveler-com-chris-pratt",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/felicity-jones-entra-para-o-elenco-de-the-traveler-com-chris-pratt-featured-scaled.jpg",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -66,20 +108,6 @@
     "link": "https://criticalhits.com.br/games/honkai-star-rail-recebe-atualizacao-4-8-a-meia-noite-de-23-de-dezembro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/honkai-star-rail-recebe-atualizacao-4-8-a-meia-noite-de-23-de-dezembro-featured.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6447,
-    "title": "Divinity: Original Sin II recebe multiplayer entre PS4 e PS5 via atualização",
-    "excerpt": "A Larian Studios anunciou que uma atualização foi lançada para Divinity: Original Sin II no PS4 e PS5 (Switch e Switch 2 também) que permite o multiplayer entre gerações.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T00:51:01.000Z",
-    "link": "https://psxbrasil.com.br/divinity-original-sin-ii-recebe-multiplayer-entre-ps4-e-ps5-via-atualizacao",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/02/divinityoriginalsin2.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -779,6 +807,20 @@
     "published_at": "2026-12-21T17:18:40.000Z",
     "link": "https://www.eurogamer.pt/brasileira-furia-cancelada-pela-netflix",
     "image": "https://assetsio.gnwcdn.com/images_3sfyeep.jpeg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6461,
+    "title": "PlayStation apaga post de Natal sobre os jogos da nossa infância",
+    "excerpt": "A conta alemã da PlayStation no X apagou um post de Natal depois de receber críticas sobre o futuro dos jogos em disco.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T16:57:50.000Z",
+    "link": "https://www.eurogamer.pt/playstation-apaga-post-de-natal-sobre-os-jogos-da-nossa-infancia",
+    "image": "https://assetsio.gnwcdn.com/PS5_IQoRxYz.png?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3437,21 +3479,6 @@
     "has_summary": true,
     "has_gallery": false,
     "video_id": "iyuMUGLs--g"
-  },
-  {
-    "id": 5612,
-    "title": "Dino Crisis recebe mod de path tracing que transforma gráficos",
-    "excerpt": "Embora Dino Crisis tenha quase 30 anos, o novo mod de path tracing aprimora absurdamente os gráficos",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T15:00:48.000Z",
-    "link": "https://flowgames.gg/dino-crisis-tera-mod-path-tracing-transforma-graficos",
-    "image": "https://i.ytimg.com/vi/T571EoZxP8g/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "video_id": "T571EoZxP8g"
   },
   {
     "category": "Animes",
