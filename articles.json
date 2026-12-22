@@ -1,14 +1,84 @@
 [
   {
-    "id": 6635,
-    "title": "Desenvolvedores japoneses escolhem Zelda: Ocarina of Time como jogo do ano",
-    "excerpt": "A Famitsu divulgou resultados preliminares do “Prêmio de Jogos Super Populares de 2026” (“Super Popular Game Awards 2026”), revelando os 5 melhores jogos do ano e destacando que The Legend of Zelda: Ocarina of Time.",
-    "source": "PSX Brasil",
+    "id": 6648,
+    "title": "Retroid Pocket Flip 3 aparece com RE: Revelations 2 em suas primeiras imagens reais",
+    "excerpt": "Retroid ainda não revela detalhes de seu próximo portátil para emulação, mas imagens dão dicas interessantes",
+    "source": "Adrenaline",
     "source_br": true,
     "category": "Games",
-    "published_at": "2026-12-22T15:49:45.000Z",
-    "link": "https://psxbrasil.com.br/desenvolvedores-japoneses-escolhem-zelda-ocarina-of-time-como-jogo-do-ano",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/GTA-Zelda.jpg",
+    "published_at": "2026-12-22T16:14:47.000Z",
+    "link": "https://www.adrenaline.com.br/mobile/retroid-pocket-flip-3-aparece-com-re-revelations-2-em-suas-primeiras-imagens-reais",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/retroid-pocket-flip-3-imagens-reais-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6645,
+    "title": "Bungie diz que Marathon teve a maior satisfação dos jogadores após o modo PvE, e pico na Steam passou de 50 mil",
+    "excerpt": "Segundo a Bungie, a atualização Symbiosis, que trouxe o modo PvE Expedition, rendeu a Marathon os maiores índices internos de satisfação, diversão e intenção de recomendação já registrados, acima inclusive do lançamento.",
+    "category": "Games",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-22T16:14:19Z",
+    "link": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/library_hero.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6646,
+    "title": "86,3% dos jogadores da demo de Exodus escolheram o caminho do bem, mostram dados divulgados pela IGN",
+    "excerpt": "Os dados da demo gratuita de Exodus mostram que 86,3% dos jogadores seguiram o caminho Paladin, contra 12,8% que escolheram Immortal e apenas 0,9% que tentaram equilibrar os dois.",
+    "category": "Games",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-22T16:14:19Z",
+    "link": "https://www.ign.com/articles/exodus-demo-player-stats-good-options",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230960/library_hero.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6649,
+    "title": "Gêteá São Paulo recria a capital em jogo grátis para navegador",
+    "excerpt": "Um desenvolvedor brasileiro criou Gêteá São Paulo, um jogo gratuito de mundo aberto que recria os 96 distritos da capital e pode ser explorado direto pelo navegador.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-22T16:12:53.000Z",
+    "link": "https://criticalhits.com.br/games/getea-sao-paulo-recria-a-capital-em-jogo-gratis-para-navegador",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/getea-sao-paulo-recria-a-capital-em-jogo-gratis-para-navegador-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6651,
+    "title": "Futuro CEO da Twitch não quer que o “AI slop” tome conta da plataforma",
+    "excerpt": "Gillett, no entanto, vê com bons olhos o uso de IA nos algoritmos de recomendação.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T16:03:24.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/stephen-gillett-twitch-ia",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/stephen-gillett-twitch-ia-ai-slop.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6652,
+    "title": "Epic Games traz 15 jogos GRÁTIS no fim de 2026; veja lista COMPLETA",
+    "excerpt": "Presentes de final do ano da Epic Games Store continuam e os jogos grátis não param! Veja a lista",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-22T16:00:35.000Z",
+    "link": "https://flowgames.gg/epic-games-traz-16-jogos-gratis-no-fim-de-2026-lista",
+    "image": "https://flowgames.gg/wp-content/uploads/2024/12/Epic-Games-Store-proximo-jogo-misterioso.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -28,30 +98,29 @@
     "has_gallery": false
   },
   {
-    "id": 6642,
-    "title": "Os 10 piores jogos de 2026 segundo o Metacritic; veja a lista completa",
-    "excerpt": "Os 10 piores jogos de 2026 segundo o Metacritic; veja a lista completa O Metacritic divulgou nesta terça-feira (22) sua lista dos piores jogos de 2026, algo que muitos jogadores aguardam a cada decepção nos videogames.",
-    "source": "Canaltech",
+    "id": 6653,
+    "title": "Exploring GTA 6 on Foot",
+    "excerpt": "Confira a matéria completa na fonte original, o link está no final desta página.",
+    "source": "IGN Brasil",
     "source_br": true,
     "category": "Games",
-    "published_at": "2026-12-22T15:26:00.000Z",
-    "link": "https://canaltech.com.br/games/os-10-piores-jogos-de-2026-segundo-o-metacritic-veja-a-lista-completa",
-    "image": "https://tl.ctcdn.com.br/XDbwSCz4yflQRtSOgZ-Vkw6aGXE=/1200x675/smart/filters:format(webp):quality(85)/3216d5ac-b43e-4e12-bdaa-43bdc22f3974.jpg",
-    "has_body": true,
-    "video_id": "KtxiiD3IyAo",
+    "published_at": "2026-12-22T15:47:14.000Z",
+    "link": "https://br.ign.com/grand-theft-auto-vi/158740/exploring-gta-6-on-foot",
+    "image": "https://sm.ign.com/ign_br/gallery/e/exploring-/exploring-gta-6-on-foot_6jwx.jpg",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
   {
-    "id": 6644,
-    "title": "Jogos para Xbox em oferta por menos de R$ 15; até 90% de desconto",
-    "excerpt": "Os interessados já podem aproveitar as ofertas na loja do Xbox por tempo limitado e adquirir os jogos da lista de desejos",
-    "source": "Adrenaline",
+    "id": 6655,
+    "title": "Tales of Eternia Remastered recebe update com modo Power Saver no PS5",
+    "excerpt": "Update ficará disponível para download nesta quarta-feira (23)",
+    "source": "MeuPS",
     "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-22T15:00:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-por-menos-de-r-15-ate-90-de-desconto",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/08/Fatal-Fury-City-of-the-Wolves-revela-Mai-e-sua-data-de-estreia-oficial-640x400.jpg",
+    "category": "Games",
+    "published_at": "2026-12-22T15:47:13.000Z",
+    "link": "https://meups.com.br/noticias/tales-of-eternia-remastered-update-power-saver-ps5",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/Tales-of-Eternia-Remastered.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -223,6 +292,10 @@
       {
         "source": "MeuPS",
         "url": "https://meups.com.br/especiais/os-10-piores-jogos-de-2026-segundo-o-metacritic"
+      },
+      {
+        "source": "Canaltech",
+        "url": "https://canaltech.com.br/games/os-10-piores-jogos-de-2026-segundo-o-metacritic-veja-a-lista-completa"
       }
     ]
   },
@@ -1728,6 +1801,10 @@
       {
         "source": "Adrenaline",
         "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-warner-bros-em-oferta-na-nuuvem-ate-95-de-desconto-11"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-por-menos-de-r-15-ate-90-de-desconto"
       }
     ]
   },
@@ -2375,6 +2452,10 @@
       {
         "source": "GameVicio",
         "url": "https://www.gamevicio.com/noticias/2026/12/zelda-ocarina-of-time-design-industria-games"
+      },
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/desenvolvedores-japoneses-escolhem-zelda-ocarina-of-time-como-jogo-do-ano"
       }
     ]
   },
@@ -3524,48 +3605,6 @@
     "image": "https://i.ytimg.com/vi/HMdg9Q3O2j0/maxresdefault.jpg",
     "has_body": true,
     "video_id": "HMdg9Q3O2j0",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5814,
-    "title": "Detalhes e imagens de Romancing SaGa 3: Destinies United sobre Abyss Gates, War Mode e mais",
-    "excerpt": "A Square Enix divulgou novas informações e imagens de Romancing SaGa 3: Destinies United, apresentando os companheiros de jornada Paul, Tiberius, Zhi Ling, Bai Meiniang, Yang Fan e Rukh, os Four Sinistrals, os Abyss.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-20T13:56:39.000Z",
-    "link": "https://psxbrasil.com.br/detalhes-e-imagens-de-romancing-saga-3-destinies-united-sobre-abyss-gates-war-mode-e-mais",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/Romancing-SaGa-3-Destinies-United_2026_12-18-26_001.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5815,
-    "title": "Os 10 RPGs de PS2 Pouco Conhecidos de Desenvolvedores Famosos",
-    "excerpt": "Na geração do PlayStation 2, grandes estúdios também se aventuraram em RPGs de PS2 que acabaram ofuscados por séries mais populares.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-20T13:56:28.000Z",
-    "link": "https://criticalhits.com.br/games/os-10-rpgs-de-ps2-pouco-conhecidos-de-desenvolvedores-famosos",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-10-rpgs-de-ps2-pouco-conhecidos-de-desenvolvedores-famosos-3.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5792,
-    "title": "Ken Levine resume sua participação em BioShock Remake a 30 minutos de conversa com a 2K",
-    "excerpt": "Criador da franquia afirma não estar diretamente envolvido no desenvolvimento.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-20T13:11:41.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/ken-levine-remake-bioshock",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/ken-levine-remake-bioshock-sem-envolvimento-e1797772267871.jpg",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
