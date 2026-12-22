@@ -1,5 +1,19 @@
 [
   {
+    "id": 6466,
+    "title": "Zelda: A Link to the Past Detonado – Eastern Palace",
+    "excerpt": "Parte 2 do detonado de Zelda: A Link to the Past: Eastern Palace. Confira",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T03:18:10.000Z",
+    "link": "https://criticalhits.com.br/dicas/zelda-a-link-to-the-past-detonado-eastern-palace",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/images-52.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6462,
     "title": "Linux finalmente libera HDMI 2.1 para GPUs AMD e supera antiga limitação para jogos",
     "excerpt": "Kernel Linux 7.4 habilita HDMI 2.1 por padrão em GPUs AMD e amplia suporte a chips Apple M4, Snapdragon X2 e controles do Switch 2!",
@@ -150,20 +164,6 @@
     "link": "https://criticalhits.com.br/games/honkai-star-rail-recebe-atualizacao-4-8-a-meia-noite-de-23-de-dezembro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/honkai-star-rail-recebe-atualizacao-4-8-a-meia-noite-de-23-de-dezembro-featured.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6465,
-    "title": "Divinity: Original Sin II recebe multiplayer entre PS4 e PS5 via atualização",
-    "excerpt": "A Larian Studios anunciou que uma atualização foi lançada para Divinity: Original Sin II no PS4 e PS5 (Switch e Switch 2 também) que permite o multiplayer entre gerações.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T00:51:01.000Z",
-    "link": "https://psxbrasil.com.br/divinity-original-sin-ii-recebe-multiplayer-entre-ps4-e-ps5-via-atualizacao",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/02/divinityoriginalsin2.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -863,6 +863,20 @@
     "published_at": "2026-12-21T17:18:40.000Z",
     "link": "https://www.eurogamer.pt/brasileira-furia-cancelada-pela-netflix",
     "image": "https://assetsio.gnwcdn.com/images_3sfyeep.jpeg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6477,
+    "title": "PlayStation apaga post de Natal sobre os jogos da nossa infância",
+    "excerpt": "A conta alemã da PlayStation no X apagou um post de Natal depois de receber críticas sobre o futuro dos jogos em disco.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-21T16:57:50.000Z",
+    "link": "https://www.eurogamer.pt/playstation-apaga-post-de-natal-sobre-os-jogos-da-nossa-infancia",
+    "image": "https://assetsio.gnwcdn.com/PS5_IQoRxYz.png?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3460,20 +3474,6 @@
     "published_at": "2026-12-19T16:00:35.000Z",
     "link": "https://flowgames.gg/epic-games-traz-16-jogos-gratis-no-fim-de-2026-lista",
     "image": "https://flowgames.gg/wp-content/uploads/2024/12/Epic-Games-Store-proximo-jogo-misterioso.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5615,
-    "title": "5 RPGs Mais Próximos da Fórmula de Dragon Age: Origins",
-    "excerpt": "Jogadores que procuram RPGs com a fórmula de Dragon Age: Origins encontram cinco opções que combinam combate tático, companheiros marcantes e escolhas com consequências.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-19T15:57:11.000Z",
-    "link": "https://criticalhits.com.br/games/5-rpgs-mais-proximos-da-formula-de-dragon-age-origins",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/5-rpgs-mais-proximos-da-formula-de-dragon-age-origins-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
