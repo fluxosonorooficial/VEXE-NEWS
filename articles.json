@@ -1,5 +1,61 @@
 [
   {
+    "id": 6762,
+    "title": "Marvel pode desenvolver Homem de Ferro 4 com Robert Downey Jr., diz rumor",
+    "excerpt": "Homem de Ferro 4 pode estar nos planos da Marvel, com Robert Downey Jr. em negociações para voltar ao papel de Tony Stark, segundo um rumor atribuído ao insider Jeff Sneider.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-22T23:40:44.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/marvel-pode-desenvolver-homem-de-ferro-4-com-robert-downey-jr-diz-rumor",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/marvel-pode-desenvolver-homem-de-ferro-4-com-robert-downey-jr-diz-rumor-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6763,
+    "title": "GTA 6 pode ter cortado mais de 500 músicas da trilha sonora",
+    "excerpt": "Um datamine de GTA 6 encontrou espaço para mais de 500 músicas que não aparecem na trilha sonora do jogo.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T23:39:33.000Z",
+    "link": "https://criticalhits.com.br/games/gta-6-pode-ter-cortado-mais-de-500-musicas-da-trilha-sonora",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gta-6-pode-ter-cortado-mais-de-500-musicas-da-trilha-sonora-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6764,
+    "title": "As 8 Colaborações e Skins de Fortnite no Winterfest 2026",
+    "excerpt": "Fortnite já recebeu uma série de novidades para o Winterfest 2026, incluindo roupas de Teen Titans, Smiling Friends e Family Guy.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T23:32:52.000Z",
+    "link": "https://criticalhits.com.br/games/as-8-colaboracoes-e-skins-de-fortnite-no-winterfest-2026",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-8-colaboracoes-e-skins-de-fortnite-no-winterfest-2026-featured-scaled.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6765,
+    "title": "Jeff, de Marvel Rivals, deve aparecer em Guerras Secretas",
+    "excerpt": "Atualização nos perfis oficiais da Marvel coloca o tubarãozinho entre os heróis levados ao Battleworld. O...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T23:15:00.000Z",
+    "link": "https://www.einerd.com/jeff-tubarao-terrestre-vingadores-guerras-secretas",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/12/vingadores-guerras-secretas.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6750,
     "title": "Sonic leva coleção de aniversário de 35 anos à loja online",
     "excerpt": "A coleção de aniversário de 35 anos de Sonic the Hedgehog chegou à loja online da Kadokawa, ampliando o acesso a produtos que antes eram vendidos apenas durante uma exposição em Tóquio.",
@@ -40,7 +96,17 @@
     "has_body": true,
     "video_id": "11xwP8pDCL4",
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/gameplay-exclusivo-de-tomb-raider-legacy-of-atlantis"
+      },
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/video-dos-bastidores-de-tomb-raider-legacy-of-atlantis-focado-na-camada-narrativa"
+      }
+    ]
   },
   {
     "id": 6755,
@@ -498,20 +564,6 @@
     "has_gallery": false
   },
   {
-    "id": 6761,
-    "title": "Final Fantasy VII Revelation é a capa da nova edição da Game Informer e ganha imagem",
-    "excerpt": "Terceira parte do remake de Final Fantasy VII deve receber novidades nos próximos dias",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T18:45:26.000Z",
-    "link": "https://meups.com.br/noticias/final-fantasy-vii-revelation-capa-game-informer-imagem",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/Final-Fantasy-VII.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 6703,
     "title": "VOLTOU PARA O NATAL: cupom exclusivo de 8% do PSX Brasil nos Gift Cards da Hype Games",
     "excerpt": "",
@@ -633,27 +685,6 @@
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 6680,
-    "title": "Gameplay exclusivo de Tomb Raider: Legacy of Atlantis mostra mais da Grécia",
-    "excerpt": "Uma olhadinha mais de perto no Palácio do Rei Midas",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T17:32:40.000Z",
-    "link": "https://meups.com.br/noticias/gameplay-exclusivo-de-tomb-raider-legacy-of-atlantis",
-    "image": "https://i.ytimg.com/vi/11xwP8pDCL4/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "11xwP8pDCL4",
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "PSX Brasil",
-        "url": "https://psxbrasil.com.br/video-dos-bastidores-de-tomb-raider-legacy-of-atlantis-focado-na-camada-narrativa"
-      }
-    ]
   },
   {
     "id": 6681,
@@ -3405,34 +3436,6 @@
     "published_at": "2026-12-21T11:46:40.000Z",
     "link": "https://www.eurogamer.pt/jogos-de-2026-representam-apenas-10-do-tempo-a-jogar-no-steam",
     "image": "https://assetsio.gnwcdn.com/SteamDB.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6230,
-    "title": "iPhone 16e de 128 GB despenca de preço em oferta de Natal na Amazon",
-    "excerpt": "Smartphone da Apple tem tela OLED de 6,1 polegadas, chip A18 e câmera Fusion de 48 MP",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-21T11:43:27.000Z",
-    "link": "https://br.ign.com/descontos/158691/iphone-16e-de-128-gb-despenca-de-preco-em-oferta-de-natal-na-amazon",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_8gmv.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6232,
-    "title": "É o fim! Destiny Rising anuncia encerramento dos servidores em 2027",
-    "excerpt": "Compras in-game e novos cadastros foram encerrados ontem (20)",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T11:32:09.000Z",
-    "link": "https://flowgames.gg/e-o-fim-destiny-rising-sera-encerrado-em-2027",
-    "image": "https://flowgames.gg/wp-content/uploads/2024/10/image-3-2-2048x1152.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
