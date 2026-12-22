@@ -1,5 +1,33 @@
 [
   {
+    "id": 6524,
+    "title": "10 Melhores Jogos de Sobrevivência em Mundo Aberto de Todos os Tempos",
+    "excerpt": "Os jogos de sobrevivência em mundo aberto transformam a coleta de recursos e a construção de abrigos em parte de uma jornada maior.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T07:19:45.000Z",
+    "link": "https://criticalhits.com.br/games/10-melhores-jogos-de-sobrevivencia-em-mundo-aberto-de-todos-os-tempos",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-melhores-jogos-de-sobrevivencia-em-mundo-aberto-de-todos-os-tempos-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6525,
+    "title": "Remake de Star Wars KOTOR refez todos os diálogos",
+    "excerpt": "Uma das maiores mudanças do remake de Star Wars: Knights of the Old Republic vem na narrativa.",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T07:10:47.000Z",
+    "link": "https://meups.com.br/noticias/remake-de-star-wars-kotor-refez-todos-os-dialogos",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/Star-Wars-Knights-of-the-Old-Republic-Remake-1.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6512,
     "title": "GTA 6 – Como Participar das Lutas Clandestinas",
     "excerpt": "Em GTA 6, você participa das lutas clandestinas na missão do Capítulo 4 Team Building, quando Lucia entra em um ringue subterrâneo. Vencer os confrontos é obrigatório para avançar nessa missão e concluir 100% do jogo.",
@@ -308,20 +336,6 @@
     "link": "https://criticalhits.com.br/games/honkai-star-rail-recebe-atualizacao-4-8-a-meia-noite-de-23-de-dezembro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/honkai-star-rail-recebe-atualizacao-4-8-a-meia-noite-de-23-de-dezembro-featured.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6517,
-    "title": "Divinity: Original Sin II recebe multiplayer entre PS4 e PS5 via atualização",
-    "excerpt": "A Larian Studios anunciou que uma atualização foi lançada para Divinity: Original Sin II no PS4 e PS5 (Switch e Switch 2 também) que permite o multiplayer entre gerações.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T00:51:01.000Z",
-    "link": "https://psxbrasil.com.br/divinity-original-sin-ii-recebe-multiplayer-entre-ps4-e-ps5-via-atualizacao",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/02/divinityoriginalsin2.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -744,22 +758,12 @@
     "image": "https://flowgames.gg/wp-content/uploads/2026/12/1312-Interactive-jogos.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6504,
-    "title": "A 1312 Interactive quer lançar 7 jogos até o meio de 2027!",
-    "excerpt": "Conheça empolgante iniciativa da editora independente 1312 Interactive",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T19:23:17.000Z",
-    "link": "https://flowgames.gg:2083/1312-interactive-quer-lancar-7-jogos-em-2027",
-    "image": "https://flowgames.gg:2083/wp-content/uploads/2026/12/1312-Interactive-jogos.jpg",
-    "has_body": true,
-    "has_summary": true,
     "has_gallery": false,
     "also_in": [
+      {
+        "source": "Flow Games",
+        "url": "https://flowgames.gg:2083/1312-interactive-quer-lancar-7-jogos-em-2027"
+      },
       {
         "source": "Flow Games",
         "url": "https://flowgames.gg/1312-interactive-quer-lancar-7-jogos-em-2027"
