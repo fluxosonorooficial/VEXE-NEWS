@@ -1,5 +1,33 @@
 [
   {
+    "id": 6624,
+    "title": "Yakuza Kiwami 3 & Dark Ties Review Screens",
+    "excerpt": "Confira a matéria completa na fonte original, o link está no final desta página.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Reviews",
+    "published_at": "2026-12-22T14:59:58.000Z",
+    "link": "https://br.ign.com/yakuza-kiwami-3-dark-ties/158732/yakuza-kiwami-3-dark-ties-review-screens",
+    "image": "https://sm.ign.com/ign_br/gallery/y/yakuza-kiw/yakuza-kiwami-3-dark-ties-review-screens_v99z.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6629,
+    "title": "Menino ou menina? GTA VI está sendo jogado em um teste de gravidez",
+    "excerpt": "Você não leu errado: um desenvolvedor passou dois dias tentando usar a tela de um teste de gravidez para jogar o game",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T14:34:58.000Z",
+    "link": "https://meups.com.br/noticias/menino-ou-menina-gta-vi-teste-de-gravidez",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/GTA-VI-14.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "title": "Filme de Zelda ganha primeiro trailer e revela Ganondorf, Impa e Rei Rhoam",
     "excerpt": "A Nintendo exibiu as primeiras imagens do filme live-action de The Legend of Zelda em um Direct dedicado, com estreia marcada para 30 de abril de 2027.",
     "category": "Filmes",
@@ -125,7 +153,21 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/10-melhores-jogos-pc-2026-metacritic-ranking-notas-12-640x400.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/10-melhores-jogos-de-sobrevivencia-em-mundo-aberto-de-todos-os-tempos"
+      },
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/os-10-melhores-jogos-distopicos-de-todos-os-tempos"
+      },
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/especiais/os-10-piores-jogos-de-2026-segundo-o-metacritic"
+      }
+    ]
   },
   {
     "id": 6604,
@@ -170,15 +212,15 @@
     "has_gallery": false
   },
   {
-    "id": 6622,
-    "title": "The Elder Scrolls 6 em 2028? Jason Schreier ironiza a possibilidade no Discord",
-    "excerpt": "Segundo o jornalista, lançar o RPG em 2028 seria apenas um desejo da Microsoft.",
-    "source": "GameVicio",
+    "id": 6634,
+    "title": "Jogos da Warner Bros. em oferta na Nuuvem; até 95% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
     "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T12:52:16.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/the-elder-scrolls-6-2028-schreier",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/schreier-elder-scrolls-6-nao-sai-2028.jpg",
+    "category": "Ofertas",
+    "published_at": "2026-12-22T13:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-warner-bros-em-oferta-na-nuuvem-ate-95-de-desconto-11",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/01/mortal-kombat-conjunto-deus-ancestral-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -671,26 +713,6 @@
     "id": 6530,
     "published_at": "2026-12-22T08:14:11Z",
     "has_gallery": false
-  },
-  {
-    "id": 6524,
-    "title": "10 Melhores Jogos de Sobrevivência em Mundo Aberto de Todos os Tempos",
-    "excerpt": "Os jogos de sobrevivência em mundo aberto transformam a coleta de recursos e a construção de abrigos em parte de uma jornada maior.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T07:19:45.000Z",
-    "link": "https://criticalhits.com.br/games/10-melhores-jogos-de-sobrevivencia-em-mundo-aberto-de-todos-os-tempos",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-melhores-jogos-de-sobrevivencia-em-mundo-aberto-de-todos-os-tempos-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/games/os-10-melhores-jogos-distopicos-de-todos-os-tempos"
-      }
-    ]
   },
   {
     "id": 6526,
@@ -1400,21 +1422,6 @@
     "has_body": true,
     "has_summary": true,
     "published_at": "2026-12-21T20:14:56Z",
-    "has_gallery": false
-  },
-  {
-    "id": 6371,
-    "title": "Os 10 piores jogos de 2026, segundo o Metacritic",
-    "excerpt": "Entre survival horrors e jogos de ação, Metacritic lista os desastres de 2026",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T19:43:02.000Z",
-    "link": "https://meups.com.br/especiais/os-10-piores-jogos-de-2026-segundo-o-metacritic",
-    "image": "https://i.ytimg.com/vi/gS1jiMaZWaQ/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "gS1jiMaZWaQ",
-    "has_summary": true,
     "has_gallery": false
   },
   {
