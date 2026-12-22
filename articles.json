@@ -14,6 +14,20 @@
     "has_gallery": false
   },
   {
+    "id": 6479,
+    "title": "Seu jogo está engasgando? Ferramenta gratuita ajuda a descobrir o motivo",
+    "excerpt": "Stuttometer diagnostica stutter e frame pacing no Windows 10 e 11, grava relatórios JSON e usa 24 MB de RAM no modo CLI!",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T02:59:00.000Z",
+    "link": "https://www.adrenaline.com.br/softwares/seu-jogo-esta-engasgando-ferramenta-gratuita-ajuda-a-descobrir-o-motivo",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2025/08/nova-radeon-rx-9060-e-oficial-mas-so-estara-disponivel-em-sistemas-selecionados-cover-Copia-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6462,
     "title": "Linux finalmente libera HDMI 2.1 para GPUs AMD e supera antiga limitação para jogos",
     "excerpt": "Kernel Linux 7.4 habilita HDMI 2.1 por padrão em GPUs AMD e amplia suporte a chips Apple M4, Snapdragon X2 e controles do Switch 2!",
@@ -164,6 +178,20 @@
     "link": "https://criticalhits.com.br/games/honkai-star-rail-recebe-atualizacao-4-8-a-meia-noite-de-23-de-dezembro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/honkai-star-rail-recebe-atualizacao-4-8-a-meia-noite-de-23-de-dezembro-featured.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6480,
+    "title": "Divinity: Original Sin II recebe multiplayer entre PS4 e PS5 via atualização",
+    "excerpt": "A Larian Studios anunciou que uma atualização foi lançada para Divinity: Original Sin II no PS4 e PS5 (Switch e Switch 2 também) que permite o multiplayer entre gerações.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T00:51:01.000Z",
+    "link": "https://psxbrasil.com.br/divinity-original-sin-ii-recebe-multiplayer-entre-ps4-e-ps5-via-atualizacao",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/02/divinityoriginalsin2.jpg",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -863,20 +891,6 @@
     "published_at": "2026-12-21T17:18:40.000Z",
     "link": "https://www.eurogamer.pt/brasileira-furia-cancelada-pela-netflix",
     "image": "https://assetsio.gnwcdn.com/images_3sfyeep.jpeg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6477,
-    "title": "PlayStation apaga post de Natal sobre os jogos da nossa infância",
-    "excerpt": "A conta alemã da PlayStation no X apagou um post de Natal depois de receber críticas sobre o futuro dos jogos em disco.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T16:57:50.000Z",
-    "link": "https://www.eurogamer.pt/playstation-apaga-post-de-natal-sobre-os-jogos-da-nossa-infancia",
-    "image": "https://assetsio.gnwcdn.com/PS5_IQoRxYz.png?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3289,7 +3303,7 @@
     "published_at": "2026-12-19T20:08:40.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/vingadores-guerras-secretas-pode-gravar-cenas-na-espanha-em-fevereiro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-guerras-secretas-pode-gravar-cenas-na-espanha-em-fevereiro-featured.webp",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3462,20 +3476,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Until Dawn 2 troca de estúdio e aposta em caçadores de fantasmas farsantes",
-    "has_gallery": false
-  },
-  {
-    "id": 5718,
-    "title": "Epic Games traz 16 jogos GRÁTIS no fim de 2026; veja lista COMPLETA",
-    "excerpt": "Presentes de final do ano da Epic Games Store continuam e os jogos grátis não param! Veja a lista",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-19T16:00:35.000Z",
-    "link": "https://flowgames.gg/epic-games-traz-16-jogos-gratis-no-fim-de-2026-lista",
-    "image": "https://flowgames.gg/wp-content/uploads/2024/12/Epic-Games-Store-proximo-jogo-misterioso.jpg",
-    "has_body": true,
-    "has_summary": true,
     "has_gallery": false
   },
   {
