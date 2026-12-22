@@ -1,5 +1,19 @@
 [
   {
+    "id": 6462,
+    "title": "Linux finalmente libera HDMI 2.1 para GPUs AMD e supera antiga limitação para jogos",
+    "excerpt": "Kernel Linux 7.4 habilita HDMI 2.1 por padrão em GPUs AMD e amplia suporte a chips Apple M4, Snapdragon X2 e controles do Switch 2!",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T02:33:36.000Z",
+    "link": "https://www.adrenaline.com.br/softwares/linux-finalmente-libera-hdmi-2-1-para-gpus-amd-e-supera-antiga-limitacao-para-jogos",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/linux-finalmente-libera-hdmi-2-1-para-gpus-amd-e-supera-antiga-limitacao-para-jogos-cover-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6448,
     "title": "Cena pós-créditos de Vingadores: Doutor Destino deve chegar a todas as sessões, diz reportagem",
     "excerpt": "Depois de confirmar que a cena ficaria restrita às sessões Infinity Vision, a Disney teria autorizado os cinemas a exibi-la também nas sessões comuns, segundo fontes de exibição citadas pelo Deadline.",
@@ -23,6 +37,20 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "published_at": "2026-12-22T02:14:07Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6463,
+    "title": "Nova IA da OpenAI cria dois jogos em duas semanas e projeta processador do zero",
+    "excerpt": "Voyager dá a parceiros acesso ao GPT-Ada, que projeta chips, jogos 3D e robôs. Entre os parceiros estão AMD, Epic Games e Shopify!",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T02:08:20.000Z",
+    "link": "https://www.adrenaline.com.br/ia/nova-ia-da-openai-cria-dois-jogos-em-duas-semanas-e-projeta-processador-do-zero",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/nova-ia-da-openai-cria-dois-jogos-em-duas-semanas-e-projeta-processador-do-zero-cover-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -70,6 +98,20 @@
     "has_gallery": false
   },
   {
+    "id": 6464,
+    "title": "Dragon Ball resgata arte da Força Ginyu criada por Akira Toriyama",
+    "excerpt": "Dragon Ball voltou a destacar uma arte da Força Ginyu criada por Akira Toriyama.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-22T01:39:04.000Z",
+    "link": "https://criticalhits.com.br/anime/dragon-ball-resgata-arte-da-forca-ginyu-criada-por-akira-toriyama",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dragon-ball-resgata-arte-da-forca-ginyu-criada-por-akira-toriyama-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6446,
     "title": "Jogos de PC por menos de R$ 15 em oferta de fim de ano; até 95% de desconto",
     "excerpt": "Os interessados podem aproveitar as ofertas para grandes jogos na Promoção de Fim de Ano da Epic Games por tempo limitado",
@@ -108,6 +150,20 @@
     "link": "https://criticalhits.com.br/games/honkai-star-rail-recebe-atualizacao-4-8-a-meia-noite-de-23-de-dezembro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/honkai-star-rail-recebe-atualizacao-4-8-a-meia-noite-de-23-de-dezembro-featured.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6465,
+    "title": "Divinity: Original Sin II recebe multiplayer entre PS4 e PS5 via atualização",
+    "excerpt": "A Larian Studios anunciou que uma atualização foi lançada para Divinity: Original Sin II no PS4 e PS5 (Switch e Switch 2 também) que permite o multiplayer entre gerações.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T00:51:01.000Z",
+    "link": "https://psxbrasil.com.br/divinity-original-sin-ii-recebe-multiplayer-entre-ps4-e-ps5-via-atualizacao",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/02/divinityoriginalsin2.jpg",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -807,20 +863,6 @@
     "published_at": "2026-12-21T17:18:40.000Z",
     "link": "https://www.eurogamer.pt/brasileira-furia-cancelada-pela-netflix",
     "image": "https://assetsio.gnwcdn.com/images_3sfyeep.jpeg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6461,
-    "title": "PlayStation apaga post de Natal sobre os jogos da nossa infância",
-    "excerpt": "A conta alemã da PlayStation no X apagou um post de Natal depois de receber críticas sobre o futuro dos jogos em disco.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T16:57:50.000Z",
-    "link": "https://www.eurogamer.pt/playstation-apaga-post-de-natal-sobre-os-jogos-da-nossa-infancia",
-    "image": "https://assetsio.gnwcdn.com/PS5_IQoRxYz.png?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3233,7 +3275,7 @@
     "published_at": "2026-12-19T20:08:40.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/vingadores-guerras-secretas-pode-gravar-cenas-na-espanha-em-fevereiro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-guerras-secretas-pode-gravar-cenas-na-espanha-em-fevereiro-featured.webp",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3435,50 +3477,6 @@
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 5617,
-    "title": "Semana de Natal tem seis lançamentos para PS5; veja a lista",
-    "excerpt": "Apesar de lançamentos menos populares, indústria não tira folga",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Lançamentos",
-    "published_at": "2026-12-19T15:18:55.000Z",
-    "link": "https://meups.com.br/lancamentos/semana-de-natal-tem-seis-lancamentos-para-ps5",
-    "image": "https://i.ytimg.com/vi/3U8V5RcFSqs/maxresdefault.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "video_id": "3U8V5RcFSqs"
-  },
-  {
-    "id": 5609,
-    "title": "The Witcher 3 ganha 18 missões extras com mod gratuito para PC",
-    "excerpt": "Um mod gratuito adiciona 18 missões extras a The Witcher 3: Wild Hunt, mas elas não trazem histórias e atividades inteiramente inéditas.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-19T15:13:43.000Z",
-    "link": "https://criticalhits.com.br/games/the-witcher-3-ganha-18-missoes-extras-com-mod-gratuito-para-pc",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-witcher-3-ganha-18-missoes-extras-com-mod-gratuito-para-pc-featured-scaled.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 5610,
-    "title": "Primeiro trailer de Ultimate Exorcist Kiyoshi",
-    "excerpt": "Como prometido, a TOHO Animation apresentou o primeiro trailer de Ultimate Exorcist Kiyoshi no Jump Festa 2026. Esta é a adaptação anime da mangá de Soichi Usui, um pupilo de Eiichiro Oda, o autor de One Piece.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-19T15:11:20.000Z",
-    "link": "https://www.eurogamer.pt/primeiro-trailer-de-ultimate-exorcist-kiyoshi",
-    "image": "https://assetsio.gnwcdn.com/filters_quality(95)format(webp)-(5).webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false,
-    "video_id": "iyuMUGLs--g"
   },
   {
     "category": "Animes",
