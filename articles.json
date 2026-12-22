@@ -210,6 +210,20 @@
     "has_gallery": false
   },
   {
+    "id": 6507,
+    "title": "Divinity: Original Sin II recebe multiplayer entre PS4 e PS5 via atualização",
+    "excerpt": "A Larian Studios anunciou que uma atualização foi lançada para Divinity: Original Sin II no PS4 e PS5 (Switch e Switch 2 também) que permite o multiplayer entre gerações.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T00:51:01.000Z",
+    "link": "https://psxbrasil.com.br/divinity-original-sin-ii-recebe-multiplayer-entre-ps4-e-ps5-via-atualizacao",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/02/divinityoriginalsin2.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6440,
     "title": "Veja teaser trailer do traje crossover de Rainbow Six Siege com DOOM",
     "excerpt": "Como anunciado anteriormente, um traje do Doom Slayer de DOOM será lançado para Rainbow Six Siege amanhã, 22 de dezembro. O traje é para o operador Tachanka. Veja o teaser trailer a seguir.",
@@ -628,21 +642,13 @@
     "image": "https://flowgames.gg:2083/wp-content/uploads/2026/12/1312-Interactive-jogos.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6373,
-    "title": "A 1312 Interactive quer lançar 7 jogos até o meio de 2027!",
-    "excerpt": "Conheça empolgante iniciativa da editora independente 1312 Interactive",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T19:23:17.000Z",
-    "link": "https://flowgames.gg/1312-interactive-quer-lancar-7-jogos-em-2027",
-    "image": "https://flowgames.gg/wp-content/uploads/2026/12/1312-Interactive-jogos.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Flow Games",
+        "url": "https://flowgames.gg/1312-interactive-quer-lancar-7-jogos-em-2027"
+      }
+    ]
   },
   {
     "id": 6362,
