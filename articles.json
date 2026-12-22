@@ -1,5 +1,33 @@
 [
   {
+    "id": 6543,
+    "title": "Taken já deu o que tinha a dar",
+    "excerpt": "A série Taken está gasta, foi levada à exaustão e o seu futuro não é promissor, de acordo com o ator Liam Neeson.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T10:00:40.000Z",
+    "link": "https://www.eurogamer.pt/taken-ja-deu-o-que-tinha-a-dar",
+    "image": "https://assetsio.gnwcdn.com/liam-neeson-taken.webp?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6544,
+    "title": "Disney esconde orçamento de Vingadores: Doomsday",
+    "excerpt": "Pela primeira vez em 15 anos, a Disney decidiu esconder o orçamento de “Vingadores: Doomsday”, o que está a despertar mais especulação em torno do alegado custo a rondar os $500 milhões.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T09:42:50.000Z",
+    "link": "https://www.eurogamer.pt/disney-esconde-orcamento-de-vingadores-doomsday",
+    "image": "https://assetsio.gnwcdn.com/avengersdoomsday_lob_mas_mob_03.webp?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6536,
     "title": "Vingadores: Doomsday é um filme para provocar reações",
     "excerpt": "“Vingadores: Doomsday” chegou aos cinemas dos Estados Unidos a 18 de dezembro, um momento que mereceu uma mensagem especial dos seus dois realizadores, os irmãos Joe e Anthony Russo, na qual revelam que voltam ao.",
@@ -399,20 +427,6 @@
     "link": "https://criticalhits.com.br/games/honkai-star-rail-recebe-atualizacao-4-8-a-meia-noite-de-23-de-dezembro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/honkai-star-rail-recebe-atualizacao-4-8-a-meia-noite-de-23-de-dezembro-featured.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6542,
-    "title": "Divinity: Original Sin II recebe multiplayer entre PS4 e PS5 via atualização",
-    "excerpt": "A Larian Studios anunciou que uma atualização foi lançada para Divinity: Original Sin II no PS4 e PS5 (Switch e Switch 2 também) que permite o multiplayer entre gerações.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T00:51:01.000Z",
-    "link": "https://psxbrasil.com.br/divinity-original-sin-ii-recebe-multiplayer-entre-ps4-e-ps5-via-atualizacao",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/02/divinityoriginalsin2.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3518,20 +3532,6 @@
     "has_summary": true,
     "has_gallery": false,
     "video_id": "wDcFumpXiOA"
-  },
-  {
-    "id": 5656,
-    "title": "Black Clover marca final da 2ª temporada para 26 de dezembro",
-    "excerpt": "Black Clover exibirá o final da 2ª temporada em 26 de dezembro, no Japão. O episódio 13 encerrará a adaptação do arco do Reino de Espadas, que voltou a levar o anime às telas após cinco anos de espera.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-19T18:23:10.000Z",
-    "link": "https://criticalhits.com.br/anime/black-clover-marca-final-da-2a-temporada-para-26-de-dezembro",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/black-clover-marca-final-da-2a-temporada-para-26-de-dezembro-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Games",
