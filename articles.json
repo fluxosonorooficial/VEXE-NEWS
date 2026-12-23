@@ -1,5 +1,76 @@
 [
   {
+    "id": 7134,
+    "title": "Sekiro anime ganha novo trailer",
+    "excerpt": "Após a passagem pelos cinemas japoneses, o anime “Sekiro: No Defeat” está quase pronto para exibição nas televisões japoneses e serviços de streaming em todo o mundo.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-23T17:50:50.000Z",
+    "link": "https://www.eurogamer.pt/sekiro-anime-ganha-novo-trailer",
+    "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-12-23%2C-a%CC%80s-17.45.34.png?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7135,
+    "title": "Resident Evil 4 (Original) Detonado – Capítulo 1-1: A chegada à vila",
+    "excerpt": "Como sobreviver ao primeiro ataque da vila, pegar a Shotgun, achar os medalhões azuis da fazenda e chegar até Luis.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T17:48:25.000Z",
+    "link": "https://criticalhits.com.br/dicas/resident-evil-4-original-detonado-capitulo-1-1",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/f4d4fd20c956621c4a342a8cade2e366f0e3cd43765bb52eccd0fea32b1606ce.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7137,
+    "title": "Homem de Ferro 4 com Robert Downey Jr.? Rumor agita o MCU",
+    "excerpt": "Conversa de bastidores aponta que o estúdio estaria tocando um novo filme solo do herói em...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T17:20:00.000Z",
+    "link": "https://www.einerd.com/homem-de-ferro-4-com-robert-downey-jr-rumor-agita-o-mcu",
+    "image": "https://www.einerd.com/wp-content/uploads/2024/11/Homem-de-Ferro.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7138,
+    "title": "Produtor de Resident Evil Requiem explica a escolha de Canino para o DLC Ecos de Spencer",
+    "excerpt": "A expansão estreia em 19 de março de 2027 para consoles e PC.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T17:16:38.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/resident-evil-requiem-dlc-echoes-of-spencer",
+    "image": "https://i.ytimg.com/vi/vaRgPK7ZuRs/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "vaRgPK7ZuRs",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7140,
+    "title": "Sozinho em Casa ou Assalto ao Arranha-Céus? O Cinema na Noite de Natal",
+    "excerpt": "O bacalhau já foi, a mesa está cheia de doces e chega o momento clássico de todas as casas: alguém pega no comando da televisão e pergunta o que vamos ver hoje.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T17:08:10.000Z",
+    "link": "https://www.eurogamer.pt/sozinho-em-casa-ou-assalto-ao-arranha-ceus-o-cinema-na-noite-de-natal",
+    "image": "https://assetsio.gnwcdn.com/Eurogamer-Natal.jpeg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7124,
     "title": "CEO da Pearl Abyss revela que estúdio tem 3 ou 4 jogos em desenvolvimento",
     "excerpt": "Um deles pode ser um MMO ambientado no universo de Crimson Desert.",
@@ -28,20 +99,6 @@
     "has_gallery": false
   },
   {
-    "id": 7126,
-    "title": "Jogos de PC por menos de R$ 25 em oferta de fim de ano; até 95% de desconto",
-    "excerpt": "Os interessados podem aproveitar as ofertas para grandes jogos na Promoção de Fim de Ano da Epic Games por tempo limitado",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-23T17:00:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-por-menos-de-r-25-em-oferta-de-fim-de-ano-ate-95-de-desconto",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2025/07/Criador-Dead-Space-Dirigir-Games-The-Callisto-Protocol-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 7127,
     "title": "Novo trailer de gameplay de AfterZero: The Last Drive",
     "excerpt": "A 3DClouds (de Formula Legends) divulgou um novo trailer de gameplay de AfterZero: The Last Drive, jogo single-player de aventura e sobrevivência com foco em narrativa e centrado na condução de veículos.",
@@ -54,7 +111,13 @@
     "has_body": true,
     "video_id": "8YXsJidf5mc",
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/afterzero-the-last-drive-ganha-gameplay"
+      }
+    ]
   },
   {
     "id": 7129,
@@ -95,20 +158,6 @@
     "link": "https://www.einerd.com/rumor-doutor-destino-obsessao-steve-tony-guerras-secretas",
     "image": "https://www.einerd.com/wp-content/uploads/2026/03/Doomsday.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7133,
-    "title": "Astro Bot teria vendido 4,9 milhões de cópias, aponta estimativa",
-    "excerpt": "Análise da Alinea Analytics estima número de vendas do GOTY 2024",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T16:14:08.000Z",
-    "link": "https://meups.com.br/noticias/astro-bot-teria-vendido-5-milhoes-de-copias",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/Astro-Bot-1.jpg",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -512,21 +561,6 @@
         "url": "https://www.gamevicio.com/noticias/2026/12/hollow-knight-silksong-steelslayer-expansao-2027"
       }
     ]
-  },
-  {
-    "id": 7049,
-    "title": "AfterZero: The Last Drive ganha gameplay e mostra jornada congelante no PS5",
-    "excerpt": "Jogadores precisarão lidar com desafios climáticos agressivos",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T13:22:17.000Z",
-    "link": "https://meups.com.br/noticias/afterzero-the-last-drive-ganha-gameplay",
-    "image": "https://i.ytimg.com/vi/ufcrrQZ9ITk/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "ufcrrQZ9ITk",
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 7062,
@@ -2107,6 +2141,10 @@
       {
         "source": "Adrenaline",
         "url": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-por-menos-de-r-20-em-oferta-de-fim-de-ano-ate-95-de-desconto"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-por-menos-de-r-25-em-oferta-de-fim-de-ano-ate-95-de-desconto"
       }
     ]
   },
@@ -3488,34 +3526,6 @@
     "published_at": "2026-12-21T21:27:00.000Z",
     "link": "https://www.adrenaline.com.br/games/qual-e-o-pior-jogo-de-2026-metacritic-revela-top-10-das-piores-pontuacoes-do-ano",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Metacritic-Pior-Jogo-2026-640x400.jpeg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6399,
-    "title": "Qual raid de WoW Forever combina mais com o seu grupo?",
-    "excerpt": "Compare as novas raids de WoW Forever e descubra qual combina mais com a experiência, disponibilidade e objetivos do seu grupo",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T21:06:39.000Z",
-    "link": "https://br.ign.com/descontos/158690/qual-raid-de-wow-forever-combina-mais-com-o-seu-grupo",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/captura-de-tela-2026-12-21-080749_17zy.png",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6392,
-    "title": "Netflix pediu a Ben Affleck para recolocar IA em Sobrevivência",
-    "excerpt": "Ben Affleck contou que a Netflix primeiro pediu a retirada de recursos de inteligência artificial de Sobrevivência e, depois, solicitou que a tecnologia fosse incluída novamente no filme.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-21T20:58:09.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/netflix-pediu-a-ben-affleck-para-recolocar-ia-em-sobrevivencia",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/netflix-pediu-a-ben-affleck-para-recolocar-ia-em-sobrevivencia-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
