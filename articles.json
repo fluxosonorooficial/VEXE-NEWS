@@ -1,16 +1,73 @@
 [
   {
-    "id": 6784,
-    "title": "Novo vídeo com 9 minutos de gameplay da Grécia em Tomb Raider: Legacy of Atlantis",
-    "excerpt": "A Game Informer divulgou um novo vídeo de gameplay de 9 minutos de Tomb Raider: Legacy of Atlantis como parte de sua cobertura exclusiva. O vídeo mostra um pouco da Grécia.",
+    "id": 6794,
+    "title": "Expansão de GTA VI em janeiro volta a ser comentada",
+    "excerpt": "Rockstar Games supostamente planeja ampliar a campanha de GTA VI com cinco novos capítulos e um velho conhecido.",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T01:31:12.000Z",
+    "link": "https://meups.com.br/noticias/expansao-de-gta-vi-em-janeiro-volta-a-ser-comentada",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/GTA-VI.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6795,
+    "title": "Novos detalhes de Ecos de Spencer de Resident Evil Requiem; pré-venda disponível",
+    "excerpt": "A Capcom anunciou que a pré-venda do DLC Ecos de Spencer de Resident Evil Requiem está disponível. Além disso, o PlayStation. Blog divulgou uma entrevista com o produtor Masato Kumazawa.",
     "source": "PSX Brasil",
     "source_br": true,
     "category": "Games",
-    "published_at": "2026-12-23T01:02:56.000Z",
-    "link": "https://psxbrasil.com.br/novo-video-com-9-minutos-de-gameplay-da-grecia-em-tomb-raider-legacy-of-atlantis",
-    "image": "https://i.ytimg.com/vi/11xwP8pDCL4/maxresdefault.jpg",
+    "published_at": "2026-12-23T01:29:53.000Z",
+    "link": "https://psxbrasil.com.br/novos-detalhes-de-ecos-de-spencer-de-resident-evil-requiem-pre-venda-disponivel",
+    "image": "https://i.ytimg.com/vi/QMX7XUIDrX8/maxresdefault.jpg",
     "has_body": true,
-    "video_id": "11xwP8pDCL4",
+    "video_id": "QMX7XUIDrX8",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6797,
+    "title": "Titã Astral: brinquedo de Supernova revela SpaceGodzilla",
+    "excerpt": "Embalagens vazadas da linha de bonecos do novo filme do Monsterverse apontam um nome inédito para...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T01:29:00.000Z",
+    "link": "https://www.einerd.com/godzilla-kong-supernova-brinquedo-spacegodzilla",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/12/king-kong-x-godzilla.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6798,
+    "title": "Remake de Tomb Raider terá ligação direta com história de Catalyst",
+    "excerpt": "Legacy of Atlantis contará com sequências inéditas na mansão Croft e estabelecerá as bases para a próxima aventura de Lara.",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T01:27:29.000Z",
+    "link": "https://meups.com.br/noticias/remake-de-tomb-raider-tera-ligacao-direta",
+    "image": "https://meups.com.br/wp-content/uploads/2026/04/Tomb-Raider-Legacy-of-Atlantis.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6799,
+    "title": "DLC EVANGELION Pack será lançado em 12 de janeiro para Sonic Racing: CrossWorlds",
+    "excerpt": "A SEGA anunciou que o DLC “EVANGELION Pack” de Sonic Racing: CrossWorlds será lançado em 12 de janeiro de 2027. Ele também estará disponível como parte do Season Pass 2.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T01:08:31.000Z",
+    "link": "https://psxbrasil.com.br/dlc-evangelion-pack-sera-lancado-em-13-de-janeiro-para-sonic-racing-crossworlds",
+    "image": "https://i.ytimg.com/vi/YAycC_-jXWc/maxresdefault.jpg",
+    "has_body": false,
+    "video_id": "ylgT-iiYd34",
     "has_summary": true,
     "has_gallery": false
   },
@@ -40,22 +97,13 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/fortnite-recebe-trajes-de-smiling-friends-e-kim-kardashian-featured.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6788,
-    "title": "Fortnite recebe novos trajes de Smiling Friends e Kim Kardashian",
-    "excerpt": "A Epic Games anunciou que os trajes de Allan e Charlie de Smiling Friends estão disponíveis em Fortnite. Há também Pim como Mascote. Os trajes custam 1.500 V-Bucks cada.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T00:48:33.000Z",
-    "link": "https://psxbrasil.com.br/fortnite-recebe-novos-trajes-de-smiling-friends-e-kim-kardashian",
-    "image": "https://i.ytimg.com/vi/u5qTQbZA2Ck/maxresdefault.jpg",
-    "has_body": false,
-    "video_id": "u5qTQbZA2Ck",
-    "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/fortnite-recebe-novos-trajes-de-smiling-friends-e-kim-kardashian"
+      }
+    ]
   },
   {
     "id": 6789,
@@ -72,20 +120,6 @@
     "has_gallery": false
   },
   {
-    "id": 6790,
-    "title": "Jogos da Rockstar em oferta na Steam com até 75% de desconto",
-    "excerpt": "Garanta os principais jogos distribuídos pela Rockstar com desconto na Steam nesta oferta por tempo limitado",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-23T00:28:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-rockstar-em-oferta-na-steam-com-ate-75-de-desconto-2",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/red-dead-redemption-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 6791,
     "title": "Vingadores: teoria revela erro oculto do Doutor Destino",
     "excerpt": "Detalhe matemático escondido em cena pode mudar a leitura da origem do vilão de Robert Downey...",
@@ -94,7 +128,7 @@
     "category": "Games",
     "published_at": "2026-12-23T00:21:00.000Z",
     "link": "https://www.einerd.com/teoria-erro-doutor-destino-vingadores",
-    "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20data-brand%3D%22vexgame-news-brand%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%22675%22%20viewBox%3D%220%200%201200%20675%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231b0f2e%22%2F%3E%3Cstop%20offset%3D%22.55%22%20stop-color%3D%22%230b0b14%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%232b0a1e%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22n%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%220%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ff2e63%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238b5cf6%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%22675%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%221050%22%20cy%3D%2290%22%20r%3D%22260%22%20fill%3D%22%238b5cf6%22%20opacity%3D%22.18%22%2F%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%22620%22%20r%3D%22220%22%20fill%3D%22%23ff2e63%22%20opacity%3D%22.15%22%2F%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%221200%22%20height%3D%2210%22%20fill%3D%22url(%23n)%22%2F%3E%3Crect%20x%3D%2280%22%20y%3D%2270%22%20width%3D%22150%22%20height%3D%2246%22%20rx%3D%2223%22%20fill%3D%22url(%23n)%22%2F%3E%3Ctext%20x%3D%22102%22%20y%3D%22101%22%20font-family%3D%22Arial%2CHelvetica%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%20letter-spacing%3D%222%22%3EGAMES%3C%2Ftext%3E%3Ctext%20x%3D%2280%22%20y%3D%22301%22%20font-family%3D%22Arial%2CHelvetica%2Csans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%3E%3Ctspan%20x%3D%2280%22%20dy%3D%220%22%3EVingadores%3A%20teoria%20revela%20erro%3C%2Ftspan%3E%3Ctspan%20x%3D%2280%22%20dy%3D%2278%22%3Eoculto%20do%20Doutor%20Destino%3C%2Ftspan%3E%3C%2Ftext%3E%3Ctext%20x%3D%2280%22%20y%3D%22605%22%20font-family%3D%22Arial%2CHelvetica%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%3EVEXGAME%20%3Ctspan%20fill%3D%22%23ff2e63%22%3ENEWS%3C%2Ftspan%3E%3C%2Ftext%3E%3Ctext%20x%3D%221120%22%20y%3D%22605%22%20text-anchor%3D%22end%22%20font-family%3D%22Arial%2CHelvetica%2Csans-serif%22%20font-size%3D%2224%22%20fill%3D%22%23b8b8cc%22%3EEiNerd%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/12/avengersdoomsday_lob_mas_mob_03.webp",
     "has_body": false,
     "has_summary": true,
     "has_gallery": false
@@ -275,6 +309,10 @@
       {
         "source": "PSX Brasil",
         "url": "https://psxbrasil.com.br/video-dos-bastidores-de-tomb-raider-legacy-of-atlantis-focado-na-camada-narrativa"
+      },
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/novo-video-com-9-minutos-de-gameplay-da-grecia-em-tomb-raider-legacy-of-atlantis"
       }
     ]
   },
@@ -2801,6 +2839,10 @@
       {
         "source": "Adrenaline",
         "url": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-por-menos-de-r-15-ate-90-de-desconto"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-rockstar-em-oferta-na-steam-com-ate-75-de-desconto-2"
       }
     ]
   },
@@ -3401,44 +3443,6 @@
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 6254,
-    "title": "Personagens da Disney em Disney Lorcana e suas versões",
-    "excerpt": "Mickey tem 30 versões em Disney Lorcana e Simba tem 14. Contamos as cartas dos personagens da Disney em Disney Lorcana para entender quem dura décadas.",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T12:33:33.000Z",
-    "link": "https://flowgames.gg/personagens-disney-versoes-disney-lorcana-mickey",
-    "image": "https://flowgames.gg/wp-content/uploads/2026/12/Mickey-Fantasia.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6256,
-    "title": "Remake de Zelda: Ocarina of Time é “exemplo perfeito do que a indústria perdeu”",
-    "excerpt": "Para ex-desenvolvedores de Metroid Prime, Zelda: Ocarina of Time tem qualidades que a indústria deixou de lado com o tempo",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T12:26:37.000Z",
-    "link": "https://www.adrenaline.com.br/games/remake-de-zelda-ocarina-of-time-e-exemplo-perfeito-do-que-a-industria-perdeu",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Remake-Zelda-Ocarina-Time-Industria-640x400.jpeg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "GameVicio",
-        "url": "https://www.gamevicio.com/noticias/2026/12/zelda-ocarina-of-time-design-industria-games"
-      },
-      {
-        "source": "PSX Brasil",
-        "url": "https://psxbrasil.com.br/desenvolvedores-japoneses-escolhem-zelda-ocarina-of-time-como-jogo-do-ano"
-      }
-    ]
   },
   {
     "id": 6234,
