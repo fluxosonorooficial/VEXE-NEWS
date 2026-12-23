@@ -1,5 +1,47 @@
 [
   {
+    "id": 6780,
+    "title": "Steam revela os jogos mais vendidos da semana no PC; veja o ranking",
+    "excerpt": "Elden Ring, EA Sports FC 27 e Grand Theft Auto V Enhanced são alguns jogos entre os mais vendidos da semana na Steam",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T00:14:45.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/steam-revela-os-jogos-mais-vendidos-da-semana-no-pc-veja-o-ranking-2",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/12/elden-ring-malenia-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6778,
+    "title": "Rockstar explica por que trouxe de volta um personagem clássico em GTA 6 (com spoilers da história)",
+    "excerpt": "Rob Nelson, da Rockstar North, contou que a volta não estava planejada desde o início e nasceu da trama de Giorgio no jogo.",
+    "category": "Games",
+    "image": "https://assets-prd.ignimgs.com/2026/12/22/gta-6-jason-gun-1797959430619.jpg?width=1280&format=jpg&auto=webp&quality=80",
+    "link": "https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-23T00:12:26Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6779,
+    "title": "Desenvolvedor solo critica xQc após streamer recriar jogo indie dele com IA em live",
+    "excerpt": "June, criador de Basement to the Sky, disse estar decepcionado com a recriação feita em transmissão, mesmo com xQc afirmando que não vai lançar a cópia.",
+    "category": "Games",
+    "image": "https://assets-prd.ignimgs.com/2026/12/22/screenshot-2026-12-22-181512-1797963345907.png?width=1280&format=jpg&auto=webp&quality=80",
+    "link": "https://www.ign.com/articles/solo-dev-reacts-to-streamer-xqc-cloning-game-with-ai",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-23T00:12:26Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6762,
     "title": "Marvel pode desenvolver Homem de Ferro 4 com Robert Downey Jr., diz rumor",
     "excerpt": "Homem de Ferro 4 pode estar nos planos da Marvel, com Robert Downey Jr. em negociações para voltar ao papel de Tony Stark, segundo um rumor atribuído ao insider Jeff Sneider.",
@@ -66,6 +108,20 @@
     "link": "https://www.einerd.com/jeff-tubarao-terrestre-vingadores-guerras-secretas",
     "image": "https://www.einerd.com/wp-content/uploads/2026/12/vingadores-guerras-secretas.jpg",
     "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6783,
+    "title": "Palworld terá mais atualizações após a versão 1.1, diz executivo",
+    "excerpt": "John “Bucky” Buckley, responsável por comunicação e publicação da Pocketpair, afirmou que a versão 1.1 de Palworld é apenas o começo dos planos do estúdio para o jogo.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T23:13:36.000Z",
+    "link": "https://criticalhits.com.br/games/palworld-tera-mais-atualizacoes-apos-a-versao-1-1-diz-executivo",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/palworld-tera-mais-atualizacoes-apos-a-versao-1-1-diz-executivo-featured.jpg",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -578,20 +634,6 @@
     "has_gallery": false
   },
   {
-    "id": 6775,
-    "title": "Final Fantasy VII Revelation é a capa da nova edição da Game Informer e ganha imagem",
-    "excerpt": "Terceira parte do remake de Final Fantasy VII deve receber novidades nos próximos dias",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T18:45:26.000Z",
-    "link": "https://meups.com.br/noticias/final-fantasy-vii-revelation-capa-game-informer-imagem",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/Final-Fantasy-VII.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 6703,
     "title": "VOLTOU PARA O NATAL: cupom exclusivo de 8% do PSX Brasil nos Gift Cards da Hype Games",
     "excerpt": "",
@@ -711,21 +753,6 @@
     "link": "https://meups.com.br/noticias/dying-light-the-beast-planos-originais",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/DYING-LIGHT-THE-BEAST.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6777,
-    "title": "Gameplay exclusivo de Tomb Raider: Legacy of Atlantis mostra mais da Grécia",
-    "excerpt": "Uma olhadinha mais de perto no Palácio do Rei Midas",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T17:32:40.000Z",
-    "link": "https://meups.com.br/noticias/gameplay-exclusivo-de-tomb-raider-legacy-of-atlantis",
-    "image": "https://i.ytimg.com/vi/11xwP8pDCL4/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "11xwP8pDCL4",
     "has_summary": true,
     "has_gallery": false
   },
