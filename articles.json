@@ -1,14 +1,42 @@
 [
   {
-    "id": 6990,
-    "title": "Vindictus: Defying Fate ganha trailer de Noctia",
-    "excerpt": "A NEXON apresentou Noctia em um novo trailer de Vindictus: Defying Fate, destacando as habilidades e as mecânicas de combate da personagem. A guerreira é uma guardiã de almas que consegue ouvir as vozes dos mortos.",
-    "source": "Critical Hits",
+    "id": 6997,
+    "title": "Onimusha 6 não vai demorar 20 anos para chegar",
+    "excerpt": "A Capcom já demonstrou o seu interesse em manter as suas várias propriedades ativas e o sucesso de Onimusha 5 deixou a companhia com o desejo de descobrir o que fazer num próximo jogo.",
+    "source": "Eurogamer PT",
     "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-23T10:29:11.000Z",
-    "link": "https://criticalhits.com.br/games/vindictus-defying-fate-ganha-trailer-de-noctia",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vindictus-defying-fate-ganha-trailer-de-noctia-featured.jpg",
+    "category": "Games",
+    "published_at": "2026-12-23T11:21:00.000Z",
+    "link": "https://www.eurogamer.pt/onimusha-6-nao-vai-demorar-20-anos-a-chegar",
+    "image": "https://assetsio.gnwcdn.com/Onimusha-WotS_12-07-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6999,
+    "title": "Universo de Crimson Desert será palco para novo jogo",
+    "excerpt": "A Pearl Abyss está a trabalhar em vários projetos em simultâneo, incluindo jogos que ainda não foram anunciados. De acordo com palavras do seu gestor, um deles decorre no mesmo universo de Crimson Desert.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T11:02:40.000Z",
+    "link": "https://www.eurogamer.pt/universo-de-crimson-desert-sera-palco-para-novo-jogo",
+    "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-03-19%2C-a%CC%80s-11.18.11.png?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7000,
+    "title": "Faleceu Clint Eastwood",
+    "excerpt": "Clint Eastwood, uma das maiores lendas do cinema de Hollywood, faleceu no dia 22 de dezembro de 2026, aos 96 anos de idade, de causas naturais, comunicou a sua família.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T10:55:40.000Z",
+    "link": "https://www.eurogamer.pt/faleceu-clint-eastwood",
+    "image": "https://assetsio.gnwcdn.com/clint_0Pg7CMX.jpg?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -153,7 +181,13 @@
     "has_body": true,
     "video_id": "H8NyXtdWzSA",
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/vindictus-defying-fate-ganha-trailer-de-noctia"
+      }
+    ]
   },
   {
     "id": 6858,
@@ -296,6 +330,21 @@
     ]
   },
   {
+    "id": 7005,
+    "title": "Novo vídeo com 9 minutos de gameplay da Grécia em Tomb Raider: Legacy of Atlantis",
+    "excerpt": "A Game Informer divulgou um novo vídeo de gameplay de 9 minutos de Tomb Raider: Legacy of Atlantis como parte de sua cobertura exclusiva. O vídeo mostra um pouco da Grécia.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T01:02:56.000Z",
+    "link": "https://psxbrasil.com.br/novo-video-com-9-minutos-de-gameplay-da-grecia-em-tomb-raider-legacy-of-atlantis",
+    "image": "https://i.ytimg.com/vi/11xwP8pDCL4/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "11xwP8pDCL4",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6785,
     "title": "Marvel’s Spider-Man: Miles Morales teria vendido cerca de 18,2 milhões de unidades",
     "excerpt": "De acordo com as estimativas da Alinea Analytics, Marvel’s Spider-Man: Miles Morales teria vendido cerca de 18,2 milhões de unidades.",
@@ -330,21 +379,6 @@
     ]
   },
   {
-    "id": 6995,
-    "title": "Fortnite recebe novos trajes de Smiling Friends e Kim Kardashian",
-    "excerpt": "A Epic Games anunciou que os trajes de Allan e Charlie de Smiling Friends estão disponíveis em Fortnite. Há também Pim como Mascote. Os trajes custam 1.500 V-Bucks cada.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T00:48:33.000Z",
-    "link": "https://psxbrasil.com.br/fortnite-recebe-novos-trajes-de-smiling-friends-e-kim-kardashian",
-    "image": "https://i.ytimg.com/vi/u5qTQbZA2Ck/maxresdefault.jpg",
-    "has_body": false,
-    "video_id": "u5qTQbZA2Ck",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 6789,
     "title": "Standard Procedures atrai milhares na Steam com FPS de reféns",
     "excerpt": "Um FPS de reféns com negociações, tiroteios e personagens desengonçados virou uma surpresa na Steam: Standard Procedures ultrapassou 4 mil avaliações muito positivas e reúne milhares de jogadores por dia.",
@@ -354,20 +388,6 @@
     "published_at": "2026-12-23T00:43:13.000Z",
     "link": "https://criticalhits.com.br/games/standard-procedures-atrai-milhares-na-steam-com-fps-de-refens",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/standard-procedures-atrai-milhares-na-steam-com-fps-de-refens-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6996,
-    "title": "Jogos da Rockstar em oferta na Steam com até 75% de desconto",
-    "excerpt": "Garanta os principais jogos distribuídos pela Rockstar com desconto na Steam nesta oferta por tempo limitado",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-23T00:28:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-rockstar-em-oferta-na-steam-com-ate-75-de-desconto-2",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/red-dead-redemption-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3543,20 +3563,6 @@
     "published_at": "2026-12-21T13:32:22.000Z",
     "link": "https://meups.com.br/noticias/vice-guide-onde-encontrar-o-grotti-itali-rsx-em-gta-vi",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/GTA-VI-GROTTI-RSX.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6260,
-    "title": "Akihiko Kondo é homenageado pelo imperador após doação a Sapporo",
-    "excerpt": "A doação a Sapporo feita por Akihiko Kondo, conhecido por ter se casado com a personagem virtual Hatsune Miku, rendeu ao japonês uma honraria concedida pelo imperador do Japão.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-21T13:25:59.000Z",
-    "link": "https://criticalhits.com.br/anime/akihiko-kondo-e-homenageado-pelo-imperador-apos-doacao-a-sapporo",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/akihiko-kondo-e-homenageado-pelo-imperador-apos-doacao-a-sapporo-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
