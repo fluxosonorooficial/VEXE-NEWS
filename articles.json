@@ -42,6 +42,20 @@
     "has_gallery": false
   },
   {
+    "id": 6767,
+    "title": "Rumor aponta expansão de GTA VI com cinco capítulos extras em janeiro",
+    "excerpt": "Uma possível expansão de GTA VI teria cinco capítulos inéditos e chegaria em janeiro, segundo um rumor ainda sem confirmação da Rockstar Games.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T23:25:59.000Z",
+    "link": "https://criticalhits.com.br/games/rumor-aponta-expansao-de-gta-vi-com-cinco-capitulos-extras-em-janeiro",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/rumor-aponta-expansao-de-gta-vi-com-cinco-capitulos-extras-em-janeiro-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6765,
     "title": "Jeff, de Marvel Rivals, deve aparecer em Guerras Secretas",
     "excerpt": "Atualização nos perfis oficiais da Marvel coloca o tubarãozinho entre os heróis levados ao Battleworld. O...",
@@ -564,6 +578,20 @@
     "has_gallery": false
   },
   {
+    "id": 6775,
+    "title": "Final Fantasy VII Revelation é a capa da nova edição da Game Informer e ganha imagem",
+    "excerpt": "Terceira parte do remake de Final Fantasy VII deve receber novidades nos próximos dias",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T18:45:26.000Z",
+    "link": "https://meups.com.br/noticias/final-fantasy-vii-revelation-capa-game-informer-imagem",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/Final-Fantasy-VII.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6703,
     "title": "VOLTOU PARA O NATAL: cupom exclusivo de 8% do PSX Brasil nos Gift Cards da Hype Games",
     "excerpt": "",
@@ -683,6 +711,21 @@
     "link": "https://meups.com.br/noticias/dying-light-the-beast-planos-originais",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/DYING-LIGHT-THE-BEAST.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6777,
+    "title": "Gameplay exclusivo de Tomb Raider: Legacy of Atlantis mostra mais da Grécia",
+    "excerpt": "Uma olhadinha mais de perto no Palácio do Rei Midas",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-22T17:32:40.000Z",
+    "link": "https://meups.com.br/noticias/gameplay-exclusivo-de-tomb-raider-legacy-of-atlantis",
+    "image": "https://i.ytimg.com/vi/11xwP8pDCL4/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "11xwP8pDCL4",
     "has_summary": true,
     "has_gallery": false
   },
@@ -3394,48 +3437,6 @@
     "published_at": "2026-12-21T11:58:42.000Z",
     "link": "https://criticalhits.com.br/anime/black-clover-lanca-video-de-recapitulacao-antes-do-fim-da-temporada",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/black-clover-lanca-video-de-recapitulacao-antes-do-fim-da-temporada-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6229,
-    "title": "Destiny Rising tem os dias contados",
-    "excerpt": "A NetEase Games anunciou o encerramento do jogo Destiny: Rising, um esforço para iOS, Android e PC no universo da Bungie.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T11:52:40.000Z",
-    "link": "https://www.eurogamer.pt/destiny-rising-tem-os-dias-contados",
-    "image": "https://assetsio.gnwcdn.com/destiny-rising-codes-list.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6271,
-    "title": "Funcionários da PlayStation são suspeitos de ajudar no roubo de contas",
-    "excerpt": "Ao canal SpawnPoinnt, a PlayStation afirmou que está investigando alguns de seus agentes internos",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T11:47:24.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/funcionarios-da-playstation-sao-suspeitos-de-ajudar-no-roubo-de-contas",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/PlayStation-Roubo-Contas-Backend-Suspeita-640x400.jpeg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6238,
-    "title": "Jogos de 2026 representam apenas 10% do tempo a jogar no Steam",
-    "excerpt": "O novo relatório anual da Valve para a atividade no Steam mostra que esmagadora maioria dos jogadores prefere passar o seu tempo com jogos já lançados.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T11:46:40.000Z",
-    "link": "https://www.eurogamer.pt/jogos-de-2026-representam-apenas-10-do-tempo-a-jogar-no-steam",
-    "image": "https://assetsio.gnwcdn.com/SteamDB.jpg?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
