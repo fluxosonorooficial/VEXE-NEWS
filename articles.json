@@ -1,5 +1,35 @@
 [
   {
+    "id": 6857,
+    "title": "Novo trailer de Vindictus: Defying Fate focado em Noctia",
+    "excerpt": "A NEXON divulgou um novo trailer de seu RPG de ação e fantasia medieval Vindictus: Defying Fate focado na personagem Noctia.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Trailers",
+    "published_at": "2026-12-23T03:31:49.000Z",
+    "link": "https://psxbrasil.com.br/novo-trailer-de-vindictus-defying-fate-focado-em-noctia",
+    "image": "https://i.ytimg.com/vi/H8NyXtdWzSA/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "H8NyXtdWzSA",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6858,
+    "title": "Novo trailer de Danganronpa 2×2 focado nos personagens",
+    "excerpt": "A publisher Spike Chunsoft e a desenvolvedora Gemdrops divulgaram um novo trailer dos personagens de Danganronpa 2×2.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Trailers",
+    "published_at": "2026-12-23T03:23:10.000Z",
+    "link": "https://psxbrasil.com.br/novo-trailer-de-danganronpa-2x2-focado-nos-personagens",
+    "image": "https://i.ytimg.com/vi/VPWkBnkBF2w/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "VPWkBnkBF2w",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "category": "Games",
     "excerpt": "O pacote EVANGELION chega em 13 de janeiro de 2027 com Rei Ayanami, Asuka Shikinami Langley, pista de Tokyo-III e três máquinas inspiradas nos EVAs.",
     "has_body": true,
@@ -159,21 +189,6 @@
     ]
   },
   {
-    "id": 6849,
-    "title": "Fortnite recebe novos trajes de Smiling Friends e Kim Kardashian",
-    "excerpt": "A Epic Games anunciou que os trajes de Allan e Charlie de Smiling Friends estão disponíveis em Fortnite. Há também Pim como Mascote. Os trajes custam 1.500 V-Bucks cada.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T00:48:33.000Z",
-    "link": "https://psxbrasil.com.br/fortnite-recebe-novos-trajes-de-smiling-friends-e-kim-kardashian",
-    "image": "https://i.ytimg.com/vi/u5qTQbZA2Ck/maxresdefault.jpg",
-    "has_body": false,
-    "video_id": "u5qTQbZA2Ck",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 6789,
     "title": "Standard Procedures atrai milhares na Steam com FPS de reféns",
     "excerpt": "Um FPS de reféns com negociações, tiroteios e personagens desengonçados virou uma surpresa na Steam: Standard Procedures ultrapassou 4 mil avaliações muito positivas e reúne milhares de jogadores por dia.",
@@ -183,6 +198,20 @@
     "published_at": "2026-12-23T00:43:13.000Z",
     "link": "https://criticalhits.com.br/games/standard-procedures-atrai-milhares-na-steam-com-fps-de-refens",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/standard-procedures-atrai-milhares-na-steam-com-fps-de-refens-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6862,
+    "title": "Jogos da Rockstar em oferta na Steam com até 75% de desconto",
+    "excerpt": "Garanta os principais jogos distribuídos pela Rockstar com desconto na Steam nesta oferta por tempo limitado",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-23T00:28:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-rockstar-em-oferta-na-steam-com-ate-75-de-desconto-2",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/red-dead-redemption-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -821,20 +850,6 @@
     "published_at": "2026-12-22T18:45:40.000Z",
     "link": "https://www.eurogamer.pt/se-o-iron-man-em-wuthering-waves",
     "image": "https://assetsio.gnwcdn.com/1280x720_6vwLqDp.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6856,
-    "title": "Final Fantasy VII Revelation é a capa da nova edição da Game Informer e ganha imagem",
-    "excerpt": "Terceira parte do remake de Final Fantasy VII deve receber novidades nos próximos dias",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T18:45:26.000Z",
-    "link": "https://meups.com.br/noticias/final-fantasy-vii-revelation-capa-game-informer-imagem",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/Final-Fantasy-VII.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
