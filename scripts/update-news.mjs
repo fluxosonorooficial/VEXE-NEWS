@@ -1331,6 +1331,7 @@ const normText = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f
 // matéria própria/manual nunca é removida por esta lista.
 const BLOCKED_AGGREGATED = [{ id: 4979, linkPart: "/diz-o-que-vais-jogar-neste-fim-de-semana-148" }, // 18/12/2026: post genérico de comunidade (Eurogamer PT), não é notícia
   { id: 4547, linkPart: "/grand-theft-auto-vi/158630/" }, // duplicada da própria 4539 (China veta lives de GTA 6), aprov. 17/12/2026
+  { id: 6799, linkPart: "/dlc-evangelion-pack-sera-lancado-em-13-de-janeiro-para-sonic-racing-crossworlds", redirectTo: 6808 }, // duplicada da própria 6808 (Sonic Racing Evangelion), Wagner autorizou remover em 22/12/2026
 ];
 function isBlockedAggregated(a) {
   const link = String(a?.link || "");
@@ -2530,6 +2531,12 @@ async function main() {
       if (!DRY_RUN) {
         rmSync(join(ROOT, "noticia", String(a.id)), { recursive: true, force: true });
         rmSync(join(ROOT, "og", a.id + ".jpg"), { force: true });
+        const redir = BLOCKED_AGGREGATED.find((b) => Number(b.id) === Number(a.id))?.redirectTo;
+        if (redir) {
+          const dir = join(ROOT, "noticia", String(a.id));
+          mkdirSync(dir, { recursive: true });
+          writeFileSync(join(dir, "index.html"), "<!DOCTYPE html><html><head><title>" + String(a.title || "").replace(/</g, "&lt;") + "</title></head><body><script>location.replace('https://vexgamenews.com.br/noticia/" + redir + "/');</script></body></html>\n");
+        }
       }
     }
     console.log("  Materia agregada bloqueada removida: " + blockedRemoved.map((a) => a.id).join(", "));
