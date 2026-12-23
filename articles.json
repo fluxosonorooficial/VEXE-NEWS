@@ -1,5 +1,79 @@
 [
   {
+    "id": 7042,
+    "title": "Robert Eggers revela veto inusitado em Lobis-Homem",
+    "excerpt": "O veto inusitado que Robert Eggers recebeu da Focus Features para Lobis-Homem não envolveu violência nem abuso: o estúdio recomendou cortar uma cena em que um caçador aparece defecando.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-23T13:58:41.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/robert-eggers-revela-veto-inusitado-em-lobis-homem",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/robert-eggers-revela-veto-inusitado-em-lobis-homem-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7044,
+    "title": "Dev explica três jogos para Final Fantasy VII Remake: “sempre foi pensado como trilogia”",
+    "excerpt": "Yoshinori Kitase explica que recriar o mundo de Final Fantasy VII com os gráficos atuais exigia dividi-lo em vários lançamentos",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T13:56:28.000Z",
+    "link": "https://meups.com.br/noticias/dev-explica-tres-jogos-para-final-fantasy-vii-remake",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/Final-Fantasy-VII-Revelation.jpg",
+    "has_body": true,
+    "video_id": "Kznek1uNVsg",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7047,
+    "title": "Inazuma Eleven RE é adiado por tempo indeterminado",
+    "excerpt": "Estúdio revelou estar repensando design e funcionalidades do jogo",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T13:50:20.000Z",
+    "link": "https://meups.com.br/noticias/inazuma-eleven-re-e-adiado-por-tempo-indeterminado",
+    "image": "https://i.ytimg.com/vi/xx-wKm8E5b8/maxresdefault.jpg",
+    "has_body": false,
+    "video_id": "xx-wKm8E5b8",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7048,
+    "title": "Hollow Knight: Silksong tem nova expansão gratuita anunciada",
+    "excerpt": "Hollow Knight: Silksong tem nova expansão gratuita anunciada O estúdio Team Cherry anunciou nesta quarta-feira (23) a segunda expansão gratuita para Hollow Knight: Silksong, com o nome de “Steelslayer”.",
+    "source": "Canaltech",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T13:44:00.000Z",
+    "link": "https://canaltech.com.br/games/hollow-knight-silksong-tem-nova-expansao-gratuita-anunciada",
+    "image": "https://tl.ctcdn.com.br/K_nnbHRFfzjB1XO4jlz45FbgJc8=/1200x675/smart/filters:format(webp):quality(85)/aa120a96-b687-4554-b1f8-e59848c5758d.jpg",
+    "has_body": true,
+    "video_id": "CEJm5_Rj8VY",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7049,
+    "title": "AfterZero: The Last Drive ganha gameplay e mostra jornada congelante no PS5",
+    "excerpt": "Jogadores precisarão lidar com desafios climáticos agressivos",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T13:22:17.000Z",
+    "link": "https://meups.com.br/noticias/afterzero-the-last-drive-ganha-gameplay",
+    "image": "https://i.ytimg.com/vi/ufcrrQZ9ITk/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "ufcrrQZ9ITk",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7030,
     "title": "Sony envia dicas de segurança para jogadores de PS5 em meio a roubos de contas",
     "excerpt": "Ative os recursos para evitar dores de cabeça neste final de ano",
@@ -12,7 +86,13 @@
     "has_body": true,
     "video_id": "OA6N2rmYF5U",
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/jogadores-ps5-recebem-dicas-de-seguranca-da-sony"
+      }
+    ]
   },
   {
     "id": 7031,
@@ -40,7 +120,21 @@
     "image": "https://meups.com.br/wp-content/uploads/2026/12/MAI-Final-Fantasy-VII-Revelation.webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/final-fantasy-vii-revelation-e-capa-da-proxima-game-informer"
+      },
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/final-fantasy-vii-revelation-vira-capa-da-proxima-game-informer"
+      },
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/final-fantasy-vii-revelation-capa-game-informer-imagem"
+      }
+    ]
   },
   {
     "id": 7033,
@@ -115,20 +209,6 @@
     "has_gallery": false
   },
   {
-    "id": 7039,
-    "title": "Hollow Knight: Silksong recebe mais uma expansão gratuita",
-    "excerpt": "A Team Cherry anunciou Steelslayer, a segunda expansão gratuita de Hollow Knight: Silksong, para 2027. O novo conteúdo ainda não tem uma data de lançamento, mas o estúdio diz que o desenvolvimento já está a decorrer.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T12:41:10.000Z",
-    "link": "https://www.eurogamer.pt/hollow-knight-silksong-recebe-mais-uma-expansao-gratuita",
-    "image": "https://assetsio.gnwcdn.com/Hollow-Knight-Silksong-Steelslayer_P1stjLA.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 7040,
     "title": "PlatinumGames suspende Project G. G. e dá prioridade a outro projeto",
     "excerpt": "A PlatinumGames suspendeu a produção de Project G. G., o jogo de heróis anunciado em fevereiro de 2020. A confirmação foi feita numa mesa-redonda publicada na página oficial do estúdio.",
@@ -153,6 +233,53 @@
     "link": "https://www.adrenaline.com.br/games/hollow-knight-silksong-steelslayer-vai-ser-a-segunda-expansao-gratuita-do-game",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Hollow-Knight-Silksong-Steelslayer-640x400.jpeg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/hollow-knight-silksong-recebe-mais-uma-expansao-gratuita"
+      },
+      {
+        "source": "Flow Games",
+        "url": "https://flowgames.gg/hollow-knight-silksong-anuncia-nova-dlc-gratis-2027"
+      },
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/expansao-gratuita-steelslayer-e-revelada-para-hollow-knight-silksong"
+      },
+      {
+        "source": "GameVicio",
+        "url": "https://www.gamevicio.com/noticias/2026/12/hollow-knight-silksong-steelslayer-expansao-2027"
+      }
+    ]
+  },
+  {
+    "id": 7052,
+    "title": "Nintendo abre festas de fim de ano com promoções esmagadoras",
+    "excerpt": "Nintendo abre festas de fim de ano com promoções esmagadoras A Nintendo iniciou nesta semana uma nova onda de promoções, com o objetivo de aliviar o bolso nas festas de fim de ano.",
+    "source": "Canaltech",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T12:21:00.000Z",
+    "link": "https://canaltech.com.br/games/nintendo-abre-festas-de-fim-de-ano-com-promocoes-esmagadoras",
+    "image": "https://tl.ctcdn.com.br/DHI6Gcak0yNb999jLWjNfJQQCls=/1200x675/smart/filters:format(webp):quality(85)/7890bae8-55ac-418e-943d-ede5ece42bc7.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7053,
+    "title": "Team Cherry anuncia Steelslayer, segunda expansão gratuita de Hollow Knight: Silksong, para 2027",
+    "excerpt": "Hornet enfrentará um trio de assassinos liderado por Steel Assassin Sharpe.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T12:15:26.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/hollow-knight-silksong-steelslayer-expansao-2027",
+    "image": "https://images.squarespace-cdn.com/content/v1/606d4deb4db8c15ea53b3624/1618307061067-JNY49JIH5X19FLP63LBQ/4ecdc432966246e22d1e2acb28ac7b50_original.png",
+    "has_body": true,
+    "video_id": "QHjX-ikqgNQ",
     "has_summary": true,
     "has_gallery": false
   },
@@ -197,31 +324,6 @@
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 7008,
-    "title": "Vem mais aí! Hollow Knight Silksong anuncia nova DLC grátis para 2027",
-    "excerpt": "A 2ª DLC de Hollow Knight Silksong, Steelslayer, promete mais conteúdos para o jogo em 2027",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-23T12:02:08.000Z",
-    "link": "https://flowgames.gg/hollow-knight-silksong-anuncia-nova-dlc-gratis-2027",
-    "image": "https://i.ytimg.com/vi/CEJm5_Rj8VY/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "CEJm5_Rj8VY",
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "PSX Brasil",
-        "url": "https://psxbrasil.com.br/expansao-gratuita-steelslayer-e-revelada-para-hollow-knight-silksong"
-      },
-      {
-        "source": "GameVicio",
-        "url": "https://www.gamevicio.com/noticias/2026/12/hollow-knight-silksong-steelslayer-expansao-2027"
-      }
-    ]
   },
   {
     "id": 7009,
@@ -324,20 +426,6 @@
     "published_at": "2026-12-23T11:43:00.000Z",
     "link": "https://www.eurogamer.pt/star-wars-kotor-2-remake-e-quase-uma-certeza",
     "image": "https://assetsio.gnwcdn.com/479da2b907e1a14a7e21a1372ae9b57b.webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7029,
-    "title": "Jogadores PS5 recebem dicas de segurança da Sony",
-    "excerpt": "A Sony está a enviar emails ou mensagens PlayStation Network aos utilizadores de uma PlayStation 5 para falar das formas possíveis de melhorar a segurança das suas contas.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T11:28:20.000Z",
-    "link": "https://www.eurogamer.pt/jogadores-ps5-recebem-dicas-de-seguranca-da-sony",
-    "image": "https://assetsio.gnwcdn.com/ps5japan.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -1431,30 +1519,6 @@
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 6693,
-    "title": "Final Fantasy VII Revelation é capa da próxima Game Informer",
-    "excerpt": "A Game Informer anunciou que Final Fantasy VII Revelation é a matéria de capa da próxima edição da revista.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T17:54:57.000Z",
-    "link": "https://psxbrasil.com.br/final-fantasy-vii-revelation-e-capa-da-proxima-game-informer",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/ffgi3.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/games/final-fantasy-vii-revelation-vira-capa-da-proxima-game-informer"
-      },
-      {
-        "source": "MeuPS",
-        "url": "https://meups.com.br/noticias/final-fantasy-vii-revelation-capa-game-informer-imagem"
-      }
-    ]
   },
   {
     "id": 6679,
@@ -3541,48 +3605,6 @@
         "url": "https://meups.com.br/noticias/demo-de-stranger-than-heaven-e-criticada-fas"
       }
     ]
-  },
-  {
-    "id": 6309,
-    "title": "Ubisoft corta US$ 1 milhão da premiação do mundial de Rainbow Six Siege",
-    "excerpt": "A América do Sul perde uma vaga garantida nos Majors de 2027.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T15:58:30.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/ubisoft-reducao-premiacoes-rainbow-six-siege-2027",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2026/01/rainbow-six-siege-2.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6310,
-    "title": "Game Boy de LEGO chega ao menor preço do ano na Amazon",
-    "excerpt": "Réplica de 421 peças vem com cartuchos de Super Mario Land e Zelda",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T15:42:21.000Z",
-    "link": "https://br.ign.com/descontos/158705/game-boy-de-lego-chega-ao-menor-preco-do-ano-na-amazon",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/lego-game-boy-72046-capa-1280x720_s81d.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6313,
-    "title": "Silver em Sonic 4: O Filme? Atriz curte comentário e rumores esquentam",
-    "excerpt": "Kristen Bell, dubladora de Amy Rose, pode ter indicado a participação de Silver no novo filme",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-21T15:24:02.000Z",
-    "link": "https://meups.com.br/noticias/silver-em-sonic-4-o-filme-rumores-esquentam",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/Sonic-4.jpeg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Filmes",
