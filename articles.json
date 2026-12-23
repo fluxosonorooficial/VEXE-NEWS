@@ -1,5 +1,76 @@
 [
   {
+    "id": 7019,
+    "title": "Team Cherry anuncia Steelslayer, segunda expansão gratuita de Hollow Knight: Silksong, para 2027",
+    "excerpt": "Hornet enfrentará um trio de assassinos liderado por Steel Assassin Sharpe.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T12:15:26.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/hollow-knight-silksong-steelslayer-expansao-2027",
+    "image": "https://images.squarespace-cdn.com/content/v1/606d4deb4db8c15ea53b3624/1618307061067-JNY49JIH5X19FLP63LBQ/4ecdc432966246e22d1e2acb28ac7b50_original.png",
+    "has_body": true,
+    "video_id": "QHjX-ikqgNQ",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "category": "Animes",
+    "excerpt": "Comitê de produção de Sekiro: No Defeat reconheceu a falha de comunicação com quem foi ao cinema no Japão, e a FromSoftware também se pronunciou.",
+    "has_body": true,
+    "has_gallery": false,
+    "has_summary": true,
+    "id": 7017,
+    "image": "https://assets-prd.ignimgs.com/2026/12/23/sekiro-main-1798021729662.png",
+    "link": "https://www.ign.com/articles/sekiro-no-defeat-anime-producer-apologizes-for-misleading-fans-about-movie",
+    "published_at": "2026-12-23T12:14:00Z",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "Produtora do anime de Sekiro pede desculpas por não avisar que filme era versão editada da série"
+  },
+  {
+    "category": "Games",
+    "excerpt": "CEO da Saber, Matthew Karch, afirmou em entrevista que a empresa discutiu a ideia internamente, sem confirmar conversa com a EA, dona da franquia.",
+    "has_body": true,
+    "has_gallery": false,
+    "has_summary": true,
+    "id": 7018,
+    "image": "https://www.videogameschronicle.com/files/2020/08/Mass-Effect-2-a.jpg",
+    "link": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/",
+    "published_at": "2026-12-23T12:14:00Z",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "Saber diz que já discutiu internamente trabalhar em Mass Effect e que adoraria considerar a franquia"
+  },
+  {
+    "id": 7021,
+    "title": "Jogos da Ubisoft em oferta na Nuuvem; até 90% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-23T12:09:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-ubisoft-em-oferta-na-nuuvem-ate-90-de-desconto-2",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/assassins-creed-valhalla-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7024,
+    "title": "As Novas Desventuras de Cliff Booth confirma que Cliff sobrevive ao confronto",
+    "excerpt": "Cliff Booth sobrevive ao confronto com os irmãos Verdusco em As Novas Desventuras de Cliff Booth, sequência de Era Uma Vez em… Hollywood disponível na Netflix.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-23T12:04:24.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/as-novas-desventuras-de-cliff-booth-confirma-que-cliff-sobrevive-ao-confronto",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-novas-desventuras-de-cliff-booth-confirma-que-cliff-sobrevive-ao-confronto-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7008,
     "title": "Vem mais aí! Hollow Knight Silksong anuncia nova DLC grátis para 2027",
     "excerpt": "A 2ª DLC de Hollow Knight Silksong, Steelslayer, promete mais conteúdos para o jogo em 2027",
@@ -12,7 +83,13 @@
     "has_body": true,
     "video_id": "CEJm5_Rj8VY",
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/expansao-gratuita-steelslayer-e-revelada-para-hollow-knight-silksong"
+      }
+    ]
   },
   {
     "id": 7009,
@@ -58,6 +135,20 @@
     "has_gallery": false
   },
   {
+    "id": 7027,
+    "title": "Como dominar heróis de controle em Dota 2: o que Bex & Bogg ensinam sobre o jogo",
+    "excerpt": "Entenda como funcionam os heróis de controle em Dota 2 e aprenda a utilizar posicionamento, habilidades e timing nas teamfights",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T11:59:05.000Z",
+    "link": "https://br.ign.com/descontos/158723/como-dominar-herois-de-controle-em-dota-2-o-que-bex-bogg-ensinam-sobre-o-jogo",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/bex-bogg-dota-2-25600_my9x.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7012,
     "title": "Xbox terá jogos removidos e serviços encerrados no fim do ano",
     "excerpt": "Os jogos removidos do Xbox e o encerramento de servidores vão afetar diferentes títulos até o fim de 2026.",
@@ -67,20 +158,6 @@
     "published_at": "2026-12-23T11:58:18.000Z",
     "link": "https://criticalhits.com.br/games/xbox-tera-jogos-removidos-e-servicos-encerrados-no-fim-do-ano",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/xbox-tera-jogos-removidos-e-servicos-encerrados-no-fim-do-ano-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7013,
-    "title": "Mod aprimora o path tracing de Resident Evil 4 Remake e oferece DLSS 5",
-    "excerpt": "O mod Full Path Tracing (Fixed) corrige a iluminação com path tracing de Resident Evil 4 Remake e adiciona opções de DLSS, incluindo a renderização neural do DLSS 5.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T11:56:39.000Z",
-    "link": "https://criticalhits.com.br/games/mod-aprimora-o-path-tracing-de-resident-evil-4-remake-e-oferece-dlss-5",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/mod-aprimora-o-path-tracing-de-resident-evil-4-remake-e-oferece-dlss-5-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -97,7 +174,13 @@
     "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Resident-Evil-4-Remake-Full-Path-Tracing-02-scaled.webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/mod-aprimora-o-path-tracing-de-resident-evil-4-remake-e-oferece-dlss-5"
+      }
+    ]
   },
   {
     "id": 7016,
@@ -109,6 +192,20 @@
     "published_at": "2026-12-23T11:43:00.000Z",
     "link": "https://www.eurogamer.pt/star-wars-kotor-2-remake-e-quase-uma-certeza",
     "image": "https://assetsio.gnwcdn.com/479da2b907e1a14a7e21a1372ae9b57b.webp?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7029,
+    "title": "Jogadores PS5 recebem dicas de segurança da Sony",
+    "excerpt": "A Sony está a enviar emails ou mensagens PlayStation Network aos utilizadores de uma PlayStation 5 para falar das formas possíveis de melhorar a segurança das suas contas.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T11:28:20.000Z",
+    "link": "https://www.eurogamer.pt/jogadores-ps5-recebem-dicas-de-seguranca-da-sony",
+    "image": "https://assetsio.gnwcdn.com/ps5japan.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -238,21 +335,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "PlatinumGames pausa o desenvolvimento de Project G. G., jogo de herói anunciado em 2020"
-  },
-  {
-    "id": 6895,
-    "title": "Expansão gratuita “Steelslayer” é revelada para Hollow Knight: Silksong",
-    "excerpt": "A Team Cherry anunciou a expansão gratuita “Steelslayer” para Hollow Knight: Silksong. O lançamento acontece em 2027.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T05:34:46.000Z",
-    "link": "https://psxbrasil.com.br/expansao-gratuita-steelslayer-e-revelada-para-hollow-knight-silksong",
-    "image": "https://i.ytimg.com/vi/CEJm5_Rj8VY/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "CEJm5_Rj8VY",
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Games",
@@ -3506,48 +3588,6 @@
     "published_at": "2026-12-21T14:42:10.000Z",
     "link": "https://www.eurogamer.pt/filmes-da-marvel-nao-sao-artisticos-ou-intelectuais-sao-divertidos",
     "image": "https://assetsio.gnwcdn.com/doctor-doom.webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6324,
-    "title": "Indústria dos games enfrenta uma “crise de monetização”",
-    "excerpt": "A indústria dos games deve encerrar 2026 com um faturamento global de US$ 282 bilhões, mas nem tudo são flores.",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T14:29:19.000Z",
-    "link": "https://meups.com.br/noticias/industria-dos-games-enfrenta-uma-crise-de-monetizacao",
-    "image": "https://meups.com.br/wp-content/uploads/2020/08/Ind%C3%BAstria-dos-games.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6319,
-    "title": "Mod faz GTA 6 atingir até 120FPS no PS5 Pro com geração de quadros",
-    "excerpt": "Modders levam geração de frames para GTA 6 no PS5 com FGNG, usando AMD FSR 3.1 ou até Lossless Scaling",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T14:28:07.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/mod-faz-gta-6-atingir-ate-120fps-no-ps5-pro-com-geracao-de-quadros",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/gta-6-fgng-ps5-gerar-frames-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6285,
-    "title": "Jogos de PS5 em mídia física aparecem por até R$ 150 no AliExpress",
-    "excerpt": "Games da PlayStation Studios aparecem com bons preços no AliExpress",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T14:23:54.000Z",
-    "link": "https://meups.com.br/promocoes/jogos-de-ps5-midia-fisica-aparecem-150-aliexpress",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/Jogos-de-PS5-5.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
