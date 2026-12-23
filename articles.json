@@ -1,5 +1,75 @@
 [
   {
+    "id": 7153,
+    "title": "Jogos de Nintendo Switch 1 & 2 em oferta nesta semana",
+    "excerpt": "Confira a lista de jogos em oferta no Nintendo Switch e não perca a oportunidade de comprar estes jogos com desconto por tempo limitado",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-23T19:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/nintendo/jogos-de-nintendo-switch-1-2-em-oferta-nesta-semana",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/09/the-messenger-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7155,
+    "title": "Nuuvem passa a oferecer aluguel de PC gamer por hora com até 16 GB de GPU",
+    "excerpt": "",
+    "source": "Canaltech",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T18:51:54.000Z",
+    "link": "https://canaltech.com.br/games/nuuvem-passa-a-oferecer-aluguel-de-pc-gamer-por-hora-com-ate-16-gb-de-gpu",
+    "image": "https://tl.ctcdn.com.br/0WLAoc0nVo_u3n4N5B7qQgeTjjY=/1200x675/smart/filters:format(webp):quality(85)/6e0a1d5f-7f39-479c-9e62-edd386871a7b.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7156,
+    "title": "Somente até amanhã: Stellar Blade por menos da metade do preço na Amazon",
+    "excerpt": "Edição física para PS5 está com grande desconto e ainda pode ser parcelada em até 5x sem juros",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T18:39:15.000Z",
+    "link": "https://br.ign.com/descontos/158798/somente-ate-amanha-stellar-blade-por-menos-da-metade-do-preco-na-amazon",
+    "image": "https://sm.ign.com/ign_br/news/s/stellar-bl/stellar-blade-2-wont-be-published-by-sony-potentially-hintin_sm2q.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7158,
+    "title": "Jogo de estratégia roguelike para PC de graça hoje – resgate agora!",
+    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-os até o dia 24 de dezembro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T18:21:08.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-de-estrategia-roguelike-para-pc-de-graca-hoje-resgate-agora",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/fortune-seller-2-640x400.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7159,
+    "title": "Doutor Destino: diretores comentam [Spoiler] no final",
+    "excerpt": "A cena final de Vingadores: Doutor Destino colocou um traje bem familiar no centro das teorias....",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T18:20:00.000Z",
+    "link": "https://www.einerd.com/homem-aranha-final-vingadores-doutor-destino",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/12/audiencia-vingadores-doomsday.png",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "title": "Metro 2039: Hunter volta como líder autoritário do Novoreich e será um dos grandes vilões do FPS",
     "excerpt": "A 4A Games apresentou o perfil de Hunter em Metro 2039. O antigo Ranger uniu facções rivais sob o Novoreich e promete um futuro na superfície enquanto controla os túneis pelo medo.",
     "category": "Games",
@@ -39,7 +109,13 @@
     "image": "https://assetsio.gnwcdn.com/Inazuma-Eleven-RE-Delay_12-23-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/inazuma-eleven-re-e-adiado-por-tempo-indeterminado"
+      }
+    ]
   },
   {
     "id": 7145,
@@ -98,6 +174,35 @@
     "has_gallery": false
   },
   {
+    "id": 7161,
+    "title": "Homem de Ferro 4 com Robert Downey Jr.? Rumor agita o MCU",
+    "excerpt": "Conversa de bastidores aponta que o estúdio estaria tocando um novo filme solo do herói em...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T17:20:00.000Z",
+    "link": "https://www.einerd.com/homem-de-ferro-4-com-robert-downey-jr-rumor-agita-o-mcu",
+    "image": "https://www.einerd.com/wp-content/uploads/2024/11/Homem-de-Ferro.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7162,
+    "title": "Produtor de Resident Evil Requiem explica a escolha de Canino para o DLC Ecos de Spencer",
+    "excerpt": "A expansão estreia em 19 de março de 2027 para consoles e PC.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T17:16:38.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/resident-evil-requiem-dlc-echoes-of-spencer",
+    "image": "https://i.ytimg.com/vi/vaRgPK7ZuRs/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "vaRgPK7ZuRs",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7140,
     "title": "Sozinho em Casa ou Assalto ao Arranha-Céus? O Cinema na Noite de Natal",
     "excerpt": "O bacalhau já foi, a mesa está cheia de doces e chega o momento clássico de todas as casas: alguém pega no comando da televisão e pergunta o que vamos ver hoje.",
@@ -135,20 +240,6 @@
     "published_at": "2026-12-23T17:05:22.000Z",
     "link": "https://criticalhits.com.br/dicas/chrono-cross-detonado-mount-pyre",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/imagem-colada-c6f3b939-3c72-4ee9-b6c6-4dfbd88769fc-scaled.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7149,
-    "title": "Jogos de PC por menos de R$ 25 em oferta de fim de ano; até 95% de desconto",
-    "excerpt": "Os interessados podem aproveitar as ofertas para grandes jogos na Promoção de Fim de Ano da Epic Games por tempo limitado",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-23T17:00:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-por-menos-de-r-25-em-oferta-de-fim-de-ano-ate-95-de-desconto",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2025/07/Criador-Dead-Space-Dirigir-Games-The-Callisto-Protocol-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -213,20 +304,6 @@
     "link": "https://www.einerd.com/rumor-doutor-destino-obsessao-steve-tony-guerras-secretas",
     "image": "https://www.einerd.com/wp-content/uploads/2026/03/Doomsday.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7152,
-    "title": "Astro Bot teria vendido 4,9 milhões de cópias, aponta estimativa",
-    "excerpt": "Análise da Alinea Analytics estima número de vendas do GOTY 2024",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T16:14:08.000Z",
-    "link": "https://meups.com.br/noticias/astro-bot-teria-vendido-5-milhoes-de-copias",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/Astro-Bot-1.jpg",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -576,21 +653,6 @@
     "image": "https://meups.com.br/wp-content/uploads/2026/12/Final-Fantasy-VII-Revelation.jpg",
     "has_body": true,
     "video_id": "Kznek1uNVsg",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7047,
-    "title": "Inazuma Eleven RE é adiado por tempo indeterminado",
-    "excerpt": "Estúdio revelou estar repensando design e funcionalidades do jogo",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T13:50:20.000Z",
-    "link": "https://meups.com.br/noticias/inazuma-eleven-re-e-adiado-por-tempo-indeterminado",
-    "image": "https://i.ytimg.com/vi/xx-wKm8E5b8/maxresdefault.jpg",
-    "has_body": false,
-    "video_id": "xx-wKm8E5b8",
     "has_summary": true,
     "has_gallery": false
   },
@@ -3481,49 +3543,6 @@
     ]
   },
   {
-    "id": 6415,
-    "title": "Chefe de conteúdo de Assassin’s Creed sugere possível retorno de Ezio Auditore à série",
-    "excerpt": "Em maio, rumores apontavam o italiano como mentor da protagonista de Hexe.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Séries",
-    "published_at": "2026-12-21T22:54:08.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/assassins-creed-ezio-auditore-retorno",
-    "image": "https://i.ytimg.com/vi/WhJbxxtZvKw/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "WhJbxxtZvKw",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6417,
-    "title": "Vídeos do cancelado Mass Effect: Universe revelam mecânicas de combate e teletransporte",
-    "excerpt": "Um mesmo dispositivo servia de granada e de ponto de teletransporte.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T22:37:24.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/mass-effect-universe-animacoes-gameplay-teleporte",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/mass-effect-universe-combate.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6419,
-    "title": "PlayStation inicia Promoção de Férias; grandes jogos em oferta",
-    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-21T22:17:06.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/playstation-inicia-promocao-de-ferias-grandes-jogos-em-oferta",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Games",
     "excerpt": "Ken Levine afirmou que jogos de simulação imersiva são difíceis de vender para um público amplo, e citou Prey como exemplo de título elogiado que penou para achar audiência.",
     "has_body": true,
@@ -3551,20 +3570,6 @@
     "source_br": false,
     "title": "Capcom gravou o som de templo de verdade no Japão para Onimusha: Way of the Sword",
     "video_id": "ZS2akXXUIUM",
-    "has_gallery": false
-  },
-  {
-    "id": 6420,
-    "title": "Um dos exclusivos de PS5 mais comentados do ano, Marvel’s Wolverine está por menos de R$ 200",
-    "excerpt": "Edição física está em oferta no Mercado Livre",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T22:13:55.000Z",
-    "link": "https://br.ign.com/descontos/158720/um-dos-exclusivos-de-ps5-mais-comentados-do-ano-marvels-wolverine-esta-por-menos-de-r-200",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_evrx.jpg",
-    "has_body": false,
-    "has_summary": true,
     "has_gallery": false
   },
   {
