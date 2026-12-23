@@ -1,5 +1,19 @@
 [
   {
+    "id": 7210,
+    "title": "Valve suspendeu a publicação de novos mods de Brotato no Steam após denúncias de malware",
+    "excerpt": "Na reabertura, cada mod precisará da aprovação dos desenvolvedores antes do download.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T22:44:53.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/valve-brotato-mods-malware-ia",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1942280/ss_9d7d1532397e65d39a3b63e3b25bd3adf7a81b37.1920x1080.jpg?t=1797559420",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7207,
     "title": "Jumanji: Open World estreia-se com 47% no Rotten Tomatoes, a pior nota da saga",
     "excerpt": "Jumanji: Open World arrancou no Rotten Tomatoes com 47%. Este novo filme fica com a pontuação mais baixa de toda a série.",
@@ -1186,20 +1200,6 @@
     "published_at": "2026-12-23T12:04:24.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/as-novas-desventuras-de-cliff-booth-confirma-que-cliff-sobrevive-ao-confronto",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-novas-desventuras-de-cliff-booth-confirma-que-cliff-sobrevive-ao-confronto-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7009,
-    "title": "Capcom revela mais sobre o DLC Echoes of Spencer de Resident Evil Requiem",
-    "excerpt": "A Capcom abriu as pré-reservas para Echoes of Spencer, a expansão de Resident Evil Requiem, com lançamento marcado para 19 de março de 2027. O DLC já pode ser reservado e vai cuustar 9,99€.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T12:01:40.000Z",
-    "link": "https://www.eurogamer.pt/capcom-revela-mais-sobre-o-dlc-echoes-of-spencer-de-resident-evil-requiem",
-    "image": "https://assetsio.gnwcdn.com/Echoes-of-Spencer.jpeg?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
