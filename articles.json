@@ -1,5 +1,47 @@
 [
   {
+    "id": 7103,
+    "title": "Astro Bot teria vendido 4,9 milhões de cópias, aponta estimativa",
+    "excerpt": "Análise da Alinea Analytics estima número de vendas do GOTY 2024",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T16:14:08.000Z",
+    "link": "https://meups.com.br/noticias/astro-bot-teria-vendido-5-milhoes-de-copias",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/Astro-Bot-1.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "title": "HARUKA: Beyond the Stars é adiado para 2027 e terá campanha de financiamento para o polimento final",
+    "excerpt": "O RPG de ação da atelier mimina saiu da janela de 2026 para 2027. A campanha na CAMPFIRE vai de 22 de janeiro a 7 de março de 2027 e mira vozes, música ao vivo e acabamento.",
+    "category": "Games",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Haruka-Delay_12-23-26.jpg",
+    "link": "https://www.gematsu.com/2026/12/haruka-beyond-the-stars-delayed-to-2027-crowdfunding-campaign-announced",
+    "id": 7102,
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false,
+    "published_at": "2026-12-23T16:13:06Z"
+  },
+  {
+    "id": 7104,
+    "title": "Take-Two derruba 2,4 mil repositórios ligados a GTA 6 no PC",
+    "excerpt": "A Take-Two removeu 2.441 repositórios do GitHub ligados a projetos que tentavam adaptar arquivos vazados de GTA 6 para computadores.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T16:09:56.000Z",
+    "link": "https://criticalhits.com.br/games/take-two-derruba-24-mil-repositorios-ligados-a-gta-6-no-pc",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/take-two-derruba-24-mil-repositorios-ligados-a-gta-6-no-pc-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7093,
     "title": "Reincarnated as a Sword ganha 3ª temporada após final do segundo ano",
     "excerpt": "Reincarnated as a Sword terá uma 3ª temporada, anunciada logo após a exibição do episódio final do segundo ano. A nova fase já está em produção, mas ainda não teve data de estreia divulgada.",
@@ -39,7 +81,13 @@
     "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/HaKbRR6XsAAyJyF.jpeg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/marvels-spider-man-miles-morales-teria-vendido-cerca-de-182-milhoes-de-unidades"
+      }
+    ]
   },
   {
     "id": 7097,
@@ -79,6 +127,20 @@
     "published_at": "2026-12-23T15:28:21.000Z",
     "link": "https://meups.com.br/noticias/ratatata-resident-evil-requiem-tera-skin-grace-babymetal",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/Resident-Evil-Requiem-1.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7109,
+    "title": "Metacritic lista os 10 piores jogos de 2026",
+    "excerpt": "O Metacritic liberou uma lista com os 10 piores jogos de 2026. Confira a seguir (o número ao lado de cada jogo é a média no site).",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T15:27:03.000Z",
+    "link": "https://psxbrasil.com.br/metacritic-lista-os-10-piores-jogos-de-2026",
+    "image": "https://www.metacritic.com/a/img/resize/288ce36f4d3b2f3c2a20a95e5f5aa49dc9e30a87/hub/2026/12/20/a80be8fc-6b2a-4fcd-b65b-50ab462f0c7e/beyondthedarknightwatch.jpg?auto=webp&quality=70&width=1092",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -178,6 +240,20 @@
     "published_at": "2026-12-23T14:57:50.000Z",
     "link": "https://www.eurogamer.pt/mass-effect-podera-voltar",
     "image": "https://assetsio.gnwcdn.com/mass_effect_brighter.webp?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7111,
+    "title": "Os 10 melhores jogos de Xbox Séries S|X em 2026, segundo o Metacritic",
+    "excerpt": "Diferença entre primeira e última posição chega a 11 pontos; confira cada nota da crítica, trailer e preço na loja brasileira da Microsoft.",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T14:42:56.000Z",
+    "link": "https://www.adrenaline.com.br/games/10-melhores-jogos-xbox-series-2026-metacritic-ranking-notas",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/10-melhores-jogos-xbox-series-2026-metacritic-ranking-notas-1-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -1031,20 +1107,6 @@
         "url": "https://criticalhits.com.br/games/remake-de-tomb-raider-conecta-legacy-of-atlantis-a-catalyst"
       }
     ]
-  },
-  {
-    "id": 6785,
-    "title": "Marvel’s Spider-Man: Miles Morales teria vendido cerca de 18,2 milhões de unidades",
-    "excerpt": "De acordo com as estimativas da Alinea Analytics, Marvel’s Spider-Man: Miles Morales teria vendido cerca de 18,2 milhões de unidades.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T00:58:34.000Z",
-    "link": "https://psxbrasil.com.br/marvels-spider-man-miles-morales-teria-vendido-cerca-de-182-milhoes-de-unidades",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/HaKMCukWQAApdYZ.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 6786,
@@ -3498,48 +3560,6 @@
         "url": "https://www.eurogamer.pt/playstation-apaga-post-de-natal-sobre-os-jogos-da-nossa-infancia"
       }
     ]
-  },
-  {
-    "id": 6364,
-    "title": "Enredo de Vingadores: Doomsday foi escrito ao longo das filmagens",
-    "excerpt": "“Vingadores: Doomsday” está a dividir a crítica e a audiência, com questões sobre a sua edição, cenas, argumento e a forma como é gerido um enorme elenco de personagens.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T18:49:40.000Z",
-    "link": "https://www.eurogamer.pt/enredo-de-vingadores-doomsday-foi-escrito-ao-longo-das-filmagens",
-    "image": "https://assetsio.gnwcdn.com/avengersdoomsday_lob_mas_mob_03.webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6365,
-    "title": "Talvez vejamos o PS6 e o Xbox Helix em 2027, mas com certeza vamos odiar o preço",
-    "excerpt": "Não há indícios de que a próxima geração vá oferecer uma “boa relação custo-benefício” De muitas maneiras, 2026 foi um pesadelo para o hardware de jogos, praticamente em todos os aspectos.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T18:43:23.000Z",
-    "link": "https://br.ign.com/playstation-5-2/158703/talvez-vejamos-o-ps6-e-o-xbox-helix-em-2027-mas-com-certeza-vamos-odiar-o-preco",
-    "image": "https://sm.ign.com/ign_br/feature/y/you-might-/you-might-see-the-ps6-and-xbox-helix-in-2027-but-youll-absol_k6c3.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6367,
-    "title": "Pokémon TCG Celebração 30 anos: Mini Latas aparecem disponíveis na loja oficial no Mercado Livre",
-    "excerpt": "A comemoração traz embalagens colecionáveis com Pokémon queridos pelos fãs e itens especiais para ampliar a coleção. Confira os modelos disponíveis e aproveite para garantir sua mini lata favorita!",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T18:38:31.000Z",
-    "link": "https://br.ign.com/descontos/158712/pokemon-tcg-celebracao-30-anos-mini-latas-aparecem-disponiveis-na-loja-oficial-no-mercado-livre",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/ign-3_3nz9.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Games",
