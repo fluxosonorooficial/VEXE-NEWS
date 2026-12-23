@@ -1,5 +1,62 @@
 [
   {
+    "title": "Ator de Boobie Ike em GTA 6 diz que recebeu ameaças de morte por causa do personagem",
+    "excerpt": "Mike Forbs afirmou em entrevista que passou a receber mensagens de ódio de fãs que não separaram o ator do papel de Boobie Ike, conhecido pela forma como trata Lucia no jogo.",
+    "category": "Games",
+    "image": "https://assets-prd.ignimgs.com/2026/12/23/boobie-ike-03-1798022315049.jpg",
+    "link": "https://www.ign.com/articles/gta-6-actor-harassment-bookie-ike-mike-forbs",
+    "id": 7054,
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false,
+    "published_at": "2026-12-23T14:12:51Z"
+  },
+  {
+    "title": "LEVEL-5 adia para 2027 apresentação de Holy Horror Mansion, nova franquia para PS5, Switch 2 e PC",
+    "excerpt": "A apresentação multimídia de Holy Horror Mansion estava prevista para 2026 e foi empurrada para 2027, com pedido de desculpas da LEVEL-5 pela espera maior.",
+    "category": "Games",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Holy-Horror-Mansion-Cross-Media-Delay_12-23-26.jpg",
+    "link": "https://www.gematsu.com/2026/12/holy-horror-mansion-cross-media-presentation-postponed-to-2027",
+    "id": 7055,
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false,
+    "published_at": "2026-12-23T14:12:51Z"
+  },
+  {
+    "id": 7056,
+    "title": "DLC de Resident Evil Requiem tem preço e detalhes revelados",
+    "excerpt": "Echoes of Spencer chega em 19 de março de 2027",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T14:09:06.000Z",
+    "link": "https://flowgames.gg/dlc-de-resident-evil-requiem-tem-preco-detalhes",
+    "image": "https://i.ytimg.com/vi/vaRgPK7ZuRs/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "vaRgPK7ZuRs",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7057,
+    "title": "Yoshinori Kitase diz que trilogia de Final Fantasy VII foi planejada desde o início",
+    "excerpt": "Yoshinori Kitase afirma que a trilogia de Final Fantasy VII Remake foi planejada desde o começo, embora a Square Enix tenha considerado condensar o projeto em dois jogos.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T14:06:09.000Z",
+    "link": "https://criticalhits.com.br/games/yoshinori-kitase-diz-que-trilogia-de-final-fantasy-vii-foi-planejada-desde-o-inicio",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/yoshinori-kitase-diz-que-trilogia-de-final-fantasy-vii-foi-planejada-desde-o-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7042,
     "title": "Robert Eggers revela veto inusitado em Lobis-Homem",
     "excerpt": "O veto inusitado que Robert Eggers recebeu da Focus Features para Lobis-Homem não envolveu violência nem abuso: o estúdio recomendou cortar uma cena em que um caçador aparece defecando.",
@@ -56,7 +113,29 @@
     "has_body": true,
     "video_id": "CEJm5_Rj8VY",
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/hollow-knight-silksong-steelslayer-vai-ser-a-segunda-expansao-gratuita-do-game"
+      },
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/hollow-knight-silksong-recebe-mais-uma-expansao-gratuita"
+      },
+      {
+        "source": "Flow Games",
+        "url": "https://flowgames.gg/hollow-knight-silksong-anuncia-nova-dlc-gratis-2027"
+      },
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/expansao-gratuita-steelslayer-e-revelada-para-hollow-knight-silksong"
+      },
+      {
+        "source": "GameVicio",
+        "url": "https://www.gamevicio.com/noticias/2026/12/hollow-knight-silksong-steelslayer-expansao-2027"
+      }
+    ]
   },
   {
     "id": 7049,
@@ -70,6 +149,20 @@
     "image": "https://i.ytimg.com/vi/ufcrrQZ9ITk/maxresdefault.jpg",
     "has_body": true,
     "video_id": "ufcrrQZ9ITk",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7062,
+    "title": "Atenção: últimos dias para aproveitar as ofertas gamers de Natal na Amazon",
+    "excerpt": "Bundle do PS5, jogos da PS Studios, DualSense e mais!",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T13:18:51.000Z",
+    "link": "https://meups.com.br/promocoes/ultimos-dias-para-aproveitar-ofertas-gamers-natal-amazon",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/Ofertas-gamers.jpg",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -209,6 +302,34 @@
     "has_gallery": false
   },
   {
+    "id": 7064,
+    "title": "Hollow Knight: Silksong recebe mais uma expansão gratuita",
+    "excerpt": "A Team Cherry anunciou Steelslayer, a segunda expansão gratuita de Hollow Knight: Silksong, para 2027. O novo conteúdo ainda não tem uma data de lançamento, mas o estúdio diz que o desenvolvimento já está a decorrer.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T12:41:10.000Z",
+    "link": "https://www.eurogamer.pt/hollow-knight-silksong-recebe-mais-uma-expansao-gratuita",
+    "image": "https://assetsio.gnwcdn.com/Hollow-Knight-Silksong-Steelslayer_P1stjLA.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7065,
+    "title": "“Devs usam IA, mas têm medo de assumir”, diz criador de Gears of War",
+    "excerpt": "Diretor acredita que a melhor saída é adotar um termo para projetos assistidos por inteligência artificial",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T12:30:56.000Z",
+    "link": "https://meups.com.br/noticias/devs-usam-ia-mas-tem-medo-de-assumir-de-gears-of-war",
+    "image": "https://meups.com.br/wp-content/uploads/2025/08/Gears-of-War-Reloaded.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7040,
     "title": "PlatinumGames suspende Project G. G. e dá prioridade a outro projeto",
     "excerpt": "A PlatinumGames suspendeu a produção de Project G. G., o jogo de heróis anunciado em fevereiro de 2020. A confirmação foi feita numa mesa-redonda publicada na página oficial do estúdio.",
@@ -223,36 +344,18 @@
     "has_gallery": false
   },
   {
-    "id": 7041,
-    "title": "Hollow Knight: Silksong – Steelslayer vai ser a segunda expansão gratuita do game",
-    "excerpt": "Hollow Knight: Silksong vai receber a adição do assassino Sharpe, quase 10 anos após ele ser apresentado ao público",
-    "source": "Adrenaline",
+    "id": 7066,
+    "title": "DLC de Resident Evil Requiem, Ecos de Spencer entra em pré-venda na PS Store",
+    "excerpt": "Capcom traz detalhes do DLC, que se passa logo após Resident Evil Village e antes dos eventos de Requiem",
+    "source": "MeuPS",
     "source_br": true,
     "category": "Games",
-    "published_at": "2026-12-23T12:21:07.000Z",
-    "link": "https://www.adrenaline.com.br/games/hollow-knight-silksong-steelslayer-vai-ser-a-segunda-expansao-gratuita-do-game",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Hollow-Knight-Silksong-Steelslayer-640x400.jpeg",
+    "published_at": "2026-12-23T12:26:24.000Z",
+    "link": "https://meups.com.br/noticias/dlc-resident-evil-requiem-ecos-de-spencer-pre-venda",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/Resident-Evil-Requiem-Ecos-de-Spencer.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Eurogamer PT",
-        "url": "https://www.eurogamer.pt/hollow-knight-silksong-recebe-mais-uma-expansao-gratuita"
-      },
-      {
-        "source": "Flow Games",
-        "url": "https://flowgames.gg/hollow-knight-silksong-anuncia-nova-dlc-gratis-2027"
-      },
-      {
-        "source": "PSX Brasil",
-        "url": "https://psxbrasil.com.br/expansao-gratuita-steelslayer-e-revelada-para-hollow-knight-silksong"
-      },
-      {
-        "source": "GameVicio",
-        "url": "https://www.gamevicio.com/noticias/2026/12/hollow-knight-silksong-steelslayer-expansao-2027"
-      }
-    ]
+    "has_gallery": false
   },
   {
     "id": 7052,
@@ -266,22 +369,13 @@
     "image": "https://tl.ctcdn.com.br/DHI6Gcak0yNb999jLWjNfJQQCls=/1200x675/smart/filters:format(webp):quality(85)/7890bae8-55ac-418e-943d-ede5ece42bc7.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7053,
-    "title": "Team Cherry anuncia Steelslayer, segunda expansão gratuita de Hollow Knight: Silksong, para 2027",
-    "excerpt": "Hornet enfrentará um trio de assassinos liderado por Steel Assassin Sharpe.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T12:15:26.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/hollow-knight-silksong-steelslayer-expansao-2027",
-    "image": "https://images.squarespace-cdn.com/content/v1/606d4deb4db8c15ea53b3624/1618307061067-JNY49JIH5X19FLP63LBQ/4ecdc432966246e22d1e2acb28ac7b50_original.png",
-    "has_body": true,
-    "video_id": "QHjX-ikqgNQ",
-    "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/ofertas/steam-libera-promocao-de-fim-de-ano-com-descontos-ate-4-de-janeiro"
+      }
+    ]
   },
   {
     "category": "Animes",
@@ -310,6 +404,20 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Saber diz que já discutiu internamente trabalhar em Mass Effect e que adoraria considerar a franquia"
+  },
+  {
+    "id": 7067,
+    "title": "Jogos da Ubisoft em oferta na Nuuvem; até 90% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-23T12:09:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-ubisoft-em-oferta-na-nuuvem-ate-90-de-desconto-2",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/assassins-creed-valhalla-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 7024,
@@ -2291,20 +2399,6 @@
     "has_gallery": false
   },
   {
-    "id": 6564,
-    "title": "Steam libera promoção de fim de ano com descontos até 4 de janeiro",
-    "excerpt": "A promoção de fim de ano da Steam vai até 4 de janeiro de 2027, às 15h de Brasília, com descontos em jogos para PC como Dying Light 2 Stay Human: Reloaded Edition, Street Fighter 6 e Baldur’s Gate 3.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-22T10:39:12.000Z",
-    "link": "https://criticalhits.com.br/ofertas/steam-libera-promocao-de-fim-de-ano-com-descontos-ate-4-de-janeiro",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/steam-libera-promocao-de-fim-de-ano-com-descontos-ate-4-de-janeiro-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 6557,
     "title": "Avatar Legends ganha Tagah de graça por tempo limitado no PS5",
     "excerpt": "Você tem até o dia 27 de dezembro",
@@ -3505,54 +3599,6 @@
     "has_gallery": false
   },
   {
-    "id": 6336,
-    "title": "Relógio da Marvel muda e pode indicar Guerras Secretas",
-    "excerpt": "A transmissão ao vivo de Vingadores: Doutor Destino ganhou um novo visual enigmático no YouTube. Entre...",
-    "source": "EiNerd",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T16:45:11.000Z",
-    "link": "https://www.einerd.com/relogio-doutor-destino-guerras-secretas",
-    "image": "https://www.einerd.com/wp-content/uploads/2026/12/relogio-vingadores.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6337,
-    "title": "Divinity: Original Sin 2 ganha multiplayer entre PS4 e PS5",
-    "excerpt": "Jogadores do Nintendo Switch e Switch 2 também foram contemplados",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T16:39:22.000Z",
-    "link": "https://meups.com.br/noticias/divinity-original-sin-2-ganha-multiplayer-entre-ps4-e-ps5",
-    "image": "https://meups.com.br/wp-content/uploads/2025/12/Divinity-Original-Sin-II-Definitive-Edition.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "PSX Brasil",
-        "url": "https://psxbrasil.com.br/divinity-original-sin-ii-recebe-multiplayer-entre-ps4-e-ps5-via-atualizacao"
-      }
-    ]
-  },
-  {
-    "id": 6340,
-    "title": "Traje Variante Amarela de Marvel’s Wolverine recebe duas novas versões",
-    "excerpt": "A Insomniac Games anunciou que Marvel’s Wolverine recebeu duas novas versões para o traje Variante Amarela.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T16:15:25.000Z",
-    "link": "https://psxbrasil.com.br/traje-variante-amarela-de-marvels-wolverine-recebe-duas-novas-versoes",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/wolverinetraje.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Games",
     "excerpt": "O jogo da Ocean Drive Studio trocou de editora e segue previsto para chegar ao acesso antecipado no PC, via Steam, em março de 2027.",
     "has_body": true,
@@ -3565,46 +3611,6 @@
     "source_br": false,
     "title": "God Save Birmingham, survival de zumbis na Inglaterra medieval, agora será publicado pela Devolver Digital",
     "has_gallery": false
-  },
-  {
-    "id": 6341,
-    "title": "Demo de Stranger Than Heaven é criticado por ritmo e áudio",
-    "excerpt": "Criado para promover Stranger Than Heaven, o demo do jogo tem divido opiniões",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T16:10:12.000Z",
-    "link": "https://www.adrenaline.com.br/games/demo-de-stranger-than-heaven-e-criticado-por-ritmo-e-audio",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Demo-Stranger-Than-Heaven-SEGA-01-640x400.jpeg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "GameVicio",
-        "url": "https://www.gamevicio.com/noticias/2026/12/stranger-than-heaven-demo-criticas"
-      },
-      {
-        "source": "PSX Brasil",
-        "url": "https://psxbrasil.com.br/demo-prologo-stranger-than-heaven-disponivel"
-      },
-      {
-        "source": "IGN Brasil",
-        "url": "https://br.ign.com/stranger-than-heaven/158638/demo-de-stranger-than-heaven-ja-esta-disponivel-sega-tambem-divulga-cancao-tema-completa-em-servicos"
-      },
-      {
-        "source": "MeuPS",
-        "url": "https://meups.com.br/noticias/stranger-than-heaven-recebe-demo-com-o-prologo"
-      },
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/games/demo-de-stranger-than-heaven-recebe-criticas-por-combate-e-dublagem"
-      },
-      {
-        "source": "MeuPS",
-        "url": "https://meups.com.br/noticias/demo-de-stranger-than-heaven-e-criticada-fas"
-      }
-    ]
   },
   {
     "category": "Filmes",
