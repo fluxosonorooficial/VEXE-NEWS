@@ -1,5 +1,33 @@
 [
   {
+    "id": 6801,
+    "title": "Remake de Tomb Raider conecta Legacy of Atlantis a Catalyst",
+    "excerpt": "Legacy of Atlantis não será apenas uma releitura do jogo de 1996: o remake também vai estabelecer uma ligação direta com Tomb Raider: Catalyst, próximo capítulo inédito da franquia.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T01:40:20.000Z",
+    "link": "https://criticalhits.com.br/games/remake-de-tomb-raider-conecta-legacy-of-atlantis-a-catalyst",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/remake-de-tomb-raider-conecta-legacy-of-atlantis-a-catalyst-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6802,
+    "title": "Resident Evil Requiem abre pré-venda de Ecos de Spencer, DLC de história",
+    "excerpt": "A Capcom colocou Ecos de Spencer, a expansão de história de Resident Evil Requiem, em pré-venda na PlayStation Store brasileira.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T01:39:04.000Z",
+    "link": "https://criticalhits.com.br/games/resident-evil-requiem-abre-pre-venda-de-ecos-de-spencer-dlc-de-historia",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/resident-evil-requiem-abre-pre-venda-de-ecos-de-spencer-dlc-de-historia-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6794,
     "title": "Expansão de GTA VI em janeiro volta a ser comentada",
     "excerpt": "Rockstar Games supostamente planeja ampliar a campanha de GTA VI com cinco novos capítulos e um velho conhecido.",
@@ -11,7 +39,13 @@
     "image": "https://meups.com.br/wp-content/uploads/2026/12/GTA-VI.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/rumor-aponta-expansao-de-gta-vi-com-cinco-capitulos-extras-em-janeiro"
+      }
+    ]
   },
   {
     "id": 6795,
@@ -72,6 +106,21 @@
     "has_gallery": false
   },
   {
+    "id": 6805,
+    "title": "Novo vídeo com 9 minutos de gameplay da Grécia em Tomb Raider: Legacy of Atlantis",
+    "excerpt": "A Game Informer divulgou um novo vídeo de gameplay de 9 minutos de Tomb Raider: Legacy of Atlantis como parte de sua cobertura exclusiva. O vídeo mostra um pouco da Grécia.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T01:02:56.000Z",
+    "link": "https://psxbrasil.com.br/novo-video-com-9-minutos-de-gameplay-da-grecia-em-tomb-raider-legacy-of-atlantis",
+    "image": "https://i.ytimg.com/vi/11xwP8pDCL4/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "11xwP8pDCL4",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6785,
     "title": "Marvel’s Spider-Man: Miles Morales teria vendido cerca de 18,2 milhões de unidades",
     "excerpt": "De acordo com as estimativas da Alinea Analytics, Marvel’s Spider-Man: Miles Morales teria vendido cerca de 18,2 milhões de unidades.",
@@ -106,6 +155,21 @@
     ]
   },
   {
+    "id": 6806,
+    "title": "Fortnite recebe novos trajes de Smiling Friends e Kim Kardashian",
+    "excerpt": "A Epic Games anunciou que os trajes de Allan e Charlie de Smiling Friends estão disponíveis em Fortnite. Há também Pim como Mascote. Os trajes custam 1.500 V-Bucks cada.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T00:48:33.000Z",
+    "link": "https://psxbrasil.com.br/fortnite-recebe-novos-trajes-de-smiling-friends-e-kim-kardashian",
+    "image": "https://i.ytimg.com/vi/u5qTQbZA2Ck/maxresdefault.jpg",
+    "has_body": false,
+    "video_id": "u5qTQbZA2Ck",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6789,
     "title": "Standard Procedures atrai milhares na Steam com FPS de reféns",
     "excerpt": "Um FPS de reféns com negociações, tiroteios e personagens desengonçados virou uma surpresa na Steam: Standard Procedures ultrapassou 4 mil avaliações muito positivas e reúne milhares de jogadores por dia.",
@@ -115,6 +179,20 @@
     "published_at": "2026-12-23T00:43:13.000Z",
     "link": "https://criticalhits.com.br/games/standard-procedures-atrai-milhares-na-steam-com-fps-de-refens",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/standard-procedures-atrai-milhares-na-steam-com-fps-de-refens-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6807,
+    "title": "Jogos da Rockstar em oferta na Steam com até 75% de desconto",
+    "excerpt": "Garanta os principais jogos distribuídos pela Rockstar com desconto na Steam nesta oferta por tempo limitado",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-23T00:28:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-rockstar-em-oferta-na-steam-com-ate-75-de-desconto-2",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/red-dead-redemption-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -213,20 +291,6 @@
     "published_at": "2026-12-22T23:32:52.000Z",
     "link": "https://criticalhits.com.br/games/as-8-colaboracoes-e-skins-de-fortnite-no-winterfest-2026",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-8-colaboracoes-e-skins-de-fortnite-no-winterfest-2026-featured-scaled.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6767,
-    "title": "Rumor aponta expansão de GTA VI com cinco capítulos extras em janeiro",
-    "excerpt": "Uma possível expansão de GTA VI teria cinco capítulos inéditos e chegaria em janeiro, segundo um rumor ainda sem confirmação da Rockstar Games.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T23:25:59.000Z",
-    "link": "https://criticalhits.com.br/games/rumor-aponta-expansao-de-gta-vi-com-cinco-capitulos-extras-em-janeiro",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/rumor-aponta-expansao-de-gta-vi-com-cinco-capitulos-extras-em-janeiro-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3384,62 +3448,6 @@
     "published_at": "2026-12-21T13:00:25.000Z",
     "link": "https://criticalhits.com.br/anime/filme-de-diarios-de-uma-apotecaria-supera-214-bilhoes-de-ienes-em-10-dias",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/filme-de-diarios-de-uma-apotecaria-supera-214-bilhoes-de-ienes-em-10-dias-featured.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6249,
-    "title": "Sony vence processo nos EUA e não precisará reembolsar donos de PS5",
-    "excerpt": "Clientes da Sony exigiam que ela os reembolsasse com os valores de tarifas que receberam do governo dos EUA",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T12:49:44.000Z",
-    "link": "https://meups.com.br/noticias/sony-vence-processo-nao-precisar-reembolsar-donos-ps5",
-    "image": "https://meups.com.br/wp-content/uploads/2026/11/PS5-DESBLOQUEIO.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6250,
-    "title": "Saiba qual é a agenda de podcasts do Flow Games nesta semana",
-    "excerpt": "A gente conta para você quais são os programas, temas e convidados dos próximos podcasts do Flow Games – incluindo sua data e horário",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T12:46:54.000Z",
-    "link": "https://flowgames.gg/confira-agenda-podcasts-flow-games-nesta-semana",
-    "image": "https://flowgames.gg/wp-content/uploads/2023/11/image-2023-11-06T132542.181.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6251,
-    "title": "GTA VI Online pode ter coop, crossplay e melhorias nos servidores",
-    "excerpt": "Enquanto a Rockstar Games mantém silêncio sobre o futuro multiplayer de GTA VI, um novo vazamento traz supostos detalhes do modo.",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T12:46:51.000Z",
-    "link": "https://meups.com.br/noticias/gta-vi-online-pode-ter-coop-crossplay-e-melhorias-nos-servidores",
-    "image": "https://meups.com.br/wp-content/uploads/2026/11/GTA-VI-ANALISE-DESTACADA.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6265,
-    "title": "Ananta tem microtransações reveladas antes do lançamento; veja preços",
-    "excerpt": "O jogo não é definido uma experiência gacha",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Lançamentos",
-    "published_at": "2026-12-21T12:35:26.000Z",
-    "link": "https://meups.com.br/noticias/ananta-tem-microtransacoes-reveladas",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/Ananta.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
