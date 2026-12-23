@@ -1,5 +1,90 @@
 [
   {
+    "id": 7068,
+    "title": "Evangelion a caminho de Sonic Racing CrossWorlds",
+    "excerpt": "O universo Evangelion permanece ativo, não através de nova série ou filme anime, mas sim através da mais inesperada das parcerias: a presença de personagens em Sonic Racing: CrossWorlds.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T15:06:00.000Z",
+    "link": "https://www.eurogamer.pt/evangelion-a-caminho-de-sonic-racing-crossworlds",
+    "image": "https://assetsio.gnwcdn.com/Sonic-Racing-Evangelion_12-22-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7070,
+    "title": "Mass Effect poderá voltar",
+    "excerpt": "A Saber está a trabalhar em Star Wars: Knights of the Old Republic Remake, uma nova versão de um jogo criado originalmente pela defunta Bioware.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T14:57:50.000Z",
+    "link": "https://www.eurogamer.pt/mass-effect-podera-voltar",
+    "image": "https://assetsio.gnwcdn.com/mass_effect_brighter.webp?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7071,
+    "title": "Os 10 melhores jogos de Xbox Séries S|X em 2026, segundo o Metacritic",
+    "excerpt": "Diferença entre primeira e última posição chega a 11 pontos; confira cada nota da crítica, trailer e preço na loja brasileira da Microsoft.",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T14:42:56.000Z",
+    "link": "https://www.adrenaline.com.br/games/10-melhores-jogos-xbox-series-2026-metacritic-ranking-notas",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/10-melhores-jogos-xbox-series-2026-metacritic-ranking-notas-1-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7075,
+    "title": "Console Archives Raiden DX, Arcade Archives GUZZLER e GAIAPOLIS chegam nesta semana",
+    "excerpt": "A Hamster anunciou os jogos que serão lançados nesta semana para as linhas Console Archives e Arcade Archives.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T14:32:08.000Z",
+    "link": "https://psxbrasil.com.br/console-archives-raiden-dx-arcade-archives-guzzler-e-gaiapolis-chegam-nesta-semana",
+    "image": "https://i.ytimg.com/vi/6FbKYX5OC14/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "6FbKYX5OC14",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7077,
+    "title": "O notebook com melhor custo-benefício do momento",
+    "excerpt": "Com opções de processadores Intel Core, tela Full HD de 15,6 polegadas e armazenamento SSD, o Dell 15 atende a diferentes necessidades de estudo, trabalho e entretenimento",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T14:21:20.000Z",
+    "link": "https://br.ign.com/descontos/158768/o-notebook-com-melhor-custo-beneficio-do-momento",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_z6tc.png",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7079,
+    "title": "Para ver na véspera de Natal: o melhor filme natalino da Netflix foi até indicado ao Oscar e é um verdadeiro sucesso de público",
+    "excerpt": "Existem filmes de Natal mais do que suficientes, mas os que são realmente bons são muito mais raros.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-23T14:13:29.000Z",
+    "link": "https://br.ign.com/klaus/158779/para-ver-na-vespera-de-natal-o-melhor-filme-natalino-da-netflix-foi-ate-indicado-ao-oscar-e-e-um-ver",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/klaus-heller-6394246_6dvs.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "title": "Ator de Boobie Ike em GTA 6 diz que recebeu ameaças de morte por causa do personagem",
     "excerpt": "Mike Forbs afirmou em entrevista que passou a receber mensagens de ódio de fãs que não separaram o ator do papel de Boobie Ike, conhecido pela forma como trata Lucia no jogo.",
     "category": "Games",
@@ -26,21 +111,6 @@
     "has_summary": true,
     "has_gallery": false,
     "published_at": "2026-12-23T14:12:51Z"
-  },
-  {
-    "id": 7056,
-    "title": "DLC de Resident Evil Requiem tem preço e detalhes revelados",
-    "excerpt": "Echoes of Spencer chega em 19 de março de 2027",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T14:09:06.000Z",
-    "link": "https://flowgames.gg/dlc-de-resident-evil-requiem-tem-preco-detalhes",
-    "image": "https://i.ytimg.com/vi/vaRgPK7ZuRs/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "vaRgPK7ZuRs",
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 7057,
@@ -302,20 +372,6 @@
     "has_gallery": false
   },
   {
-    "id": 7064,
-    "title": "Hollow Knight: Silksong recebe mais uma expansão gratuita",
-    "excerpt": "A Team Cherry anunciou Steelslayer, a segunda expansão gratuita de Hollow Knight: Silksong, para 2027. O novo conteúdo ainda não tem uma data de lançamento, mas o estúdio diz que o desenvolvimento já está a decorrer.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T12:41:10.000Z",
-    "link": "https://www.eurogamer.pt/hollow-knight-silksong-recebe-mais-uma-expansao-gratuita",
-    "image": "https://assetsio.gnwcdn.com/Hollow-Knight-Silksong-Steelslayer_P1stjLA.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 7065,
     "title": "“Devs usam IA, mas têm medo de assumir”, diz criador de Gears of War",
     "excerpt": "Diretor acredita que a melhor saída é adotar um termo para projetos assistidos por inteligência artificial",
@@ -355,7 +411,17 @@
     "image": "https://meups.com.br/wp-content/uploads/2026/12/Resident-Evil-Requiem-Ecos-de-Spencer.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Flow Games",
+        "url": "https://flowgames.gg/dlc-de-resident-evil-requiem-tem-preco-detalhes"
+      },
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/resident-evil-requiem-abre-pre-venda-de-ecos-de-spencer-dlc-de-historia"
+      }
+    ]
   },
   {
     "id": 7052,
@@ -404,20 +470,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Saber diz que já discutiu internamente trabalhar em Mass Effect e que adoraria considerar a franquia"
-  },
-  {
-    "id": 7067,
-    "title": "Jogos da Ubisoft em oferta na Nuuvem; até 90% de desconto",
-    "excerpt": "",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-23T12:09:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-ubisoft-em-oferta-na-nuuvem-ate-90-de-desconto-2",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/assassins-creed-valhalla-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 7024,
@@ -766,20 +818,6 @@
     "published_at": "2026-12-23T01:43:02.000Z",
     "link": "https://www.adrenaline.com.br/hardware/colorful-apresenta-suas-novas-placas-mae-z990-e-expande-linha-rtx-50-no-brasil",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/colorful-apresenta-suas-novas-placas-mae-z990-e-expande-linha-rtx-50-no-brasil-cover-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6802,
-    "title": "Resident Evil Requiem abre pré-venda de Ecos de Spencer, DLC de história",
-    "excerpt": "A Capcom colocou Ecos de Spencer, a expansão de história de Resident Evil Requiem, em pré-venda na PlayStation Store brasileira.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T01:39:04.000Z",
-    "link": "https://criticalhits.com.br/games/resident-evil-requiem-abre-pre-venda-de-ecos-de-spencer-dlc-de-historia",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/resident-evil-requiem-abre-pre-venda-de-ecos-de-spencer-dlc-de-historia-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3567,34 +3605,6 @@
     "link": "https://www.eurogamer.pt/eis-a-carta-do-pokemon-tcg-pokemon-day-2027-collection",
     "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-12-21%2C-a%CC%80s-17.49.18.png?width=690&quality=85&format=jpg&auto=webp",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6345,
-    "title": "Ahsoka: clipe da 2ª temporada revive a era Clone Wars",
-    "excerpt": "Prévia divulgada pelo Disney+ mostra Anakin Skywalker e uma jovem Ahsoka Tano em combate contra um...",
-    "source": "EiNerd",
-    "source_br": true,
-    "category": "Séries",
-    "published_at": "2026-12-21T17:47:00.000Z",
-    "link": "https://www.einerd.com/ahsoka-2-temporada-clipe-anakin-clone-wars",
-    "image": "https://www.einerd.com/wp-content/uploads/2026/12/ahsoka-season-2.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6347,
-    "title": "Brasileira Fúria cancelada pela Netflix",
-    "excerpt": "A Netflix decidiu cancelar a série “Fúria”, uma produção brasileira que chegou ao serviço em julho de 2026.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-21T17:18:40.000Z",
-    "link": "https://www.eurogamer.pt/brasileira-furia-cancelada-pela-netflix",
-    "image": "https://assetsio.gnwcdn.com/images_3sfyeep.jpeg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
