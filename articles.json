@@ -1,6 +1,34 @@
 [
   {
     "category": "Games",
+    "excerpt": "O presidente da Marvel Studios disse que o filme fecha a saga do multiverso e que o MCU volta a um universo único em 2028.",
+    "has_body": true,
+    "has_gallery": false,
+    "has_summary": true,
+    "id": 6950,
+    "image": "https://assets-prd.ignimgs.com/2026/12/18/avengersdoomsday-blogroll-04-1797629431665.jpg",
+    "link": "https://www.ign.com/articles/avengers-secret-wars-will-be-the-end-of-the-multiverse-saga-says-marvel-studios-president-kevin-feige",
+    "published_at": "2026-12-23T08:13:13Z",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "Vingadores: Guerras Secretas será o fim da saga do multiverso, confirma Kevin Feige"
+  },
+  {
+    "category": "Filmes",
+    "excerpt": "Comparações feitas por fãs indicam que cenas do trailer foram filmadas nos mesmos lugares da Nova Zelândia usados na trilogia de Peter Jackson.",
+    "has_body": true,
+    "has_gallery": false,
+    "has_summary": true,
+    "id": 6951,
+    "image": "https://assets-prd.ignimgs.com/2025/11/18/zelda-1763456029475.png",
+    "link": "https://www.ign.com/articles/the-legend-of-zelda-movie-appears-to-have-used-the-same-locations-as-the-lord-of-the-rings-films-based-on-shots-from-the-trailer",
+    "published_at": "2026-12-23T08:13:13Z",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "Fãs apontam locações de O Senhor dos Anéis no trailer do filme de Zelda"
+  },
+  {
+    "category": "Games",
     "excerpt": "O presidente Atsushi Inaba confirmou que o projeto está parado e explicou que a base frágil do desenvolvimento pesou na decisão, sem descartar uma retomada no futuro.",
     "has_body": true,
     "has_gallery": false,
@@ -212,21 +240,6 @@
     ]
   },
   {
-    "id": 6942,
-    "title": "Novo vídeo com 9 minutos de gameplay da Grécia em Tomb Raider: Legacy of Atlantis",
-    "excerpt": "A Game Informer divulgou um novo vídeo de gameplay de 9 minutos de Tomb Raider: Legacy of Atlantis como parte de sua cobertura exclusiva. O vídeo mostra um pouco da Grécia.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T01:02:56.000Z",
-    "link": "https://psxbrasil.com.br/novo-video-com-9-minutos-de-gameplay-da-grecia-em-tomb-raider-legacy-of-atlantis",
-    "image": "https://i.ytimg.com/vi/11xwP8pDCL4/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "11xwP8pDCL4",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 6785,
     "title": "Marvel’s Spider-Man: Miles Morales teria vendido cerca de 18,2 milhões de unidades",
     "excerpt": "De acordo com as estimativas da Alinea Analytics, Marvel’s Spider-Man: Miles Morales teria vendido cerca de 18,2 milhões de unidades.",
@@ -261,6 +274,21 @@
     ]
   },
   {
+    "id": 6956,
+    "title": "Fortnite recebe novos trajes de Smiling Friends e Kim Kardashian",
+    "excerpt": "A Epic Games anunciou que os trajes de Allan e Charlie de Smiling Friends estão disponíveis em Fortnite. Há também Pim como Mascote. Os trajes custam 1.500 V-Bucks cada.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T00:48:33.000Z",
+    "link": "https://psxbrasil.com.br/fortnite-recebe-novos-trajes-de-smiling-friends-e-kim-kardashian",
+    "image": "https://i.ytimg.com/vi/u5qTQbZA2Ck/maxresdefault.jpg",
+    "has_body": false,
+    "video_id": "u5qTQbZA2Ck",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 6789,
     "title": "Standard Procedures atrai milhares na Steam com FPS de reféns",
     "excerpt": "Um FPS de reféns com negociações, tiroteios e personagens desengonçados virou uma surpresa na Steam: Standard Procedures ultrapassou 4 mil avaliações muito positivas e reúne milhares de jogadores por dia.",
@@ -270,6 +298,20 @@
     "published_at": "2026-12-23T00:43:13.000Z",
     "link": "https://criticalhits.com.br/games/standard-procedures-atrai-milhares-na-steam-com-fps-de-refens",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/standard-procedures-atrai-milhares-na-steam-com-fps-de-refens-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 6957,
+    "title": "Jogos da Rockstar em oferta na Steam com até 75% de desconto",
+    "excerpt": "Garanta os principais jogos distribuídos pela Rockstar com desconto na Steam nesta oferta por tempo limitado",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-23T00:28:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-rockstar-em-oferta-na-steam-com-ate-75-de-desconto-2",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/red-dead-redemption-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -912,20 +954,6 @@
     "published_at": "2026-12-22T18:45:40.000Z",
     "link": "https://www.eurogamer.pt/se-o-iron-man-em-wuthering-waves",
     "image": "https://assetsio.gnwcdn.com/1280x720_6vwLqDp.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6949,
-    "title": "Final Fantasy VII Revelation é a capa da nova edição da Game Informer e ganha imagem",
-    "excerpt": "Terceira parte do remake de Final Fantasy VII deve receber novidades nos próximos dias",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T18:45:26.000Z",
-    "link": "https://meups.com.br/noticias/final-fantasy-vii-revelation-capa-game-informer-imagem",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/Final-Fantasy-VII.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
