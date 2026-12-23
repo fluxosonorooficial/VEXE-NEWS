@@ -1,19 +1,5 @@
 [
   {
-    "id": 7103,
-    "title": "Astro Bot teria vendido 4,9 milhões de cópias, aponta estimativa",
-    "excerpt": "Análise da Alinea Analytics estima número de vendas do GOTY 2024",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T16:14:08.000Z",
-    "link": "https://meups.com.br/noticias/astro-bot-teria-vendido-5-milhoes-de-copias",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/Astro-Bot-1.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "title": "HARUKA: Beyond the Stars é adiado para 2027 e terá campanha de financiamento para o polimento final",
     "excerpt": "O RPG de ação da atelier mimina saiu da janela de 2026 para 2027. A campanha na CAMPFIRE vai de 22 de janeiro a 7 de março de 2027 e mira vozes, música ao vivo e acabamento.",
     "category": "Games",
@@ -86,6 +72,10 @@
       {
         "source": "PSX Brasil",
         "url": "https://psxbrasil.com.br/marvels-spider-man-miles-morales-teria-vendido-cerca-de-182-milhoes-de-unidades"
+      },
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/astro-bot-teria-vendido-5-milhoes-de-copias"
       }
     ]
   },
@@ -250,7 +240,7 @@
     "excerpt": "Diferença entre primeira e última posição chega a 11 pontos; confira cada nota da crítica, trailer e preço na loja brasileira da Microsoft.",
     "source": "Adrenaline",
     "source_br": true,
-    "category": "Games",
+    "category": "Séries",
     "published_at": "2026-12-23T14:42:56.000Z",
     "link": "https://www.adrenaline.com.br/games/10-melhores-jogos-xbox-series-2026-metacritic-ranking-notas",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/10-melhores-jogos-xbox-series-2026-metacritic-ranking-notas-1-640x400.jpg",
@@ -328,6 +318,21 @@
     "has_summary": true,
     "has_gallery": false,
     "published_at": "2026-12-23T14:12:51Z"
+  },
+  {
+    "id": 7123,
+    "title": "DLC de Resident Evil Requiem tem preço e detalhes revelados",
+    "excerpt": "Echoes of Spencer chega em 19 de março de 2027",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-23T14:09:06.000Z",
+    "link": "https://flowgames.gg/dlc-de-resident-evil-requiem-tem-preco-detalhes",
+    "image": "https://i.ytimg.com/vi/vaRgPK7ZuRs/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "vaRgPK7ZuRs",
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 7057,
