@@ -1,5 +1,33 @@
 [
   {
+    "id": 7236,
+    "title": "LEGO Os Incríveis é removido da PS Store sem aviso prévio",
+    "excerpt": "Sem aviso prévio, a WB Games removeu LEGO Os Incríveis (LEGO The Incredibles) das lojas digitais, inclusive da PS Store. LEGO Os Incríveis foi lançado originalmente em junho de 2018.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-24T01:32:55.000Z",
+    "link": "https://psxbrasil.com.br/lego-os-incriveis-e-removido-da-ps-store-sem-aviso-previo",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/legoincriveis.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7239,
+    "title": "Troque seu celular antes de acabar o ano! Samsung Galaxy S25 5G surge 41% mais barato no Mercado Livre",
+    "excerpt": "Compacto premium da Samsung une Galaxy AI, Snapdragon 8 Elite, 256GB e zoom óptico de 3x com desconto no Mercado Livre.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-24T01:07:28.000Z",
+    "link": "https://br.ign.com/descontos/158805/troque-seu-celular-antes-de-acabar-o-ano-samsung-galaxy-s25-5g-surge-41-mais-barato-no-mercado-livre",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/s25_vfqz.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7231,
     "title": "AMD Zen 6 está chegando aos notebooks gamer; Gigabyte prepara lançamento para janeiro",
     "excerpt": "Notebook AORUS Master com Ryzen AI 500 Zen 6 será revelado pela GIGABYTE em 5 de janeiro de 2027, na CES 2027, com GPU GeForce RTX 50!",
@@ -1794,7 +1822,7 @@
     "published_at": "2026-12-22T23:40:44.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/marvel-pode-desenvolver-homem-de-ferro-4-com-robert-downey-jr-diz-rumor",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/marvel-pode-desenvolver-homem-de-ferro-4-com-robert-downey-jr-diz-rumor-featured.webp",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false,
     "also_in": [
@@ -3544,20 +3572,6 @@
     "has_gallery": false
   },
   {
-    "id": 6462,
-    "title": "Linux finalmente libera HDMI 2.1 para GPUs AMD e supera antiga limitação para jogos",
-    "excerpt": "Kernel Linux 7.4 habilita HDMI 2.1 por padrão em GPUs AMD e amplia suporte a chips Apple M4, Snapdragon X2 e controles do Switch 2!",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T02:33:36.000Z",
-    "link": "https://www.adrenaline.com.br/softwares/linux-finalmente-libera-hdmi-2-1-para-gpus-amd-e-supera-antiga-limitacao-para-jogos",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/linux-finalmente-libera-hdmi-2-1-para-gpus-amd-e-supera-antiga-limitacao-para-jogos-cover-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Games",
     "excerpt": "Depois de confirmar que a cena ficaria restrita às sessões Infinity Vision, a Disney teria autorizado os cinemas a exibi-la também nas sessões comuns, segundo fontes de exibição citadas pelo Deadline.",
     "has_body": true,
@@ -3583,20 +3597,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Blizzard diz que não tem planos de levar o WoW Token para World of Warcraft Forever",
-    "has_gallery": false
-  },
-  {
-    "id": 6463,
-    "title": "Nova IA da OpenAI cria dois jogos em duas semanas e projeta processador do zero",
-    "excerpt": "Voyager dá a parceiros acesso ao GPT-Ada, que projeta chips, jogos 3D e robôs. Entre os parceiros estão AMD, Epic Games e Shopify!",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T02:08:20.000Z",
-    "link": "https://www.adrenaline.com.br/ia/nova-ia-da-openai-cria-dois-jogos-em-duas-semanas-e-projeta-processador-do-zero",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/nova-ia-da-openai-cria-dois-jogos-em-duas-semanas-e-projeta-processador-do-zero-cover-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
     "has_gallery": false
   },
   {
