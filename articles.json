@@ -1,5 +1,47 @@
 [
   {
+    "id": 7268,
+    "title": "Apple TV confirma 2ª temporada de Noturno",
+    "excerpt": "A 2ª temporada de Noturno está confirmada pela Apple TV desde 17 de dezembro de 2026, seis dias antes da exibição do final do primeiro ano.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Séries",
+    "published_at": "2026-12-24T13:16:14.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/apple-tv-confirma-2a-temporada-de-noturno",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/apple-tv-confirma-2a-temporada-de-noturno-featured-scaled.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7269,
+    "title": "O que aconteceu com o fundador do Megaupload? De ser dono de 4% da internet a estar à beira de ir para a prisão",
+    "excerpt": "Todas as tentativas de Kim Dotcom de evitar a extradição para os Estados Unidos fracassaram, e agora ele enfrenta o pior destino possível De “controlar” 4% do tráfego da internet a ser alvo de uma operação policial.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-24T13:00:31.000Z",
+    "link": "https://br.ign.com/tech/158762/o-que-aconteceu-com-o-fundador-do-megaupload-de-ser-dono-de-4-da-internet-a-estar-a-beira-de-ir-para",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/1366-2000_x3ud.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7271,
+    "title": "Microsoft está usando vibecoding para reformular apps do Windows 11",
+    "excerpt": "A nova galeria de imagens do Windows 11 foi criada com ajuda do Claude, do GitHub Copilot e algumas intervenções humanas",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-24T12:49:59.000Z",
+    "link": "https://www.adrenaline.com.br/microsoft/microsoft-esta-usando-vibecoding-para-reformular-apps-do-windows-11",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Microsoft-Windows-11-Vibecoding-Apps-640x400.jpeg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7260,
     "title": "Destiny é novamente o foco principal da Bungie",
     "excerpt": "A Bungie vai entrar em 2027 a preparar uma nova era, na qual Destiny não é colocada de parte. Pelo contrário, a propriedade voltará a tornar-se no grande foco da produtora, que não vai descartar Marathon.",
@@ -23,20 +65,6 @@
     "published_at": "2026-12-24T12:19:36.000Z",
     "link": "https://www.gamevicio.com/noticias/2026/12/alundra-versao-nao-autorizada-steam",
     "image": "https://clan.fastly.steamstatic.com/images/46877929/3e91fa281d2c7ed46a4dae3c5266a19904cb5129.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7263,
-    "title": "Final Fantasy VII Revelation vai permitir desligar conselhos de Chadley e MAI",
-    "excerpt": "Final Fantasy VII Revelation finalmente vai tratar de um dos aspectos mais incômodos de seus antecessores",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-24T12:14:54.000Z",
-    "link": "https://www.adrenaline.com.br/games/final-fantasy-vii-revelation-vai-permitir-desligar-conselhos-de-chadley-e-mai",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Final-Fantasy-VII-Revelation-Chadley-02-640x400.jpeg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -141,6 +169,20 @@
     "published_at": "2026-12-24T11:37:49.000Z",
     "link": "https://www.adrenaline.com.br/games/estudio-de-crimson-desert-prepara-novo-mmo-e-versao-switch-2-do-jogo",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Crimson-Desert-MMO-Switch-2-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7275,
+    "title": "Capcom complica o acesso a fato de Dante em Resident Evil Requiem",
+    "excerpt": "A Capcom revelou um fato que transforma Leon em Dante de Devil May Cry em Resident Evil: Requiem, mas o acesso não é tão direto quanto poderia ser.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-24T11:18:40.000Z",
+    "link": "https://www.eurogamer.pt/capcom-complica-o-acesso-a-fato-de-dante-em-resident-evil-requiem",
+    "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-12-24%2C-a%CC%80s-11.11.22.png?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -325,6 +367,20 @@
     "published_at": "2026-12-24T01:56:29.000Z",
     "link": "https://criticalhits.com.br/games/cthulhu-saves-christmas-transforma-o-horror-cosmico-em-rpg-natalino",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/cthulhu-saves-christmas-transforma-o-horror-cosmico-em-rpg-natalino-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7278,
+    "title": "LEGO Os Incríveis é removido da PS Store sem aviso prévio",
+    "excerpt": "Sem aviso prévio, a WB Games removeu LEGO Os Incríveis (LEGO The Incredibles) das lojas digitais, inclusive da PS Store. LEGO Os Incríveis foi lançado originalmente em junho de 2018.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-24T01:32:55.000Z",
+    "link": "https://psxbrasil.com.br/lego-os-incriveis-e-removido-da-ps-store-sem-aviso-previo",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/legoincriveis.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -1445,6 +1501,10 @@
       {
         "source": "MeuPS",
         "url": "https://meups.com.br/noticias/final-fantasy-vii-revelation-capa-game-informer-imagem"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/final-fantasy-vii-revelation-vai-permitir-desligar-conselhos-de-chadley-e-mai"
       }
     ]
   },
@@ -3516,49 +3576,6 @@
     "has_gallery": false
   },
   {
-    "id": 6569,
-    "title": "PRAGMATA ganha skins gratuitas de Cup Noodles",
-    "excerpt": "Os dois personagens possuem variações com a collab inusitada",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T10:41:24.000Z",
-    "link": "https://meups.com.br/noticias/pragmata-ganha-skins-gratuitas-de-cup-noodles",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/PRAGMATA-3.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6557,
-    "title": "Avatar Legends ganha Tagah de graça por tempo limitado no PS5",
-    "excerpt": "Você tem até o dia 27 de dezembro",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T10:24:26.000Z",
-    "link": "https://meups.com.br/noticias/avatar-legends-ganha-tagah-de-graca-por-tempo-limitado-no-ps5",
-    "image": "https://i.ytimg.com/vi/7hFJpLbZnl4/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "7hFJpLbZnl4",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6555,
-    "title": "Os 4 Shinobi de Boruto que Derrotaram Clones Shinju",
-    "excerpt": "Quatro shinobi conseguiram vencer ou neutralizar clones Shinju em Boruto: Two Blue Vortex, mesmo diante de inimigos com habilidades poderosas e capazes de ameaçar vilas inteiras.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-22T10:19:49.000Z",
-    "link": "https://criticalhits.com.br/anime/os-4-shinobi-de-boruto-que-derrotaram-clones-shinju",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-4-shinobi-de-boruto-que-derrotaram-clones-shinju-5.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Games",
     "excerpt": "Um mês depois do lançamento, pouco mais de 11% dos jogadores de PS5 e pouco mais de 12% dos de Xbox acompanhados por sites de rastreamento concluíram a história principal de GTA 6.",
     "has_body": true,
@@ -3586,20 +3603,6 @@
     "source_br": false,
     "title": "Lady Gaga não vai cantar em The Witcher 4, confirma diretor do jogo",
     "video_id": "Dfq9fCx0HTY",
-    "has_gallery": false
-  },
-  {
-    "id": 6558,
-    "title": "Epic envia alertas de troca de senha no Fortnite por uso de bots",
-    "excerpt": "Jogadores de Fortnite começaram a receber alertas de troca de senha no Fortnite depois que a Epic Games identificou contas conectadas a bots de terceiros não autorizados.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T10:17:48.000Z",
-    "link": "https://criticalhits.com.br/games/epic-envia-alertas-de-troca-de-senha-no-fortnite-por-uso-de-bots",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/epic-envia-alertas-de-troca-de-senha-no-fortnite-por-uso-de-bots-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
     "has_gallery": false
   },
   {
