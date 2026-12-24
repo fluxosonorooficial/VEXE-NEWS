@@ -1,5 +1,103 @@
 [
   {
+    "id": 7260,
+    "title": "Destiny é novamente o foco principal da Bungie",
+    "excerpt": "A Bungie vai entrar em 2027 a preparar uma nova era, na qual Destiny não é colocada de parte. Pelo contrário, a propriedade voltará a tornar-se no grande foco da produtora, que não vai descartar Marathon.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-24T12:29:30.000Z",
+    "link": "https://www.eurogamer.pt/destiny-e-novamente-o-foco-principal-da-bungie",
+    "image": "https://assetsio.gnwcdn.com/MOT_Key_Art_1920x1080.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7262,
+    "title": "Lançamento de Alundra no Steam é suspenso após polêmica sobre os direitos do jogo",
+    "excerpt": "Responsáveis pela conversão prometem cancelar o projeto caso a Sony solicite sua retirada.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Lançamentos",
+    "published_at": "2026-12-24T12:19:36.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/alundra-versao-nao-autorizada-steam",
+    "image": "https://clan.fastly.steamstatic.com/images/46877929/3e91fa281d2c7ed46a4dae3c5266a19904cb5129.png",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7263,
+    "title": "Final Fantasy VII Revelation vai permitir desligar conselhos de Chadley e MAI",
+    "excerpt": "Final Fantasy VII Revelation finalmente vai tratar de um dos aspectos mais incômodos de seus antecessores",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-24T12:14:54.000Z",
+    "link": "https://www.adrenaline.com.br/games/final-fantasy-vii-revelation-vai-permitir-desligar-conselhos-de-chadley-e-mai",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Final-Fantasy-VII-Revelation-Chadley-02-640x400.jpeg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7264,
+    "title": "Helldivers 2 revela os primeiros detalhes de suas atualizações para 2027",
+    "excerpt": "A Arrowhead confirmou novos inimigos, mudanças nas mecânicas de jogo e recompensas para os jogadores",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-24T12:12:10.000Z",
+    "link": "https://meups.com.br/noticias/helldivers-2-atualizacoes-para-2027",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/Helldivers-2-Marco-2027.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7265,
+    "title": "Afinal os mais novos não querem IA: 53% dos jovens nos EUA já recusam estes conteúdos",
+    "excerpt": "Cada vez mais pessoas nos Estados Unidos e no Reino Unido recusam conteúdos feitos com inteligência artificial.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-24T12:10:00.000Z",
+    "link": "https://www.eurogamer.pt/afinal-os-mais-novos-nao-querem-ia-53-dos-jovens-nos-eua-ja-recusam-estes-conteudos",
+    "image": "https://assetsio.gnwcdn.com/Eurogamer-PT-3.png?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7266,
+    "title": "Jogos da Capcom em oferta na Nuuvem; até 88% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-24T12:09:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-ate-88-de-desconto-3",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7267,
+    "title": "Fortnite pode banir quem usar IA para jogar contra outras pessoas",
+    "excerpt": "Criadores podem usar a tecnologia para testar suas ilhas antes de publicá-las.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-24T12:07:49.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/fortnite-bane-jogadores-ia",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/Fortnite-pode-banir-quem-usar-IA-para-jogar-contra-outras-pessoas-e1798113978791.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7255,
     "title": "LEGO The Incredibles é retirado da PS Store sem aviso prévio",
     "excerpt": "Lançado em 2018 para PS4, jogo não pode mais ser adquirido em formato digital",
@@ -11,7 +109,13 @@
     "image": "https://meups.com.br/wp-content/uploads/2026/12/LEGO-The-Incredibles.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/lego-os-incriveis-e-removido-da-ps-store-sem-aviso-previo"
+      }
+    ]
   },
   {
     "id": 7256,
@@ -37,20 +141,6 @@
     "published_at": "2026-12-24T11:37:49.000Z",
     "link": "https://www.adrenaline.com.br/games/estudio-de-crimson-desert-prepara-novo-mmo-e-versao-switch-2-do-jogo",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Crimson-Desert-MMO-Switch-2-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7259,
-    "title": "Capcom complica o acesso a fato de Dante em Resident Evil Requiem",
-    "excerpt": "A Capcom revelou um fato que transforma Leon em Dante de Devil May Cry em Resident Evil: Requiem, mas o acesso não é tão direto quanto poderia ser.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-24T11:18:40.000Z",
-    "link": "https://www.eurogamer.pt/capcom-complica-o-acesso-a-fato-de-dante-em-resident-evil-requiem",
-    "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-12-24%2C-a%CC%80s-11.11.22.png?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -235,20 +325,6 @@
     "published_at": "2026-12-24T01:56:29.000Z",
     "link": "https://criticalhits.com.br/games/cthulhu-saves-christmas-transforma-o-horror-cosmico-em-rpg-natalino",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/cthulhu-saves-christmas-transforma-o-horror-cosmico-em-rpg-natalino-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7236,
-    "title": "LEGO Os Incríveis é removido da PS Store sem aviso prévio",
-    "excerpt": "Sem aviso prévio, a WB Games removeu LEGO Os Incríveis (LEGO The Incredibles) das lojas digitais, inclusive da PS Store. LEGO Os Incríveis foi lançado originalmente em junho de 2018.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-24T01:32:55.000Z",
-    "link": "https://psxbrasil.com.br/lego-os-incriveis-e-removido-da-ps-store-sem-aviso-previo",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/legoincriveis.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -887,7 +963,13 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/resident-evil-requiem-remove-denuvo-640x400.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/capcom-complica-o-acesso-a-fato-de-dante-em-resident-evil-requiem"
+      }
+    ]
   },
   {
     "id": 7132,
@@ -3516,76 +3598,6 @@
     "published_at": "2026-12-22T10:17:48.000Z",
     "link": "https://criticalhits.com.br/games/epic-envia-alertas-de-troca-de-senha-no-fortnite-por-uso-de-bots",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/epic-envia-alertas-de-troca-de-senha-no-fortnite-por-uso-de-bots-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6547,
-    "title": "Apenas 11% dos jogadores concluíram GTA VI; Maioria está no Capítulo 3",
-    "excerpt": "Estatísticas dos troféus foram levantadas",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T10:14:02.000Z",
-    "link": "https://meups.com.br/noticias/maioria-de-gta-vi-ainda-esta-no-capitulo-3",
-    "image": "https://meups.com.br/wp-content/uploads/2026/11/GTA-VI-26.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6549,
-    "title": "Spider-Man: Brand New Day estava horrível, diz Tom Holland",
-    "excerpt": "“Spider-Man: Brand New Day” tornou-se num dos maiores sucessos de sempre na história do cinema, o maior sucesso de bilheteira na categoria de filmes de super-heróis para a Sony Pictures.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T10:11:30.000Z",
-    "link": "https://www.eurogamer.pt/spider-man-brand-new-day-estava-horrivel-diz-tom-holland",
-    "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-08-03%2C-a%CC%80s-08.23.57.png?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6550,
-    "title": "Fallout da vida real? Especialista em energia nuclear explica quanto tempo ficar em um bunker em caso de desastre",
-    "excerpt": "A realidade científica é radicalmente diferente do que vemos nos jogos e na série Embora o imaginário coletivo muitas vezes visualize comunidades inteiras sobrevivendo sob a superfície da Terra por séculos, como em.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T10:03:20.000Z",
-    "link": "https://br.ign.com/fallout-serie/158714/fallout-da-vida-real-especialista-em-energia-nuclear-explica-quanto-tempo-ficar-em-um-bunker-em-caso",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_ta5s.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6543,
-    "title": "Taken já deu o que tinha a dar",
-    "excerpt": "A série Taken está gasta, foi levada à exaustão e o seu futuro não é promissor, de acordo com o ator Liam Neeson.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T10:00:40.000Z",
-    "link": "https://www.eurogamer.pt/taken-ja-deu-o-que-tinha-a-dar",
-    "image": "https://assetsio.gnwcdn.com/liam-neeson-taken.webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6544,
-    "title": "Disney esconde orçamento de Vingadores: Doomsday",
-    "excerpt": "Pela primeira vez em 15 anos, a Disney decidiu esconder o orçamento de “Vingadores: Doomsday”, o que está a despertar mais especulação em torno do alegado custo a rondar os $500 milhões.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T09:42:50.000Z",
-    "link": "https://www.eurogamer.pt/disney-esconde-orcamento-de-vingadores-doomsday",
-    "image": "https://assetsio.gnwcdn.com/avengersdoomsday_lob_mas_mob_03.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
