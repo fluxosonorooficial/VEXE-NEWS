@@ -1,5 +1,19 @@
 [
   {
+    "id": 7370,
+    "title": "Pokémon: anime ganha teaser e só volta em outubro de 2027",
+    "excerpt": "Teaser confirma Liko e Roy de volta após o maior hiato da história do anime. A...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-24T21:21:00.000Z",
+    "link": "https://www.einerd.com/pokemon-horizontes-retorno-outubro-2027",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/05/DECEPCAO-2026-05-06T201926.008.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7369,
     "title": "Feliz Natal! Sorteio de Bubsy 4D, Godzilla, Toy Story 3 e mais nesta notícia!",
     "excerpt": "Caros leitores do PSX Brasil: Feliz Natal! Primeiramente, agradecemos a todos que nos acompanham. Esperamos que todos vocês tenham um ótimo Natal e boas festas! O que aconteceu com as lives de códigos?",
@@ -324,6 +338,20 @@
     "image": "https://i.ytimg.com/vi/6MSEPeg0rhc/maxresdefault.jpg",
     "has_body": true,
     "video_id": "6MSEPeg0rhc",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7377,
+    "title": "Jogo Sea of Stars para PC de graça neste Natal – resgate agora!",
+    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-os até o dia 25 de dezembro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-24T16:25:41.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-sea-of-stars-para-pc-de-graca-neste-natal-resgate-agora",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/09/Proximo-game-dos-criadores-de-Sea-of-Stars-vai-ter-o-equilibrio-como-tema-640x400.jpg",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3513,34 +3541,6 @@
     "image": "https://i.ytimg.com/vi/4S7FO2VLn30/maxresdefault.jpg",
     "has_body": true,
     "video_id": "4S7FO2VLn30",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6685,
-    "title": "Xbox sofre apagão global, derruba Game Pass e barra GTA 6",
-    "excerpt": "Xbox sofre apagão global, derruba Game Pass e barra GTA 6 O serviço online do Xbox caiu nesta terça-feira (22) e não tem previsão de retornar à normalidade.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T17:13:55.000Z",
-    "link": "https://canaltech.com.br/games/xbox-sofre-apagao-global-derruba-game-pass-e-barra-gta-6",
-    "image": "https://tl.ctcdn.com.br/yw6yc4k6WMkfqy15k-wRoaobD3c=/1200x675/smart/filters:format(webp):quality(85)/17effeac-f846-422e-9a7e-2f43dedad388.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6686,
-    "title": "DualSense amarelo de Wolverine ganha mais de R$ 100 de desconto na Amazon",
-    "excerpt": "A edição limitada Battle Yellow está em oferta no marketpalce",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-22T17:09:32.000Z",
-    "link": "https://br.ign.com/descontos/158750/dualsense-amarelo-de-wolverine-ganha-mais-de-r-100-de-desconto-na-amazon",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/dualsense-battle-yellow-capa-1280x720_ft1p.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
