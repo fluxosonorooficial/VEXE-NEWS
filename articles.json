@@ -1,5 +1,19 @@
 [
   {
+    "id": 7329,
+    "title": "Apple TV cancela quatro séries ao reorganizar catálogo para 2027",
+    "excerpt": "A Apple TV cancela quatro séries em meio a uma reorganização de seu calendário para 2027: Matéria Escura, Sugar, Irmãos e Star City não ganharão novas temporadas.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Séries",
+    "published_at": "2026-12-24T17:47:51.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/apple-tv-cancela-quatro-series-ao-reorganizar-catalogo-para-2027",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/apple-tv-cancela-quatro-series-ao-reorganizar-catalogo-para-2027-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7323,
     "title": "Russos revelam o que era o experimento do Doutor Destino",
     "excerpt": "Joe Russo explicou o que Victor Von Doom tentava criar antes da tragédia que destruiu sua...",
@@ -43,6 +57,20 @@
     "has_gallery": false
   },
   {
+    "id": 7331,
+    "title": "A versão definitiva de Red Dead Redemption! Modder passou três anos aprimorando o jogo e levou o motor gráfico ao limite",
+    "excerpt": "Reality Redemption finalmente foi finalizado e é de graça Mod gratuito de Red Dead Redemption conta com melhorias gráficas, inimigos mais inteligentes e novos diálogos.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-24T17:00:27.000Z",
+    "link": "https://br.ign.com/red-dead-redemption/158760/a-versao-definitiva-de-red-dead-redemption-modder-passou-tres-anos-aprimorando-o-jogo-e-levou-o-moto",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_uqck.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7326,
     "title": "Vídeo da Ubisoft explica as frases mais emblemáticas de Assassin’s Creed",
     "excerpt": "A Ubisoft divulgou um vídeo que explica as frases mais emblemáticas de Assassin’s Creed. Veja a descrição: Você já conhece as frases. Veja aqui sobre o que os Assassinos estavam de fato falando.",
@@ -73,16 +101,17 @@
     "has_gallery": false
   },
   {
-    "id": 7328,
-    "title": "Jogo Sea of Stars para PC de graça neste Natal – resgate agora!",
-    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-os até o dia 25 de dezembro",
-    "source": "Adrenaline",
+    "id": 7332,
+    "title": "Soul Covenant de PS VR2 é removido da PS Store; servidores desativados em breve",
+    "excerpt": "A Thirdverse removeu Soul Covenant de PS VR2 da PS Store sem aviso prévio. Além disso, os servidores serão desativados em 31 de março de 2027.",
+    "source": "PSX Brasil",
     "source_br": true,
     "category": "Games",
-    "published_at": "2026-12-24T16:25:41.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-sea-of-stars-para-pc-de-graca-neste-natal-resgate-agora",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/09/Proximo-game-dos-criadores-de-Sea-of-Stars-vai-ter-o-equilibrio-como-tema-640x400.jpg",
+    "published_at": "2026-12-24T16:30:50.000Z",
+    "link": "https://psxbrasil.com.br/soul-covenant-de-ps-vr2-e-removido-da-ps-store-servidores-desativados-em-breve",
+    "image": "https://i.ytimg.com/vi/6MSEPeg0rhc/maxresdefault.jpg",
     "has_body": true,
+    "video_id": "6MSEPeg0rhc",
     "has_summary": true,
     "has_gallery": false
   },
@@ -450,6 +479,20 @@
     "published_at": "2026-12-24T12:19:36.000Z",
     "link": "https://www.gamevicio.com/noticias/2026/12/alundra-versao-nao-autorizada-steam",
     "image": "https://clan.fastly.steamstatic.com/images/46877929/3e91fa281d2c7ed46a4dae3c5266a19904cb5129.png",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7340,
+    "title": "Final Fantasy VII Revelation vai permitir desligar conselhos de Chadley e MAI",
+    "excerpt": "Final Fantasy VII Revelation finalmente vai tratar de um dos aspectos mais incômodos de seus antecessores",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-24T12:14:54.000Z",
+    "link": "https://www.adrenaline.com.br/games/final-fantasy-vii-revelation-vai-permitir-desligar-conselhos-de-chadley-e-mai",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Final-Fantasy-VII-Revelation-Chadley-02-640x400.jpeg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -1180,6 +1223,10 @@
       {
         "source": "Adrenaline",
         "url": "https://www.adrenaline.com.br/games/pc-games/jogo-dungeon-crawler-para-pc-de-graca-hoje-resgate-agora"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogo-sea-of-stars-para-pc-de-graca-neste-natal-resgate-agora"
       }
     ]
   },
@@ -3516,20 +3563,6 @@
     "has_gallery": false
   },
   {
-    "id": 6629,
-    "title": "Menino ou menina? GTA VI está sendo jogado em um teste de gravidez",
-    "excerpt": "Você não leu errado: um desenvolvedor passou dois dias tentando usar a tela de um teste de gravidez para jogar o game",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T14:34:58.000Z",
-    "link": "https://meups.com.br/noticias/menino-ou-menina-gta-vi-teste-de-gravidez",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/GTA-VI-14.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Filmes",
     "excerpt": "A Nintendo exibiu as primeiras imagens do filme live-action de The Legend of Zelda em um Direct dedicado, com estreia marcada para 30 de abril de 2027.",
     "has_body": true,
@@ -3556,35 +3589,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Devs de Onimusha querem lançamentos mais frequentes e sem espera de anos",
-    "has_gallery": false
-  },
-  {
-    "id": 6614,
-    "title": "Dissidia Duellum traz Tifa com visual moderno",
-    "excerpt": "O visual moderno de Tifa Lockhart já pode ser usado em Dissidia Duellum Final Fantasy, jogo mobile de ação que reúne personagens da franquia em uma versão contemporânea do Japão.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T14:13:19.000Z",
-    "link": "https://criticalhits.com.br/games/dissidia-duellum-traz-tifa-com-visual-moderno",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dissidia-duellum-traz-tifa-com-visual-moderno-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6615,
-    "title": "Os filmes mais pirateados da semana via torrent (14 a 20/12)",
-    "excerpt": "Veja quais são os 10 filmes que mais foram pirateados durante a última semana via torrent",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-22T14:13:08.000Z",
-    "link": "https://flowgames.gg/filmes-mais-pirateados-semana-via-torrent-14-a-20-12",
-    "image": "https://i.ytimg.com/vi/OCvR-nay2K0/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "OCvR-nay2K0",
-    "has_summary": true,
     "has_gallery": false
   },
   {
