@@ -1,5 +1,47 @@
 [
   {
+    "category": "Games",
+    "excerpt": "Joe e Anthony Russo afirmaram que tiveram mais tempo de preparação do que entre Guerra Infinita e Ultimato, mesmo com as filmagens principais começando em janeiro.",
+    "has_body": true,
+    "has_gallery": false,
+    "has_summary": true,
+    "image": "https://assets-prd.ignimgs.com/2026/11/24/mixcollage-23-nov-2026-11-43-pm-3459-1795495388581.jpg",
+    "link": "https://www.ign.com/articles/avengers-secret-wars-directors-are-confident-it-will-release-next-december",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "Diretores de Vingadores: Guerras Secretas dizem estar confiantes na estreia em dezembro de 2027",
+    "id": 7223,
+    "published_at": "2026-12-24T00:14:31Z"
+  },
+  {
+    "category": "Filmes",
+    "excerpt": "O ator que interpretou Kang comentou o destino sugerido para o personagem no novo filme. Atenção: a matéria traz spoiler de Vingadores: Doomsday.",
+    "has_body": true,
+    "has_gallery": false,
+    "has_summary": true,
+    "image": "https://assets-prd.ignimgs.com/2026/12/23/jonathan-majors-reacts-avengers-doomsday-1798064149889.jpg",
+    "link": "https://www.ign.com/articles/im-trying-to-get-into-the-mind-of-those-guys-jonathan-majors-reacts-to-kang-the-conquerors-fate-in-avengers-doomsday",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "Jonathan Majors diz que quer ver Vingadores: Doomsday e apoiar o filme",
+    "id": 7224,
+    "published_at": "2026-12-24T00:14:31Z"
+  },
+  {
+    "id": 7225,
+    "title": "Chiikawa supera O Castelo Animado nas bilheterias do Japão",
+    "excerpt": "Chiikawa supera O Castelo Animado e assume o posto de 11º filme de maior bilheteria da história do Japão.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-24T00:13:07.000Z",
+    "link": "https://criticalhits.com.br/anime/chiikawa-supera-o-castelo-animado-nas-bilheterias-do-japao",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/chiikawa-supera-o-castelo-animado-nas-bilheterias-do-japao-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7210,
     "title": "Valve suspendeu a publicação de novos mods de Brotato no Steam após denúncias de malware",
     "excerpt": "Na reabertura, cada mod precisará da aprovação dos desenvolvedores antes do download.",
@@ -276,20 +318,6 @@
     "published_at": "2026-12-23T19:10:53.000Z",
     "link": "https://meups.com.br/noticias/fable-nao-restringir-npcs-namorar-punir-divorcios-excessivos",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/Fable-1.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7222,
-    "title": "Jogos de Nintendo Switch 1 & 2 em oferta nesta semana",
-    "excerpt": "Confira a lista de jogos em oferta no Nintendo Switch e não perca a oportunidade de comprar estes jogos com desconto por tempo limitado",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-23T19:00:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/nintendo/jogos-de-nintendo-switch-1-2-em-oferta-nesta-semana",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/09/the-messenger-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
