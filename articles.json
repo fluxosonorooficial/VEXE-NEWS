@@ -1,28 +1,28 @@
 [
   {
+    "id": 7387,
+    "title": "Guerras Secretas: rumor une Homem-Aranha e Stark contra Doom",
+    "excerpt": "Informante aponta que Tom Holland e Robert Downey Jr. estariam no centro do confronto final da...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-24T22:19:00.000Z",
+    "link": "https://www.einerd.com/guerras-secretas-rumor-homem-aranha-stark-doom",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/12/avengers-secret-wars-rumor-teases-robert-downey-jr-and-tom-holland-vs-doctor-doom-spoilers-ab231677.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7379,
     "title": "Citadel, Man on Fire e XO, Kitty são canceladas sem anúncio dos streamings, diz reportagem",
     "excerpt": "Levantamento publicado na véspera de Natal aponta o fim de séries da Netflix, do Hulu, do Prime Vídeo e do Peacock, incluindo Citadel, Man on Fire e XO, Kitty.",
-    "category": "Games",
+    "category": "Séries",
     "source": "VEXGAME NEWS",
     "source_br": false,
     "link": "https://www.ign.com/articles/sugar-dark-matter-citadel-and-more-tv-shows-are-dead-as-some-of-the-biggest-streamers-quietly-cancel-multiple-projects",
     "image": "https://cdn.mos.cms.futurecdn.net/5yy8bFJYfkxUcSFdwMUkW5.jpg",
     "published_at": "2026-12-24T22:14:29Z",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7380,
-    "title": "Final Fantasy 7 Revelation permitirá reduzir as dicas de MAI",
-    "excerpt": "As dicas de MAI poderão ser ajustadas em Final Fantasy 7 Revelation. A assistente de inteligência artificial criada por Chadley continuará ajudando na exploração do mundo aberto, mas os jogadores terão mais controle.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-24T22:08:55.000Z",
-    "link": "https://criticalhits.com.br/games/final-fantasy-7-revelation-permitira-reduzir-as-dicas-de-mai",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/final-fantasy-7-revelation-permitira-reduzir-as-dicas-de-mai-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -37,6 +37,20 @@
     "published_at": "2026-12-24T22:03:04.000Z",
     "link": "https://criticalhits.com.br/anime/3-detalhes-da-4a-temporada-de-jujutsu-kaisen",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/3-detalhes-da-4a-temporada-de-jujutsu-kaisen-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7388,
+    "title": "A Casa do Dragão dará mais espaço aos Stark na 4ª temporada",
+    "excerpt": "A quarta temporada de A Casa do Dragão deve dar mais espaço aos Stark ao adaptar a Hora do Lobo, um episódio decisivo da história de Westeros.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Séries",
+    "published_at": "2026-12-24T21:40:33.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/a-casa-do-dragao-dara-mais-espaco-aos-stark-na-4a-temporada",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/a-casa-do-dragao-dara-mais-espaco-aos-stark-na-4a-temporada-featured-scaled.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -394,20 +408,6 @@
     "image": "https://i.ytimg.com/vi/6MSEPeg0rhc/maxresdefault.jpg",
     "has_body": true,
     "video_id": "6MSEPeg0rhc",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7386,
-    "title": "Jogo Sea of Stars para PC de graça neste Natal – resgate agora!",
-    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-os até o dia 25 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-24T16:25:41.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-sea-of-stars-para-pc-de-graca-neste-natal-resgate-agora",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/09/Proximo-game-dos-criadores-de-Sea-of-Stars-vai-ter-o-equilibrio-como-tema-640x400.jpg",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -1152,7 +1152,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Filmes",
     "excerpt": "Joe e Anthony Russo afirmaram que tiveram mais tempo de preparação do que entre Guerra Infinita e Ultimato, mesmo com as filmagens principais começando em janeiro.",
     "has_body": true,
     "has_gallery": false,
@@ -1555,7 +1555,7 @@
     "title": "Metro 2039: Hunter volta como líder autoritário do Novoreich e será um dos grandes vilões do FPS"
   },
   {
-    "category": "Games",
+    "category": "Filmes",
     "excerpt": "Fontes ouvidas pelo Collider e citadas pela IGN indicam que Peter Parker aparece em Guerras Secretas. A matéria traz spoilers de Vingadores: Doutor Destino.",
     "has_body": true,
     "has_gallery": false,
@@ -2205,6 +2205,10 @@
       {
         "source": "Adrenaline",
         "url": "https://www.adrenaline.com.br/games/final-fantasy-vii-revelation-vai-permitir-desligar-conselhos-de-chadley-e-mai"
+      },
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/final-fantasy-7-revelation-permitira-reduzir-as-dicas-de-mai"
       }
     ]
   },
@@ -2574,7 +2578,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Filmes",
     "excerpt": "O presidente da Marvel Studios disse que o filme fecha a saga do multiverso e que o MCU volta a um universo único em 2028.",
     "has_body": true,
     "has_gallery": false,
@@ -2630,7 +2634,7 @@
     "title": "Story of Seasons: Grand Bazaar passa de 1 milhão de unidades, anuncia a Marvelous"
   },
   {
-    "category": "Games",
+    "category": "Filmes",
     "excerpt": "Ator e diretor de clássicos como Os Imperdoáveis e Menina de Ouro, Clint Eastwood morreu na terça-feira, 22 de dezembro, em Carmel, na Califórnia.",
     "has_body": true,
     "has_gallery": false,
@@ -3705,7 +3709,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Filmes",
     "excerpt": "Reportagem da Fortune aponta que a empresa de produção do filme foi classificada como pequena em 2025 e, por isso, não precisou divulgar a demonstração de resultados.",
     "has_body": true,
     "has_summary": true,
@@ -3719,7 +3723,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Filmes",
     "excerpt": "Vídeos gerados por inteligência artificial estão sendo compartilhados como se fossem trechos cortados do filme, mas a Marvel não divulgou nenhuma cena deletada até agora.",
     "has_body": true,
     "has_summary": true,
@@ -3733,7 +3737,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Filmes",
     "excerpt": "Depois de confirmar que a cena ficaria restrita às sessões Infinity Vision, a Disney teria autorizado os cinemas a exibi-la também nas sessões comuns, segundo fontes de exibição citadas pelo Deadline.",
     "has_body": true,
     "has_summary": true,
@@ -3761,7 +3765,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Filmes",
     "excerpt": "Vídeos nas redes sociais mostram pessoas abordando espectadores no saguão e dentro das salas para gritar revelações inventadas do filme, e as reações vão de gritos a copos arremessados.",
     "has_body": true,
     "has_summary": true,
@@ -3948,7 +3952,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Séries",
     "excerpt": "Estreia em 3 de março de 2027 no Prime Vídeo.",
     "has_body": true,
     "has_summary": true,
@@ -3990,7 +3994,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Séries",
     "excerpt": "Estreia em 22 de janeiro de 2027 na Apple TV+.",
     "has_body": true,
     "has_summary": true,
@@ -4018,7 +4022,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Séries",
     "excerpt": "2ª temporada estreia em 14 de janeiro de 2027, com seis episódios.",
     "has_body": true,
     "has_summary": true,
@@ -4046,7 +4050,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Séries",
     "excerpt": "Estreia em 25 de dezembro de 2026 na HBO Max, com dois episódios, segundo a Warner Bros. Discovery.",
     "has_body": true,
     "has_summary": true,
@@ -4060,7 +4064,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Filmes",
     "excerpt": "Segundo reportagem repercutida pela IGN, a produção parou por várias semanas na primavera de 2025 enquanto o roteiro era retrabalhado, com custos altos para manter o elenco por perto e em segredo.",
     "has_body": true,
     "has_summary": true,
@@ -4074,7 +4078,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Filmes",
     "excerpt": "O diretor afirmou que os três filmes da trilogia não têm inteligência artificial e defendeu o uso apenas como ferramenta, sem substituir a criatividade humana.",
     "has_body": true,
     "has_summary": true,
@@ -4088,7 +4092,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Filmes",
     "excerpt": "Sebastian Stan, Letitia Wright e Paul Rudd relataram, em tom bem-humorado, como lidavam com instruções diferentes de Joe e Anthony Russo durante as filmagens.",
     "has_body": true,
     "has_summary": true,
@@ -4102,7 +4106,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Filmes",
     "excerpt": "Estimativa da Disney aponta a maior abertura doméstica da história para o novo filme dos Vingadores, com US$ 975 milhões no mundo todo no primeiro fim de semana.",
     "has_body": true,
     "has_summary": true,
@@ -4217,7 +4221,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Filmes",
     "excerpt": "Vingadores: Doutor Destino somou cerca de US$ 180 milhões na América do Norte no primeiro dia, contando as pré-estreias. O valor supera os US$ 169,8 milhões de Homem-Aranha: Um Novo Dia e vira o maior dia de abertura já registrado.",
     "has_body": true,
     "has_summary": true,
@@ -4343,7 +4347,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Filmes",
     "excerpt": "Em entrevista à Entertainment Weekly, o ator afirmou que também achou estranho ficar fora de grandes filmes dos Vingadores e brincou que eles sabem como ele se sente sobre isso. Nick Fury retorna em Vingadores: Guerras Secretas, previsto para dezembro de 2027.",
     "has_body": true,
     "has_summary": true,
@@ -4357,7 +4361,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Filmes",
     "excerpt": "O novo filme da Marvel somou US$ 75 milhões nas sessões de pré-estreia de quinta-feira nos Estados Unidos e superou a marca anterior de Homem-Aranha: Um Novo Dia.",
     "has_body": true,
     "has_summary": true,
@@ -4581,7 +4585,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Filmes",
     "excerpt": "A atriz, que interpreta Shuri, respondeu a um fã no Instagram afirmando que várias cenas de ação ficaram fora do corte final do novo filme da Marvel.",
     "has_body": true,
     "has_summary": true,
@@ -4651,7 +4655,7 @@
     "has_gallery": false
   },
   {
-    "category": "Animes",
+    "category": "Filmes",
     "excerpt": "J. A. Bayona, de Jurassic World: Reino Ameaçado, vai dirigir e produzir a adaptação para a Warner Bros., com roteiro de Justin Kuritzkes a partir de texto de Jane Goldman.",
     "has_body": true,
     "has_summary": true,
@@ -4889,7 +4893,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Filmes",
     "excerpt": "Segundo o IGN, que cita o Deadline, o ator interpretará Ratchet, personagem novo no filme estrelado por Ryan Gosling. A estreia está marcada para 28 de maio de 2027.",
     "has_body": true,
     "has_summary": true,
@@ -4945,7 +4949,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Filmes",
     "excerpt": "A Disney confirmou que a cena pós-créditos do novo filme dos Vingadores fica restrita às sessões Infinity Vision. A decisão gerou críticas de parte dos fãs nas redes sociais.",
     "has_body": true,
     "has_summary": true,
@@ -5057,7 +5061,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Séries",
     "excerpt": "Depois de passar a se chamar South America na temporada 29, a série retoma o nome South Park e terá 10 episódios em 2027, divididos em duas levas.",
     "has_body": true,
     "has_summary": true,
@@ -5239,7 +5243,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Filmes",
     "excerpt": "O desafio Hope Assembles, do LEGO Ideas, tem 15 projetos finalistas em três categorias. A votação dos fãs fica aberta até 4 de janeiro de 2027.",
     "has_body": true,
     "has_summary": true,
@@ -5393,7 +5397,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Filmes",
     "excerpt": "O presidente da Marvel Studios disse ao New Rockstars que receberia o diretor de Guardiões da Galáxia de volta, embora nenhuma conversa tenha acontecido até agora.",
     "has_body": true,
     "has_summary": true,
@@ -5407,7 +5411,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Filmes",
     "excerpt": "O embargo das primeiras impressões cai às 3h desta terça (15), no horário de Brasília, e as críticas completas podem ser publicadas a partir das 20h do mesmo dia.",
     "has_body": true,
     "has_summary": true,
@@ -5799,7 +5803,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Animes",
     "excerpt": "Sonic X estreou no Brasil pelo Jetix em 2004 com a edição americana da 4Kids. A abertura japonesa era outra música, e o tema que virou bordão por aqui tinha outra função na versão que chegou à nossa TV.",
     "has_body": true,
     "has_summary": true,
@@ -5813,7 +5817,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Filmes",
     "excerpt": "Joe Carnahan, roteirista de Bad Boys para Sempre, contou que usou o Claude como assistente de pesquisa para fechar uma versão do quinto filme em tempo recorde, mas alerta para o risco aos empregos em Hollywood.",
     "has_body": true,
     "has_summary": true,
@@ -5827,7 +5831,7 @@
     "has_gallery": false
   },
   {
-    "category": "Games",
+    "category": "Séries",
     "excerpt": "Com Demolidor: Renascido encerrando na 3ª temporada, Charlie Cox afirma que aceitaria ver outro ator assumir Matt Murdock, e que a Marvel não fechou a porta para novas aparições.",
     "has_body": true,
     "has_summary": true,
