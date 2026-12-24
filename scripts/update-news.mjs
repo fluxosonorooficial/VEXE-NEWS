@@ -2944,7 +2944,10 @@ async function main() {
   // organização Games/Filmes/Séries/Animes vale retroativamente.
   const catCount = {};
   for (const a of merged) {
-    a.category = categorize(a.title, a.excerpt, a.source, a.link);
+    const manualCategory = manualById.get(String(a.id))?.category;
+    a.category = ["Filmes", "Séries", "Animes"].includes(manualCategory) 
+        ? manualCategory
+      : categorize(a.title, a.excerpt, a.source, a.link);
     catCount[a.category] = (catCount[a.category] || 0) + 1;
   }
   console.log("  Categorias: " + Object.entries(catCount).sort((x, y) => y[1] - x[1]).map(([c, n]) => `${c} ${n}`).join(" | "));
