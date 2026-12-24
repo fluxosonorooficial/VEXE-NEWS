@@ -1,5 +1,33 @@
 [
   {
+    "category": "Games",
+    "excerpt": "Jogadores de Fortnite começaram a receber a nova rodada de pagamentos do acordo entre a Epic Games e a FTC. Só recebe quem fez um pedido válido até 9 de julho de 2025, e o processo foi limitado aos Estados Unidos.",
+    "has_body": true,
+    "has_gallery": false,
+    "has_summary": true,
+    "id": 7250,
+    "image": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&quality=85&format=jpg&auto=webp",
+    "link": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
+    "published_at": "2026-12-24T10:16:01Z",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "Fortnite: FTC envia mais de US$ 48 milhões em reembolsos a 669.977 jogadores nos Estados Unidos"
+  },
+  {
+    "id": 7253,
+    "title": "Salvar o que resta da DCU parece ser uma tarefa para o Superman",
+    "excerpt": "A trajetória da DC Studios nas telonas começou com o Superman e agora parece mesmo que vai terminar com ele também Com James Gunn e Peter Safran fora da direção da DC Studios, permanece a dúvida sobre o que, se é que.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-24T10:00:32.000Z",
+    "link": "https://br.ign.com/man-of-tomorrow/158733/salvar-o-que-resta-da-dcu-parece-ser-uma-tarefa-para-o-superman",
+    "image": "https://sm.ign.com/ign_br/feature/s/saving-wha/saving-whats-left-of-the-dcu-looks-like-a-job-for-superman_c4p8.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7249,
     "title": "Resident Evil: Veronica é a chance da Capcom transformar um clássico imperfeito em um dos melhores jogos de 2027",
     "excerpt": "Fãs de Claire Redfield, se manifestem! Este artigo aborda o jogo original Resident Evil: Code Veronica; portanto, alguns elementos do texto podem ser considerados spoilers para quem ainda não conhece esse capítulo da.",
@@ -3596,21 +3624,6 @@
     "source_br": false,
     "title": "Saturday AM: Battle Manga ganha versão de PS5 e chega em 2027",
     "video_id": "hzJ5VLcg5Zk",
-    "has_gallery": false
-  },
-  {
-    "id": 6510,
-    "title": "Cast n Chill – Review",
-    "excerpt": "Meu filho maior, de 12 anos, sempre gostou de minigames de pesca. Como esse tipo de atividade aparece como extra em diversos tipos de jogos, acho válido julgar que uma parcela considerável do público também gosta deles.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Reviews",
-    "published_at": "2026-12-22T06:09:34.000Z",
-    "link": "https://psxbrasil.com.br/cast-n-chill-review",
-    "image": "https://i.ytimg.com/vi/1JVlGi7oc10/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "1JVlGi7oc10",
-    "has_summary": true,
     "has_gallery": false
   },
   {
