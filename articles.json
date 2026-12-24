@@ -1,5 +1,48 @@
 [
   {
+    "id": 7240,
+    "title": "LEGO Racers ganha quatro pistas novas 27 anos depois do lançamento, com ajuda da equipe original",
+    "excerpt": "A recriação feita por fãs chamada Step On It recebeu pistas inéditas, novo construtor de veículos e multiplayer para oito jogadores.",
+    "category": "Lançamentos",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-24T02:15:21Z",
+    "link": "https://www.ign.com/articles/27-years-since-its-launch-lego-racers-just-got-new-tracks",
+    "image": "https://assets-prd.ignimgs.com/2026/12/24/lego-racers-1280-1798075820317.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7241,
+    "title": "Persona 4 Revival mostra segundo conjunto de roupas alternativas do grupo em novo trailer",
+    "excerpt": "A ATLUS divulgou o trailer Costume Change Vol. 2, com mais visuais alternativos para o grupo do remake.",
+    "category": "Trailers",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-24T02:15:21Z",
+    "link": "https://www.gematsu.com/2026/12/persona-4-revival-costume-change-vol-2-trailer",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/P4R-PV_12-23-26.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false,
+    "video_id": "ixPT-6WDw6c"
+  },
+  {
+    "id": 7242,
+    "title": "4 Atores que Interpretaram Severus Snape em Harry Potter",
+    "excerpt": "Severus Snape em Harry Potter foi vivido por três atores nos filmes, e Paapa Essiedu assumirá o papel na série da HBO.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Séries",
+    "published_at": "2026-12-24T02:05:40.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/4-atores-que-interpretaram-severus-snape-em-harry-potter",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/4-atores-que-interpretaram-severus-snape-em-harry-potter-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7236,
     "title": "LEGO Os Incríveis é removido da PS Store sem aviso prévio",
     "excerpt": "Sem aviso prévio, a WB Games removeu LEGO Os Incríveis (LEGO The Incredibles) das lojas digitais, inclusive da PS Store. LEGO Os Incríveis foi lançado originalmente em junho de 2018.",
@@ -1822,7 +1865,7 @@
     "published_at": "2026-12-22T23:40:44.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/marvel-pode-desenvolver-homem-de-ferro-4-com-robert-downey-jr-diz-rumor",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/marvel-pode-desenvolver-homem-de-ferro-4-com-robert-downey-jr-diz-rumor-featured.webp",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false,
     "also_in": [
@@ -3553,20 +3596,6 @@
     "published_at": "2026-12-22T03:18:10.000Z",
     "link": "https://criticalhits.com.br/dicas/zelda-a-link-to-the-past-detonado-eastern-palace",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/images-52.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6479,
-    "title": "Seu jogo está engasgando? Ferramenta gratuita ajuda a descobrir o motivo",
-    "excerpt": "Stuttometer diagnostica stutter e frame pacing no Windows 10 e 11, grava relatórios JSON e usa 24 MB de RAM no modo CLI!",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T02:59:00.000Z",
-    "link": "https://www.adrenaline.com.br/softwares/seu-jogo-esta-engasgando-ferramenta-gratuita-ajuda-a-descobrir-o-motivo",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2025/08/nova-radeon-rx-9060-e-oficial-mas-so-estara-disponivel-em-sistemas-selecionados-cover-Copia-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
