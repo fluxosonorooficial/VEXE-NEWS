@@ -1,5 +1,61 @@
 [
   {
+    "id": 7542,
+    "title": "Harry Potter: estreia da série da HBO cria cena fora dos livros e diretor explica o motivo",
+    "excerpt": "Atenção: esta matéria traz spoilers do primeiro episódio. Na estreia, Harry procura o sobrenome Potter em listas telefônicas, em uma cena criada para a série.",
+    "category": "Séries",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "link": "https://www.ign.com/articles/harry-potter-hbo-premiere-adds-a-non-canon-scene-director-explains-why",
+    "image": "https://assets-prd.ignimgs.com/2026/12/01/dominic-mclaughlin-1796136078521.jpg",
+    "published_at": "2026-12-25T16:13:01Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7543,
+    "title": "Harry Potter: novo tio Válter implorou para cair da escada de calça arriada na série da HBO",
+    "excerpt": "Daniel Rigby, intérprete de Válter Dursley, contou que dispensou o dublêem uma cena cômica da chegada das cartas de Hogwarts.",
+    "category": "Séries",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "link": "https://www.ign.com/articles/hbos-harry-potter-star-daniel-rigby-begged-to-fall-down-the-stairs-as-vernon",
+    "image": "https://assets-prd.ignimgs.com/2025/06/12/vernond-1749723110888.jpg",
+    "published_at": "2026-12-25T16:13:01Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7546,
+    "title": "Jogo Deathloop para PC de graça neste Natal – resgate agora!",
+    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-o até o dia 26 de dezembro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-25T16:00:41.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-deathloop-para-pc-de-graca-neste-natal-resgate-agora",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/04/Deathloop-projeto-pequeno-teria-microtransacoes-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7547,
+    "title": "8 conquistas mais difíceis dos games",
+    "excerpt": "8 conquistas mais difíceis dos games Uma das formas de aproveitar todo o conteúdo que um jogo tem a oferecer é por meio das conquistas, que ganharam força lá na época do Xbox 360 e agora estão disponíveis em quase todas.",
+    "source": "Canaltech",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-25T16:00:00.000Z",
+    "link": "https://canaltech.com.br/games/conquistas-mais-dificeis-dos-videogames",
+    "image": "https://tl.ctcdn.com.br/DBc_Ii_-_ckV4BTop97XC2c0A4Y=/1200x675/smart/filters:format(webp):quality(85)/9ca25fad-4fd9-47bc-a2ae-affa3eba75b5.png",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7539,
     "title": "Dark Souls III recebe mod de path tracing com iluminação renovada",
     "excerpt": "A iluminação de Dark Souls III ganhou uma reformulação com a chegada do mod de path tracing DS3LE. O criador Ganaboy, também conhecido como rage_vitamins, anunciou a liberação do projeto em publicação no X; o download é.",
@@ -3471,49 +3527,6 @@
     "published_at": "2026-12-22T22:58:09.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/neil-newbon-defende-serie-de-baldurs-gate-3-apos-criticas-de-fas",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/neil-newbon-defende-serie-de-baldurs-gate-3-apos-criticas-de-fas-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6753,
-    "title": "Tomb Raider: Legacy of Atlantis, novo vídeo de quase 10 minutos mostra gameplay na Grécia",
-    "excerpt": "A Game Informer também mostrou o novo sistema de combate de Lara. com comentários de Marcus Stewart e Alex Van Aken.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T22:56:58.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/tomb-raider-legacy-atlantis-gameplay-grecia",
-    "image": "https://i.ytimg.com/vi/11xwP8pDCL4/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "11xwP8pDCL4",
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "MeuPS",
-        "url": "https://meups.com.br/noticias/gameplay-exclusivo-de-tomb-raider-legacy-of-atlantis"
-      },
-      {
-        "source": "PSX Brasil",
-        "url": "https://psxbrasil.com.br/video-dos-bastidores-de-tomb-raider-legacy-of-atlantis-focado-na-camada-narrativa"
-      },
-      {
-        "source": "PSX Brasil",
-        "url": "https://psxbrasil.com.br/novo-video-com-9-minutos-de-gameplay-da-grecia-em-tomb-raider-legacy-of-atlantis"
-      }
-    ]
-  },
-  {
-    "id": 6755,
-    "title": "Microsoft explica a falha nos servidores que derrubou a Xbox Live",
-    "excerpt": "A equipe precisou aplicar a correção a cada serviço afetado pela falha.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T22:28:24.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/xbox-cto-explica-falha-servidores",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/Microsoft-explica-a-falha-nos-servidores-que-derrubou-a-Xbox-Live.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
