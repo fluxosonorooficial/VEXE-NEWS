@@ -84,6 +84,20 @@
     "has_gallery": false
   },
   {
+    "id": 7455,
+    "title": "Madara pode voltar como vilão do novo mangá de Naruto",
+    "excerpt": "Teoria ganha força depois dos anúncios da Jump Festa 2027. Detalhes divulgados por Masashi Kishimoto sobre...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-24T23:25:00.000Z",
+    "link": "https://www.einerd.com/madara-vilao-naruto-shadow-rising",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/06/madara-uchiha-naruto.webp",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7396,
     "title": "As 8 Histórias de Wolverine Que Redefiniram o Herói",
     "excerpt": "Ao longo de décadas, histórias de Wolverine exploraram facetas muito diferentes do mutante: o passado misterioso, a violência que ele tenta controlar e até sua capacidade de proteger uma nova geração.",
@@ -510,6 +524,20 @@
     "has_gallery": false
   },
   {
+    "id": 7461,
+    "title": "Jogo Sea of Stars para PC de graça neste Natal – resgate agora!",
+    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-os até o dia 25 de dezembro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-24T16:25:41.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-sea-of-stars-para-pc-de-graca-neste-natal-resgate-agora",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/09/Proximo-game-dos-criadores-de-Sea-of-Stars-vai-ter-o-equilibrio-como-tema-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "category": "Filmes",
     "excerpt": "Artificial, filme de Luca Guadagnino com Andrew Garfield como Sam Altman, quase ficou sem lançamento depois que a Amazon abandonou a distribuição. Uma reportagem do Wall Street Journal citada pela IGN liga a decisão ao CEO Andy Jassy e à parceria da Amazon com a OpenAI.",
     "has_body": true,
@@ -552,6 +580,20 @@
     "has_gallery": false
   },
   {
+    "id": 7462,
+    "title": "Sea of Stars é o 8º jogo de Natal grátis da Epic Games Store!",
+    "excerpt": "Visite a Epic Games Store para baixar agora mesmo o jogo grátis Sea of Stars",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-24T16:10:11.000Z",
+    "link": "https://flowgames.gg/sea-of-stars-jogo-gratis-natal-8-epic-games-store",
+    "image": "https://flowgames.gg/wp-content/uploads/2024/10/sea_of_stars_review__1321ti3h.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7432,
     "title": "Sea of Stars é o 8º jogo de Natal grátis da Epic Games Store!",
     "excerpt": "Visite a Epic Games Store para baixar agora mesmo o jogo grátis Sea of Stars",
@@ -570,6 +612,20 @@
         "url": "https://flowgames.gg/sea-of-stars-jogo-gratis-natal-8-epic-games-store"
       }
     ]
+  },
+  {
+    "id": 7463,
+    "title": "Epic Games traz 15 jogos GRÁTIS no fim de 2026; veja lista COMPLETA",
+    "excerpt": "Presentes de final do ano da Epic Games Store continuam e os jogos grátis não param! Veja a lista",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-24T16:00:35.000Z",
+    "link": "https://flowgames.gg/epic-games-traz-16-jogos-gratis-no-fim-de-2026-lista",
+    "image": "https://flowgames.gg/wp-content/uploads/2024/12/Epic-Games-Store-proximo-jogo-misterioso.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 7433,
@@ -732,22 +788,13 @@
     "has_body": true,
     "video_id": "mma-iB6CZuI",
     "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7309,
-    "title": "Review: temporada 3 amplifica o drama de Diários de Uma Apotecária",
-    "excerpt": "Crítica da temporada 3 completa do anime Diários De Uma Apotecária",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Reviews",
-    "published_at": "2026-12-24T15:00:07.000Z",
-    "link": "https://flowgames.gg/diarios-de-uma-apotecaria-temporada-3-review",
-    "image": "https://i.ytimg.com/vi/mma-iB6CZuI/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "mma-iB6CZuI",
-    "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Flow Games",
+        "url": "https://flowgames.gg/diarios-de-uma-apotecaria-temporada-3-review"
+      }
+    ]
   },
   {
     "id": 7311,
@@ -3510,34 +3557,6 @@
     "image": "https://i.ytimg.com/vi/QMGPtx5ETK4/maxresdefault.jpg",
     "has_body": true,
     "video_id": "QMGPtx5ETK4",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6711,
-    "title": "Usuário clona jogo Super Polygon Grand Prix em 30 minutos com ChatGPT por US$ 4,62",
-    "excerpt": "Desenvolvedor pretende lançar a versão 1.0 no fim de janeiro de 2027.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T19:17:24.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/clone-spgp-chatgpt-30-minutos",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/clone-spgp-chatgpt-30-minutos-2.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6697,
-    "title": "Jedi Knight Luminous libera versão jogável com gráficos em Unreal Engine 5",
-    "excerpt": "Jedi Knight Luminous já tem uma versão jogável: o projeto não oficial que moderniza Star Wars Jedi Knight: Jedi Academy chegou à versão 0.1 com melhorias visuais feitas na Unreal Engine 5.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T19:00:45.000Z",
-    "link": "https://criticalhits.com.br/games/jedi-knight-luminous-libera-versao-jogavel-com-graficos-em-unreal-engine-5",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/jedi-knight-luminous-libera-versao-jogavel-com-graficos-em-unreal-engine-5-featured.jpg",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
