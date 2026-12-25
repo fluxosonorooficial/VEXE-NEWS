@@ -1,5 +1,19 @@
 [
   {
+    "id": 7523,
+    "title": "4 Jogos Grátis da Steam Para Adicionar à Biblioteca",
+    "excerpt": "Quatro jogos grátis estão disponíveis na Steam, oferecendo opções que vão de aventura com elementos de RPG a terror e estratégia.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-25T13:34:35.000Z",
+    "link": "https://criticalhits.com.br/ofertas/4-jogos-gratis-da-steam-para-adicionar-a-biblioteca",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/estudo-aponta-rejeicao-a-jogos-com-ia-generativa-na-steam-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7521,
     "title": "\"Vou sair da indústria\": ele trabalhou em um jogo por cinco anos, mas alguém o copiou em 20 minutos usando o ChatGPT",
     "excerpt": "Desenvolvedor indie ficou desiludido após ver seu trabalho ser copiado com IA O criador afirma que várias pessoas zombaram de seus anos de trabalho após replicarem seu jogo com inteligência artificial.",
@@ -752,6 +766,20 @@
     "image": "https://i.ytimg.com/vi/6MSEPeg0rhc/maxresdefault.jpg",
     "has_body": true,
     "video_id": "6MSEPeg0rhc",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7530,
+    "title": "Jogo Sea of Stars para PC de graça neste Natal – resgate agora!",
+    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-os até o dia 25 de dezembro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-24T16:25:41.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-sea-of-stars-para-pc-de-graca-neste-natal-resgate-agora",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/09/Proximo-game-dos-criadores-de-Sea-of-Stars-vai-ter-o-equilibrio-como-tema-640x400.jpg",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3514,34 +3542,6 @@
     "link": "https://criticalhits.com.br/games/gta-6-chega-as-tvs-samsung-pelo-xbox-cloud-gaming-2",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gta-6-chega-as-tvs-samsung-pelo-xbox-cloud-gaming-featured-1.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6739,
-    "title": "Os 10 Melhores Chefes de Phantom Blade Zero, do 10º ao 1º",
-    "excerpt": "A seleção dos melhores chefes de Phantom Blade Zero reúne duelos intensos, batalhas em grupo e confrontos que testam diferentes aspectos do combate.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T21:51:04.000Z",
-    "link": "https://criticalhits.com.br/games/os-10-melhores-chefes-de-phantom-blade-zero-do-10o-ao-1o",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-10-melhores-chefes-de-phantom-blade-zero-do-10o-ao-1o-3.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6726,
-    "title": "Tomb Raider remake impressiona neste vídeo",
-    "excerpt": "Tomb Raider: Legacy of Atlantis é o próximo remake do primeiro jogo de Lara Croft, um título que marcou o início da era 3D dos videojogos e nos apresentou um dos maiores ícones desta indústria.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T21:47:30.000Z",
-    "link": "https://www.eurogamer.pt/tomb-raider-remake-impressiona-neste-video",
-    "image": "https://assetsio.gnwcdn.com/tomb_raider_remake.webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
