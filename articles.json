@@ -1,15 +1,30 @@
 [
   {
-    "id": 7512,
-    "title": "Consoles movimentam R$ 658 milhões no comércio online antes do Natal",
-    "excerpt": "Entre 1º e 16 de dezembro de 2026, consoles movimentaram R$ 658 milhões nas vendas pela internet no Brasil, alta de 74% em relação ao mesmo período de 2025.",
-    "source": "Critical Hits",
+    "id": 7521,
+    "title": "\"Vou sair da indústria\": ele trabalhou em um jogo por cinco anos, mas alguém o copiou em 20 minutos usando o ChatGPT",
+    "excerpt": "Desenvolvedor indie ficou desiludido após ver seu trabalho ser copiado com IA O criador afirma que várias pessoas zombaram de seus anos de trabalho após replicarem seu jogo com inteligência artificial.",
+    "source": "IGN Brasil",
     "source_br": true,
     "category": "Games",
-    "published_at": "2026-12-25T12:27:31.000Z",
-    "link": "https://criticalhits.com.br/games/consoles-movimentam-r-658-milhoes-no-comercio-online-antes-do-natal",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/consoles-movimentam-r-658-milhoes-no-comercio-online-antes-do-natal-featured.jpg",
+    "published_at": "2026-12-25T13:03:20.000Z",
+    "link": "https://br.ign.com/spgp-super-polygon-grand-prix/158802/vou-sair-da-industria-ele-trabalhou-em-um-jogo-por-cinco-anos-mas-alguem-o-copiou-em-20-minutos-usan",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_nrgk.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7522,
+    "title": "5 jogos curtos para zerar no Natal",
+    "excerpt": "À procura de jogos curtinhos para zerar no fim do ano? O Flow Games preparou uma seleção deles; confira",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-25T13:00:23.000Z",
+    "link": "https://flowgames.gg/5-jogos-curtos-para-zerar-no-natal",
+    "image": "https://i.ytimg.com/vi/AvHklBn_wPU/maxresdefault.jpg",
     "has_body": true,
+    "video_id": "AvHklBn_wPU",
     "has_summary": true,
     "has_gallery": false
   },
@@ -25,7 +40,13 @@
     "image": "https://meups.com.br/wp-content/uploads/2021/12/PlayStation-5-1.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/consoles-movimentam-r-658-milhoes-no-comercio-online-antes-do-natal"
+      }
+    ]
   },
   {
     "id": 7507,
@@ -731,20 +752,6 @@
     "image": "https://i.ytimg.com/vi/6MSEPeg0rhc/maxresdefault.jpg",
     "has_body": true,
     "video_id": "6MSEPeg0rhc",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7519,
-    "title": "Jogo Sea of Stars para PC de graça neste Natal – resgate agora!",
-    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-os até o dia 25 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-24T16:25:41.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-sea-of-stars-para-pc-de-graca-neste-natal-resgate-agora",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/09/Proximo-game-dos-criadores-de-Sea-of-Stars-vai-ter-o-equilibrio-como-tema-640x400.jpg",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
