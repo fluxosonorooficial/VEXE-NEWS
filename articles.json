@@ -1,5 +1,33 @@
 [
   {
+    "id": 7486,
+    "title": "Os 10 Melhores Jogos de Nintendo 64 de Todos os Tempos",
+    "excerpt": "Dos jogos de Nintendo 64 que ainda resistem ao tempo, alguns ajudaram a definir gêneros inteiros, enquanto outros mostraram o potencial de uma biblioteca que era menor do que a de consoles concorrentes.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-25T10:04:19.000Z",
+    "link": "https://criticalhits.com.br/games/os-10-melhores-jogos-de-nintendo-64-de-todos-os-tempos",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-10-melhores-jogos-de-nintendo-64-de-todos-os-tempos-7.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7487,
+    "title": "10 dos melhores jogos single-player de 2026 para PS5",
+    "excerpt": "De GTA VI a Resident Evil Requiem, 2026 foi um baita ano para quem gosta de uma boa campanha",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-25T09:57:00.000Z",
+    "link": "https://meups.com.br/especiais/10-dos-melhores-jogos-single-player-de-2026-para-ps5",
+    "image": "https://meups.com.br/wp-content/uploads/2026/01/RESIDENT-EVIL-REQUIEL-POSTER.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7485,
     "title": "GTA 6 – Segredos em locais de missões que você precisa revisitar",
     "excerpt": "Para encontrar itens raros e segredos em locais de missões no GTA 6, volte a lugares importantes depois de concluir as atividades da campanha.",
@@ -108,6 +136,20 @@
     "link": "https://criticalhits.com.br/ofertas/prime-gaming-libera-unrailed-de-graca-para-assinantes-no-pc",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/prime-gaming-libera-unrailed-de-graca-para-assinantes-no-pc-featured.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7488,
+    "title": "Madara pode voltar como vilão do novo mangá de Naruto",
+    "excerpt": "Teoria ganha força depois dos anúncios da Jump Festa 2027. Detalhes divulgados por Masashi Kishimoto sobre...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-24T23:25:00.000Z",
+    "link": "https://www.einerd.com/madara-vilao-naruto-shadow-rising",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/06/madara-uchiha-naruto.webp",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -534,6 +576,20 @@
     "image": "https://i.ytimg.com/vi/6MSEPeg0rhc/maxresdefault.jpg",
     "has_body": true,
     "video_id": "6MSEPeg0rhc",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7494,
+    "title": "Jogo Sea of Stars para PC de graça neste Natal – resgate agora!",
+    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-os até o dia 25 de dezembro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-24T16:25:41.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-sea-of-stars-para-pc-de-graca-neste-natal-resgate-agora",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/09/Proximo-game-dos-criadores-de-Sea-of-Stars-vai-ter-o-equilibrio-como-tema-640x400.jpg",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3506,41 +3562,6 @@
     "link": "https://criticalhits.com.br/anime/aikatsu-stars-escala-anna-nagase-para-filme-de-10o-aniversario",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/aikatsu-stars-escala-anna-nagase-para-filme-de-10o-aniversario-featured.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6708,
-    "title": "Novo mangá de Naruto pode trazer Madara de volta como vilão",
-    "excerpt": "Previsto para 2027, o novo mangá de Naruto pode colocar Madara Uchiha novamente no centro da história como antagonista.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-22T19:49:20.000Z",
-    "link": "https://criticalhits.com.br/anime/novo-manga-de-naruto-pode-trazer-madara-de-volta-como-vilao",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/novo-manga-de-naruto-pode-trazer-madara-de-volta-como-vilao-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "EiNerd",
-        "url": "https://www.einerd.com/madara-vilao-naruto-shadow-rising"
-      }
-    ]
-  },
-  {
-    "id": 6710,
-    "title": "Wuthering Waves recebe atualização 4.0; já disponível no PS5",
-    "excerpt": "Update 4.0, intitulado \"Embers of the Everbright\", já está disponível",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-22T19:36:53.000Z",
-    "link": "https://meups.com.br/noticias/wuthering-waves-atualizacao-4-0-ja-disponivel-no-ps5",
-    "image": "https://i.ytimg.com/vi/QMGPtx5ETK4/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "QMGPtx5ETK4",
     "has_summary": true,
     "has_gallery": false
   },
