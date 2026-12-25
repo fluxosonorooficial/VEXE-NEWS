@@ -79,22 +79,33 @@ continue;
 throw new Error(`Discord HTTP ${res.status}`);
 }
 }
+/* Estilos variados (pedido do Wagner em 25/12/2026: nunca a mesma mensagem).
+   Gira pelo total ja postado, entao o proximo jogo nunca repete o estilo anterior. */
+function montarEmbed(g, indice) {
+const prazo = g.untilLabel ? g.untilLabel : null;
+const preco = g.originalPrice || null;
+const resgatar = `🎁 [Resgatar na Epic Games](${g.url})`;
+const site = `📰 [Ver no VEXGAME NEWS](${siteUrl(g)})`;
+const frase = fraseTop(g);
+const estilos = [
+{ color: 0xff5722, footer: 'VEXGAME NEWS • Corre que acaba', title: `⏰ SÓ ATÉ ${prazo ? prazo.toUpperCase() : 'LOGO'}: ${g.title} de graça!`, linhas: [`**O relógio tá correndo.** ${frase}`, '', preco ? `De ~~${preco}~~ por **R$ 0**. Depois do prazo, volta a custar.` : 'Depois do prazo, volta a custar.', '', resgatar, site] },
+{ color: 0xffc107, footer: 'VEXGAME NEWS • Achado do dia', title: preco ? `💸 De ${preco} por R$ 0: ${g.title}` : `💸 R$ 0 hoje: ${g.title}`, linhas: ['Isso aqui é daqueles resgates que a gente faz sorrindo.', '', prazo ? `⏳ **Grátis até ${prazo}**` : '⏳ **Grátis por tempo limitado**', '', resgatar, site] },
+{ color: 0x9c27b0, footer: 'VEXGAME NEWS • Conta pra gente', title: `👀 Você pegaria ${g.title} de graça?`, linhas: ['Porque hoje dá. Sem pegadinha, é resgatar e guardar na biblioteca.', '', `*${frase}*`, '', prazo ? `⏳ Até **${prazo}**` : '⏳ Por tempo limitado', '', resgatar, site] },
+{ color: 0x00bcd4, footer: 'VEXGAME NEWS • Direto ao ponto', title: `🎁 ${g.title} — GRÁTIS`, linhas: [prazo ? `**Até ${prazo}.**` : '**Por tempo limitado.**', preco ? `~~${preco}~~ → **Grátis**` : '**Grátis**', '', resgatar] },
+{ color: 0xe91e63, footer: 'VEXGAME NEWS • Presente do dia', title: `🎀 Presente de hoje: ${g.title}`, linhas: ['A Epic abriu a caixa e saiu esse aqui.', '', `*${frase}*`, '', prazo ? `🎁 Resgate até **${prazo}**` : '🎁 Resgate por tempo limitado', preco ? `Valor: ~~${preco}~~` : '', '', resgatar, site] },
+{ color: 0x4caf50, footer: 'VEXGAME NEWS • Biblioteca crescendo', title: `📚 +1 na biblioteca: ${g.title}`, linhas: ['Mesmo se não for jogar hoje, resgata e deixa guardado. Jogo grátis bom é jogo garantido.', '', prazo ? `⏳ **Até ${prazo}**` : '⏳ **Tempo limitado**', preco ? `~~${preco}~~ → **R$ 0**` : '', '', resgatar, site] },
+{ color: 0x3f51b5, footer: 'VEXGAME NEWS • Alerta de resgate', title: `🚨 ALERTA DE RESGATE: ${g.title}`, linhas: ['**Status:** grátis na Epic agora.', prazo ? `**Prazo:** ${prazo}` : '**Prazo:** tempo limitado', preco ? `**Economia:** ${preco}` : '', '', frase, '', resgatar, site] },
+{ color: 0xff9800, footer: 'VEXGAME NEWS • Não dorme no ponto', title: `😱 ${g.title} caiu pra R$ 0!`, linhas: ['Sim, você leu certo. Zero reais.', '', `*${frase}*`, '', prazo ? `⏰ Corre: só até **${prazo}**` : '⏰ Corre: tempo limitado', '', resgatar, site] },
+{ color: 0x009688, footer: 'VEXGAME NEWS • Dica do Vex', title: `🦊 O Vex achou: ${g.title} grátis`, linhas: ['Passando pra avisar antes que acabe, do jeitinho que a galera gosta.', '', prazo ? `⏳ **Resgate até ${prazo}**` : '⏳ **Resgate por tempo limitado**', preco ? `De ~~${preco}~~ por **nada**` : '', '', resgatar, site] },
+{ color: 0xf44336, footer: 'VEXGAME NEWS • Última chamada', title: `🔥 Última chamada pro grátis: ${g.title}`, linhas: [prazo ? `Quando virar **${prazo}**, acabou.` : 'Quando o prazo virar, acabou.', '', frase, '', preco ? `Preço normal: ~~${preco}~~` : '', '', resgatar, site] },
+{ color: 0x673ab7, footer: 'VEXGAME NEWS • Mistério revelado', title: `🎭 O misterioso era ${g.title}!`, linhas: ['E ele veio de graça. Quem esperou, se deu bem.', '', `*${frase}*`, '', prazo ? `⏳ **Até ${prazo}**` : '⏳ **Tempo limitado**', '', resgatar, site] },
+{ color: 0x2196f3, footer: 'VEXGAME NEWS • Jogo grátis', title: `🎮 Jogo grátis na Epic: ${g.title}`, linhas: [`*${frase}*`, '', prazo ? `**Resgate até ${prazo}**` : '**Grátis por tempo limitado**', preco ? `Preço original: ~~${preco}~~ → **Grátis**` : '**Grátis**', '', resgatar, site] },
+];
+const e = estilos[indice % estilos.length];
+return { title: e.title, url: g.url, description: e.linhas.join('\n').replace(/\n{3,}/g, '\n\n'), color: e.color, footer: { text: e.footer } };
+}
 for (const g of pending) {
-const embed = {
-title: `🎮 Jogo grátis na Epic: ${g.title}`,
-url: g.url,
-description: [
-`*${fraseTop(g)}*`,
-'',
-g.untilLabel ? `**Resgate até ${g.untilLabel}**` : '**Grátis por tempo limitado**',
-g.originalPrice ? `Preço original: ~~${g.originalPrice}~~ → **Grátis**` : '**Grátis**',
-'',
-`🎁 [Resgatar na Epic Games](${g.url})`,
-`📰 [Ver no VEXGAME NEWS](${siteUrl(g)})`,
-].join('\n'),
-color: 0x00c853,
-footer: { text: 'VEXGAME NEWS • Jogos grátis' },
-};
+const embed = montarEmbed(g, state.posted.length);
 if (g.image) embed.image = { url: g.image };
 await post({ username: 'VEXGAME NEWS', avatar_url: 'https://vexgamenews.com.br/og/vex-avatar-jogos-gratis.png', embeds: [embed] });
 state.posted.push({ key: keyOf(g), title: g.title, url: g.url, until: g.until || null, postedAt: new Date().toISOString() });
