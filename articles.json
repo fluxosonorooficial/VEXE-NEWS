@@ -39,7 +39,17 @@
     "image": "https://flowgames.gg/wp-content/uploads/2025/03/egs-brand-gradient-1920x1080-fee.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Flow Games",
+        "url": "https://flowgames.gg/sea-of-stars-jogo-gratis-natal-8-epic-games-store"
+      },
+      {
+        "source": "Flow Games",
+        "url": "https://flowgames.gg:2083/sea-of-stars-jogo-gratis-natal-8-epic-games-store"
+      }
+    ]
   },
   {
     "id": 7573,
@@ -99,20 +109,6 @@
     "has_gallery": false
   },
   {
-    "id": 7576,
-    "title": "Kit Anniversary do Resident Evil Requiem terá trajes de Dante e BABYMETAL para Leon e Grace",
-    "excerpt": "Com o novo traje, Leon troca a machadinha pela espada de Devil May Cry 5.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-25T17:34:36.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/resident-evil-requiem-trajes-dante-babymetal",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5857780/bee43dda8aba00ff3d9a456d8d729b970f484fda/ss_bee43dda8aba00ff3d9a456d8d729b970f484fda.1920x1080.jpg?t=1797984029",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 7562,
     "title": "Para Denis Villeneuve, os livros de Duna são uma “obra-prima” por causa de seu herói imperfeito; por isso, os filmes devem surpreender e desafiar da mesma forma",
     "excerpt": "O diretor explicou por que, na sua opinião, a jornada de Paul é tão emocionante",
@@ -164,20 +160,6 @@
     "link": "https://www.ign.com/articles/hbos-harry-potter-star-daniel-rigby-begged-to-fall-down-the-stairs-as-vernon",
     "image": "https://assets-prd.ignimgs.com/2025/06/12/vernond-1749723110888.jpg",
     "published_at": "2026-12-25T16:13:01Z",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7578,
-    "title": "Jogo Deathloop para PC de graça neste Natal – resgate agora!",
-    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-o até o dia 26 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-25T16:00:41.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-deathloop-para-pc-de-graca-neste-natal-resgate-agora",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/04/Deathloop-projeto-pequeno-teria-microtransacoes-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -1106,30 +1088,6 @@
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 7462,
-    "title": "Sea of Stars é o 8º jogo de Natal grátis da Epic Games Store!",
-    "excerpt": "Visite a Epic Games Store para baixar agora mesmo o jogo grátis Sea of Stars",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-24T16:10:11.000Z",
-    "link": "https://flowgames.gg/sea-of-stars-jogo-gratis-natal-8-epic-games-store",
-    "image": "https://flowgames.gg/wp-content/uploads/2024/10/sea_of_stars_review__1321ti3h.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Flow Games",
-        "url": "https://flowgames.gg:2083/sea-of-stars-jogo-gratis-natal-8-epic-games-store"
-      },
-      {
-        "source": "Flow Games",
-        "url": "https://flowgames.gg/sea-of-stars-jogo-gratis-natal-8-epic-games-store"
-      }
-    ]
   },
   {
     "id": 7463,
