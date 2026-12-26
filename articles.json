@@ -1,5 +1,61 @@
 [
   {
+    "id": 7982,
+    "title": "O que você está jogando neste fim de semana? #248",
+    "excerpt": "Com o objetivo de interagir mais com os nossos usuários, queremos saber: o que vocês estão jogando neste fim de semana?",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-26T22:28:05.000Z",
+    "link": "https://psxbrasil.com.br/o-que-voce-esta-jogando-neste-fim-de-semana-248",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/STAR-WARS-Jedi_-Survivor.jpeg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7983,
+    "title": "Roblox aceita pagar US$ 75 milhões para encerrar processo sobre proteção de menores no Texas",
+    "excerpt": "Plataforma terá de restringir as conversas entre adultos e menores de 16 anos.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-26T22:27:30.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/roblox-texas-75-milhoes-protecao-menores",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2025/10/roblox.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7985,
+    "title": "PlayStation Store recebeu cinco novos jogos gratuitos para PS5 e PS4",
+    "excerpt": "A PlayStation Store tem cinco novos jogos gratuitos para PlayStation 5 e PlayStation 4. A lista junta estilos de ação, corridas, gestão, batalhas com veículos e aventura interativa.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-26T22:15:20.000Z",
+    "link": "https://www.eurogamer.pt/playstation-store-recebeu-cinco-novos-jogos-gratuitos-para-ps5-e-ps4",
+    "image": "https://assetsio.gnwcdn.com/PS-Store_J21F5Rd.png?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7986,
+    "title": "Andrew Garfield reage a Homem-Aranha: Um Novo Dia",
+    "excerpt": "Ex-intérprete do herói finalmente assistiu ao novo longa de Tom Holland e entregou um veredito apaixonado....",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-26T22:00:00.000Z",
+    "link": "https://www.einerd.com/andrew-garfield-reage-homem-aranha-um-novo-dia",
+    "image": "https://www.einerd.com/wp-content/uploads/2025/10/Captura-de-tela-2025-10-23-152635-1.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7970,
     "title": "Game Freak mantém Pokémon Winds and Waves em desenvolvimento",
     "excerpt": "Pokémon Winds and Waves continua avançando, afirmou Shigeru Ohmori, diretor e chefe de desenvolvimento da Game Freak, em entrevista à Famitsu.",
@@ -56,20 +112,6 @@
     "has_gallery": false
   },
   {
-    "id": 7973,
-    "title": "Jogo de aventura para PC de graça neste fim de semana – resgate em sua conta!",
-    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na GOG e resgate-o para a sua conta até o dia 28 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T20:02:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-de-aventura-para-pc-de-graca-neste-fim-de-semana-resgate-em-sua-conta",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/memoria-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 7951,
     "title": "Marvel veste seus heróis com moda de inverno em 20 capas",
     "excerpt": "Coleção Street-Verse Winter, assinada por Inhyuk Lee, chega às lojas dos Estados Unidos em fevereiro de...",
@@ -80,20 +122,6 @@
     "link": "https://www.einerd.com/capas-variantes-street-verse-winter-marvel",
     "image": "https://www.einerd.com/wp-content/uploads/2026/12/marvel-comics-heroes-bundle-up-in-style-for-inhyuk-lees-new-street-verse-winter-variant-covers-ab231698.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7974,
-    "title": "Jogos de PlayStation em oferta por menos de R$ 30 na Promoção de Férias",
-    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-26T19:57:15.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-30-na-promocao-de-ferias-2",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/11/dragon-ball-fighterz-640x400.jpg",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -184,6 +212,20 @@
     "has_gallery": false
   },
   {
+    "id": 7992,
+    "title": "Jogos de PC em oferta na Virada Nuuvem; até 95% de desconto (+ cupom limitado de 15%)",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-26T17:02:44.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-na-virada-nuuvem-cupom",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7901,
     "title": "Russos explicam ausência de Jean Grey e Tempestade",
     "excerpt": "Joe e Anthony Russo explicaram o que definiu a escalação dos X-Men no filme da Marvel....",
@@ -251,20 +293,6 @@
     "image": "https://i.ytimg.com/vi/BFFgYhD5ZXA/maxresdefault.jpg",
     "has_body": true,
     "video_id": "BFFgYhD5ZXA",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7981,
-    "title": "Revelado o ator de Voldemort na série de Harry Potter",
-    "excerpt": "Ashley Bagley confirmou nas redes sociais que vive o vilão encapuzado nos episódios de estreia. Enquanto...",
-    "source": "EiNerd",
-    "source_br": true,
-    "category": "Séries",
-    "published_at": "2026-12-26T16:00:00.000Z",
-    "link": "https://www.einerd.com/ator-voldemort-serie-harry-potter",
-    "image": "https://www.einerd.com/wp-content/uploads/2026/12/harry-potter-and-the-philosophers-stones-voldemort-actor-revealed-in-new-bts-photos-spoilers-ab11867.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3285,34 +3313,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "HARUKA: Beyond the Stars é adiado para 2027 e terá campanha de financiamento para o polimento final"
-  },
-  {
-    "id": 7104,
-    "title": "Take-Two derruba 2,4 mil repositórios ligados a GTA 6 no PC",
-    "excerpt": "A Take-Two removeu 2.441 repositórios do GitHub ligados a projetos que tentavam adaptar arquivos vazados de GTA 6 para computadores.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T16:09:56.000Z",
-    "link": "https://criticalhits.com.br/games/take-two-derruba-24-mil-repositorios-ligados-a-gta-6-no-pc",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/take-two-derruba-24-mil-repositorios-ligados-a-gta-6-no-pc-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7093,
-    "title": "Reincarnated as a Sword ganha 3ª temporada após final do segundo ano",
-    "excerpt": "Reincarnated as a Sword terá uma 3ª temporada, anunciada logo após a exibição do episódio final do segundo ano. A nova fase já está em produção, mas ainda não teve data de estreia divulgada.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-23T15:49:56.000Z",
-    "link": "https://criticalhits.com.br/anime/reincarnated-as-a-sword-ganha-3a-temporada-apos-final-do-segundo-ano",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/reincarnated-as-a-sword-ganha-3a-temporada-apos-final-do-segundo-ano-featured.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Games",
