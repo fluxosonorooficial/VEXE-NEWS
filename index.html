@@ -1274,16 +1274,17 @@ html.anonovo .top img.avatar{border-color:#d4a017;box-shadow:0 0 0 2px rgba(212,
   var VIRADA=new Date('2027-01-01T00:00:00-03:00').getTime();
   function dois(n){ return (n<10?'0':'')+n; }
   function iniciar(){
-    var barra=document.querySelector('.topbar');
-    if(!barra || barra.querySelector('.ano-novo-contagem')) return;
-    var el=document.createElement('span'); el.className='ano-novo-contagem';
-    var aoVivo=barra.querySelector('.live-now');
-    if(aoVivo) barra.insertBefore(el,aoVivo); else barra.appendChild(el);
+    if(document.querySelector('.ano-novo-contagem')) return;
+    var cab=document.querySelector('header');
+    if(!cab) return;
+    var el=document.createElement('div'); el.className='ano-novo-contagem';
+    el.style.cssText='text-align:center;padding:5px 8px;font-size:12px;font-weight:800;letter-spacing:.6px;color:#ffd76a;background:rgba(58,42,0,.55);border-bottom:1px solid rgba(212,160,23,.45)';
+    cab.parentNode.insertBefore(el,cab.nextSibling);
     function atualizar(){
       var falta=VIRADA-Date.now();
       if(falta<=0){ el.textContent='🎆 Feliz 2027!'; return; }
       var s=Math.floor(falta/1000), d=Math.floor(s/86400), h=Math.floor(s%86400/3600), m=Math.floor(s%3600/60), seg=s%60;
-      el.textContent='🎆 '+(d>0? d+'d ':'')+dois(h)+'h '+dois(m)+'m '+dois(seg)+'s p/ 2027';
+      el.textContent='🎆 Faltam '+(d>0? d+'d ':'')+dois(h)+'h '+dois(m)+'m '+dois(seg)+'s para 2027';   
     }
     atualizar(); setInterval(atualizar,1000);
   }
