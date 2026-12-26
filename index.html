@@ -1123,7 +1123,7 @@ html.natal .top img.avatar{border-color:#d4a017;box-shadow:0 0 0 2px rgba(212,16
 <script id="tema-natal-js">
 (function(){
   /* ===== TEMA NATALINO: para desligar antes, mude para false ===== */
-  var TEMA_NATAL_ATIVO = true;
+  var TEMA_NATAL_ATIVO = false;
   var FIM_DO_NATAL = new Date('2026-12-26T23:59:59-03:00').getTime();
   window.__TEMA_NATAL__ = !!(TEMA_NATAL_ATIVO && Date.now() <= FIM_DO_NATAL);
   if(!window.__TEMA_NATAL__){
@@ -1185,6 +1185,108 @@ html.natal .top img.avatar{border-color:#d4a017;box-shadow:0 0 0 2px rgba(212,16
     });
   }
   function iniciar(){ porGorro(); neve(); }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',iniciar);
+  else iniciar();
+})();
+</script>
+<style id="tema-ano-novo-css">
+/* ===== TEMA VIRADA DO ANO TEMPORARIO (Wagner aprovou 26/12/2026) =====
+   Fogos dourados leves, fio dourado e selo Feliz 2027, sem poluir e sem trocar
+   a identidade roxa/vermelha. Desliga sozinho apos 02/01/2027. */
+#ano-novo-fogos{position:fixed;inset:0;z-index:3;pointer-events:none;opacity:.75}
+html.anonovo header{border-bottom:2px solid #d4a017;box-shadow:0 6px 24px rgba(0,0,0,.45),0 1px 0 rgba(255,215,106,.35)}
+html.anonovo .ticker{border-top:2px solid #d4a017}
+html.anonovo .top img.avatar{border-color:#d4a017;box-shadow:0 0 0 2px rgba(212,160,23,.28),0 4px 16px rgba(0,0,0,.5)}
+.ano-novo-selo{display:inline-flex;align-items:center;gap:6px;margin:14px 0 2px;padding:6px 14px;border-radius:999px;background:linear-gradient(90deg,#3a2a00,#7a5b00);border:1px solid #d4a017;color:#ffe9a8;font-size:13px;font-weight:800;letter-spacing:.4px;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+@media(prefers-reduced-motion:reduce){#ano-novo-fogos{display:none}}
+</style>
+<script id="tema-ano-novo-js">
+(function(){
+  var TEMA_ANO_NOVO_ATIVO = true;
+  var FIM_DO_ANO_NOVO = new Date('2027-01-02T23:59:59-03:00').getTime();
+  window.__TEMA_ANO_NOVO__ = !!(TEMA_ANO_NOVO_ATIVO && Date.now() <= FIM_DO_ANO_NOVO);
+  if(!window.__TEMA_ANO_NOVO__) return;
+  document.documentElement.classList.add('anonovo');
+  function selo(){
+    var rot=document.querySelector('.ticker-label');
+    if(rot && rot.textContent.indexOf('🎆')<0) rot.textContent='🎆 '+rot.textContent;
+    var deals=document.getElementById('deals-view');
+    if(deals && !deals.querySelector('.ano-novo-selo')){
+      var s=document.createElement('span'); s.className='ano-novo-selo';
+      s.textContent='🎆 Feliz 2027! Promoções pra começar o ano jogando';
+      deals.insertBefore(s,deals.firstChild);
+    }
+  }
+  function fogos(){
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var c=document.createElement('canvas'); c.id='ano-novo-fogos'; c.setAttribute('aria-hidden','true');
+    document.body.appendChild(c);
+    var ctx=c.getContext('2d'), W=0, H=0, particulas=[], rodando=true, raf=0, ultimo=0;
+    var cores=['255,215,106','212,160,23','255,233,168','255,255,255'];
+    function dimensionar(){
+      var dpr=Math.min(window.devicePixelRatio||1,1.5);
+      W=window.innerWidth; H=window.innerHeight;
+      c.width=W*dpr; c.height=H*dpr; c.style.width=W+'px'; c.style.height=H+'px';
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+    }
+    function explodir(){
+      var lado=Math.random()<.5;
+      var x=lado? W*(.04+Math.random()*.18) : W*(.78+Math.random()*.18);
+      var y=H*(.08+Math.random()*.35);
+      var cor=cores[Math.floor(Math.random()*cores.length)];
+      var n=W<=720?22:34;
+      for(var i=0;i<n;i++){
+        var a=(i/n)*6.283+Math.random()*.2, v=.6+Math.random()*1.7;
+        particulas.push({x:x,y:y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,cor:cor,vida:1,decaimento:.008+Math.random()*.008,r:.8+Math.random()*1.4});
+      }
+    }
+    function quadro(t){
+      if(!rodando) return;
+      ctx.clearRect(0,0,W,H);
+      if(t-ultimo>2600 && particulas.length<220){ explodir(); ultimo=t; }
+      for(var i=particulas.length-1;i>=0;i--){var p=particulas[i];
+        p.x+=p.vx; p.y+=p.vy; p.vy+=.018; p.vx*=.985; p.vida-=p.decaimento;
+        if(p.vida<=0){ particulas.splice(i,1); continue; }
+        ctx.fillStyle='rgba('+p.cor+','+(p.vida*.9)+')';
+        ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,6.283); ctx.fill();
+      }
+      raf=requestAnimationFrame(quadro);
+    }
+    dimensionar(); explodir(); raf=requestAnimationFrame(quadro);
+    var espera; window.addEventListener('resize',function(){clearTimeout(espera);espera=setTimeout(dimensionar,180);});
+    document.addEventListener('visibilitychange',function(){
+      if(document.hidden){rodando=false;cancelAnimationFrame(raf);}
+      else if(!rodando){rodando=true;raf=requestAnimationFrame(quadro);}
+    });
+  }
+  function iniciar(){ selo(); fogos(); }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',iniciar);
+  else iniciar();
+})();
+</script>
+<style id="tema-ano-novo-contagem-css">
+.ano-novo-contagem{color:#ffd76a;font-variant-numeric:tabular-nums;white-space:nowrap;letter-spacing:.6px}
+@media(max-width:520px){.ano-novo-contagem{font-size:9.5px;letter-spacing:.2px}}
+</style>
+<script id="tema-ano-novo-contagem-js">
+(function(){
+  if(!window.__TEMA_ANO_NOVO__) return;
+  var VIRADA=new Date('2027-01-01T00:00:00-03:00').getTime();
+  function dois(n){ return (n<10?'0':'')+n; }
+  function iniciar(){
+    var barra=document.querySelector('.topbar');
+    if(!barra || barra.querySelector('.ano-novo-contagem')) return;
+    var el=document.createElement('span'); el.className='ano-novo-contagem';
+    var aoVivo=barra.querySelector('.live-now');
+    if(aoVivo) barra.insertBefore(el,aoVivo); else barra.appendChild(el);
+    function atualizar(){
+      var falta=VIRADA-Date.now();
+      if(falta<=0){ el.textContent='🎆 Feliz 2027!'; return; }
+      var s=Math.floor(falta/1000), d=Math.floor(s/86400), h=Math.floor(s%86400/3600), m=Math.floor(s%3600/60), seg=s%60;
+      el.textContent='🎆 '+(d>0? d+'d ':'')+dois(h)+'h '+dois(m)+'m '+dois(seg)+'s p/ 2027';
+    }
+    atualizar(); setInterval(atualizar,1000);
+  }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',iniciar);
   else iniciar();
 })();
