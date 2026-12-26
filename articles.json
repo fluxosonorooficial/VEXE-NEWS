@@ -1,5 +1,90 @@
 [
   {
+    "id": 7900,
+    "title": "Jogos de PC em oferta na Virada Nuuvem; até 95% de desconto (+ cupom limitado de 15%)",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-26T17:02:44.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-na-virada-nuuvem-cupom",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7901,
+    "title": "Russos explicam ausência de Jean Grey e Tempestade",
+    "excerpt": "Joe e Anthony Russo explicaram o que definiu a escalação dos X-Men no filme da Marvel....",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-26T17:00:00.000Z",
+    "link": "https://www.einerd.com/jean-grey-tempestade-fora-doomsday",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/12/avengers-doomsday-directors-reveal-why-storm-and-jean-grey-are-missing-from-the-x-men-universe-ab231701.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7903,
+    "title": "Alfred Molina não descarta outro ator para viver Doutor Octopus",
+    "excerpt": "Alfred Molina não sabe se voltará a interpretar Doutor Octopus nos cinemas e considera possível que outro ator assuma o papel.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-26T16:56:04.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/alfred-molina-nao-descarta-outro-ator-para-viver-doutor-octopus",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/alfred-molina-nao-descarta-outro-ator-para-viver-doutor-octopus-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7904,
+    "title": "Jogo de aventura rítmica de graça hoje – resgate agora!",
+    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-o até o dia 27 de dezembro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-26T16:44:30.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-de-aventura-ritmica-de-graca-hoje-resgate-agora",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/unbeatable-640x400.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7905,
+    "title": "Ubeatable é o 10º jogo de Natal grátis da Epic Games Store!",
+    "excerpt": "Visite a Epic Games Store para baixar Unbeatable na faixa agora mesmo",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-26T16:43:24.000Z",
+    "link": "https://flowgames.gg/epic-games-store-unbeatable-10-jogo-gratis-natal",
+    "image": "https://i.ytimg.com/vi/Vkvi71znX_Q/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "Vkvi71znX_Q",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7906,
+    "title": "Novo mod roda DOOM: The Dark Ages a 64 FPS em uma GTX 1080 Ti",
+    "excerpt": "O teste foi realizado em 1080p nativo, sem upscaling ou geração de quadros.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-26T16:38:47.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/doom-dark-ages-gtx-1080-ti-64-fps",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/doom-dark-ages-mod-gtx-1080-ti-e1798302719360.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7891,
     "title": "Fã lança remaster em HD de A Link to the Past para PC",
     "excerpt": "Uma versão feita por fãs de The Legend of Zelda: A Link to the Past chegou ao PC no dia de Natal. Chamado Triforge, o projeto de LeJiww é uma reconstrução da engine do clássico de 1991, com melhorias visuais.",
@@ -25,20 +110,6 @@
     "image": "https://i.ytimg.com/vi/BFFgYhD5ZXA/maxresdefault.jpg",
     "has_body": true,
     "video_id": "BFFgYhD5ZXA",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7894,
-    "title": "Revelado o ator de Voldemort na série de Harry Potter",
-    "excerpt": "Ashley Bagley confirmou nas redes sociais que vive o vilão encapuzado nos episódios de estreia. Enquanto...",
-    "source": "EiNerd",
-    "source_br": true,
-    "category": "Séries",
-    "published_at": "2026-12-26T16:00:00.000Z",
-    "link": "https://www.einerd.com/ator-voldemort-serie-harry-potter",
-    "image": "https://www.einerd.com/wp-content/uploads/2026/12/harry-potter-and-the-philosophers-stones-voldemort-actor-revealed-in-new-bts-photos-spoilers-ab11867.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -500,21 +571,6 @@
     "has_gallery": false
   },
   {
-    "id": 7897,
-    "title": "Novo trailer de ILL mostra o lado mais macabro do Natal",
-    "excerpt": "O Steam e a PlayStation Store brasileira indicam lançamento em 2027 para o jogo da Team Clout.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-25T23:19:04.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/ill-trailer-natal-jogo-terror-2027",
-    "image": "https://i.ytimg.com/vi/e3fWxfr-fyI/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "e3fWxfr-fyI",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 7593,
     "title": "CEO da CyberConnect2 desmente rumor sobre jogo de Chainsaw Man",
     "excerpt": "A possibilidade de um jogo de Chainsaw Man desenvolvido pela CyberConnect2 foi negada por Hiroshi Matsuyama, presidente e CEO do estúdio japonês.",
@@ -611,7 +667,13 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ashley-bagley-mostra-maquiagem-de-voldemort-na-serie-de-harry-potter-featured.webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "EiNerd",
+        "url": "https://www.einerd.com/ator-voldemort-serie-harry-potter"
+      }
+    ]
   },
   {
     "id": 7569,
@@ -3243,63 +3305,6 @@
     "image": "https://i.ytimg.com/vi/NEfDvWdDMgs/maxresdefault.jpg",
     "has_body": true,
     "video_id": "NEfDvWdDMgs",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7084,
-    "title": "Robert Eggers mostra sua face mais perturbadora e desesperançosa em Lobis-Homem",
-    "excerpt": "Primitivo e indigesto, novo filme de Robert Eggers chega ao Brasil em 21 de janeiro de 2027",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T15:00:27.000Z",
-    "link": "https://br.ign.com/lobis-homem/158673/robert-eggers-mostra-sua-face-mais-perturbadora-e-desesperancosa-em-lobis-homem",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/blob_gvqw.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7070,
-    "title": "Mass Effect poderá voltar",
-    "excerpt": "A Saber está a trabalhar em Star Wars: Knights of the Old Republic Remake, uma nova versão de um jogo criado originalmente pela defunta Bioware.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T14:57:50.000Z",
-    "link": "https://www.eurogamer.pt/mass-effect-podera-voltar",
-    "image": "https://assetsio.gnwcdn.com/mass_effect_brighter.webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7075,
-    "title": "Console Archives Raiden DX, Arcade Archives GUZZLER e GAIAPOLIS chegam nesta semana",
-    "excerpt": "A Hamster anunciou os jogos que serão lançados nesta semana para as linhas Console Archives e Arcade Archives.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T14:32:08.000Z",
-    "link": "https://psxbrasil.com.br/console-archives-raiden-dx-arcade-archives-guzzler-e-gaiapolis-chegam-nesta-semana",
-    "image": "https://i.ytimg.com/vi/6FbKYX5OC14/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "6FbKYX5OC14",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7077,
-    "title": "O notebook com melhor custo-benefício do momento",
-    "excerpt": "Com opções de processadores Intel Core, tela Full HD de 15,6 polegadas e armazenamento SSD, o Dell 15 atende a diferentes necessidades de estudo, trabalho e entretenimento",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T14:21:20.000Z",
-    "link": "https://br.ign.com/descontos/158768/o-notebook-com-melhor-custo-beneficio-do-momento",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_z6tc.png",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
