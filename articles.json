@@ -1,5 +1,33 @@
 [
   {
+    "id": 7602,
+    "title": "Blizzard quer surpreender jogadores de Overwatch em 2027",
+    "excerpt": "Overwatch em 2027 deve ter novidades planejadas para surpreender o público, sem abandonar o foco competitivo.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-26T00:37:59.000Z",
+    "link": "https://criticalhits.com.br/games/blizzard-quer-surpreender-jogadores-de-overwatch-em-2027",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/blizzard-quer-surpreender-jogadores-de-overwatch-em-2027-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7603,
+    "title": "Coleção 30 anos em oferta! Blister Duplo aparece em menor preço histórico na loja oficial Pokémon TCG na Amazon",
+    "excerpt": "Um Pikachu raro em cada booster, cartas laminadas e clássicos de volta: a festa de três décadas cabe em um kit com moeda.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-26T00:10:49.000Z",
+    "link": "https://br.ign.com/descontos/158812/colecao-30-anos-em-oferta-blister-duplo-aparece-em-menor-preco-historico-na-loja-oficial-pokemon-tcg",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/ign-5_dn42.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7600,
     "title": "As 9 Raças de Hyrule em The Legend of Zelda do Mais Fraco ao Mais Forte",
     "excerpt": "O trailer do filme de The Legend of Zelda apresenta diferentes raças de Hyrule, e as habilidades vistas nos jogos ajudam a comparar a força de cada uma.",
@@ -10,21 +38,6 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/as-9-racas-de-hyrule-em-the-legend-of-zelda-do-mais-fraco-ao-mais-forte",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-9-racas-de-hyrule-em-the-legend-of-zelda-do-mais-fraco-ao-mais-forte-featured.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7601,
-    "title": "Novo trailer de ILL mostra o lado mais macabro do Natal",
-    "excerpt": "O Steam e a PlayStation Store brasileira indicam lançamento em 2027 para o jogo da Team Clout.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-25T23:19:04.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/ill-trailer-natal-jogo-terror-2027",
-    "image": "https://i.ytimg.com/vi/e3fWxfr-fyI/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "e3fWxfr-fyI",
     "has_summary": true,
     "has_gallery": false
   },
@@ -192,7 +205,13 @@
     "has_body": true,
     "video_id": "Yixqo-wkDd4",
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "GameVicio",
+        "url": "https://www.gamevicio.com/noticias/2026/12/ill-trailer-natal-jogo-terror-2027"
+      }
+    ]
   },
   {
     "id": 7574,
@@ -205,6 +224,20 @@
     "link": "https://br.ign.com/netflix/158764/serie-classica-de-ficcao-cientifica-chega-a-netflix-com-quatro-filmes-disponiveis",
     "image": "https://sm.ign.com/ign_br/screenshot/default/blob_stg3.png",
     "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7605,
+    "title": "Jogos de PlayStation em oferta por menos de R$ 25 na Promoção de Férias",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-25T18:03:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-25-na-promocao-de-ferias-2",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/hogwarts-legacy-640x400.jpg",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -232,6 +265,20 @@
     "published_at": "2026-12-25T17:43:55.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/homem-formiga-pode-ter-deixado-uma-rota-de-fuga-para-cassie-em-doutor-destino",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/homem-formiga-pode-ter-deixado-uma-rota-de-fuga-para-cassie-em-doutor-destino-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7607,
+    "title": "Kit Anniversary do Resident Evil Requiem terá trajes de Dante e BABYMETAL para Leon e Grace",
+    "excerpt": "Com o novo traje, Leon troca a machadinha pela espada de Devil May Cry 5.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-25T17:34:36.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/resident-evil-requiem-trajes-dante-babymetal",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5857780/bee43dda8aba00ff3d9a456d8d729b970f484fda/ss_bee43dda8aba00ff3d9a456d8d729b970f484fda.1920x1080.jpg?t=1797984029",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -288,6 +335,20 @@
     "link": "https://www.ign.com/articles/hbos-harry-potter-star-daniel-rigby-begged-to-fall-down-the-stairs-as-vernon",
     "image": "https://assets-prd.ignimgs.com/2025/06/12/vernond-1749723110888.jpg",
     "published_at": "2026-12-25T16:13:01Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7609,
+    "title": "Jogo Deathloop para PC de graça neste Natal – resgate agora!",
+    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-o até o dia 26 de dezembro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-25T16:00:41.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-deathloop-para-pc-de-graca-neste-natal-resgate-agora",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/04/Deathloop-projeto-pequeno-teria-microtransacoes-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3330,34 +3391,6 @@
     "has_gallery": false
   },
   {
-    "id": 6970,
-    "title": "Mega Man: Dual Override inicia pré-venda nos consoles e PC com menor valor na Steam",
-    "excerpt": "Saiba quanto o jogo Mega Man: Dual Override está custando na pré-venda e garanta a sua cópia do game para os consoles e PC",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T09:05:23.000Z",
-    "link": "https://www.adrenaline.com.br/games/mega-man-dual-override-inicia-pre-venda-nos-consoles-e-pc-com-menor-valor-na-steam",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/mega-man-dual-override-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 6971,
-    "title": "Sony mentiu sobre o PS5 Pro? Dois anos após o lançamento, comparamos as promessas com os fatos sobre 60 FPS, ray tracing e mais",
-    "excerpt": "Separamos as afirmações da Sony da realidade de jogar no console mais caro do mercado Dois anos após seu lançamento, o PS5 Pro cumpriu a promessa de oferecer 4K, 60 FPS e ray tracing sem concessões?",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Lançamentos",
-    "published_at": "2026-12-23T09:00:28.000Z",
-    "link": "https://br.ign.com/playstation-5-pro/158716/sony-mentiu-sobre-o-ps5-pro-dois-anos-apos-o-lancamento-comparamos-as-promessas-com-os-fatos-sobre-6",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/amanz-wlxbhskw7du-unsplash_kzsg.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Filmes",
     "excerpt": "O presidente da Marvel Studios disse que o filme fecha a saga do multiverso e que o MCU volta a um universo único em 2028.",
     "has_body": true,
@@ -3426,42 +3459,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Clint Eastwood morre aos 96 anos"
-  },
-  {
-    "id": 6857,
-    "title": "Novo trailer de Vindictus: Defying Fate focado em Noctia",
-    "excerpt": "A NEXON divulgou um novo trailer de seu RPG de ação e fantasia medieval Vindictus: Defying Fate focado na personagem Noctia.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-23T03:31:49.000Z",
-    "link": "https://psxbrasil.com.br/novo-trailer-de-vindictus-defying-fate-focado-em-noctia",
-    "image": "https://i.ytimg.com/vi/H8NyXtdWzSA/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "H8NyXtdWzSA",
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/games/vindictus-defying-fate-ganha-trailer-de-noctia"
-      }
-    ]
-  },
-  {
-    "id": 6858,
-    "title": "Novo trailer de Danganronpa 2×2 focado nos personagens",
-    "excerpt": "A publisher Spike Chunsoft e a desenvolvedora Gemdrops divulgaram um novo trailer dos personagens de Danganronpa 2×2.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-23T03:23:10.000Z",
-    "link": "https://psxbrasil.com.br/novo-trailer-de-danganronpa-2x2-focado-nos-personagens",
-    "image": "https://i.ytimg.com/vi/VPWkBnkBF2w/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "VPWkBnkBF2w",
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Games",
