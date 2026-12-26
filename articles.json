@@ -1,14 +1,14 @@
 [
   {
-    "id": 7900,
-    "title": "Jogos de PC em oferta na Virada Nuuvem; até 95% de desconto (+ cupom limitado de 15%)",
-    "excerpt": "",
+    "id": 7908,
+    "title": "Portátil para emulação Retroid Pocket Flip 3 terá três configurações, começando em US$ 279",
+    "excerpt": "Retroid foca apenas no armazenamento interno para variantes do Pocket Flip 3",
     "source": "Adrenaline",
     "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-26T17:02:44.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-na-virada-nuuvem-cupom",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
+    "category": "Games",
+    "published_at": "2026-12-26T17:23:22.000Z",
+    "link": "https://www.adrenaline.com.br/mobile/portatil-para-emulacao-retroid-pocket-flip-3-tera-tres-configuracoes-comecando-em-us-279",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/retroid-pocket-flip-3-preco-pre-venda-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -38,35 +38,6 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/alfred-molina-nao-descarta-outro-ator-para-viver-doutor-octopus",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/alfred-molina-nao-descarta-outro-ator-para-viver-doutor-octopus-featured.webp",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7904,
-    "title": "Jogo de aventura rítmica de graça hoje – resgate agora!",
-    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-o até o dia 27 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T16:44:30.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-de-aventura-ritmica-de-graca-hoje-resgate-agora",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/unbeatable-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7905,
-    "title": "Ubeatable é o 10º jogo de Natal grátis da Epic Games Store!",
-    "excerpt": "Visite a Epic Games Store para baixar Unbeatable na faixa agora mesmo",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-26T16:43:24.000Z",
-    "link": "https://flowgames.gg/epic-games-store-unbeatable-10-jogo-gratis-natal",
-    "image": "https://i.ytimg.com/vi/Vkvi71znX_Q/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "Vkvi71znX_Q",
     "has_summary": true,
     "has_gallery": false
   },
@@ -110,6 +81,20 @@
     "image": "https://i.ytimg.com/vi/BFFgYhD5ZXA/maxresdefault.jpg",
     "has_body": true,
     "video_id": "BFFgYhD5ZXA",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7913,
+    "title": "Revelado o ator de Voldemort na série de Harry Potter",
+    "excerpt": "Ashley Bagley confirmou nas redes sociais que vive o vilão encapuzado nos episódios de estreia. Enquanto...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Séries",
+    "published_at": "2026-12-26T16:00:00.000Z",
+    "link": "https://www.einerd.com/ator-voldemort-serie-harry-potter",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/12/harry-potter-and-the-philosophers-stones-voldemort-actor-revealed-in-new-bts-photos-spoilers-ab11867.jpg",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -375,6 +360,20 @@
     "has_gallery": false
   },
   {
+    "id": 7916,
+    "title": "God of War Laufey Story Trailer The Game Awards 2026 - Screenshots",
+    "excerpt": "Confira a matéria completa na fonte original, o link está no final desta página.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Trailers",
+    "published_at": "2026-12-26T09:03:20.000Z",
+    "link": "https://br.ign.com/god-of-war-laufey/158781/god-of-war-laufey-story-trailer-the-game-awards-2026-screenshots",
+    "image": "https://sm.ign.com/ign_br/gallery/g/god-of-war/god-of-war-laufey-story-trailer-the-game-awards-2026-screens_a8f9.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7779,
     "title": "Sem Kratos, God of War: Laufey é uma oportunidade ousada e empolgante para expandir seu universo",
     "excerpt": "A Santa Monica Studio criou um mundo que se tornou muito mais do que seu morador mais famoso Kratos merece um tempinho de folga.",
@@ -473,6 +472,21 @@
     "has_gallery": false
   },
   {
+    "id": 7917,
+    "title": "Curiosidade: Hidden Palace divulga código-fonte de Sonic 1 e 2; revela material inédito",
+    "excerpt": "O site Hidden Palace divulgou neste Natal um material até então inédito: o código-fonte de Sonic the Heegehog, Sonic the Hedgehog 2 e Sonic Compilation de Mega Drive.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-26T03:33:48.000Z",
+    "link": "https://psxbrasil.com.br/curiosidade-hidden-palace-divulga-codigo-fonte-de-sonic-1-e-2-revela-material-inedito",
+    "image": "https://i.ytimg.com/vi/kmj6wSMRWXQ/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "kmj6wSMRWXQ",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7639,
     "title": "11 Continuações de Anime Para Assistir na Temporada de Inverno de 2027",
     "excerpt": "Onze continuações de anime chegam entre 5 e 18 de janeiro de 2027, com novas temporadas de séries como SAKAMOTO DAYS, Mashle: Magia e Músculos e One-Punch Man.",
@@ -567,6 +581,21 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/as-9-racas-de-hyrule-em-the-legend-of-zelda-do-mais-fraco-ao-mais-forte",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-9-racas-de-hyrule-em-the-legend-of-zelda-do-mais-fraco-ao-mais-forte-featured.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 7918,
+    "title": "Novo trailer de ILL mostra o lado mais macabro do Natal",
+    "excerpt": "O Steam e a PlayStation Store brasileira indicam lançamento em 2027 para o jogo da Team Clout.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Trailers",
+    "published_at": "2026-12-25T23:19:04.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/ill-trailer-natal-jogo-terror-2027",
+    "image": "https://i.ytimg.com/vi/e3fWxfr-fyI/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "e3fWxfr-fyI",
     "has_summary": true,
     "has_gallery": false
   },
@@ -724,6 +753,10 @@
       {
         "source": "Flow Games",
         "url": "https://flowgames.gg:2083/sea-of-stars-jogo-gratis-natal-8-epic-games-store"
+      },
+      {
+        "source": "Flow Games",
+        "url": "https://flowgames.gg/epic-games-store-unbeatable-10-jogo-gratis-natal"
       }
     ]
   },
@@ -2183,7 +2216,13 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-na-virada-nuuvem-cupom"
+      }
+    ]
   },
   {
     "id": 7267,
@@ -2666,7 +2705,7 @@
     "published_at": "2026-12-23T20:39:53.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/china-cancela-novas-pre-estreias-de-duna-parte-tres",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/china-cancela-novas-pre-estreias-de-duna-parte-tres-featured.webp",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -2877,6 +2916,10 @@
       {
         "source": "Adrenaline",
         "url": "https://www.adrenaline.com.br/games/pc-games/jogo-deathloop-para-pc-de-graca-neste-natal-resgate-agora"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogo-de-aventura-ritmica-de-graca-hoje-resgate-agora"
       }
     ]
   },
@@ -3276,35 +3319,6 @@
     "link": "https://www.eurogamer.pt/pokemon-champions-recebe-nova-competicao-este-fim-de-semana",
     "image": "https://assetsio.gnwcdn.com/01_hFtxI3K.jpg?width=690&quality=85&format=jpg&auto=webp",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7068,
-    "title": "Evangelion a caminho de Sonic Racing CrossWorlds",
-    "excerpt": "O universo Evangelion permanece ativo, não através de nova série ou filme anime, mas sim através da mais inesperada das parcerias: a presença de personagens em Sonic Racing: CrossWorlds.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T15:06:00.000Z",
-    "link": "https://www.eurogamer.pt/evangelion-a-caminho-de-sonic-racing-crossworlds",
-    "image": "https://assetsio.gnwcdn.com/Sonic-Racing-Evangelion_12-22-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7082,
-    "title": "Zero Ops, shooter inspirado em SOCOM, tem beta aberto no PS5",
-    "excerpt": "Jogo quer resgatar as experiências dos anos 2000",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T15:05:06.000Z",
-    "link": "https://meups.com.br/noticias/zero-ops-inspirado-em-socom-beta-aberto-no-ps5",
-    "image": "https://i.ytimg.com/vi/NEfDvWdDMgs/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "NEfDvWdDMgs",
     "has_summary": true,
     "has_gallery": false
   },
