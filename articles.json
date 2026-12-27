@@ -1,5 +1,19 @@
 [
   {
+    "id": 8411,
+    "title": "Mesmo com erros de programação, detalhes específicos fazem com que Minecraft seja um dos melhores jogos da história",
+    "excerpt": "É um jogo com tantas coisas para fazer quanto ideias você puder imaginar",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-27T13:00:29.000Z",
+    "link": "https://br.ign.com/minecraft/158800/mesmo-com-erros-de-programacao-detalhes-especificos-fazem-com-que-minecraft-seja-um-dos-melhores-jog",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/captura-de-tela-2026-12-23-154101_h6w3.png",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 8399,
     "title": "6 jogos coop divertidos para curtir com a família e amigos",
     "excerpt": "Veja opções de jogos cooperativos para aproveitar nas férias",
@@ -41,6 +55,20 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Fortnite confirma chefão Sauron em 31 de dezembro valendo o Um Anel"
+  },
+  {
+    "id": 8412,
+    "title": "The Ballad of Bellum libera demo grátis na Steam",
+    "excerpt": "Uma aventura indie com combate inspirado nos jogos clássicos de The Legend of Zelda já pode ser experimentada de graça.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-27T12:39:22.000Z",
+    "link": "https://criticalhits.com.br/games/the-ballad-of-bellum-libera-demo-gratis-na-steam",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-ballad-of-bellum-libera-demo-gratis-na-steam-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 8388,
@@ -346,6 +374,20 @@
     "has_gallery": false
   },
   {
+    "id": 8415,
+    "title": "PlayStation Store recebeu cinco novos jogos gratuitos para PS5 e PS4",
+    "excerpt": "A PlayStation Store tem cinco novos jogos gratuitos para PlayStation 5 e PlayStation 4. A lista junta estilos de ação, corridas, gestão, batalhas com veículos e aventura interativa.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-26T22:15:20.000Z",
+    "link": "https://www.eurogamer.pt/playstation-store-recebeu-cinco-novos-jogos-gratuitos-para-ps5-e-ps4",
+    "image": "https://assetsio.gnwcdn.com/PS-Store_J21F5Rd.png?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7986,
     "title": "Andrew Garfield reage a Homem-Aranha: Um Novo Dia",
     "excerpt": "Ex-intérprete do herói finalmente assistiu ao novo longa de Tom Holland e entregou um veredito apaixonado....",
@@ -402,20 +444,6 @@
     "has_gallery": false
   },
   {
-    "id": 7949,
-    "title": "Sonic: O Filme deixa a Paramount+ em 31 de dezembro",
-    "excerpt": "Sonic: O Filme sairá do catálogo da Paramount+ em 31 de dezembro, informou a Paramount em um aviso sobre a mudança.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-26T20:09:05.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/sonic-o-filme-deixa-a-paramount-em-31-de-dezembro",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/sonic-o-filme-deixa-a-paramount-em-31-de-dezembro-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 8396,
     "title": "Jogo de aventura para PC de graça neste fim de semana – resgate em sua conta!",
     "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na GOG e resgate-o para a sua conta até o dia 28 de dezembro",
@@ -427,7 +455,13 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/memoria-640x400.webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogo-de-aventura-ritmica-de-graca-hoje-resgate-agora"
+      }
+    ]
   },
   {
     "id": 7951,
@@ -440,6 +474,20 @@
     "link": "https://www.einerd.com/capas-variantes-street-verse-winter-marvel",
     "image": "https://www.einerd.com/wp-content/uploads/2026/12/marvel-comics-heroes-bundle-up-in-style-for-inhyuk-lees-new-street-verse-winter-variant-covers-ab231698.jpg",
     "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 8417,
+    "title": "Jogos de PlayStation em oferta por menos de R$ 30 na Promoção de Férias",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-26T19:57:15.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-30-na-promocao-de-ferias-2",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/11/dragon-ball-fighterz-640x400.jpg",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -530,20 +578,6 @@
     "has_gallery": false
   },
   {
-    "id": 8408,
-    "title": "Jogos de PC em oferta na Virada Nuuvem; até 95% de desconto (+ cupom limitado de 15%)",
-    "excerpt": "",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-26T17:02:44.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-na-virada-nuuvem-cupom",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 7901,
     "title": "Russos explicam ausência de Jean Grey e Tempestade",
     "excerpt": "Joe e Anthony Russo explicaram o que definiu a escalação dos X-Men no filme da Marvel....",
@@ -567,20 +601,6 @@
     "published_at": "2026-12-26T16:56:04.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/alfred-molina-nao-descarta-outro-ator-para-viver-doutor-octopus",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/alfred-molina-nao-descarta-outro-ator-para-viver-doutor-octopus-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8410,
-    "title": "Jogo de aventura rítmica de graça hoje – resgate agora!",
-    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-o até o dia 27 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T16:44:30.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-de-aventura-ritmica-de-graca-hoje-resgate-agora",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/unbeatable-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3251,20 +3271,6 @@
     "published_at": "2026-12-23T19:36:28.000Z",
     "link": "https://meups.com.br/noticias/saber-interactive-assumiria-mass-effect",
     "image": "https://meups.com.br/wp-content/uploads/2024/07/Mass-Effect.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7165,
-    "title": "Veja arte de Ayami Kojima para Bloodstained: The Scarlet Engagement",
-    "excerpt": "A publisher 505 Games e a desenvolvedora ArtPlay divulgaram uma nova arte de Ayami Kojima para Bloodstained: The Scarlet Engagement.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-23T19:35:53.000Z",
-    "link": "https://psxbrasil.com.br/veja-arte-de-ayami-kojima-para-bloodstained-the-scarlet-engagement",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/bloodscarlet.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
