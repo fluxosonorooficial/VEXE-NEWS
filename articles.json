@@ -1,5 +1,20 @@
 [
   {
+    "id": 8482,
+    "title": "Demo de Project Revenant está disponível para PS5",
+    "excerpt": "A MAYFLY anunciou que uma demo de Project Revenant está disponível para PS5. Veja um trailer do jogo e os detalhes a seguir. [PS Store BR] Project Revenant Demo Descrição: A um passo da morte. A um disparo da vitória.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-27T15:45:31.000Z",
+    "link": "https://psxbrasil.com.br/demo-de-project-revenant-esta-disponivel-para-ps5",
+    "image": "https://i.ytimg.com/vi/BT6_09DXxco/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "BT6_09DXxco",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 8475,
     "title": "Novo rumor aponta lançamento de Intergalactic: The Heretic Prophet para o fim de 2027",
     "excerpt": "Primeiro jogo inédito da Naughty Dog na geração do PS5 pode mesmo chegar em 2027",
@@ -11,7 +26,13 @@
     "image": "https://meups.com.br/wp-content/uploads/2026/09/Intergalactic-The-Heretic-Prophet-1.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/playstation/intergalactic-the-heretic-prophet-chega-no-outono-dos-eua-em-2027-diz-rumor"
+      }
+    ]
   },
   {
     "id": 8457,
@@ -282,20 +303,6 @@
     "has_gallery": false
   },
   {
-    "id": 8389,
-    "title": "Intergalactic: The Heretic Prophet chega no outono dos EUA em 2027, diz rumor",
-    "excerpt": "Primeiro jogo original da Naughty Dog em anos pode não estar tão longe quanto se imaginava",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T12:13:52.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/intergalactic-the-heretic-prophet-chega-no-outono-dos-eua-em-2027-diz-rumor",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/intergalactic-outono-2027-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 8390,
     "title": "PS Store recebeu cinco jogos gratuitos e você nem viu!",
     "excerpt": "A lista tem jogo de tiro, corrida em toboágua e até uma fábrica de heróis com cara de batata",
@@ -557,20 +564,6 @@
     "has_gallery": false
   },
   {
-    "id": 8479,
-    "title": "PlayStation Store recebeu cinco novos jogos gratuitos para PS5 e PS4",
-    "excerpt": "A PlayStation Store tem cinco novos jogos gratuitos para PlayStation 5 e PlayStation 4. A lista junta estilos de ação, corridas, gestão, batalhas com veículos e aventura interativa.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T22:15:20.000Z",
-    "link": "https://www.eurogamer.pt/playstation-store-recebeu-cinco-novos-jogos-gratuitos-para-ps5-e-ps4",
-    "image": "https://assetsio.gnwcdn.com/PS-Store_J21F5Rd.png?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 7986,
     "title": "Andrew Garfield reage a Homem-Aranha: Um Novo Dia",
     "excerpt": "Ex-intérprete do herói finalmente assistiu ao novo longa de Tom Holland e entregou um veredito apaixonado....",
@@ -661,20 +654,6 @@
     "has_gallery": false
   },
   {
-    "id": 8481,
-    "title": "Jogos de PlayStation em oferta por menos de R$ 30 na Promoção de Férias",
-    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-26T19:57:15.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-30-na-promocao-de-ferias-2",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/11/dragon-ball-fighterz-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 7940,
     "title": "YouTuber roda GTA 6 em teste de gravidez modificado",
     "excerpt": "O YouTuber MORPH conseguiu rodar GTA 6 em um teste de gravidez digital adaptado, usando o aparelho como uma tela externa para transmitir a imagem de um Xbox Séries X.",
@@ -756,6 +735,20 @@
     "published_at": "2026-12-26T17:23:22.000Z",
     "link": "https://www.adrenaline.com.br/mobile/portatil-para-emulacao-retroid-pocket-flip-3-tera-tres-configuracoes-comecando-em-us-279",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/retroid-pocket-flip-3-preco-pre-venda-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 8492,
+    "title": "Jogos de PC em oferta na Virada Nuuvem; até 95% de desconto (+ cupom limitado de 15%)",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-26T17:02:44.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-na-virada-nuuvem-cupom",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -1925,7 +1918,7 @@
     "published_at": "2026-12-25T09:19:54.000Z",
     "link": "https://criticalhits.com.br/dicas/gta-6-segredos-em-locais-de-missoes-que-voce-precisa-revisitar",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/modder-recria-replay-de-missoes-de-gta-6-mas-fas-cobram-rockstar-2.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
