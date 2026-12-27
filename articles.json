@@ -302,20 +302,6 @@
     "has_gallery": false
   },
   {
-    "id": 8376,
-    "title": "NCIS: Sydney estreia a quarta temporada em 26 de janeiro",
-    "excerpt": "A quarta temporada de NCIS: Sydney estreia em 26 de janeiro de 2027, com um caso envolvendo um navio de guerra afundado.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Séries",
-    "published_at": "2026-12-27T11:41:09.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/ncis-sydney-estreia-a-quarta-temporada-em-26-de-janeiro",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ncis-sydney-estreia-a-quarta-temporada-em-26-de-janeiro-featured-scaled.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 8352,
     "title": "Cinco meses antes do lançamento, novo God of War está dominando as pré-vendas do PS5, mas o Xbox também tem dois motivos para comemorar",
     "excerpt": "Muitas pessoas ficaram surpresas quando a Santa Monica Studio decidiu deixar Kratos de lado no próximo jogo de God of War",
@@ -529,20 +515,6 @@
     "has_gallery": false
   },
   {
-    "id": 8442,
-    "title": "PlayStation Store recebeu cinco novos jogos gratuitos para PS5 e PS4",
-    "excerpt": "A PlayStation Store tem cinco novos jogos gratuitos para PlayStation 5 e PlayStation 4. A lista junta estilos de ação, corridas, gestão, batalhas com veículos e aventura interativa.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T22:15:20.000Z",
-    "link": "https://www.eurogamer.pt/playstation-store-recebeu-cinco-novos-jogos-gratuitos-para-ps5-e-ps4",
-    "image": "https://assetsio.gnwcdn.com/PS-Store_J21F5Rd.png?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 7986,
     "title": "Andrew Garfield reage a Homem-Aranha: Um Novo Dia",
     "excerpt": "Ex-intérprete do herói finalmente assistiu ao novo longa de Tom Holland e entregou um veredito apaixonado....",
@@ -633,20 +605,6 @@
     "has_gallery": false
   },
   {
-    "id": 8444,
-    "title": "Jogos de PlayStation em oferta por menos de R$ 30 na Promoção de Férias",
-    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-26T19:57:15.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-30-na-promocao-de-ferias-2",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/11/dragon-ball-fighterz-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 7940,
     "title": "YouTuber roda GTA 6 em teste de gravidez modificado",
     "excerpt": "O YouTuber MORPH conseguiu rodar GTA 6 em um teste de gravidez digital adaptado, usando o aparelho como uma tela externa para transmitir a imagem de um Xbox Séries X.",
@@ -733,6 +691,20 @@
     "has_gallery": false
   },
   {
+    "id": 8453,
+    "title": "Jogos de PC em oferta na Virada Nuuvem; até 95% de desconto (+ cupom limitado de 15%)",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-26T17:02:44.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-na-virada-nuuvem-cupom",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7901,
     "title": "Russos explicam ausência de Jean Grey e Tempestade",
     "excerpt": "Joe e Anthony Russo explicaram o que definiu a escalação dos X-Men no filme da Marvel....",
@@ -757,6 +729,35 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/alfred-molina-nao-descarta-outro-ator-para-viver-doutor-octopus",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/alfred-molina-nao-descarta-outro-ator-para-viver-doutor-octopus-featured.webp",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 8455,
+    "title": "Jogo de aventura rítmica de graça hoje – resgate agora!",
+    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-o até o dia 27 de dezembro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-26T16:44:30.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-de-aventura-ritmica-de-graca-hoje-resgate-agora",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/unbeatable-640x400.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 8456,
+    "title": "Ubeatable é o 10º jogo de Natal grátis da Epic Games Store!",
+    "excerpt": "Visite a Epic Games Store para baixar Unbeatable na faixa agora mesmo",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-26T16:43:24.000Z",
+    "link": "https://flowgames.gg/epic-games-store-unbeatable-10-jogo-gratis-natal",
+    "image": "https://i.ytimg.com/vi/Vkvi71znX_Q/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "Vkvi71znX_Q",
     "has_summary": true,
     "has_gallery": false
   },
