@@ -1,5 +1,75 @@
 [
   {
+    "id": 8545,
+    "title": "Cinemas brasileiros arrecadam R$ 2,97 bilhões e batem recorde em 2026",
+    "excerpt": "A bilheteria dos cinemas brasileiros chegou a R$ 2,97 bilhões até terça-feira, 22, e superou o recorde anual de arrecadação registrado em 2019.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-27T17:43:40.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/cinemas-brasileiros-arrecadam-r-297-bilhoes-e-batem-recorde-em-2026",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/cinemas-brasileiros-arrecadam-r-297-bilhoes-e-batem-recorde-em-2026-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 8546,
+    "title": "Rumor: Intergalactic chega no outono",
+    "excerpt": "A Naughty Dog poderá repetir o que fez na anterior geração, ao lançar um novo jogo nas vésperas da chegada de uma nova console da PlayStation.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-27T17:12:30.000Z",
+    "link": "https://www.eurogamer.pt/rumor-intergalactic-chega-no-outono",
+    "image": "https://assetsio.gnwcdn.com/HREGzgEXsAAcaJH.jpeg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 8547,
+    "title": "Final Fantasy VII Revelation explicará mistério do final do jogo original",
+    "excerpt": "A Square Enix compartilhou algumas palavras sobre o que esperar do final de Final Fantasy VII Revelation.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-27T17:03:13.000Z",
+    "link": "https://psxbrasil.com.br/final-fantasy-vii-revelation-explicara-misterio-do-final-do-jogo-original",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/Final-Fantasy-VII-Revelation_2026_12-10-26_014-1024x576.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 8548,
+    "title": "Modder transforma Xbox Séries S em portátil capaz de rodar GTA 6 por cerca de 1h",
+    "excerpt": "Com uma bateria externa na mochila, o criador diz conseguir dobrar a autonomia.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-27T17:03:01.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/modder-xbox-series-s-portatil-gta-6",
+    "image": "https://cdn.mos.cms.futurecdn.net/AWu4HVkfLKSHPTW6xKxdCf.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 8549,
+    "title": "Disney é líder em Hollywood com a ajuda de Vingadores: Doomsday",
+    "excerpt": "A Disney é líder nos cinemas em 2026, graças a diversas novidades que foram lançadas ao longo destes 12 meses, mas com um especial contributo de dois dos seus maiores nomes: Toy Story e Marvel.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-27T17:01:20.000Z",
+    "link": "https://www.eurogamer.pt/disney-e-lider-em-hollywood-com-a-ajuda-de-vingadores-doomsday",
+    "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-12-22%2C-a%CC%80s-11.32.15.png?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 8535,
     "title": "Lobis-Homem arrecada US$ 20 milhões na estreia nos EUA",
     "excerpt": "Lobis-Homem arrecadou US$ 20 milhões na estreia nos EUA, no Natal de 2026, e garantiu a segunda maior abertura da carreira do diretor Robert Eggers.",
@@ -67,20 +137,6 @@
     "published_at": "2026-12-27T16:43:50.000Z",
     "link": "https://www.eurogamer.pt/a-quantidade-de-melanina-na-pele-do-snape-e-irrelevante-diz-autora-de-harry-potter",
     "image": "https://assetsio.gnwcdn.com/Snape-Harry-Potter.png?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8541,
-    "title": "Rumor: Intergalactic: The Heretic Prophet pode ser lançado na primavera brasileira de 2027",
-    "excerpt": "O novo jogo da Naughty Dog, Intergalactic: The Heretic Prophet, tem tudo para ser lançado no próximo ano; no entanto, “várias fontes” agora afirmam que o título chegará, especificamente, na primavera brasileira (entre.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T16:40:36.000Z",
-    "link": "https://psxbrasil.com.br/rumor-intergalactic-the-heretic-prophet-pode-ser-lancado-na-primavera-brasileira-de-2027",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/Intergalactic_12-12-24.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -202,6 +258,10 @@
       {
         "source": "Adrenaline",
         "url": "https://www.adrenaline.com.br/games/playstation/intergalactic-the-heretic-prophet-chega-no-outono-dos-eua-em-2027-diz-rumor"
+      },
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/rumor-intergalactic-the-heretic-prophet-pode-ser-lancado-na-primavera-brasileira-de-2027"
       }
     ]
   },
@@ -455,20 +515,6 @@
     "published_at": "2026-12-27T12:16:50.000Z",
     "link": "https://meups.com.br/noticias/ps6-pode-chegar-com-preco-menos-salgado",
     "image": "https://meups.com.br/wp-content/uploads/2024/09/PS6-PlayStation-6.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8544,
-    "title": "Intergalactic: The Heretic Prophet chega no outono dos EUA em 2027, diz rumor",
-    "excerpt": "Primeiro jogo original da Naughty Dog em anos pode não estar tão longe quanto se imaginava",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T12:13:52.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/intergalactic-the-heretic-prophet-chega-no-outono-dos-eua-em-2027-diz-rumor",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/intergalactic-outono-2027-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -821,6 +867,20 @@
     "link": "https://www.einerd.com/capas-variantes-street-verse-winter-marvel",
     "image": "https://www.einerd.com/wp-content/uploads/2026/12/marvel-comics-heroes-bundle-up-in-style-for-inhyuk-lees-new-street-verse-winter-variant-covers-ab231698.jpg",
     "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 8555,
+    "title": "Jogos de PlayStation em oferta por menos de R$ 30 na Promoção de Férias",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-26T19:57:15.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-30-na-promocao-de-ferias-2",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/11/dragon-ball-fighterz-640x400.jpg",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -2075,7 +2135,7 @@
     "published_at": "2026-12-25T09:19:54.000Z",
     "link": "https://criticalhits.com.br/dicas/gta-6-segredos-em-locais-de-missoes-que-voce-precisa-revisitar",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/modder-recria-replay-de-missoes-de-gta-6-mas-fas-cobram-rockstar-2.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3281,62 +3341,6 @@
     "published_at": "2026-12-24T01:56:29.000Z",
     "link": "https://criticalhits.com.br/games/cthulhu-saves-christmas-transforma-o-horror-cosmico-em-rpg-natalino",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/cthulhu-saves-christmas-transforma-o-horror-cosmico-em-rpg-natalino-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7239,
-    "title": "Troque seu celular antes de acabar o ano! Samsung Galaxy S25 5G surge 41% mais barato no Mercado Livre",
-    "excerpt": "Compacto premium da Samsung une Galaxy AI, Snapdragon 8 Elite, 256GB e zoom óptico de 3x com desconto no Mercado Livre.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-24T01:07:28.000Z",
-    "link": "https://br.ign.com/descontos/158805/troque-seu-celular-antes-de-acabar-o-ano-samsung-galaxy-s25-5g-surge-41-mais-barato-no-mercado-livre",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/s25_vfqz.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7231,
-    "title": "AMD Zen 6 está chegando aos notebooks gamer; Gigabyte prepara lançamento para janeiro",
-    "excerpt": "Notebook AORUS Master com Ryzen AI 500 Zen 6 será revelado pela GIGABYTE em 5 de janeiro de 2027, na CES 2027, com GPU GeForce RTX 50!",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Lançamentos",
-    "published_at": "2026-12-24T01:02:05.000Z",
-    "link": "https://www.adrenaline.com.br/notebook/amd-zen-6-esta-chegando-aos-notebooks-gamer-gigabyte-prepara-lancamento-para-janeiro",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/amd-zen-6-esta-chegando-aos-notebooks-gamer-gigabyte-prepara-lancamento-para-janeiro-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7232,
-    "title": "Heated Rivalry encerra filmagens de especial natalino para 2027",
-    "excerpt": "O especial natalino de Heated Rivalry concluiu as filmagens e segue previsto para chegar aos cinemas durante a temporada de festas de 2027.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Séries",
-    "published_at": "2026-12-24T00:58:00.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/heated-rivalry-encerra-filmagens-de-especial-natalino-para-2027",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/heated-rivalry-encerra-filmagens-de-especial-natalino-para-2027-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7234,
-    "title": "Tomb Raider: desenvolvedores revelam conexão entre Legacy of Atlantis e Catalyst",
-    "excerpt": "Nova camada de Tomb Raider: Legacy of Atlantis liga a franquia a Catalyst. Jogo sai em 12 de fevereiro de 2027!",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-24T00:51:38.000Z",
-    "link": "https://www.adrenaline.com.br/games/tomb-raider-desenvolvedores-revelam-conexao-entre-legacy-of-atlantis-e-catalyst",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/tomb-raider-desenvolvedores-revelam-conexao-entre-legacy-of-atlantis-e-catalyst-cover-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
