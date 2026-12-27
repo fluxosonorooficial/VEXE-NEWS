@@ -1,5 +1,19 @@
 [
   {
+    "id": 8608,
+    "title": "Amazon dá 37% de desconto no headset sem fio Redragon Zeus Pro",
+    "excerpt": "Modelo tem áudio 7.1 virtual e três opções de conexão",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-27T20:35:01.000Z",
+    "link": "https://br.ign.com/descontos/158817/amazon-da-37-de-desconto-no-headset-sem-fio-redragon-zeus-pro",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/redragon-zeus-pro-capa-1280x720_ymv2.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 8588,
     "title": "Mod de path tracing leva Final Fantasy VII Rebirth a 60 fps na RTX 5090",
     "excerpt": "Uma versão em desenvolvimento do mod de path tracing de Final Fantasy VII Rebirth alcançou cerca de 60 quadros por segundo em 4K com uma GeForce RTX 5090.",
@@ -251,20 +265,6 @@
     "published_at": "2026-12-27T16:43:50.000Z",
     "link": "https://www.eurogamer.pt/a-quantidade-de-melanina-na-pele-do-snape-e-irrelevante-diz-autora-de-harry-potter",
     "image": "https://assetsio.gnwcdn.com/Snape-Harry-Potter.png?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8602,
-    "title": "Rumor: Intergalactic: The Heretic Prophet pode ser lançado na primavera brasileira de 2027",
-    "excerpt": "O novo jogo da Naughty Dog, Intergalactic: The Heretic Prophet, tem tudo para ser lançado no próximo ano; no entanto, “várias fontes” agora afirmam que o título chegará, especificamente, na primavera brasileira (entre.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T16:40:36.000Z",
-    "link": "https://psxbrasil.com.br/rumor-intergalactic-the-heretic-prophet-pode-ser-lancado-na-primavera-brasileira-de-2027",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/Intergalactic_12-12-24.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -648,20 +648,6 @@
     "has_gallery": false
   },
   {
-    "id": 8604,
-    "title": "Intergalactic: The Heretic Prophet chega no outono dos EUA em 2027, diz rumor",
-    "excerpt": "Primeiro jogo original da Naughty Dog em anos pode não estar tão longe quanto se imaginava",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T12:13:52.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/intergalactic-the-heretic-prophet-chega-no-outono-dos-eua-em-2027-diz-rumor",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/intergalactic-outono-2027-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 8390,
     "title": "PS Store recebeu cinco jogos gratuitos e você nem viu!",
     "excerpt": "A lista tem jogo de tiro, corrida em toboágua e até uma fábrica de heróis com cara de batata",
@@ -923,20 +909,6 @@
     "has_gallery": false
   },
   {
-    "id": 8607,
-    "title": "PlayStation Store recebeu cinco novos jogos gratuitos para PS5 e PS4",
-    "excerpt": "A PlayStation Store tem cinco novos jogos gratuitos para PlayStation 5 e PlayStation 4. A lista junta estilos de ação, corridas, gestão, batalhas com veículos e aventura interativa.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T22:15:20.000Z",
-    "link": "https://www.eurogamer.pt/playstation-store-recebeu-cinco-novos-jogos-gratuitos-para-ps5-e-ps4",
-    "image": "https://assetsio.gnwcdn.com/PS-Store_J21F5Rd.png?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 7986,
     "title": "Andrew Garfield reage a Homem-Aranha: Um Novo Dia",
     "excerpt": "Ex-intérprete do herói finalmente assistiu ao novo longa de Tom Holland e entregou um veredito apaixonado....",
@@ -1027,6 +999,20 @@
     "has_gallery": false
   },
   {
+    "id": 8615,
+    "title": "Jogos de PlayStation em oferta por menos de R$ 30 na Promoção de Férias",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-26T19:57:15.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-30-na-promocao-de-ferias-2",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/11/dragon-ball-fighterz-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7940,
     "title": "YouTuber roda GTA 6 em teste de gravidez modificado",
     "excerpt": "O YouTuber MORPH conseguiu rodar GTA 6 em um teste de gravidez digital adaptado, usando o aparelho como uma tela externa para transmitir a imagem de um Xbox Séries X.",
@@ -1108,6 +1094,20 @@
     "published_at": "2026-12-26T17:23:22.000Z",
     "link": "https://www.adrenaline.com.br/mobile/portatil-para-emulacao-retroid-pocket-flip-3-tera-tres-configuracoes-comecando-em-us-279",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/retroid-pocket-flip-3-preco-pre-venda-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 8619,
+    "title": "Jogos de PC em oferta na Virada Nuuvem; até 95% de desconto (+ cupom limitado de 15%)",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-26T17:02:44.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-na-virada-nuuvem-cupom",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -2277,7 +2277,7 @@
     "published_at": "2026-12-25T09:19:54.000Z",
     "link": "https://criticalhits.com.br/dicas/gta-6-segredos-em-locais-de-missoes-que-voce-precisa-revisitar",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/modder-recria-replay-de-missoes-de-gta-6-mas-fas-cobram-rockstar-2.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
