@@ -1,5 +1,33 @@
 [
   {
+    "id": 9199,
+    "title": "Rune Factory 6 segue em desenvolvimento, mas ainda não tem data",
+    "excerpt": "A Marvelous mantém Rune Factory 6 em produção, mas ainda não revelou quando o RPG será lançado nem em quais plataformas.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T17:57:41.000Z",
+    "link": "https://criticalhits.com.br/games/rune-factory-6-segue-em-desenvolvimento-mas-ainda-nao-tem-data",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/rune-factory-6-segue-em-desenvolvimento-mas-ainda-nao-tem-data-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9201,
+    "title": "Game Freak trabalha “a todo vapor” em Pokémon Ventos e Ondas, diz diretor",
+    "excerpt": "A equipe também prepara o Passe de Expansão de Pokémon Pokopia.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T17:41:35.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/pokemon-ventos-ondas-game-freak-desenvolvimento",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/pokemon-winds-waves-game-freak-vazamentos.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9187,
     "title": "Desenvolvedor de Basement to the Sky critica protótipo feito por xQc com IA",
     "excerpt": "O desenvolvedor independente de Basement to the Sky criticou um protótipo criado por xQc com ferramentas de inteligência artificial.",
@@ -39,22 +67,13 @@
     "image": "https://tl.ctcdn.com.br/1oFi_Ulvj6llrbV8VoG6Q5UI2WM=/1200x675/smart/filters:format(webp):quality(85)/cdb586d2-ef4f-4349-b762-d029e201f748.jpeg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9190,
-    "title": "Project Revenant recebe demo para PS5; já disponível na PS Store",
-    "excerpt": "Demo pode ser baixada gratuitamente na PlayStation Store",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T17:00:55.000Z",
-    "link": "https://meups.com.br/noticias/project-revenant-recebe-demo-ps5-disponivel-ps-store",
-    "image": "https://i.ytimg.com/vi/FSA0Kohgbcs/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "FSA0Kohgbcs",
-    "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/nintendo-switch-2-desbloqueado-roda-dark-souls-iii-pelo-steamgrator"
+      }
+    ]
   },
   {
     "id": 9191,
@@ -80,6 +99,20 @@
     "published_at": "2026-12-28T16:48:32.000Z",
     "link": "https://psxbrasil.com.br/playstation-blog-como-os-jogos-indies-modernos-resgatam-a-era-original-do-playstation",
     "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/55698801208_ee1dec724e_4k-scaled.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9202,
+    "title": "Aproveite! Alien Isolation é o 12º jogo grátis de Natal da Epic",
+    "excerpt": "Epic Games Store libera Alien Isolation gratuitamente no PC",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-28T16:41:28.000Z",
+    "link": "https://flowgames.gg/alien-isolation-e-o-12o-jogo-gratis-de-natal-da-epic",
+    "image": "https://flowgames.gg/wp-content/uploads/2024/08/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -126,20 +159,6 @@
     "has_summary": true,
     "has_gallery": false,
     "video_id": "trPIYFR-zAk"
-  },
-  {
-    "id": 9194,
-    "title": "Jogos para Xbox em oferta por menos de R$ 20; até 90% de desconto",
-    "excerpt": "Os interessados já podem aproveitar as ofertas na loja do Xbox por tempo limitado e adquirir os jogos da lista de desejos",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-28T16:21:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-por-menos-de-r-20-ate-90-de-desconto",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2025/09/control-ultimate-edition-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 9186,
@@ -212,17 +231,16 @@
     "has_gallery": false
   },
   {
-    "id": 9198,
-    "title": "The Awakener: Battle Tendency está disponível para PS5",
-    "excerpt": "A Taner Games anunciou que The Awakener: Battle Tendency está disponível para PS5. O jogo foi lançado para PC via Steam em 5 de maio de 2026. Veja os detalhes a seguir.",
-    "source": "PSX Brasil",
+    "id": 9208,
+    "title": "Final Fantasy 7 Revelation vai revelar mistério de 30 anos",
+    "excerpt": "A equipe de Final Fantasy 7 Revelation sempre soube como seria o fim da trilogia, que envolve concluir um mistério",
+    "source": "Flow Games",
     "source_br": true,
     "category": "Games",
-    "published_at": "2026-12-28T15:40:13.000Z",
-    "link": "https://psxbrasil.com.br/the-awakener-battle-tendency-esta-disponivel-para-ps5",
-    "image": "https://i.ytimg.com/vi/ei8qFBhBO0E/maxresdefault.jpg",
+    "published_at": "2026-12-28T15:34:56.000Z",
+    "link": "https://flowgames.gg/final-fantasy-7-revelation-revelar-misterio-30-anos",
+    "image": "https://flowgames.gg/wp-content/uploads/2026/06/Final-Fantasy-7-Revelation-2.jpg",
     "has_body": true,
-    "video_id": "ei8qFBhBO0E",
     "has_summary": true,
     "has_gallery": false
   },
@@ -267,6 +285,21 @@
     "image": "https://tl.ctcdn.com.br/c8mDL7N6EdfOFvzSBdRT-OGgL0g=/1200x675/smart/filters:format(webp):quality(85)/7057384c-d7d7-4f9a-91f2-45a7ed25836d.png",
     "has_body": true,
     "video_id": "8BU9nsm_LFw",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9210,
+    "title": "Novo trailer de Fate/EXTRA Record focado nas Arenas e algumas roupas DLC",
+    "excerpt": "A publisher Aniplex e as desenvolvedoras Meteorise e TYPE-MOON divulgaram um novo trailer de Fate/EXTRA Record.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Trailers",
+    "published_at": "2026-12-28T15:26:17.000Z",
+    "link": "https://psxbrasil.com.br/novo-trailer-de-fate-extra-record-focado-nas-arenas-e-algumas-roupas-dlc",
+    "image": "https://i.ytimg.com/vi/OHRt2vSwaGs/maxresdefault.jpg",
+    "has_body": false,
+    "video_id": "OHRt2vSwaGs",
     "has_summary": true,
     "has_gallery": false
   },
@@ -953,20 +986,6 @@
     "has_gallery": false
   },
   {
-    "id": 8691,
-    "title": "Nintendo Switch 2 desbloqueado roda Dark Souls III pelo Steamgrator",
-    "excerpt": "Dark Souls III está rodando localmente em um Nintendo Switch 2 desbloqueado, sem transmissão a partir de um PC.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T23:53:51.000Z",
-    "link": "https://criticalhits.com.br/games/nintendo-switch-2-desbloqueado-roda-dark-souls-iii-pelo-steamgrator",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/nintendo-switch-2-desbloqueado-roda-dark-souls-iii-pelo-steamgrator-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 8630,
     "title": "Jogadores de World of Warcraft: Forever voltam a farmar ouro em Zul’Farrak",
     "excerpt": "Após mudanças recentes da Blizzard em métodos de obtenção de ouro, jogadores de World of Warcraft: Forever estão voltando a Zul’Farrak para farmar ouro.",
@@ -1407,7 +1426,13 @@
     "has_body": true,
     "video_id": "BT6_09DXxco",
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/project-revenant-recebe-demo-ps5-disponivel-ps-store"
+      }
+    ]
   },
   {
     "id": 8475,
@@ -3306,20 +3331,6 @@
     "link": "https://www.ign.com/articles/the-russo-brothers-fuel-speculation-after-avengers-doomsday-leaves-much-loved-characters-fates-a-mystery",
     "image": "https://assets-prd.ignimgs.com/2026/12/01/aichczs1hky7slfsff2cftiuv0pl8jlk3uniheorw6u-1796150607441.jpeg",
     "published_at": "2026-12-25T00:14:37Z",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7398,
-    "title": "Prime Gaming libera Unrailed! de graça para assinantes no PC",
-    "excerpt": "Assinantes do Amazon Prime já podem resgatar Unrailed! de graça pelo Prime Gaming. A oferta foi incluída na programação de dezembro e, após o resgate, o jogo fica permanentemente na conta.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-25T00:09:33.000Z",
-    "link": "https://criticalhits.com.br/ofertas/prime-gaming-libera-unrailed-de-graca-para-assinantes-no-pc",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/prime-gaming-libera-unrailed-de-graca-para-assinantes-no-pc-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
