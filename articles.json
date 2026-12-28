@@ -1,5 +1,19 @@
 [
   {
+    "id": 9039,
+    "title": "Os 10 Arcos Mais Longos dos Animes, do Menor ao Maior",
+    "excerpt": "Os arcos mais longos dos animes podem dedicar dezenas de episódios a uma única batalha, disputa ou mudança de personagem.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-28T09:44:10.000Z",
+    "link": "https://criticalhits.com.br/anime/os-10-arcos-mais-longos-dos-animes-do-menor-ao-maior",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-10-arcos-mais-longos-dos-animes-do-menor-ao-maior-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9013,
     "title": "Avengers: Doomsday ultrapassa os $1.5 mil milhões",
     "excerpt": "“Avengers: Doomsday” deixa metade das ações fora do ecrãe até o Grupo LEGO revela mais informações sobre Doom do que a própria Marvel, mas ainda assim os fãs correm para os cinemas para filme o novo filme da Disney.",
@@ -23,20 +37,6 @@
     "published_at": "2026-12-28T08:49:38.000Z",
     "link": "https://flowgames.gg/jurassic-park-survival-segue-vivo-detalhes-revelados",
     "image": "https://flowgames.gg/wp-content/uploads/2023/12/Jurassic-Park-Survival-Announcement-Trailer-00-01-22.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9029,
-    "title": "Os 10 Maiores Mangás de Todos os Tempos",
-    "excerpt": "Escolher os maiores mangás envolve mais do que comparar popularidade: histórias que ficam na memória costumam combinar personagens marcantes, mundos bem construídos e temas que continuam relevantes.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-28T08:44:08.000Z",
-    "link": "https://criticalhits.com.br/anime/os-10-maiores-mangas-de-todos-os-tempos",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-10-maiores-mangas-de-todos-os-tempos-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -108,6 +108,20 @@
     "published_at": "2026-12-28T02:12:46.000Z",
     "link": "https://meups.com.br/noticias/diretor-persona-metaphor-refantazio-inventar-jrpg-3-0",
     "image": "https://meups.com.br/wp-content/uploads/2026/06/PErsona-6.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9041,
+    "title": "Final Fantasy VII Revelation resolverá antigo mistério do jogo original",
+    "excerpt": "Tetsuya Nomura diz que final da história de Revelation resolverá um antigo mistério do RPG original",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T01:49:01.000Z",
+    "link": "https://meups.com.br/noticias/final-fantasy-vii-revelation-resolvera-antigo-misterio-original",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/Final-Fantasy-VII-Rebirth-1.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -536,6 +550,20 @@
     "has_gallery": false
   },
   {
+    "id": 9045,
+    "title": "Rumor: Intergalactic: The Heretic Prophet pode ser lançado na primavera brasileira de 2027",
+    "excerpt": "O novo jogo da Naughty Dog, Intergalactic: The Heretic Prophet, tem tudo para ser lançado no próximo ano; no entanto, “várias fontes” agora afirmam que o título chegará, especificamente, na primavera brasileira (entre.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-27T16:40:36.000Z",
+    "link": "https://psxbrasil.com.br/rumor-intergalactic-the-heretic-prophet-pode-ser-lancado-na-primavera-brasileira-de-2027",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/Intergalactic_12-12-24.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 8542,
     "title": "Produtor de Nioh espera revelar jogo em 2027",
     "excerpt": "Fumihiko Yasuda, um dos principais executivos na Team Ninja e um dos responsáveis pela gestão da produtora, espera revelar em 2027 um dos seus vários novos projetos.",
@@ -900,6 +928,20 @@
     "has_gallery": false
   },
   {
+    "id": 9047,
+    "title": "Intergalactic: The Heretic Prophet chega no outono dos EUA em 2027, diz rumor",
+    "excerpt": "Primeiro jogo original da Naughty Dog em anos pode não estar tão longe quanto se imaginava",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-27T12:13:52.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/intergalactic-the-heretic-prophet-chega-no-outono-dos-eua-em-2027-diz-rumor",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/intergalactic-outono-2027-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 8390,
     "title": "PS Store recebeu cinco jogos gratuitos e você nem viu!",
     "excerpt": "A lista tem jogo de tiro, corrida em toboágua e até uma fábrica de heróis com cara de batata",
@@ -1161,6 +1203,20 @@
     "has_gallery": false
   },
   {
+    "id": 9050,
+    "title": "PlayStation Store recebeu cinco novos jogos gratuitos para PS5 e PS4",
+    "excerpt": "A PlayStation Store tem cinco novos jogos gratuitos para PlayStation 5 e PlayStation 4. A lista junta estilos de ação, corridas, gestão, batalhas com veículos e aventura interativa.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-26T22:15:20.000Z",
+    "link": "https://www.eurogamer.pt/playstation-store-recebeu-cinco-novos-jogos-gratuitos-para-ps5-e-ps4",
+    "image": "https://assetsio.gnwcdn.com/PS-Store_J21F5Rd.png?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7986,
     "title": "Andrew Garfield reage a Homem-Aranha: Um Novo Dia",
     "excerpt": "Ex-intérprete do herói finalmente assistiu ao novo longa de Tom Holland e entregou um veredito apaixonado....",
@@ -1247,20 +1303,6 @@
     "link": "https://www.einerd.com/capas-variantes-street-verse-winter-marvel",
     "image": "https://www.einerd.com/wp-content/uploads/2026/12/marvel-comics-heroes-bundle-up-in-style-for-inhyuk-lees-new-street-verse-winter-variant-covers-ab231698.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9038,
-    "title": "Jogos de PlayStation em oferta por menos de R$ 30 na Promoção de Férias",
-    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-26T19:57:15.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-30-na-promocao-de-ferias-2",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/11/dragon-ball-fighterz-640x400.jpg",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -2472,7 +2514,7 @@
     "published_at": "2026-12-25T09:19:54.000Z",
     "link": "https://criticalhits.com.br/dicas/gta-6-segredos-em-locais-de-missoes-que-voce-precisa-revisitar",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/modder-recria-replay-de-missoes-de-gta-6-mas-fas-cobram-rockstar-2.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3238,20 +3280,6 @@
         "url": "https://flowgames.gg/diarios-de-uma-apotecaria-temporada-3-review"
       }
     ]
-  },
-  {
-    "id": 7311,
-    "title": "Teclado mecânico Logitech G PRO por menos de R$ 450 na Amazon",
-    "excerpt": "Modelo compacto traz switches GX Blue com clique audível e iluminação RGB",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-24T14:41:14.000Z",
-    "link": "https://br.ign.com/descontos/158807/teclado-mecanico-logitech-g-pro-por-menos-de-r-450-na-amazon",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/logitech-g-pro-capa-1280x720_7r8m.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Games",
