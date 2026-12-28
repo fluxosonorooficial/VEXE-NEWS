@@ -1,29 +1,56 @@
 [
   {
-    "id": 9152,
-    "title": "The Awakener: Battle Tendency está disponível para PS5",
-    "excerpt": "A Taner Games anunciou que The Awakener: Battle Tendency está disponível para PS5. O jogo foi lançado para PC via Steam em 5 de maio de 2026. Veja os detalhes a seguir.",
-    "source": "PSX Brasil",
-    "source_br": true,
+    "id": 9162,
+    "title": "Capcom gravou cerca de 160 horas de captura de movimentos para os duelos de Onimusha: Way of the Sword",
+    "excerpt": "Atores e mestres de espada passaram 20 dias úteis gravando golpes, defesas e contra-ataques para dar peso ao choque de lâminas do jogo da Capcom.",
     "category": "Games",
-    "published_at": "2026-12-28T15:40:13.000Z",
-    "link": "https://psxbrasil.com.br/the-awakener-battle-tendency-esta-disponivel-para-ps5",
-    "image": "https://i.ytimg.com/vi/ei8qFBhBO0E/maxresdefault.jpg",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "link": "https://www.ign.com/articles/we-really-wanted-the-feeling-of-having-swords-clash-how-capcoms-swordplay-masters-used-160-hours-of-motion-capture-footage-to-create-onimusha-way-of-the-swords-hero",
+    "image": "https://assets-prd.ignimgs.com/2026/12/17/onimusha-swordplay-blogroll-1797508420046.jpg",
+    "published_at": "2026-12-28T16:15:34Z",
     "has_body": true,
-    "video_id": "ei8qFBhBO0E",
     "has_summary": true,
     "has_gallery": false
   },
   {
-    "id": 9154,
-    "title": "Final Fantasy 7 Revelation vai revelar mistério de 30 anos",
-    "excerpt": "A equipe de Final Fantasy 7 Revelation sempre soube como seria o fim da trilogia, que envolve concluir um mistério",
-    "source": "Flow Games",
+    "id": 9163,
+    "title": "Estúdios de Control, Baldur’s Gate 3 e 007 First Light defendem engines próprias",
+    "excerpt": "Companhias explicam como as tecnologias podem ser aprimoradas e dominadas internamente",
+    "source": "MeuPS",
     "source_br": true,
     "category": "Games",
-    "published_at": "2026-12-28T15:34:56.000Z",
-    "link": "https://flowgames.gg/final-fantasy-7-revelation-revelar-misterio-30-anos",
-    "image": "https://flowgames.gg/wp-content/uploads/2026/06/Final-Fantasy-7-Revelation-2.jpg",
+    "published_at": "2026-12-28T16:12:10.000Z",
+    "link": "https://meups.com.br/noticias/estudios-de-control-baldurs-gate-3-e-007-first-light-defendem-engines-proprias",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/JOGOS-007-BALDURS-GATE-3-E-CONTROL-RESONANT.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9165,
+    "title": "Política de privacidade atualizada do PlayStation 5 permite dados pessoais para treinamento de IA",
+    "excerpt": "A política de privacidade global do PlayStation 5 foi atualizada e parece sugerir que a Sony pode utilizar os dados dos usuários para treinar ferramentas de inteligência artificial (IA).",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T15:57:18.000Z",
+    "link": "https://psxbrasil.com.br/politica-de-privacidade-atualizada-do-playstation-5-permite-dados-pessoais-para-treinamento-de-ia",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/Playstation-Logo-1.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9168,
+    "title": "Ananta ganha gameplay no estilo de Watch Dogs",
+    "excerpt": "Jogadores poderão hackear pessoas, carros, câmeras e mais",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T15:44:27.000Z",
+    "link": "https://meups.com.br/noticias/ananta-ganha-gameplay-no-estilo-de-watch-dogs",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/ANANTA.jpg.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -44,6 +71,20 @@
     "has_gallery": false
   },
   {
+    "id": 9170,
+    "title": "PlayStation treina IA com dados de jogadores, empresa avisa em e-mails",
+    "excerpt": "Política de privacidade do PlayStation foi atualizada faz tempo, mas avisos estão vindo agora",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T15:34:34.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/playstation-treina-ia-com-dados-de-jogadores-revelam-e-mails-da-empresa",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/playstation-treinamento-ia-termos-servico-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9158,
     "title": "Port gratuito de Super Mario Galaxy leva 8K e ray tracing ao PC e Android",
     "excerpt": "Port gratuito de Super Mario Galaxy leva 8K e ray tracing ao PC e Android Um novo projeto de recompilação chamado Nebula v2 trouxe um port gratuito de Super Mario Galaxy para PC com Windows, Linux e macOS, além de.",
@@ -55,21 +96,6 @@
     "image": "https://tl.ctcdn.com.br/c8mDL7N6EdfOFvzSBdRT-OGgL0g=/1200x675/smart/filters:format(webp):quality(85)/7057384c-d7d7-4f9a-91f2-45a7ed25836d.png",
     "has_body": true,
     "video_id": "8BU9nsm_LFw",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9159,
-    "title": "Novo trailer de Fate/EXTRA Record focado nas Arenas e algumas roupas DLC",
-    "excerpt": "A publisher Aniplex e as desenvolvedoras Meteorise e TYPE-MOON divulgaram um novo trailer de Fate/EXTRA Record.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-28T15:26:17.000Z",
-    "link": "https://psxbrasil.com.br/novo-trailer-de-fate-extra-record-focado-nas-arenas-e-algumas-roupas-dlc",
-    "image": "https://i.ytimg.com/vi/OHRt2vSwaGs/maxresdefault.jpg",
-    "has_body": false,
-    "video_id": "OHRt2vSwaGs",
     "has_summary": true,
     "has_gallery": false
   },
@@ -86,7 +112,13 @@
     "has_body": true,
     "video_id": "qQxk26XTapQ",
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/the-awakener-battle-tendency-esta-disponivel-para-ps5"
+      }
+    ]
   },
   {
     "id": 9141,
@@ -101,7 +133,13 @@
     "has_body": true,
     "video_id": "OHRt2vSwaGs",
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/novo-trailer-de-fate-extra-record-focado-nas-arenas-e-algumas-roupas-dlc"
+      }
+    ]
   },
   {
     "id": 9142,
@@ -958,6 +996,10 @@
       {
         "source": "MeuPS",
         "url": "https://meups.com.br/noticias/final-fantasy-vii-revelation-resolvera-antigo-misterio-original"
+      },
+      {
+        "source": "Flow Games",
+        "url": "https://flowgames.gg/final-fantasy-7-revelation-revelar-misterio-30-anos"
       }
     ]
   },
@@ -3277,21 +3319,6 @@
     "link": "https://br.ign.com/descontos/158809/ps5-slim-com-wolverine-astro-bot-e-gran-turismo-7-tem-r-150-de-desconto-no-app-da-amazon",
     "image": "https://sm.ign.com/ign_br/screenshot/default/thumb-ignpsd-1_ugfx.png",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7347,
-    "title": "10 melhores jogos brasileiros lançados em 2026",
-    "excerpt": "10 melhores jogos brasileiros lançados em 2026 O Brasil não é um palco apenas para jogadores, com uma infinidade de desenvolvedores que produzem games em território nacional.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-24T19:00:00.000Z",
-    "link": "https://canaltech.com.br/games/melhores-jogos-brasileiros-lancados-2026",
-    "image": "https://tl.ctcdn.com.br/peGHYBo36XxhKomEjrUU68VuxQI=/1200x675/smart/filters:format(webp):quality(85)/ce7c62bb-d3c8-4737-aa02-2e4299330714.jpg",
-    "has_body": true,
-    "video_id": "be-1vH5qxzw",
     "has_summary": true,
     "has_gallery": false
   },
