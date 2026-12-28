@@ -1,14 +1,56 @@
 [
   {
-    "id": 9095,
-    "title": "Jogos da PlayStation em oferta na Nuuvem com até 80% de desconto",
-    "excerpt": "",
-    "source": "Adrenaline",
+    "id": 9105,
+    "title": "BrowserFoot Raiz: modo difícil coloca você no comando de um clube falido",
+    "excerpt": "Novo modo do manager brasileiro de navegador começa na Série D com dívida, salário para pagar e um save só. Faliu ou foi demitido, acabou.",
+    "source": "Critical Hits",
     "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-28T13:03:23.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-playstation-em-oferta-na-nuuvem-aproveite",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2025/02/Marvels-Spider-Man-3-Peter-Presente-640x400.jpg",
+    "category": "Games",
+    "published_at": "2026-12-28T13:27:13.000Z",
+    "link": "https://criticalhits.com.br/games/browserfoot-raiz-modo-dificil-coloca-voce-no-comando-de-um-clube-falido",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/479f37de-06c1-47c1-9254-928107e32637.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9107,
+    "title": "Estes 3 jogos de PlayStation serão desligados entre janeiro e março de 2027",
+    "excerpt": "Três grandes jogos perderão suas funções online no começo de 2027; veja a lista",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T13:22:45.000Z",
+    "link": "https://meups.com.br/noticias/3-jogos-de-playstation-desligados-janeiro-marco-27",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/PlayStation-1.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9104,
+    "title": "Traje do Turbo Man usado por Arnold Schwarzenegger sai por US$ 7,5 mil em leilão",
+    "excerpt": "O figurino original de Um Herói de Brinquedo foi vendido pela Heritage Auctions em 2 de dezembro. O lote traz o traje quase completo em um manequim com o rosto do ator, mas faltam a viseira e uma das manoplas.",
+    "category": "Filmes",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "link": "https://entertainment.ha.com/itm/movie-tv-memorabilia/props/jingle-all-the-way-tcf-1996-arnold-schwarzenegger-turbo-man-costume-on-display/a/7478-38650.s?ic10=FeaturedItems-Thumbnail-040218",
+    "image": "https://www.joblo.com/wp-content/uploads/2023/12/jingle-all-the-way-turbo-man-1024x576.jpg",
+    "published_at": "2026-12-28T13:22:07Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9108,
+    "title": "Pokémon Winds & Waves corre \"a todo o vapor\"",
+    "excerpt": "A Game Freak revelou que a produção de Pokémon Winds & Waves decorre a bom ritmo, mas ainda não revelou novidades do próximo jogo na linha principal de Pokémon.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T13:17:50.000Z",
+    "link": "https://www.eurogamer.pt/pokemon-winds-waves-corre-a-todo-o-vapor",
+    "image": "https://assetsio.gnwcdn.com/PokemonWindsWaves_20.jpg?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -96,7 +138,13 @@
     "image": "https://tl.ctcdn.com.br/ob3zRqtpwXssziHnwbrMI5Sxyss=/1200x675/smart/filters:format(webp):quality(85)/1c0b3af2-1fd9-43bf-bd1a-c90603bd5166.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/ps6-pode-chegar-com-preco-menos-salgado"
+      }
+    ]
   },
   {
     "id": 9084,
@@ -791,6 +839,20 @@
     "has_gallery": false
   },
   {
+    "id": 9115,
+    "title": "Rumor: Intergalactic: The Heretic Prophet pode ser lançado na primavera brasileira de 2027",
+    "excerpt": "O novo jogo da Naughty Dog, Intergalactic: The Heretic Prophet, tem tudo para ser lançado no próximo ano; no entanto, “várias fontes” agora afirmam que o título chegará, especificamente, na primavera brasileira (entre.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-27T16:40:36.000Z",
+    "link": "https://psxbrasil.com.br/rumor-intergalactic-the-heretic-prophet-pode-ser-lancado-na-primavera-brasileira-de-2027",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/Intergalactic_12-12-24.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 8542,
     "title": "Produtor de Nioh espera revelar jogo em 2027",
     "excerpt": "Fumihiko Yasuda, um dos principais executivos na Team Ninja e um dos responsáveis pela gestão da produtora, espera revelar em 2027 um dos seus vários novos projetos.",
@@ -843,6 +905,20 @@
     "published_at": "2026-12-27T16:03:00.000Z",
     "link": "https://www.eurogamer.pt/produtor-de-persona-quer-alcancar-uma-nova-geracao-de-jrpgs",
     "image": "https://assetsio.gnwcdn.com/Persona-4-Revival.webp?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9116,
+    "title": "Epic Games traz 15 jogos GRÁTIS no fim de 2026; veja lista COMPLETA",
+    "excerpt": "Presentes de final do ano da Epic Games Store continuam e os jogos grátis não param! Veja a lista",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-27T16:00:35.000Z",
+    "link": "https://flowgames.gg/epic-games-traz-16-jogos-gratis-no-fim-de-2026-lista",
+    "image": "https://flowgames.gg/wp-content/uploads/2024/12/Epic-Games-Store-proximo-jogo-misterioso.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -1141,20 +1217,6 @@
     "has_gallery": false
   },
   {
-    "id": 8388,
-    "title": "PS6 pode chegar com preço menos salgado do que você imagina, diz analista",
-    "excerpt": "Sony pode bancar parte do custo do console para atrair logo de cara quem mais joga e gasta no PlayStation",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T12:16:50.000Z",
-    "link": "https://meups.com.br/noticias/ps6-pode-chegar-com-preco-menos-salgado",
-    "image": "https://meups.com.br/wp-content/uploads/2024/09/PS6-PlayStation-6.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 8390,
     "title": "PS Store recebeu cinco jogos gratuitos e você nem viu!",
     "excerpt": "A lista tem jogo de tiro, corrida em toboágua e até uma fábrica de heróis com cara de batata",
@@ -1361,6 +1423,10 @@
       {
         "source": "Adrenaline",
         "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-ate-88-de-desconto-3"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-playstation-em-oferta-na-nuuvem-aproveite"
       }
     ]
   },
@@ -2354,7 +2420,7 @@
     "published_at": "2026-12-25T16:53:38.000Z",
     "link": "https://criticalhits.com.br/anime/a-certain-scientific-railgun-f-ganha-teaser-e-mostra-fuga-de-mikoto",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/a-certain-scientific-railgun-f-ganha-teaser-e-mostra-fuga-de-mikoto-featured.png",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3219,51 +3285,6 @@
     "link": "https://br.ign.com/red-dead-redemption/158760/a-versao-definitiva-de-red-dead-redemption-modder-passou-tres-anos-aprimorando-o-jogo-e-levou-o-moto",
     "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_uqck.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7326,
-    "title": "Vídeo da Ubisoft explica as frases mais emblemáticas de Assassin’s Creed",
-    "excerpt": "A Ubisoft divulgou um vídeo que explica as frases mais emblemáticas de Assassin’s Creed. Veja a descrição: Você já conhece as frases. Veja aqui sobre o que os Assassinos estavam de fato falando.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-24T16:46:18.000Z",
-    "link": "https://psxbrasil.com.br/video-da-ubisoft-explica-as-frases-mais-emblematicas-de-assassins-creed",
-    "image": "https://i.ytimg.com/vi/9XOhMvfRv6E/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "9XOhMvfRv6E",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7327,
-    "title": "Parasite Mutant tem lançamento aprovado no PS5 e PC; data em breve",
-    "excerpt": "A desenvolvedora IceSitruuna, de Frontier Hunter: Erza’s Wheel of Fortune, anunciou que seu próximo jogo, Parasite Mutant, teve um lançamento aprovado no PS5 e PC via Steam.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Lançamentos",
-    "published_at": "2026-12-24T16:42:45.000Z",
-    "link": "https://psxbrasil.com.br/parasite-mutant-tem-lancamento-aprovado-no-ps5-e-pc-data-em-breve",
-    "image": "https://i.ytimg.com/vi/PeEz_aRibRQ/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "JEYoSnOOsJo",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7332,
-    "title": "Soul Covenant de PS VR2 é removido da PS Store; servidores desativados em breve",
-    "excerpt": "A Thirdverse removeu Soul Covenant de PS VR2 da PS Store sem aviso prévio. Além disso, os servidores serão desativados em 31 de março de 2027.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-24T16:30:50.000Z",
-    "link": "https://psxbrasil.com.br/soul-covenant-de-ps-vr2-e-removido-da-ps-store-servidores-desativados-em-breve",
-    "image": "https://i.ytimg.com/vi/6MSEPeg0rhc/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "6MSEPeg0rhc",
     "has_summary": true,
     "has_gallery": false
   },
