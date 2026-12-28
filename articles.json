@@ -1,5 +1,33 @@
 [
   {
+    "id": 9314,
+    "title": "8 Jogos de Nintendo Switch com Até 85% de Desconto na eShop",
+    "excerpt": "A eShop brasileira oferece até 85% de desconto em jogos de Nintendo Switch e Switch 2 durante a campanha Jogue os fenômenos.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-28T23:44:38.000Z",
+    "link": "https://criticalhits.com.br/ofertas/8-jogos-de-nintendo-switch-com-ate-85-de-desconto-na-eshop",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/8-jogos-de-nintendo-switch-com-ate-85-de-desconto-na-eshop-featured.webp",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9316,
+    "title": "Ahsoka: 2ª temporada não encerra era da Nova República",
+    "excerpt": "Dave Filoni garante que os novos episódios são mais um passo na construção da era. O...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T23:10:00.000Z",
+    "link": "https://www.einerd.com/ahsoka-2-temporada-nova-republica-filoni",
+    "image": "https://www.einerd.com/wp-content/uploads/2025/10/AN_Star-Wars-Ahsoka-e1789481622677.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9303,
     "title": "Tabletop Simulator usa IA na programação e nega artes geradas",
     "excerpt": "Tabletop Simulator usa ferramentas de inteligência artificial para ajudar na programação, mas a Berserk Games afirma que nenhum recurso visual do jogo foi criado por IA generativa.",
@@ -10,6 +38,20 @@
     "link": "https://criticalhits.com.br/games/tabletop-simulator-usa-ia-na-programacao-e-nega-artes-geradas",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/tabletop-simulator-usa-ia-na-programacao-e-nega-artes-geradas-featured.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9318,
+    "title": "Smart TV Philips de 65 polegadas com Google TV por menos de R$ 3,3 mil com cupom",
+    "excerpt": "Modelo 4K tem Dolby Vision, Dolby Atmos, quatro entradas HDMI e está em promoção no Mercado Livre",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-28T22:50:27.000Z",
+    "link": "https://br.ign.com/descontos/158859/smart-tv-philips-de-65-polegadas-com-google-tv-por-menos-de-r-33-mil-com-cupom",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/capa-philips-65pug7231-1280x720_jeue.jpg",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -280,6 +322,20 @@
     "has_gallery": false
   },
   {
+    "id": 9325,
+    "title": "Atualização da Política de Privacidade do PlayStation permite que a Sony desenvolva e treine IA com informações pessoais dos usuários",
+    "excerpt": "Mais uma mudança antes do fim do ano A PlayStation acaba de notificar os usuários sobre uma atualização em sua política de privacidade que permite à Sony utilizar suas informações pessoais para o \"desenvolvimento e.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T18:51:25.000Z",
+    "link": "https://br.ign.com/playstation-5-2/158853/atualizacao-da-politica-de-privacidade-do-playstation-permite-que-a-sony-desenvolva-e-treine-ia-com",
+    "image": "https://sm.ign.com/ign_br/news/p/playstatio/playstation-privacy-policy-update-allows-sony-to-develop-and_q6x7.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9231,
     "title": "PS5 Digital Console 30th Anniversary Limited Edition",
     "excerpt": "Confira a matéria completa na fonte original, o link está no final desta página.",
@@ -472,21 +528,6 @@
         "url": "https://criticalhits.com.br/games/nintendo-switch-2-desbloqueado-roda-dark-souls-iii-pelo-steamgrator"
       }
     ]
-  },
-  {
-    "id": 9313,
-    "title": "Project Revenant recebe demo para PS5; já disponível na PS Store",
-    "excerpt": "Demo pode ser baixada gratuitamente na PlayStation Store",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T17:00:55.000Z",
-    "link": "https://meups.com.br/noticias/project-revenant-recebe-demo-ps5-disponivel-ps-store",
-    "image": "https://i.ytimg.com/vi/FSA0Kohgbcs/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "FSA0Kohgbcs",
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 9191,
@@ -3172,7 +3213,7 @@
     "published_at": "2026-12-25T16:53:38.000Z",
     "link": "https://criticalhits.com.br/anime/a-certain-scientific-railgun-f-ganha-teaser-e-mostra-fuga-de-mikoto",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/a-certain-scientific-railgun-f-ganha-teaser-e-mostra-fuga-de-mikoto-featured.png",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
