@@ -1,5 +1,89 @@
 [
   {
+    "id": 9222,
+    "title": "Gege Akutami não pretende revelar o futuro de Megumi",
+    "excerpt": "O futuro de Megumi Fushiguro não será desenvolvido em novas histórias de Jujutsu Kaisen, segundo uma resposta de Gege Akutami na exposição final da série.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-28T19:38:27.000Z",
+    "link": "https://criticalhits.com.br/anime/gege-akutami-nao-pretende-revelar-o-futuro-de-megumi",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gege-akutami-nao-pretende-revelar-o-futuro-de-megumi-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9226,
+    "title": "Mod de Phantom Blade Zero adiciona modo roguelike com torre de 20 andares",
+    "excerpt": "O modder usou Codex e Claude para desenvolver o Nightfall.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T19:16:41.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/phantom-blade-zero-mod-nightfall",
+    "image": "https://staticdelivery.nexusmods.com/mods/10614/images/2195/2195-1798357620-518430338.png",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9227,
+    "title": "X-Men: suposta trama do reboot da Marvel vaza na internet",
+    "excerpt": "Uma descrição completa atribuída ao roteiro do filme surgiu nas redes sociais e inclui até as...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T19:10:00.000Z",
+    "link": "https://www.einerd.com/trama-reboot-x-men-vaza",
+    "image": "https://www.einerd.com/wp-content/uploads/2017/05/xmen1.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9228,
+    "title": "Jogos da Capcom na Promoção de Fim de Ano da Steam; até 85% de desconto",
+    "excerpt": "Garanta os principais jogos distribuídos pela Capcom com desconto na Steam nesta oferta por tempo limitado",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-28T19:02:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-na-promocao-de-fim-de-ano-da-steam-ate-85-de-desconto",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/03/review-resident-evil-requiem-e-o-jogo-que-todo-fa-de-longa-data-sempre-pediu-cover-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9230,
+    "title": "Atualização da Política de Privacidade do PlayStation permite que a Sony desenvolva e treine IA com informações pessoais dos usuários",
+    "excerpt": "Mais uma mudança antes do fim do ano A PlayStation acaba de notificar os usuários sobre uma atualização em sua política de privacidade que permite à Sony utilizar suas informações pessoais para o \"desenvolvimento e.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T18:51:25.000Z",
+    "link": "https://br.ign.com/playstation-5-2/158853/atualizacao-da-politica-de-privacidade-do-playstation-permite-que-a-sony-desenvolva-e-treine-ia-com",
+    "image": "https://sm.ign.com/ign_br/news/p/playstatio/playstation-privacy-policy-update-allows-sony-to-develop-and_q6x7.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9231,
+    "title": "PS5 Digital Console 30th Anniversary Limited Edition",
+    "excerpt": "Confira a matéria completa na fonte original, o link está no final desta página.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T18:51:25.000Z",
+    "link": "https://br.ign.com/gallery/157438/ps5-digital-console-30th-anniversary-limited-edition",
+    "image": "https://sm.ign.com/ign_br/gallery/p/ps5-digita/ps5-digital-console-30th-anniversary-limited-edition_pz5e.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9211,
     "title": "Saber gostaria de continuar Mass Effect após fim da Bioware",
     "excerpt": "A Bioware foi fechada e Mass Effect agora está enterrado, mas a Saber pode possivelmente continuar a série",
@@ -53,7 +137,13 @@
     "image": "https://tl.ctcdn.com.br/k6XWzwDKhV_Xe_yCCqOMEhhRF1g=/1200x675/smart/filters:format(webp):quality(85)/a9c7be68-6566-4ea2-86e0-88dfbafdfcb7.png",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/playstation-ja-usa-os-teus-dados-para-treinar-a-ia"
+      }
+    ]
   },
   {
     "id": 9217,
@@ -174,21 +264,6 @@
     ]
   },
   {
-    "id": 9220,
-    "title": "Project Revenant recebe demo para PS5; já disponível na PS Store",
-    "excerpt": "Demo pode ser baixada gratuitamente na PlayStation Store",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T17:00:55.000Z",
-    "link": "https://meups.com.br/noticias/project-revenant-recebe-demo-ps5-disponivel-ps-store",
-    "image": "https://i.ytimg.com/vi/FSA0Kohgbcs/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "FSA0Kohgbcs",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 9191,
     "title": "Melhores Jogos de 2026 do PSX Brasil – Participe da Votação para a Escolha dos Leitores",
     "excerpt": "Caros leitores do PSX Brasil, chegou a hora!",
@@ -258,20 +333,6 @@
     "has_summary": true,
     "has_gallery": false,
     "video_id": "trPIYFR-zAk"
-  },
-  {
-    "id": 9221,
-    "title": "Jogos para Xbox em oferta por menos de R$ 20; até 90% de desconto",
-    "excerpt": "Os interessados já podem aproveitar as ofertas na loja do Xbox por tempo limitado e adquirir os jogos da lista de desejos",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-28T16:21:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-por-menos-de-r-20-ate-90-de-desconto",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2025/09/control-ultimate-edition-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 9186,
@@ -609,20 +670,6 @@
     "published_at": "2026-12-28T13:17:50.000Z",
     "link": "https://www.eurogamer.pt/pokemon-winds-waves-corre-a-todo-o-vapor",
     "image": "https://assetsio.gnwcdn.com/PokemonWindsWaves_20.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9096,
-    "title": "PlayStation já usa os seus dados para treinar a IA",
-    "excerpt": "A PlayStation enviou um email a todos os utilizadores da PlayStation Network para informar sobre uma atualização à sua política de privacidade global.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T12:57:50.000Z",
-    "link": "https://www.eurogamer.pt/playstation-ja-usa-os-teus-dados-para-treinar-a-ia",
-    "image": "https://assetsio.gnwcdn.com/70bb22030b29f4234fd812253bf1129b00609c4c.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3269,54 +3316,6 @@
     "published_at": "2026-12-25T11:02:24.000Z",
     "link": "https://meups.com.br/especiais/melhores-configuracoes-ps5",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/PS5_Tela_Video_1280x720.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7495,
-    "title": "Diários de uma Apotecária deve resolver o mistério da Dama Branca na 2ª parte da 3ª temporada",
-    "excerpt": "A segunda parte da terceira temporada de Diários de uma Apotecária está prevista para abril de 2027 e deve esclarecer os objetivos de Sotei, a enigmática Dama Branca.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-25T10:46:51.000Z",
-    "link": "https://criticalhits.com.br/anime/diarios-de-uma-apotecaria-deve-resolver-o-misterio-da-dama-branca-na-2a-parte-da-3a-temporada",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/diarios-de-uma-apotecaria-revela-misterio-da-dama-branca-em-abril-de-2027-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7486,
-    "title": "Os 10 Melhores Jogos de Nintendo 64 de Todos os Tempos",
-    "excerpt": "Dos jogos de Nintendo 64 que ainda resistem ao tempo, alguns ajudaram a definir gêneros inteiros, enquanto outros mostraram o potencial de uma biblioteca que era menor do que a de consoles concorrentes.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-25T10:04:19.000Z",
-    "link": "https://criticalhits.com.br/games/os-10-melhores-jogos-de-nintendo-64-de-todos-os-tempos",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-10-melhores-jogos-de-nintendo-64-de-todos-os-tempos-7.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/anime/os-10-maiores-mangas-de-todos-os-tempos"
-      }
-    ]
-  },
-  {
-    "id": 7487,
-    "title": "10 dos melhores jogos single-player de 2026 para PS5",
-    "excerpt": "De GTA VI a Resident Evil Requiem, 2026 foi um baita ano para quem gosta de uma boa campanha",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-25T09:57:00.000Z",
-    "link": "https://meups.com.br/especiais/10-dos-melhores-jogos-single-player-de-2026-para-ps5",
-    "image": "https://meups.com.br/wp-content/uploads/2026/01/RESIDENT-EVIL-REQUIEL-POSTER.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
