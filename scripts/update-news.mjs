@@ -1335,6 +1335,7 @@ const BLOCKED_AGGREGATED = [{ id: 4979, linkPart: "/diz-o-que-vais-jogar-neste-f
   { id: 8005, linkPart: "/tech/doom-3-roda-a-30-fps-na-impressora-3d-snapmaker-u1", redirectTo: 8031 }, // duplicada da 8007 (DOOM 3 na impressora 3D, GameVicio entrou primeiro), Wagner autorizou remover em 26/12/2026
   { id: 8765, linkPart: "/noticias/cantora-xinga-muito-square-enix", redirectTo: 8711 }, // duplicada da própria 8711 (Doja Cat xinga Square Enix e se desculpa), remover em 27/12/2026
   { id: 7815, linkPart: "/games/hidden-palace-divulga-codigo-fonte-de-sonic-1-e-2-com-conteudo-inedito", redirectTo: 8826 }, // duplicada da propria 8826 (codigo-fonte Sonic 1 e 2, Yuji Naka), remover em 28/12/2026
+  { id: 9173, linkPart: "/games/pc-games/jogao-alien-isolation-de-graca-hoje-resgate-agora", redirectTo: 9171 }, // duplicada da própria 9171 (Alien: Isolation grátis na Epic), remover em 28/12/2026
 ];
 function isBlockedAggregated(a) {
   const link = String(a?.link || "");
