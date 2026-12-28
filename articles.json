@@ -1,5 +1,47 @@
 [
   {
+    "id": 9256,
+    "title": "Para jogar e trabalhar: monitor de 24\" da LG de 144 Hz e 1 ms em promoção no Mercado Livre",
+    "excerpt": "Modelo Full HD de 24 polegadas tem suporte ao AMD FreeSync",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T21:44:03.000Z",
+    "link": "https://br.ign.com/descontos/158857/para-jogar-e-trabalhar-monitor-de-24-da-lg-de-144-hz-e-1-ms-em-promocao-no-mercado-livre",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/lg-24u411b-capa-1280x720_yk86.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9257,
+    "title": "Comprou um PlayStation 5 novo? Não jogue a caixa fora",
+    "excerpt": "Comprou um PlayStation 5 novo? Não jogue a caixa fora A conta da PlayStation do Reino Unido (PlayStation UK) fez uma publicação no X no último sábado (26), afirmando aos jogadores que está tudo bem jogar fora a caixa do.",
+    "source": "Canaltech",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T21:30:00.000Z",
+    "link": "https://canaltech.com.br/games/comprou-um-playstation-5-novo-nao-jogue-a-caixa-fora",
+    "image": "https://tl.ctcdn.com.br/X27Qh2LV3ZGt7jj77tlKd0s24B4=/1200x675/smart/filters:format(webp):quality(85)/97a2f10e-0a4c-41d6-8575-cc9c2613b81e.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9258,
+    "title": "Alan Ritchson provoca fãs da DC com posts misteriosos",
+    "excerpt": "Alan Ritchson voltou a movimentar as apostas sobre seu futuro no DCU. O astro de Reacher...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T21:10:00.000Z",
+    "link": "https://www.einerd.com/alan-ritchson-provoca-fas-da-dc-com-posts-misteriosos",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/12/reacher-star-alan-ritchson-teases-dcu-casting-with-ai-generated-social-media-posts-ab231723.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9246,
     "title": "Jogos de PlayStation em oferta por menos de R$ 35 na Promoção de Férias",
     "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
@@ -11,7 +53,21 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/03/devil-may-cry-5-devil-hunter-switch-2-640x400.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-25-na-promocao-de-ferias-2"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-20-na-promocao-de-ferias-2"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-30-na-promocao-de-ferias-2"
+      }
+    ]
   },
   {
     "id": 9247,
@@ -178,20 +234,6 @@
     "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-na-promocao-de-fim-de-ano-da-steam-ate-85-de-desconto",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/03/review-resident-evil-requiem-e-o-jogo-que-todo-fa-de-longa-data-sempre-pediu-cover-640x400.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9254,
-    "title": "Atualização da Política de Privacidade do PlayStation permite que a Sony desenvolva e treine IA com informações pessoais dos usuários",
-    "excerpt": "Mais uma mudança antes do fim do ano A PlayStation acaba de notificar os usuários sobre uma atualização em sua política de privacidade que permite à Sony utilizar suas informações pessoais para o \"desenvolvimento e.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T18:51:25.000Z",
-    "link": "https://br.ign.com/playstation-5-2/158853/atualizacao-da-politica-de-privacidade-do-playstation-permite-que-a-sony-desenvolva-e-treine-ia-com",
-    "image": "https://sm.ign.com/ign_br/news/p/playstatio/playstation-privacy-policy-update-allows-sony-to-develop-and_q6x7.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -388,6 +430,21 @@
         "url": "https://criticalhits.com.br/games/nintendo-switch-2-desbloqueado-roda-dark-souls-iii-pelo-steamgrator"
       }
     ]
+  },
+  {
+    "id": 9266,
+    "title": "Project Revenant recebe demo para PS5; já disponível na PS Store",
+    "excerpt": "Demo pode ser baixada gratuitamente na PlayStation Store",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T17:00:55.000Z",
+    "link": "https://meups.com.br/noticias/project-revenant-recebe-demo-ps5-disponivel-ps-store",
+    "image": "https://i.ytimg.com/vi/FSA0Kohgbcs/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "FSA0Kohgbcs",
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 9191,
@@ -3070,30 +3127,6 @@
     "has_gallery": false
   },
   {
-    "id": 7605,
-    "title": "Jogos de PlayStation em oferta por menos de R$ 25 na Promoção de Férias",
-    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-25T18:03:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-25-na-promocao-de-ferias-2",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/hogwarts-legacy-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Adrenaline",
-        "url": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-20-na-promocao-de-ferias-2"
-      },
-      {
-        "source": "Adrenaline",
-        "url": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-30-na-promocao-de-ferias-2"
-      }
-    ]
-  },
-  {
     "id": 7568,
     "title": "Review: Alienware 15 é notebook gamer de entrada com bom acabamento",
     "excerpt": "Apesar de trazer um bom acabamento, o desempenho do Alienware 15 em jogos mais pesados pode decepcionar",
@@ -3145,7 +3178,7 @@
     "published_at": "2026-12-25T16:53:38.000Z",
     "link": "https://criticalhits.com.br/anime/a-certain-scientific-railgun-f-ganha-teaser-e-mostra-fuga-de-mikoto",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/a-certain-scientific-railgun-f-ganha-teaser-e-mostra-fuga-de-mikoto-featured.png",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3316,40 +3349,6 @@
     "image": "https://i.ytimg.com/vi/AvHklBn_wPU/maxresdefault.jpg",
     "has_body": true,
     "video_id": "AvHklBn_wPU",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7506,
-    "title": "Consoles movimentam R$ 658 milhões no Natal brasileiro, e vendas de jogos disparam 333%",
-    "excerpt": "Videogames lideraram o faturamento das vendas pela internet entre os dias 1º e 16 de dezembro",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-25T12:16:17.000Z",
-    "link": "https://meups.com.br/noticias/consoles-movimentam-r-658-milhoes-no-natal",
-    "image": "https://meups.com.br/wp-content/uploads/2021/12/PlayStation-5-1.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/games/consoles-movimentam-r-658-milhoes-no-comercio-online-antes-do-natal"
-      }
-    ]
-  },
-  {
-    "id": 7507,
-    "title": "Críticos elogiam Paapa Essiedu como Snape na série de Harry Potter",
-    "excerpt": "As primeiras críticas à série de Harry Potter destacaram Paapa Essiedu como Snape após a estreia dos dois episódios iniciais no HBO Max, no Natal.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Séries",
-    "published_at": "2026-12-25T12:13:36.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/criticos-elogiam-paapa-essiedu-como-snape-na-serie-de-harry-potter",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/criticos-elogiam-paapa-essiedu-como-snape-na-serie-de-harry-potter-featured.jpg",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
