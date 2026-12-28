@@ -1,5 +1,33 @@
 [
   {
+    "id": 8690,
+    "title": "TOP X #30 – Análises Mais Acessadas do PSX Brasil em 2026",
+    "excerpt": "Bem-vindos ao TOP X, a coluna semanal do PSX Brasil! O TOP desta vez aborda as análises mais acessadas do PSX Brasil em 2026.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T00:00:13.000Z",
+    "link": "https://psxbrasil.com.br/top-x-30-analises-mais-acessadas-do-psx-brasil-em-2026",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/TOP-X-Noticias-PSX-Brasil.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 8691,
+    "title": "Nintendo Switch 2 desbloqueado roda Dark Souls III pelo Steamgrator",
+    "excerpt": "Dark Souls III está rodando localmente em um Nintendo Switch 2 desbloqueado, sem transmissão a partir de um PC.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-27T23:53:51.000Z",
+    "link": "https://criticalhits.com.br/games/nintendo-switch-2-desbloqueado-roda-dark-souls-iii-pelo-steamgrator",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/nintendo-switch-2-desbloqueado-roda-dark-souls-iii-pelo-steamgrator-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 8630,
     "title": "Jogadores de World of Warcraft: Forever voltam a farmar ouro em Zul’Farrak",
     "excerpt": "Após mudanças recentes da Blizzard em métodos de obtenção de ouro, jogadores de World of Warcraft: Forever estão voltando a Zul’Farrak para farmar ouro.",
@@ -322,20 +350,6 @@
     "published_at": "2026-12-27T16:43:50.000Z",
     "link": "https://www.eurogamer.pt/a-quantidade-de-melanina-na-pele-do-snape-e-irrelevante-diz-autora-de-harry-potter",
     "image": "https://assetsio.gnwcdn.com/Snape-Harry-Potter.png?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8684,
-    "title": "Rumor: Intergalactic: The Heretic Prophet pode ser lançado na primavera brasileira de 2027",
-    "excerpt": "O novo jogo da Naughty Dog, Intergalactic: The Heretic Prophet, tem tudo para ser lançado no próximo ano; no entanto, “várias fontes” agora afirmam que o título chegará, especificamente, na primavera brasileira (entre.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T16:40:36.000Z",
-    "link": "https://psxbrasil.com.br/rumor-intergalactic-the-heretic-prophet-pode-ser-lancado-na-primavera-brasileira-de-2027",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/Intergalactic_12-12-24.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -719,20 +733,6 @@
     "has_gallery": false
   },
   {
-    "id": 8686,
-    "title": "Intergalactic: The Heretic Prophet chega no outono dos EUA em 2027, diz rumor",
-    "excerpt": "Primeiro jogo original da Naughty Dog em anos pode não estar tão longe quanto se imaginava",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T12:13:52.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/intergalactic-the-heretic-prophet-chega-no-outono-dos-eua-em-2027-diz-rumor",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/intergalactic-outono-2027-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 8390,
     "title": "PS Store recebeu cinco jogos gratuitos e você nem viu!",
     "excerpt": "A lista tem jogo de tiro, corrida em toboágua e até uma fábrica de heróis com cara de batata",
@@ -994,20 +994,6 @@
     "has_gallery": false
   },
   {
-    "id": 8689,
-    "title": "PlayStation Store recebeu cinco novos jogos gratuitos para PS5 e PS4",
-    "excerpt": "A PlayStation Store tem cinco novos jogos gratuitos para PlayStation 5 e PlayStation 4. A lista junta estilos de ação, corridas, gestão, batalhas com veículos e aventura interativa.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T22:15:20.000Z",
-    "link": "https://www.eurogamer.pt/playstation-store-recebeu-cinco-novos-jogos-gratuitos-para-ps5-e-ps4",
-    "image": "https://assetsio.gnwcdn.com/PS-Store_J21F5Rd.png?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 7986,
     "title": "Andrew Garfield reage a Homem-Aranha: Um Novo Dia",
     "excerpt": "Ex-intérprete do herói finalmente assistiu ao novo longa de Tom Holland e entregou um veredito apaixonado....",
@@ -1098,6 +1084,20 @@
     "has_gallery": false
   },
   {
+    "id": 8697,
+    "title": "Jogos de PlayStation em oferta por menos de R$ 30 na Promoção de Férias",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-26T19:57:15.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-30-na-promocao-de-ferias-2",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/11/dragon-ball-fighterz-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 7940,
     "title": "YouTuber roda GTA 6 em teste de gravidez modificado",
     "excerpt": "O YouTuber MORPH conseguiu rodar GTA 6 em um teste de gravidez digital adaptado, usando o aparelho como uma tela externa para transmitir a imagem de um Xbox Séries X.",
@@ -1179,6 +1179,20 @@
     "published_at": "2026-12-26T17:23:22.000Z",
     "link": "https://www.adrenaline.com.br/mobile/portatil-para-emulacao-retroid-pocket-flip-3-tera-tres-configuracoes-comecando-em-us-279",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/retroid-pocket-flip-3-preco-pre-venda-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 8701,
+    "title": "Jogos de PC em oferta na Virada Nuuvem; até 95% de desconto (+ cupom limitado de 15%)",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-26T17:02:44.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-na-virada-nuuvem-cupom",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3239,20 +3253,6 @@
     "link": "https://br.ign.com/tech/158762/o-que-aconteceu-com-o-fundador-do-megaupload-de-ser-dono-de-4-da-internet-a-estar-a-beira-de-ir-para",
     "image": "https://sm.ign.com/ign_br/screenshot/default/1366-2000_x3ud.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7271,
-    "title": "Microsoft está usando vibecoding para reformular apps do Windows 11",
-    "excerpt": "A nova galeria de imagens do Windows 11 foi criada com ajuda do Claude, do GitHub Copilot e algumas intervenções humanas",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-24T12:49:59.000Z",
-    "link": "https://www.adrenaline.com.br/microsoft/microsoft-esta-usando-vibecoding-para-reformular-apps-do-windows-11",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Microsoft-Windows-11-Vibecoding-Apps-640x400.jpeg",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
