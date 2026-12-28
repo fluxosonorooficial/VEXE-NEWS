@@ -1333,6 +1333,7 @@ const BLOCKED_AGGREGATED = [{ id: 4979, linkPart: "/diz-o-que-vais-jogar-neste-f
   { id: 4547, linkPart: "/grand-theft-auto-vi/158630/" }, // duplicada da própria 4539 (China veta lives de GTA 6), aprov. 17/12/2026
   { id: 6799, linkPart: "/dlc-evangelion-pack-sera-lancado-em-13-de-janeiro-para-sonic-racing-crossworlds", redirectTo: 6808 }, // duplicada da própria 6808 (Sonic Racing Evangelion), Wagner autorizou remover em 22/12/2026
   { id: 8005, linkPart: "/tech/doom-3-roda-a-30-fps-na-impressora-3d-snapmaker-u1", redirectTo: 8031 }, // duplicada da 8007 (DOOM 3 na impressora 3D, GameVicio entrou primeiro), Wagner autorizou remover em 26/12/2026
+  { id: 8765, linkPart: "/noticias/cantora-xinga-muito-square-enix", redirectTo: 8711 }, // duplicada da própria 8711 (Doja Cat xinga Square Enix e se desculpa), remover em 27/12/2026
 ];
 function isBlockedAggregated(a) {
   const link = String(a?.link || "");
