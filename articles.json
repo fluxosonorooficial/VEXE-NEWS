@@ -28,20 +28,6 @@
     "has_gallery": false
   },
   {
-    "id": 9015,
-    "title": "Os 10 Maiores Mangás de Todos os Tempos",
-    "excerpt": "Escolher os maiores mangás envolve mais do que comparar popularidade: histórias que ficam na memória costumam combinar personagens marcantes, mundos bem construídos e temas que continuam relevantes.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-28T08:44:08.000Z",
-    "link": "https://criticalhits.com.br/anime/os-10-maiores-mangas-de-todos-os-tempos",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-10-maiores-mangas-de-todos-os-tempos-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 9016,
     "title": "Nothing Phone (4c) apresentado",
     "excerpt": "A Nothing revelou e lançou o Nothing Phone (4c) na Índia, um novo celular de preço acessível. Com um design minimalista e elementos translúcidos, promete diferenciar-se ao estilo Nothing.",
@@ -108,6 +94,20 @@
     "published_at": "2026-12-28T02:12:46.000Z",
     "link": "https://meups.com.br/noticias/diretor-persona-metaphor-refantazio-inventar-jrpg-3-0",
     "image": "https://meups.com.br/wp-content/uploads/2026/06/PErsona-6.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9019,
+    "title": "Final Fantasy VII Revelation resolverá antigo mistério do jogo original",
+    "excerpt": "Tetsuya Nomura diz que final da história de Revelation resolverá um antigo mistério do RPG original",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T01:49:01.000Z",
+    "link": "https://meups.com.br/noticias/final-fantasy-vii-revelation-resolvera-antigo-misterio-original",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/Final-Fantasy-VII-Rebirth-1.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -536,6 +536,20 @@
     "has_gallery": false
   },
   {
+    "id": 9023,
+    "title": "Rumor: Intergalactic: The Heretic Prophet pode ser lançado na primavera brasileira de 2027",
+    "excerpt": "O novo jogo da Naughty Dog, Intergalactic: The Heretic Prophet, tem tudo para ser lançado no próximo ano; no entanto, “várias fontes” agora afirmam que o título chegará, especificamente, na primavera brasileira (entre.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-27T16:40:36.000Z",
+    "link": "https://psxbrasil.com.br/rumor-intergalactic-the-heretic-prophet-pode-ser-lancado-na-primavera-brasileira-de-2027",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/Intergalactic_12-12-24.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 8542,
     "title": "Produtor de Nioh espera revelar jogo em 2027",
     "excerpt": "Fumihiko Yasuda, um dos principais executivos na Team Ninja e um dos responsáveis pela gestão da produtora, espera revelar em 2027 um dos seus vários novos projetos.",
@@ -900,6 +914,20 @@
     "has_gallery": false
   },
   {
+    "id": 9025,
+    "title": "Intergalactic: The Heretic Prophet chega no outono dos EUA em 2027, diz rumor",
+    "excerpt": "Primeiro jogo original da Naughty Dog em anos pode não estar tão longe quanto se imaginava",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-27T12:13:52.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/intergalactic-the-heretic-prophet-chega-no-outono-dos-eua-em-2027-diz-rumor",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/intergalactic-outono-2027-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 8390,
     "title": "PS Store recebeu cinco jogos gratuitos e você nem viu!",
     "excerpt": "A lista tem jogo de tiro, corrida em toboágua e até uma fábrica de heróis com cara de batata",
@@ -1156,6 +1184,20 @@
     "published_at": "2026-12-26T22:27:30.000Z",
     "link": "https://www.gamevicio.com/noticias/2026/12/roblox-texas-75-milhoes-protecao-menores",
     "image": "https://www.gamevicio.com/wp-content/uploads/2025/10/roblox.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9028,
+    "title": "PlayStation Store recebeu cinco novos jogos gratuitos para PS5 e PS4",
+    "excerpt": "A PlayStation Store tem cinco novos jogos gratuitos para PlayStation 5 e PlayStation 4. A lista junta estilos de ação, corridas, gestão, batalhas com veículos e aventura interativa.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-26T22:15:20.000Z",
+    "link": "https://www.eurogamer.pt/playstation-store-recebeu-cinco-novos-jogos-gratuitos-para-ps5-e-ps4",
+    "image": "https://assetsio.gnwcdn.com/PS-Store_J21F5Rd.png?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -2426,7 +2468,13 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-10-melhores-jogos-de-nintendo-64-de-todos-os-tempos-7.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/anime/os-10-maiores-mangas-de-todos-os-tempos"
+      }
+    ]
   },
   {
     "id": 7487,
@@ -2452,7 +2500,7 @@
     "published_at": "2026-12-25T09:19:54.000Z",
     "link": "https://criticalhits.com.br/dicas/gta-6-segredos-em-locais-de-missoes-que-voce-precisa-revisitar",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/modder-recria-replay-de-missoes-de-gta-6-mas-fas-cobram-rockstar-2.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3234,20 +3282,6 @@
     "has_gallery": false
   },
   {
-    "id": 7297,
-    "title": "Anime de Isshiki-san wa Koi o Shiritai ganha novo trailer antes da estreia",
-    "excerpt": "A adaptação em anime de Isshiki-san wa Koi o Shiritai ganhou um novo trailer antes da estreia, marcada para 7 de janeiro de 2027. O vídeo também apresenta “Koi no DING♡DONG”, tema de encerramento interpretado por Asaka.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-24T14:24:27.000Z",
-    "link": "https://criticalhits.com.br/anime/anime-de-isshiki-san-wa-koi-o-shiritai-ganha-novo-trailer-antes-da-estreia",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/anime-de-isshiki-san-wa-koi-o-shiritai-ganha-novo-trailer-antes-da-estreia-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Games",
     "excerpt": "Os dados estimados da Famitsu para 14 a 20 de dezembro colocam quatro jogos da Nintendo nas primeiras posições no Japão, com Rhythm Heaven Groove na frente e o Switch 2 bem acima dos outros consoles.",
     "has_body": true,
@@ -3275,20 +3309,6 @@
     "source_br": false,
     "title": "Raiden I•II•DX Collection é anunciada com nove versões dos clássicos de nave dos anos 1990",
     "video_id": "aidBE0VSx6w"
-  },
-  {
-    "id": 7287,
-    "title": "Fable permitirá casar com todos os NPCs, mas divórcios podem custar caro",
-    "excerpt": "Casar com todos em Fable será tecnicamente possível, mas manter vários relacionamentos pode virar um problema financeiro.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-24T14:10:28.000Z",
-    "link": "https://criticalhits.com.br/games/fable-permitira-casar-com-todos-os-npcs-mas-divorcios-podem-custar-caro",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/fable-permitira-casar-com-todos-os-npcs-mas-divorcios-podem-custar-caro-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Games",
