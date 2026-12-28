@@ -732,21 +732,38 @@ function categorize(title, excerpt = "", source = "", link = "") {
   const serieTxt = /\bséries?\b|showrunner|\bpiloto\b|renovação|renovada/.test(all);
   const temporadaTxt = /\btemporada\b|\bepisódios?\b/.test(all);
   const gameSeason = secGames || /\b(jogo|gameplay|atualização|patch|dlc|passe de batalha|bastidores)\b/.test(t);
+if ((animeTitle || secAnime) && /\bjogo\b|\bcódigos\b/.test(t) && !filmeTxt) return "Games";
+  if (/\bmodder\b/.test(t)) return "Games";
   if (secAnime || animeTitle || /crunchyroll/.test(all)) return "Animes";
   if (secTela) {
     if (serieTxt || (temporadaTxt && !filmeTxt)) return "Séries";
     return "Filmes";
   }
   const filmeTitle = /\bfilmes?\b|bilheteria|estreia nos cinemas|longa-metragem|live-action|live action/.test(t);
-  const serieTitle = /\bséries?\b|showrunner/.test(t) ||
+  const tSerie = t.replace(/xbox séries|séries x\|s/g, "");
+  let serieTitle = /\bséries?\b|showrunner/.test(tSerie) ||
     (/\btemporada\b|\bepisódios?\b/.test(t) && !gameSeason &&
      /\b(netflix|hbo|disney|prime video|streaming|filmagens|elenco|ator|atriz)\b/.test(all));
-  if (filmeTitle && !serieTitle) return "Filmes";
+  if (serieTitle && /lançamento|diretor de|volumes da série|fim da série|série sonic|série de tv/.test(t) &&
+      !/netflix|hbo|streaming/.test(all)) serieTitle = false;
+  if (filmeTitle && !serieTitle) {
+    if (/sequência|novo jogo|gameplay/.test(all) && /não terá ligação com o filme|fala do filme/.test(t)) return "Games";
+    return "Filmes";
+  }
   if (serieTitle && !filmeTitle) return "Séries";
   if (filmeTitle && serieTitle)
     return t.search(/\bfilmes?\b|bilheteria/) < t.search(/\bséries?\b|\btemporada\b/) ? "Filmes" : "Séries";
+  const gameGuard = /\b(jogo|jogos|gameplay|dlc|patch|atualização|steam|ps5|ps4|xbox|nintendo|switch|console|game pass|ps plus|skins?|mod|modder|injustice|arkham|marvel rivals|midnight suns|fortnite|roblox)\b/.test(t) ||
+    (/\b(jogo|gameplay)\b/.test(x) && !filmeTxt);
+  const telaFranquia = /capitão américa|mjolnir|vingadores|avengers|doutor destino|doomsday|x-men|stan lee|homem-aranha|jean grey|lobis-homem|star wars|\bmarvel\b|\bdc\b|\bdcu\b|batman|superman|\bthor\b|oscorp|alan ritchson|joe russo|irmãos russo|\brussos\b/.test(t);
+  if (telaFranquia && !gameGuard) return "Filmes";
+  if (/harry potter|snape|hogwarts/.test(t) && /série|hbo/.test(all) && !gameGuard) return "Séries";
   if (/\/reviews?\//.test(l) || /\breview\b|\banálise\b|reviewed/.test(t)) return "Reviews";
-  if (/\/ofertas?\//.test(l) || /\bdeal\b|\bdiscount\b|\bsale\b|\boferta\b|\bdesconto\b|free\b.*\bgame\b|\bgrátis\b|\bgratuito\b/.test(t)) return "Ofertas";
+  if (/\/ofertas?\/|\/descontos?\//.test(l) || /\bdeal\b|\bdiscount\b|\bsale\b|\boferta\b|\bdesconto\b|\bpromoção\b|free\b.*\bgame\b|\bgrátis\b|\bgratuito\b|jogos gratuitos/.test(t)) {
+    if (/\bgratuito\b/.test(t) && /estreia|lançamento/.test(t) && !/está grátis|grátis na|grátis até/.test(t)) return "Lançamentos";
+    if (/recebe .*gratuito|atualização gratuita/.test(all)) return "Games";
+    return "Ofertas";
+  }
   if (/\btrailer\b/.test(t)) return "Trailers";
   if (/\blaunch\b|launches\b|released\b|release date\b|coming out|lançamento/.test(t)) return "Lançamentos";
   return "Games";
