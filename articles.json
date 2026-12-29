@@ -1,15 +1,72 @@
 [
   {
-    "id": 9657,
-    "title": "Vilões caricatos de Final Fantasy VII começaram a aparecer no mundo real, diz roteirista",
-    "excerpt": "Kazushige Nojima também afirma que temas do jogo são atuais",
+    "category": "Games",
+    "excerpt": "Bobby Moynihan contou que, em seis anos de trabalho em GTA 6, tirou uma única foto nos bastidores. Ele postou a imagem na noite do lançamento e, cinco minutos depois, recebeu o pedido para removê-la.",
+    "has_body": true,
+    "has_summary": true,
+    "id": 9663,
+    "image": "https://assets-prd.ignimgs.com/2026/11/18/g-blog-6-1795002008156.jpg",
+    "link": "https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar",
+    "published_at": "2026-12-29T12:12:50Z",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "Ator de Cal em GTA 6 diz que Rockstar mandou tirar do ar selfie de captura de movimento",
+    "has_gallery": false
+  },
+  {
+    "id": 9664,
+    "title": "Os 7 jogos a que demos nota máxima",
+    "excerpt": "Quando olhamos para trás e fazemos as contas ao que jogámos em 2026 aqui na redação do Eurogamer Portugal, vemos que tivemos mais um ano em grande.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T12:09:40.000Z",
+    "link": "https://www.eurogamer.pt/os-7-jogos-a-que-demos-nota-maxima-em-2026",
+    "image": "https://assetsio.gnwcdn.com/Eurogamer-5-estrelas_2.png?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9666,
+    "title": "Conheça indies modernos que resgatam o sentimento do PlayStation original",
+    "excerpt": "Games lançados nos últimos anos que parecem ter vindo de uma máquina do tempo",
     "source": "MeuPS",
     "source_br": true,
     "category": "Games",
-    "published_at": "2026-12-29T11:35:19.000Z",
-    "link": "https://meups.com.br/noticias/viloes-caricatos-de-final-fantasy-vii-no-mundo-real",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/FINAL-FANTASY-VII.jpg",
+    "published_at": "2026-12-29T12:07:24.000Z",
+    "link": "https://meups.com.br/noticias/indies-modernos-resgatam-o-playstation-original",
+    "image": "https://i.ytimg.com/vi/FdQySmFfZlU/maxresdefault.jpg",
     "has_body": true,
+    "video_id": "FdQySmFfZlU",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9667,
+    "title": "Ex-chefe da PlayStation quer ver o Xbox forte de novo",
+    "excerpt": "Shawn Layden acredita que a concorrência é positiva para os consumidores",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T11:42:51.000Z",
+    "link": "https://meups.com.br/noticias/ex-chefe-da-playstation-quer-ver-o-xbox-forte-de-novo",
+    "image": "https://meups.com.br/wp-content/uploads/2020/06/Shawn-Layden.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9669,
+    "title": "O que esperar do PlayStation em 2027",
+    "excerpt": "Vejamos o que 2027 reserva Para a PlayStation, 2027 não pode chegar rápido o suficiente; afinal, é justo dizer que 2026 não foi o seu melhor ano.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T11:30:23.000Z",
+    "link": "https://br.ign.com/final-fantasy-vii-revelation/158845/o-que-esperar-do-playstation-em-2027",
+    "image": "https://sm.ign.com/ign_br/feature/w/what-to-ex/what-to-expect-from-playstation-in-2027_bhym.jpg",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -37,20 +94,6 @@
     "published_at": "2026-12-29T11:22:27.000Z",
     "link": "https://meups.com.br/noticias/capcom-revela-seu-segredo-para-games",
     "image": "https://meups.com.br/wp-content/uploads/2026/05/CAPCOM-PLATINUM.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9660,
-    "title": "Final Fantasy Tactics terá novidades em 2027, promete diretor",
-    "excerpt": "DLC, remake ou um jogo novo?",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T11:16:30.000Z",
-    "link": "https://meups.com.br/noticias/final-fantasy-tactics-novidades-em-2027",
-    "image": "https://meups.com.br/wp-content/uploads/2025/06/final-fantasy-tactics-the-ivalic-4.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -102,21 +145,13 @@
     "image": "https://assetsio.gnwcdn.com/Final_fantasy_tactics_ivalice_chronicles_key_art.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9662,
-    "title": "LEGO explica detalhe de Doom em Vingadores: Doomsday",
-    "excerpt": "Não é à toa que “Vingadores: Offscreen Saga” se tornou no nome usado por parte dos fãs da Marvel Studios quando falam de “Vingadores: Doomsday”.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-29T10:12:00.000Z",
-    "link": "https://www.eurogamer.pt/lego-explica-detalhe-de-doom-em-vingadores-doomsday",
-    "image": "https://assetsio.gnwcdn.com/doctor-doom.webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/final-fantasy-tactics-novidades-em-2027"
+      }
+    ]
   },
   {
     "id": 9629,
@@ -2881,7 +2916,13 @@
     "has_body": true,
     "video_id": "wnhhwU87Dcg",
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/viloes-caricatos-de-final-fantasy-vii-no-mundo-real"
+      }
+    ]
   },
   {
     "id": 7877,
@@ -3308,20 +3349,6 @@
     "link": "https://www.eurogamer.pt/deathloop-esta-gratuito-no-pc-ate-amanha",
     "image": "https://assetsio.gnwcdn.com/Deathloop-xbox.png?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7583,
-    "title": "Resident Evil em oferta! Jogos da saga para PS5 ficam até 21% mais baratos em promoção de fim de ano da Amazon",
-    "excerpt": "Encare Raccoon City, um vilarejo sinistro e um novo pesadelo em quatro games marcantes de survival horror para PS5.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-25T21:21:33.000Z",
-    "link": "https://br.ign.com/descontos/158810/resident-evil-em-oferta-jogos-da-saga-para-ps5-ficam-ate-21-mais-baratos-em-promocao-de-fim-de-ano-d",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/resident-evil-capa-jill-carlos-enquadramento-fechado-1280x72_58sc.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
