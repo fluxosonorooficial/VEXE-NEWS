@@ -491,6 +491,20 @@
     "has_gallery": false
   },
   {
+    "id": 9477,
+    "title": "Atualização da Política de Privacidade do PlayStation permite que a Sony desenvolva e treine IA com informações pessoais dos usuários",
+    "excerpt": "Mais uma mudança antes do fim do ano A PlayStation acaba de notificar os usuários sobre uma atualização em sua política de privacidade que permite à Sony utilizar suas informações pessoais para o \"desenvolvimento e.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T18:51:25.000Z",
+    "link": "https://br.ign.com/playstation-5-2/158853/atualizacao-da-politica-de-privacidade-do-playstation-permite-que-a-sony-desenvolva-e-treine-ia-com",
+    "image": "https://sm.ign.com/ign_br/news/p/playstatio/playstation-privacy-policy-update-allows-sony-to-develop-and_q6x7.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9231,
     "title": "PS5 Digital Console 30th Anniversary Limited Edition",
     "excerpt": "Confira a matéria completa na fonte original, o link está no final desta página.",
@@ -685,21 +699,6 @@
     ]
   },
   {
-    "id": 9467,
-    "title": "Project Revenant recebe demo para PS5; já disponível na PS Store",
-    "excerpt": "Demo pode ser baixada gratuitamente na PlayStation Store",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T17:00:55.000Z",
-    "link": "https://meups.com.br/noticias/project-revenant-recebe-demo-ps5-disponivel-ps-store",
-    "image": "https://i.ytimg.com/vi/FSA0Kohgbcs/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "FSA0Kohgbcs",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 9191,
     "title": "Melhores Jogos de 2026 do PSX Brasil – Participe da Votação para a Escolha dos Leitores",
     "excerpt": "Caros leitores do PSX Brasil, chegou a hora!",
@@ -723,6 +722,20 @@
     "published_at": "2026-12-28T16:48:32.000Z",
     "link": "https://psxbrasil.com.br/playstation-blog-como-os-jogos-indies-modernos-resgatam-a-era-original-do-playstation",
     "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/55698801208_ee1dec724e_4k-scaled.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9479,
+    "title": "Aproveite! Alien Isolation é o 12º jogo grátis de Natal da Epic",
+    "excerpt": "Epic Games Store libera Alien Isolation gratuitamente no PC",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-28T16:41:28.000Z",
+    "link": "https://flowgames.gg/alien-isolation-e-o-12o-jogo-gratis-de-natal-da-epic",
+    "image": "https://flowgames.gg/wp-content/uploads/2024/08/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
