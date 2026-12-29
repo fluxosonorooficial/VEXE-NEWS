@@ -1,5 +1,47 @@
 [
   {
+    "id": 9869,
+    "title": "Emily em Paris tem maior estreia de comédia da Netflix em 2026",
+    "excerpt": "A maior estreia de comédia da Netflix em 2026 foi da sexta e última temporada de Emily em Paris, que chegou ao topo da lista de séries em inglês da plataforma na semana de 21 de dezembro.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Séries",
+    "published_at": "2026-12-29T22:56:20.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/emily-em-paris-tem-maior-estreia-de-comedia-da-netflix-em-2026",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/emily-em-paris-tem-maior-estreia-de-comedia-da-netflix-em-2026-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9870,
+    "title": "Jogadores de World of Warcraft: Forever questionam o endgame após nível 60",
+    "excerpt": "O endgame de WoW: Forever tem gerado reclamações entre jogadores que chegaram ao nível 60 e passaram a repetir masmorras e raides em busca de equipamentos.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T22:55:46.000Z",
+    "link": "https://criticalhits.com.br/games/jogadores-de-world-of-warcraft-forever-questionam-o-endgame-apos-nivel-60",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/jogadores-de-world-of-warcraft-forever-questionam-o-endgame-apos-nivel-60-featured-scaled.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9871,
+    "title": "Katsura Hashino prepara novo RPG da Atlus com ambição de criar o JRPG 3.0",
+    "excerpt": "Katsura Hashino está dirigindo um novo RPG da Atlus, ainda sem título, plataformas ou previsão de lançamento.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T22:53:09.000Z",
+    "link": "https://criticalhits.com.br/games/katsura-hashino-prepara-novo-rpg-da-atlus-com-ambicao-de-criar-o-jrpg-3-0",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/katsura-hashino-prepara-novo-rpg-da-atlus-com-ambicao-de-criar-o-jrpg-3-0-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "category": "Filmes",
     "excerpt": "Quem voltar ao cinema para rever Vingadores: Doutor Destino nos Estados Unidos, no Canadá e em Porto Rico poderá ouvir os irmãos Russo comentando o filme pelo aplicativo TheaterEars. O recurso começa em 1º de janeiro de 2027 e o Brasil ficou fora da lista anunciada.",
     "has_body": true,
@@ -100,6 +142,20 @@
     "published_at": "2026-12-29T21:30:26.000Z",
     "link": "https://criticalhits.com.br/games/grainlock-new-rift-mistura-animal-crossing-e-terror-de-sobrevivencia",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/grainlock-new-rift-mistura-animal-crossing-e-terror-de-sobrevivencia-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9872,
+    "title": "Jogos de PlayStation em oferta por menos de R$ 40 na Promoção de Férias",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-29T21:05:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-40-reais",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/resident-evil-2-1-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -368,6 +424,20 @@
         "url": "https://meups.com.br/noticias/ator-procssa-gta-vi"
       }
     ]
+  },
+  {
+    "id": 9873,
+    "title": "Sony atualiza política de privacidade do PlayStation para treinar IA com dados pessoais dos usuários",
+    "excerpt": "Alguns jogadores só receberam o aviso quase três meses após a mudança.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T19:08:46.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/sony-playstation-dados-jogadores-ia",
+    "image": "https://static.invenglobal.com/upload/image/2026/12/24/i1798151076042710.jpeg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 9791,
@@ -663,21 +733,6 @@
     "has_gallery": false
   },
   {
-    "id": 9865,
-    "title": "Trailer resume trilogia Final Fantasy VII Remake e traz cenas inéditas de Revelation",
-    "excerpt": "Conteúdo traz cenas de gameplay inéditas de Final Fantasy VII Revelation",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-29T16:41:34.000Z",
-    "link": "https://meups.com.br/noticias/trailer-resume-trilogia-final-fantasy-vii-remake-cenas-revelation",
-    "image": "https://i.ytimg.com/vi/2RBJOTo5otQ/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "2RBJOTo5otQ",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 9770,
     "title": "Steam divulga os jogos mais vendidos da semana no PC; veja o ranking",
     "excerpt": "Red Dead Redemption 2, EA Sports FC 27 e Grand Theft Auto V Enhanced são alguns jogos entre os mais vendidos da semana na Steam",
@@ -828,20 +883,6 @@
         "url": "https://www.adrenaline.com.br/games/pc-games/jogao-alien-isolation-de-graca-hoje-resgate-agora"
       }
     ]
-  },
-  {
-    "id": 9867,
-    "title": "Mobile Suit Gundam: Battle Operation 2 será desativado; receberá versão offline",
-    "excerpt": "A Bandai Namco anunciou que Mobile Suit Gundam: Battle Operation 2 terá seus servidores desativados no outono brasileiro de 2027 (em algum momento entre março e junho).",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T15:58:36.000Z",
-    "link": "https://psxbrasil.com.br/mobile-suit-gundam-battle-operation-2-sera-desativado-recebera-versao-offline",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/Gundam.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 9739,
@@ -3302,55 +3343,6 @@
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 8493,
-    "title": "Quão caro os consoles ficaram em 2026?",
-    "excerpt": "Quão caro os consoles ficaram em 2026? A crise de memórias RAM e armazenamento acertou o mercado de videogames em cheio em 2026, com a umentos de preço que deixaram os consumidores preocupados.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T16:00:00.000Z",
-    "link": "https://canaltech.com.br/games/quao-caro-os-consoles-ficaram-em-2026",
-    "image": "https://tl.ctcdn.com.br/UXzjyrGuPW7yFimvbIOdNNkQ3Hc=/1200x675/smart/filters:format(webp):quality(85)/92e84ba2-58c5-4500-8ee2-fec675de9e2c.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8495,
-    "title": "Harry Potter conquista fãs e críticos",
-    "excerpt": "Harry Potter foi novamente adaptado para imagem real, mas desta vez, a Warner Bros. apostou no formato de série para o HBO.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Séries",
-    "published_at": "2026-12-27T15:56:30.000Z",
-    "link": "https://www.eurogamer.pt/harry-potter-conquista-fas-e-criticos",
-    "image": "https://assetsio.gnwcdn.com/harry_tee8EM3.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8482,
-    "title": "Demo de Project Revenant está disponível para PS5",
-    "excerpt": "A MAYFLY anunciou que uma demo de Project Revenant está disponível para PS5. Veja um trailer do jogo e os detalhes a seguir. [PS Store BR] Project Revenant Demo Descrição: A um passo da morte. A um disparo da vitória.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T15:45:31.000Z",
-    "link": "https://psxbrasil.com.br/demo-de-project-revenant-esta-disponivel-para-ps5",
-    "image": "https://i.ytimg.com/vi/BT6_09DXxco/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "BT6_09DXxco",
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "MeuPS",
-        "url": "https://meups.com.br/noticias/project-revenant-recebe-demo-ps5-disponivel-ps-store"
-      }
-    ]
   },
   {
     "category": "Games",
