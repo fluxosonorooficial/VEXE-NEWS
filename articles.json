@@ -1,5 +1,89 @@
 [
   {
+    "id": 9672,
+    "title": "Produtor de Resident Evil Requiem quer contar histórias de mais personagens da série",
+    "excerpt": "Masato Kumazawa explica importância de apresentar novos personagens para a franquia, enquanto ainda conta histórias de heróis já estabelecidos",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Séries",
+    "published_at": "2026-12-29T12:53:49.000Z",
+    "link": "https://meups.com.br/noticias/produtor-resident-evil-requiem-contar-historias-mais-personagens",
+    "image": "https://meups.com.br/wp-content/uploads/2026/03/resident-evil-requiem-4-scaled.jpg.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9673,
+    "title": "In Pictures: Harry Potter Season 1 Characters Full List",
+    "excerpt": "Confira a matéria completa na fonte original, o link está no final desta página.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T12:51:23.000Z",
+    "link": "https://br.ign.com/harry-potter-the-series/158874/in-pictures-harry-potter-season-1-characters-full-list",
+    "image": "https://sm.ign.com/ign_br/gallery/i/in-picture/in-pictures-harry-potter-season-1-characters-full-list_nr6g.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9676,
+    "title": "Desenvolvimento de Tekken 8 pode estar chegando ao fim [rumor]",
+    "excerpt": "Especulações acreditam que a equipe vá migrar para um novo Soul Calibur",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T12:43:04.000Z",
+    "link": "https://meups.com.br/noticias/desenvolvimento-de-tekken-8-chegando-ao-fim-rumor",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/TEKKEN-8.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9677,
+    "title": "Jogos da Bandai Namco em oferta na Nuuvem com até 90% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-29T12:40:22.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-bandai-namco-em-oferta-na-nuuvem-com-ate-90-de-desconto-9",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/06/dragon-ball-sparking-zero-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9678,
+    "title": "Ferramenta resgata jogos grátis na Steam e Epic, mas gera desconfiança",
+    "excerpt": "Ferramenta resgata jogos grátis na Steam e Epic, mas gera desconfiança Epic Games é conhecida por ofertar jogos gratuitos com certa frequência, principalmente em dezembro.",
+    "source": "Canaltech",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-29T12:39:00.000Z",
+    "link": "https://canaltech.com.br/games/ferramenta-resgata-jogos-gratis-na-steam-e-epic-mas-gera-desconfianca",
+    "image": "https://tl.ctcdn.com.br/wW0co7O8WYltgSIDP5sbWY-d-bE=/1200x675/smart/filters:format(webp):quality(85)/3371df17-c3ae-4b22-8717-ae685c6978f4.png",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9679,
+    "title": "Vice Guide: onde encontrar o raro Pegassi Vitello em GTA VI",
+    "excerpt": "A versão Splattered aparece nos trailers do jogo",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T12:28:30.000Z",
+    "link": "https://meups.com.br/noticias/vice-guide-onde-encontrar-o-raro-pegassi-vitello-gta-vi",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/GTA-VI-16.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "category": "Games",
     "excerpt": "Bobby Moynihan contou que, em seis anos de trabalho em GTA 6, tirou uma única foto nos bastidores. Ele postou a imagem na noite do lançamento e, cinco minutos depois, recebeu o pedido para removê-la.",
     "has_body": true,
@@ -40,7 +124,13 @@
     "has_body": true,
     "video_id": "FdQySmFfZlU",
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/playstation-blog-como-os-jogos-indies-modernos-resgatam-a-era-original-do-playstation"
+      }
+    ]
   },
   {
     "id": 9667,
@@ -53,20 +143,6 @@
     "link": "https://meups.com.br/noticias/ex-chefe-da-playstation-quer-ver-o-xbox-forte-de-novo",
     "image": "https://meups.com.br/wp-content/uploads/2020/06/Shawn-Layden.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9669,
-    "title": "O que esperar do PlayStation em 2027",
-    "excerpt": "Vejamos o que 2027 reserva Para a PlayStation, 2027 não pode chegar rápido o suficiente; afinal, é justo dizer que 2026 não foi o seu melhor ano.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T11:30:23.000Z",
-    "link": "https://br.ign.com/final-fantasy-vii-revelation/158845/o-que-esperar-do-playstation-em-2027",
-    "image": "https://sm.ign.com/ign_br/feature/w/what-to-ex/what-to-expect-from-playstation-in-2027_bhym.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -152,6 +228,20 @@
         "url": "https://meups.com.br/noticias/final-fantasy-tactics-novidades-em-2027"
       }
     ]
+  },
+  {
+    "id": 9680,
+    "title": "LEGO explica detalhe de Doom em Vingadores: Doomsday",
+    "excerpt": "Não é à toa que “Vingadores: Offscreen Saga” se tornou no nome usado por parte dos fãs da Marvel Studios quando falam de “Vingadores: Doomsday”.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-29T10:12:00.000Z",
+    "link": "https://www.eurogamer.pt/lego-explica-detalhe-de-doom-em-vingadores-doomsday",
+    "image": "https://assetsio.gnwcdn.com/doctor-doom.webp?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 9629,
@@ -881,20 +971,6 @@
     "has_gallery": false
   },
   {
-    "id": 9192,
-    "title": "PlayStation Blog: como os jogos indies modernos resgatam a era original do PlayStation",
-    "excerpt": "O texto abaixo foi publicado no PlayStation. Blog brasileiro. Quando o PlayStation surgiu no mundo do entretenimento, os visuais dos videogames mudaram para sempre. É claro que avançamos muito desde os anos 1990.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T16:48:32.000Z",
-    "link": "https://psxbrasil.com.br/playstation-blog-como-os-jogos-indies-modernos-resgatam-a-era-original-do-playstation",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/55698801208_ee1dec724e_4k-scaled.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 9183,
     "title": "Sony tira do YouTube filme de IA de 103 minutos de Kimetsu no Yaiba",
     "excerpt": "Um filme de IA de 103 minutos baseado em Kimetsu no Yaiba foi removido do YouTube após um pedido de direitos autorais feito pela Sony Music Entertainment (Japan) Inc.",
@@ -1225,7 +1301,13 @@
     "image": "https://sm.ign.com/ign_br/feature/w/what-to-ex/what-to-expect-from-xbox-in-2027_6j44.jpg",
     "has_body": false,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "IGN Brasil",
+        "url": "https://br.ign.com/final-fantasy-vii-revelation/158845/o-que-esperar-do-playstation-em-2027"
+      }
+    ]
   },
   {
     "id": 9105,
@@ -3278,76 +3360,6 @@
     "published_at": "2026-12-26T01:41:12.000Z",
     "link": "https://criticalhits.com.br/games/sanctuary-of-small-things-mistura-pokemon-e-animal-crossing-em-demo-gratis",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/sanctuary-of-small-things-mistura-pokemon-e-animal-crossing-em-demo-gratis-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7602,
-    "title": "Blizzard quer surpreender jogadores de Overwatch em 2027",
-    "excerpt": "Overwatch em 2027 deve ter novidades planejadas para surpreender o público, sem abandonar o foco competitivo.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T00:37:59.000Z",
-    "link": "https://criticalhits.com.br/games/blizzard-quer-surpreender-jogadores-de-overwatch-em-2027",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/blizzard-quer-surpreender-jogadores-de-overwatch-em-2027-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7603,
-    "title": "Coleção 30 anos em oferta! Blister Duplo aparece em menor preço histórico na loja oficial Pokémon TCG na Amazon",
-    "excerpt": "Um Pikachu raro em cada booster, cartas laminadas e clássicos de volta: a festa de três décadas cabe em um kit com moeda.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-26T00:10:49.000Z",
-    "link": "https://br.ign.com/descontos/158812/colecao-30-anos-em-oferta-blister-duplo-aparece-em-menor-preco-historico-na-loja-oficial-pokemon-tcg",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/ign-5_dn42.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7600,
-    "title": "As 9 Raças de Hyrule em The Legend of Zelda do Mais Fraco ao Mais Forte",
-    "excerpt": "O trailer do filme de The Legend of Zelda apresenta diferentes raças de Hyrule, e as habilidades vistas nos jogos ajudam a comparar a força de cada uma.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-26T00:04:29.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/as-9-racas-de-hyrule-em-the-legend-of-zelda-do-mais-fraco-ao-mais-forte",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-9-racas-de-hyrule-em-the-legend-of-zelda-do-mais-fraco-ao-mais-forte-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7593,
-    "title": "CEO da CyberConnect2 desmente rumor sobre jogo de Chainsaw Man",
-    "excerpt": "A possibilidade de um jogo de Chainsaw Man desenvolvido pela CyberConnect2 foi negada por Hiroshi Matsuyama, presidente e CEO do estúdio japonês.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-25T23:08:51.000Z",
-    "link": "https://criticalhits.com.br/games/ceo-da-cyberconnect2-desmente-rumor-sobre-jogo-de-chainsaw-man",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ceo-da-cyberconnect2-desmente-rumor-sobre-jogo-de-chainsaw-man-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7592,
-    "title": "Deathloop está gratuito no PC até amanhã",
-    "excerpt": "Deathloop está gratuito para PC na Epic Games Store. A oferta acaba amanhã, 26 de dezembro de 2026. Depois o jogo regressa ao preço normal de 59,99 euros.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-25T21:55:10.000Z",
-    "link": "https://www.eurogamer.pt/deathloop-esta-gratuito-no-pc-ate-amanha",
-    "image": "https://assetsio.gnwcdn.com/Deathloop-xbox.png?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
