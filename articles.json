@@ -1,5 +1,90 @@
 [
   {
+    "id": 9809,
+    "title": "GTA VI teve média de 17,4 milhões de jogadores ativos no PS5 no Natal",
+    "excerpt": "Somando usuários ativos no PlayStation e Xbox, GTA VI bateu 22,8 milhões de jogadores no Natal",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T20:01:31.000Z",
+    "link": "https://meups.com.br/noticias/gta-vi-media-17-milhoes-de-jogadores-ativos-ps5-natal",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/Infografico-de-usuarios-ativos-em-jogos-no-Natal.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9810,
+    "title": "Marvel revela quando se passa o fim de Demolidor: Renascido",
+    "excerpt": "Disney confirmou em qual ponto da cronologia do MCU a última temporada acontece. A resposta muda...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-29T20:00:00.000Z",
+    "link": "https://www.einerd.com/demolidor-renascido-3-temporada-antes-doutor-destino",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/03/Demolidor-Homem-Aranha.jpeg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9811,
+    "title": "Marvel Studios está trabalhando em um \"Mapa do Cânone\" para que roteiristas utilizem durante a criação de novas histórias",
+    "excerpt": "Tecnologia poderá ser utilizada para consultar todos os mínimos detalhes dos filmes da Marvel O Marvel Studios está trabalhando em uma nova ferramenta tecnológica chamada \"Mapa do Cânone\", que permitirá aos roteiristas.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-29T19:57:40.000Z",
+    "link": "https://br.ign.com/avengers-doomsday/158886/marvel-studios-esta-trabalhando-em-um-mapa-do-canone-para-que-roteiristas-utilizem-durante-a-criacao",
+    "image": "https://sm.ign.com/ign_br/news/k/kevin-feig/kevin-feige-says-marvel-studios-is-working-on-new-tech-calle_ts46.jpg",
+    "has_body": false,
+    "video_id": "AYJb2HVLPHY",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9812,
+    "title": "Heaven Incremental – Códigos (Dezembro 2026)",
+    "excerpt": "Em Heaven Incremental, você coleta almas e sobe escadas para provar seu valor e voltar aos portões celestiais. Os códigos oferecem bônus de sorte e outros itens grátis, como Title Luck para um giro.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T19:56:24.000Z",
+    "link": "https://criticalhits.com.br/dicas/heaven-incremental-codigos-dezembro-2026",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/1798573967724.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9813,
+    "title": "Moped Drag – Códigos (Dezembro 2026)",
+    "excerpt": "Moped Drag é um simulador de veículos no Roblox em que você disputa corridas e faz manobras com ciclomotores.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T19:56:11.000Z",
+    "link": "https://criticalhits.com.br/dicas/moped-drag-codigos-dezembro-2026",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/1798573942181.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9814,
+    "title": "Pull a Seed – Códigos (Dezembro 2026)",
+    "excerpt": "Pull a Seed é um jogo de tycoon no Roblox em que você retira sementes do solo e descobre plantas raras.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T19:55:59.000Z",
+    "link": "https://criticalhits.com.br/dicas/pull-a-seed-codigos-dezembro-2026",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/1798573909134.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9797,
     "title": "Capcom aponta testes de PRAGMATA como parte do sucesso do jogo",
     "excerpt": "Os testes de PRAGMATA foram importantes para ajustar a jogabilidade antes do lançamento, segundo Naoto Oyama, produtor do jogo.",
@@ -53,21 +138,13 @@
     "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/ator-processa-rockstar-aparencia-boobie-ike-gta-6-2-1024x576.webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9801,
-    "title": "Sony atualiza política de privacidade do PlayStation para treinar IA com dados pessoais dos usuários",
-    "excerpt": "Alguns jogadores só receberam o aviso quase três meses após a mudança.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T19:08:46.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/sony-playstation-dados-jogadores-ia",
-    "image": "https://static.invenglobal.com/upload/image/2026/12/24/i1798151076042710.jpeg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/ator-procssa-gta-vi"
+      }
+    ]
   },
   {
     "id": 9791,
@@ -363,21 +440,6 @@
     "has_gallery": false
   },
   {
-    "id": 9806,
-    "title": "Trailer resume trilogia Final Fantasy VII Remake e traz cenas inéditas de Revelation",
-    "excerpt": "Conteúdo traz cenas de gameplay inéditas de Final Fantasy VII Revelation",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-29T16:41:34.000Z",
-    "link": "https://meups.com.br/noticias/trailer-resume-trilogia-final-fantasy-vii-remake-cenas-revelation",
-    "image": "https://i.ytimg.com/vi/2RBJOTo5otQ/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "2RBJOTo5otQ",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 9770,
     "title": "Steam divulga os jogos mais vendidos da semana no PC; veja o ranking",
     "excerpt": "Red Dead Redemption 2, EA Sports FC 27 e Grand Theft Auto V Enhanced são alguns jogos entre os mais vendidos da semana na Steam",
@@ -528,20 +590,6 @@
         "url": "https://www.adrenaline.com.br/games/pc-games/jogao-alien-isolation-de-graca-hoje-resgate-agora"
       }
     ]
-  },
-  {
-    "id": 9808,
-    "title": "Mobile Suit Gundam: Battle Operation 2 será desativado; receberá versão offline",
-    "excerpt": "A Bandai Namco anunciou que Mobile Suit Gundam: Battle Operation 2 terá seus servidores desativados no outono brasileiro de 2027 (em algum momento entre março e junho).",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T15:58:36.000Z",
-    "link": "https://psxbrasil.com.br/mobile-suit-gundam-battle-operation-2-sera-desativado-recebera-versao-offline",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/Gundam.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 9739,
@@ -1207,20 +1255,6 @@
     "has_gallery": false
   },
   {
-    "id": 9376,
-    "title": "GTA VI: ator processa Rockstar por suposto uso indevido de imagem",
-    "excerpt": "Ator George Anthony Richardson processa a Rockstar Games por suposto uso indevido de sua imagem na criação de Boobie Ike em GTA VI.",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T02:51:16.000Z",
-    "link": "https://meups.com.br/noticias/ator-procssa-gta-vi",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/boobie-gta-vi.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Filmes",
     "excerpt": "O diretor de A Bruxa e O Farol afirmou que não conhece os universos dos jogos da FromSoftware e que se sentiria um impostor adaptando qualquer um deles. Para Eggers, existem pessoas melhores para comandar essas adaptações.",
     "has_body": true,
@@ -1455,7 +1489,7 @@
     "published_at": "2026-12-28T21:30:00.000Z",
     "link": "https://canaltech.com.br/games/comprou-um-playstation-5-novo-nao-jogue-a-caixa-fora",
     "image": "https://tl.ctcdn.com.br/X27Qh2LV3ZGt7jj77tlKd0s24B4=/1200x675/smart/filters:format(webp):quality(85)/97a2f10e-0a4c-41d6-8575-cc9c2613b81e.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -1951,6 +1985,10 @@
       {
         "source": "IGN Brasil",
         "url": "https://br.ign.com/playstation-5-2/158853/atualizacao-da-politica-de-privacidade-do-playstation-permite-que-a-sony-desenvolva-e-treine-ia-com"
+      },
+      {
+        "source": "GameVicio",
+        "url": "https://www.gamevicio.com/noticias/2026/12/sony-playstation-dados-jogadores-ia"
       }
     ]
   },
@@ -3411,46 +3449,6 @@
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 8258,
-    "title": "GTA 6 – Localização de Todos os Carros à Prova de Balas",
-    "excerpt": "Em GTA 6, você pode encontrar quatro carros à prova de balas em diferentes pontos de Leonida, mas cada um protege partes diferentes do veículo.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T06:52:11.000Z",
-    "link": "https://criticalhits.com.br/dicas/gta-6-localizacao-de-todos-os-carros-a-prova-de-balas",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gta-6-localizacao-de-todos-os-carros-a-prova-de-balas-featured-scaled.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/dicas/gta-6-concessionarias-e-carros-disponiveis"
-      }
-    ]
-  },
-  {
-    "id": 8190,
-    "title": "Anime Slayers – Códigos (Dezembro 2026)",
-    "excerpt": "Em Anime Slayers, montar uma equipe forte exige invocações, melhorias e ajustes de atributos.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T04:47:54.000Z",
-    "link": "https://criticalhits.com.br/dicas/anime-slayers-codigos-dezembro-2026",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/anime-slayers-codigos-dezembro-2026-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/dicas/knife-for-animals-codigos-dezembro-2026"
-      }
-    ]
   },
   {
     "category": "Games",
