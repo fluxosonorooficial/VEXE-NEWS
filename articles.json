@@ -1,5 +1,61 @@
 [
   {
+    "category": "Games",
+    "excerpt": "O estúdio de Marbles on Stream afirmou que seguirá usando ferramentas de inteligência artificial mesmo depois de streamers anunciarem boicote e de as avaliações recentes do jogo caírem na Steam. A polêmica começou com o aviso de uso de IA generativa na página do jogo.",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1170970/header.jpg",
+    "link": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
+    "title": "Criador de Marbles on Stream diz que não vai abandonar IA após boicote na Twitch e avaliações negativas na Steam",
+    "id": 9781,
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-29T18:13:21Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9782,
+    "title": "8BitDo marca apresentação de controle ABXY alternável para 4 de janeiro",
+    "excerpt": "A 8BitDo vai apresentar um controle ABXY alternável em 4 de janeiro de 2027, às 13h, no horário de Brasília.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T18:10:27.000Z",
+    "link": "https://criticalhits.com.br/tech/8bitdo-marca-apresentacao-de-controle-abxy-alternavel-para-4-de-janeiro",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/8bitdo-marca-apresentacao-de-controle-abxy-alternavel-para-4-de-janeiro-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9783,
+    "title": "Godzilla e Kong: Supernova revela visuais de SpaceGodzilla e outros kaiju",
+    "excerpt": "Os visuais de SpaceGodzilla e de outros kaiju de Godzilla e Kong: Supernova apareceram em colecionáveis ligados ao filme.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-29T18:09:51.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/godzilla-e-kong-supernova-revela-visuais-de-spacegodzilla-e-outros-kaiju",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/godzilla-e-kong-supernova-revela-visuais-de-spacegodzilla-e-outros-kaiju-featured.png",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9784,
+    "title": "Ayaneo Pocket Play ressurge com novo trailer depois de um ano desaparecido",
+    "excerpt": "Primeiro celular da Ayaneo é quase um \"sucessor espiritual\" do Xperia Play",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Trailers",
+    "published_at": "2026-12-29T18:02:37.000Z",
+    "link": "https://www.adrenaline.com.br/mobile/ayaneo-pocket-play-ressurge-com-novo-trailer-depois-de-um-ano-desaparecido",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/ayaneo-pocket-play-celular-jogos-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9772,
     "title": "Reincarnated as a Sword terá 3ª temporada em produção",
     "excerpt": "Reincarnated as a Sword já está em produção para sua terceira temporada.",
@@ -39,7 +95,17 @@
     "image": "https://flowgames.gg/wp-content/uploads/2025/06/image-11.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/diretor-de-final-fantasy-tactics-fala-em-novidades-para-2027"
+      },
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/final-fantasy-tactics-novidades-em-2027"
+      }
+    ]
   },
   {
     "id": 9759,
@@ -122,6 +188,21 @@
     "link": "https://www.eurogamer.pt/oferece-jogos-a-quem-paga-impostos",
     "image": "https://assetsio.gnwcdn.com/ss_92c997e731c8dd59124c14b4bfbaf45ff50a2711.1920x1080.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9790,
+    "title": "Trailer resume trilogia Final Fantasy VII Remake e traz cenas inéditas de Revelation",
+    "excerpt": "Conteúdo traz cenas de gameplay inéditas de Final Fantasy VII Revelation",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Trailers",
+    "published_at": "2026-12-29T16:41:34.000Z",
+    "link": "https://meups.com.br/noticias/trailer-resume-trilogia-final-fantasy-vii-remake-cenas-revelation",
+    "image": "https://i.ytimg.com/vi/2RBJOTo5otQ/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "2RBJOTo5otQ",
     "has_summary": true,
     "has_gallery": false
   },
@@ -276,20 +357,6 @@
         "url": "https://www.adrenaline.com.br/games/pc-games/jogao-alien-isolation-de-graca-hoje-resgate-agora"
       }
     ]
-  },
-  {
-    "id": 9780,
-    "title": "Mobile Suit Gundam: Battle Operation 2 será desativado; receberá versão offline",
-    "excerpt": "A Bandai Namco anunciou que Mobile Suit Gundam: Battle Operation 2 terá seus servidores desativados no outono brasileiro de 2027 (em algum momento entre março e junho).",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T15:58:36.000Z",
-    "link": "https://psxbrasil.com.br/mobile-suit-gundam-battle-operation-2-sera-desativado-recebera-versao-offline",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/Gundam.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 9739,
@@ -895,26 +962,6 @@
       {
         "source": "Eurogamer PT",
         "url": "https://www.eurogamer.pt/lego-explica-detalhe-de-doom-em-vingadores-doomsday"
-      }
-    ]
-  },
-  {
-    "id": 9643,
-    "title": "Diretor de Final Fantasy Tactics fala em novidades para 2027",
-    "excerpt": "Final Fantasy Tactics: The Ivalice Chronicles chegou em 2025, para ressuscitar uma adorada série japonesa que deixou os seus devotos fãs à espera de novidades durante mais de uma década.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T10:21:40.000Z",
-    "link": "https://www.eurogamer.pt/diretor-de-final-fantasy-tactics-fala-em-novidades-para-2027",
-    "image": "https://assetsio.gnwcdn.com/Final_fantasy_tactics_ivalice_chronicles_key_art.webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "MeuPS",
-        "url": "https://meups.com.br/noticias/final-fantasy-tactics-novidades-em-2027"
       }
     ]
   },
@@ -2394,7 +2441,7 @@
     "published_at": "2026-12-28T01:39:08.000Z",
     "link": "https://criticalhits.com.br/games/gta-online-traz-de-volta-tiroteio-de-weazel-plaza-inspirado-em-duro-de-matar",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gta-online-traz-de-volta-tiroteio-de-weazel-plaza-inspirado-em-duro-de-matar-featured.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3398,40 +3445,6 @@
     "link": "https://criticalhits.com.br/anime/kokushibo-vai-usar-a-respiracao-da-lua-em-demon-slayer-castelo-infinito-2",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/kokushibo-vai-usar-a-respiracao-da-lua-em-demon-slayer-castelo-infinito-2-featured.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8396,
-    "title": "Jogo de aventura para PC de graça neste fim de semana – resgate em sua conta!",
-    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na GOG e resgate-o para a sua conta até o dia 28 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T20:02:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-de-aventura-para-pc-de-graca-neste-fim-de-semana-resgate-em-sua-conta",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/memoria-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Adrenaline",
-        "url": "https://www.adrenaline.com.br/games/pc-games/jogo-de-aventura-ritmica-de-graca-hoje-resgate-agora"
-      }
-    ]
-  },
-  {
-    "id": 7951,
-    "title": "Marvel veste seus heróis com moda de inverno em 20 capas",
-    "excerpt": "Coleção Street-Verse Winter, assinada por Inhyuk Lee, chega às lojas dos Estados Unidos em fevereiro de...",
-    "source": "EiNerd",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-26T20:00:00.000Z",
-    "link": "https://www.einerd.com/capas-variantes-street-verse-winter-marvel",
-    "image": "https://www.einerd.com/wp-content/uploads/2026/12/marvel-comics-heroes-bundle-up-in-style-for-inhyuk-lees-new-street-verse-winter-variant-covers-ab231698.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
