@@ -1,5 +1,103 @@
 [
   {
+    "category": "Games",
+    "excerpt": "Clipes atribuídos a uma versão antiga de Pokémon Winds and Waves voltaram a circular e levantaram discussão sobre como serão as batalhas. O material não foi confirmado pela Nintendo nem pela Game Freak.",
+    "image": "https://assetsio.gnwcdn.com/PokemonWindsWaves_20.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "link": "https://www.ign.com/articles/pokemon-winds-and-waves-gameplay-leak-controversy",
+    "title": "[rumor] Vazamento de Pokémon Winds and Waves reacende debate sobre o sistema de combate",
+    "id": 9690,
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-29T14:13:39Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "category": "Filmes",
+    "excerpt": "Cailee Spaeny contou que não conhecia Elden Ring antes de entrar para o filme e descreveu o mundo do jogo como estranho e fascinante. Para ela, a adaptação de Alex Garland deve ter um clima \"lynchiano\".",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/library_hero.jpg",
+    "link": "https://www.ign.com/articles/cailee-spaeny-calls-elden-ring-movie-lynchian",
+    "title": "Atriz do filme de Elden Ring diz que adaptação terá clima \"lynchiano\" e compara jogo a pintura de Bosch",
+    "id": 9691,
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-29T14:13:39Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9693,
+    "title": "Steam Next Fest volta em junho após cancelamento da edição de fevereiro",
+    "excerpt": "A Valve promete facilitar a descoberta de novos jogos entre milhares de demos.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T14:10:24.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/steam-next-fest-junho-2027",
+    "image": "https://clan.fastly.steamstatic.com/images/39049601/81d93093d8d2747d39ad40fa1d4a1cfe36032e86.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9694,
+    "title": "Futuro patch de GTA VI pode corrigir uma das maiores reclamações dos fãs",
+    "excerpt": "Segundo o dataminer Tex2, Rockstar estaria preparando update para reduzir o uso de \"vinheta\" na imagem da tela",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T14:07:46.000Z",
+    "link": "https://meups.com.br/noticias/patch-de-gta-vi-corrigir-maior-reclamacoes-fas",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/GTA-VI-17.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9695,
+    "title": "Moore Threads apresenta MTAGR, tecnologia própria para competir com o DLSS",
+    "excerpt": "Moore Threads promete mais qualidade de imagem com recurso próprio de upscale, compatível com Windows e Linux",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T14:01:10.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/moore-threads-apresenta-mtagr-tecnologia-propria-para-competir-com-o-dlss",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/moore-threads-mtagr-upscale-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9696,
+    "title": "Baldur’s Gate 3 ajudou a valorizar jogos focados em narrativa, diz atriz",
+    "excerpt": "O sucesso de Baldur’s Gate 3 pode ter influenciado a maneira como a indústria dos games enxerga experiências focadas em narrativa?",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T14:00:57.000Z",
+    "link": "https://meups.com.br/noticias/baldurs-gate-3-ajudou-a-valorizar-jogos-focados-em-narrativa-diz-atriz",
+    "image": "https://meups.com.br/wp-content/uploads/2024/11/Baldurs-Gate-3.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9697,
+    "title": "Shawn Layden diz que “todos os caminhos levam a Miyamoto” ao comemorar prêmio do D. I. C. E.",
+    "excerpt": "Shigeru Miyamoto será o primeiro homenageado com o D. I. C. E. Legend Award, e Shawn Layden comemorou a escolha durante sua participação no podcast Kit & Krysta.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T13:53:50.000Z",
+    "link": "https://criticalhits.com.br/games/shawn-layden-diz-que-todos-os-caminhos-levam-a-miyamoto-ao-comemorar-premio-do-d-i-c-e",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/shigeru-miyamoto-sera-o-primeiro-a-receber-o-d-i-c-e-legend-award-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9681,
     "title": "Ex-presidente da PlayStation elogia Miyamoto como primeiro vencedor do D. I. C. E. Legend Award",
     "excerpt": "Segundo Shawn Layden, “nos videogames, todos os caminhos levam a Miyamoto ou partem dele”",
@@ -72,6 +170,20 @@
     "has_gallery": false
   },
   {
+    "id": 9702,
+    "title": "Jogos da Bandai Namco em oferta na Nuuvem com até 90% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-29T12:40:22.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-bandai-namco-em-oferta-na-nuuvem-com-ate-90-de-desconto-9",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/06/dragon-ball-sparking-zero-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9678,
     "title": "Ferramenta resgata jogos grátis na Steam e Epic, mas gera desconfiança",
     "excerpt": "Ferramenta resgata jogos grátis na Steam e Epic, mas gera desconfiança Epic Games é conhecida por ofertar jogos gratuitos com certa frequência, principalmente em dezembro.",
@@ -95,6 +207,20 @@
     "published_at": "2026-12-29T12:34:54.000Z",
     "link": "https://br.ign.com/descontos/158867/pc-ou-console-fervendo-veja-como-proteger-seu-setup-durante-o-verao",
     "image": "https://sm.ign.com/ign_br/screenshot/default/shutterstock-2490148231_u1sn.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9703,
+    "title": "Top Anime Like Demon Slayer: Kimetsu no Yaiba",
+    "excerpt": "Confira a matéria completa na fonte original, o link está no final desta página.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-29T12:33:44.000Z",
+    "link": "https://br.ign.com/gallery/158871/top-anime-like-demon-slayer-kimetsu-no-yaiba",
+    "image": "https://sm.ign.com/ign_br/gallery/t/top-anime-/top-anime-like-demon-slayer-kimetsu-no-yaiba_xk84.jpg",
     "has_body": false,
     "has_summary": true,
     "has_gallery": false
@@ -125,7 +251,13 @@
     "image": "https://meups.com.br/wp-content/uploads/2025/05/SILENT-HILL-F.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/produtor-de-silent-hill-diz-que-entramos-na-proxima-fase-de-lancamentos-da-serie"
+      }
+    ]
   },
   {
     "category": "Games",
@@ -325,20 +457,6 @@
     "published_at": "2026-12-29T04:05:41.000Z",
     "link": "https://psxbrasil.com.br/final-fantasy-tactics-the-ivalice-chronicles-recebera-novo-conteudo-em-2027",
     "image": "https://psxbrasil.com.br/wp-content/uploads/2025/06/Final-Fantasy-Tactics-The-Ivalice-Chronicles_2025_06-04-25_035.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9399,
-    "title": "Produtor de Silent Hill diz que entramos na próxima fase de lançamentos da série",
-    "excerpt": "O produtor de Silent Hill, Motoi Okamoto, afirma que a série está longe de terminar e que a equipe já está avançando para a segunda e a terceira levas de lançamentos de jogos.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Lançamentos",
-    "published_at": "2026-12-29T03:51:12.000Z",
-    "link": "https://psxbrasil.com.br/produtor-de-silent-hill-diz-que-entramos-na-proxima-fase-de-lancamentos-da-serie",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/06/Silent-Hill-Bloober-Ann_06-12-25-1024x576.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3253,34 +3371,6 @@
     "has_gallery": false
   },
   {
-    "id": 7750,
-    "title": "5 Mentores de Anime Que Viram Vilões",
-    "excerpt": "De rivalidades esportivas a planos para remodelar o mundo, estes cinco animes mostram como a relação entre mestre e aluno pode se transformar em conflito.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-26T08:25:01.000Z",
-    "link": "https://criticalhits.com.br/anime/5-mentores-de-anime-que-viram-viloes",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/5-mentores-de-anime-que-viram-viloes-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7733,
-    "title": "Gege Akutami gostaria que outro artista desenhasse mangá da era Heian",
-    "excerpt": "Gege Akutami demonstrou interesse em um mangá da era Heian dentro do universo de Jujutsu Kaisen, mas não pretende desenhá-lo pessoalmente.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-26T07:31:39.000Z",
-    "link": "https://criticalhits.com.br/anime/gege-akutami-gostaria-que-outro-artista-desenhasse-manga-da-era-heian",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gege-akutami-gostaria-que-outro-artista-desenhasse-manga-da-era-heian-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Games",
     "excerpt": "O jogo de luta da Project Lumina tinha passado de 700 mil unidades em 16 de dezembro. Pouco mais de uma semana depois, o total mundial já superou 800 mil.",
     "has_body": true,
@@ -3293,68 +3383,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Melty Blood: Type Lumina passa de 800 mil cópias e soma 100 mil em pouco mais de uma semana"
-  },
-  {
-    "id": 7698,
-    "title": "As 4 Casas de Hogwarts e os Valores que Cada Uma Representa",
-    "excerpt": "As casas de Hogwarts organizam os estudantes da escola de magia em quatro grupos, cada um associado a qualidades diferentes: coragem, ambição, lealdade e curiosidade.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-26T05:36:50.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/as-4-casas-de-hogwarts-e-os-valores-que-cada-uma-representa",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-4-casas-de-hogwarts-e-os-valores-que-cada-uma-representa-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7675,
-    "title": "Os 49 Animes que Estreiam nos Primeiros 10 Dias de 2027 e Onde Assistir",
-    "excerpt": "Os animes de janeiro de 2027 incluem estreias e novas temporadas previstas entre os dias 1º e 10, com lançamentos na Crunchyroll e na Netflix.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-26T04:36:49.000Z",
-    "link": "https://criticalhits.com.br/anime/os-49-animes-que-estreiam-nos-primeiros-10-dias-de-2027-e-onde-assistir",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/mashle-divulga-trailer-da-terceira-temporada-com-musicas-ineditas-featured.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/anime/10-animes-de-shonen-jump-com-estreia-prevista-para-2027"
-      }
-    ]
-  },
-  {
-    "id": 7663,
-    "title": "Desenvolvedores japoneses comentam suas ambições para 2027 à Famitsu",
-    "excerpt": "Da mesma forma que acontece todos os anos, a Famitsu publicou a sua já tradicional leva de entrevistas anuais com desenvolvedores japoneses de final de ano. Confira abaixo os comentários mais relevantes (via Gematsu).",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T03:53:15.000Z",
-    "link": "https://psxbrasil.com.br/desenvolvedores-japoneses-comentam-suas-ambicoes-para-2027-a-famitsu",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/Famitsu-Creator-Interviews-2027_12-25-26.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7639,
-    "title": "11 Continuações de Anime Para Assistir na Temporada de Inverno de 2027",
-    "excerpt": "Onze continuações de anime chegam entre 5 e 18 de janeiro de 2027, com novas temporadas de séries como SAKAMOTO DAYS, Mashle: Magia e Músculos e One-Punch Man.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-26T02:36:47.000Z",
-    "link": "https://criticalhits.com.br/anime/11-continuacoes-de-anime-para-assistir-na-temporada-de-inverno-de-2027",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/sakamoto-days-marca-estreia-da-2a-temporada-para-18-de-janeiro-de-2027-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Lançamentos",
