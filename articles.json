@@ -1,5 +1,19 @@
 [
   {
+    "id": 9410,
+    "title": "Final Fantasy Tactics: The Ivalice Chronicles receberá novo conteúdo em 2027",
+    "excerpt": "O diretor de Final Fantasy Tactics: The Ivalice Chronicles, Kazutoyo Maehiro, afirmou que novos conteúdos do jogo serão revelados em 2027.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T04:05:41.000Z",
+    "link": "https://psxbrasil.com.br/final-fantasy-tactics-the-ivalice-chronicles-recebera-novo-conteudo-em-2027",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/06/Final-Fantasy-Tactics-The-Ivalice-Chronicles_2025_06-04-25_035.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9399,
     "title": "Produtor de Silent Hill diz que entramos na próxima fase de lançamentos da série",
     "excerpt": "O produtor de Silent Hill, Motoi Okamoto, afirma que a série está longe de terminar e que a equipe já está avançando para a segunda e a terceira levas de lançamentos de jogos.",
@@ -463,20 +477,6 @@
     "has_gallery": false
   },
   {
-    "id": 9409,
-    "title": "Atualização da Política de Privacidade do PlayStation permite que a Sony desenvolva e treine IA com informações pessoais dos usuários",
-    "excerpt": "Mais uma mudança antes do fim do ano A PlayStation acaba de notificar os usuários sobre uma atualização em sua política de privacidade que permite à Sony utilizar suas informações pessoais para o \"desenvolvimento e.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T18:51:25.000Z",
-    "link": "https://br.ign.com/playstation-5-2/158853/atualizacao-da-politica-de-privacidade-do-playstation-permite-que-a-sony-desenvolva-e-treine-ia-com",
-    "image": "https://sm.ign.com/ign_br/news/p/playstatio/playstation-privacy-policy-update-allows-sony-to-develop-and_q6x7.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 9231,
     "title": "PS5 Digital Console 30th Anniversary Limited Edition",
     "excerpt": "Confira a matéria completa na fonte original, o link está no final desta página.",
@@ -669,6 +669,21 @@
         "url": "https://criticalhits.com.br/games/nintendo-switch-2-desbloqueado-roda-dark-souls-iii-pelo-steamgrator"
       }
     ]
+  },
+  {
+    "id": 9421,
+    "title": "Project Revenant recebe demo para PS5; já disponível na PS Store",
+    "excerpt": "Demo pode ser baixada gratuitamente na PlayStation Store",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T17:00:55.000Z",
+    "link": "https://meups.com.br/noticias/project-revenant-recebe-demo-ps5-disponivel-ps-store",
+    "image": "https://i.ytimg.com/vi/FSA0Kohgbcs/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "FSA0Kohgbcs",
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 9191,
@@ -3327,20 +3342,6 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/homem-formiga-pode-ter-deixado-uma-rota-de-fuga-para-cassie-em-doutor-destino",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/homem-formiga-pode-ter-deixado-uma-rota-de-fuga-para-cassie-em-doutor-destino-featured.webp",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7562,
-    "title": "Para Denis Villeneuve, os livros de Duna são uma “obra-prima” por causa de seu herói imperfeito; por isso, os filmes devem surpreender e desafiar da mesma forma",
-    "excerpt": "O diretor explicou por que, na sua opinião, a jornada de Paul é tão emocionante",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-25T17:03:21.000Z",
-    "link": "https://br.ign.com/duna-parte-3/158761/para-denis-villeneuve-os-livros-de-duna-sao-uma-obra-prima-por-causa-de-seu-heroi-imperfeito-por-iss",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/blob_9uyb.png",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
