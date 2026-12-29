@@ -1,5 +1,33 @@
 [
   {
+    "id": 9340,
+    "title": "Project Tournament lança remake gratuito de Unreal Tournament 99",
+    "excerpt": "Unreal Tournament 99 ganhou uma recriação gratuita que pode ser jogada diretamente no navegador. A beta pública de Project Tournament já está disponível; o projeto é desenvolvido pela Trygentic, estúdio fundado pelos.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-29T01:39:57.000Z",
+    "link": "https://criticalhits.com.br/games/project-tournament-lanca-remake-gratuito-de-unreal-tournament-99",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/project-tournament-lanca-remake-gratuito-de-unreal-tournament-99-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9341,
+    "title": "Doombots cortados de Vingadores surgem em foto de bastidores",
+    "excerpt": "Registro teria sido publicado por um dublê da produção e apagado pouco depois. Robôs do Doutor...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-29T01:10:00.000Z",
+    "link": "https://www.einerd.com/doombots-cortados-vingadores-doutor-destino-foto",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/07/vingadores-doutor-destino-imagem-e1784563271627.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9329,
     "title": "Ghost of Yotei ganha versão não oficial para PC com DLSS, Ray Tracing e Frame Generation",
     "excerpt": "Modder lançou um port não oficial de Ghost of Yotei para PC via KytyPS5 no GitHub, com DLSS, ray tracing e patch de 60 FPS em fase inicial!",
@@ -393,20 +421,6 @@
     "has_gallery": false
   },
   {
-    "id": 9339,
-    "title": "Atualização da Política de Privacidade do PlayStation permite que a Sony desenvolva e treine IA com informações pessoais dos usuários",
-    "excerpt": "Mais uma mudança antes do fim do ano A PlayStation acaba de notificar os usuários sobre uma atualização em sua política de privacidade que permite à Sony utilizar suas informações pessoais para o \"desenvolvimento e.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T18:51:25.000Z",
-    "link": "https://br.ign.com/playstation-5-2/158853/atualizacao-da-politica-de-privacidade-do-playstation-permite-que-a-sony-desenvolva-e-treine-ia-com",
-    "image": "https://sm.ign.com/ign_br/news/p/playstatio/playstation-privacy-policy-update-allows-sony-to-develop-and_q6x7.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 9231,
     "title": "PS5 Digital Console 30th Anniversary Limited Edition",
     "excerpt": "Confira a matéria completa na fonte original, o link está no final desta página.",
@@ -599,6 +613,21 @@
         "url": "https://criticalhits.com.br/games/nintendo-switch-2-desbloqueado-roda-dark-souls-iii-pelo-steamgrator"
       }
     ]
+  },
+  {
+    "id": 9351,
+    "title": "Project Revenant recebe demo para PS5; já disponível na PS Store",
+    "excerpt": "Demo pode ser baixada gratuitamente na PlayStation Store",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T17:00:55.000Z",
+    "link": "https://meups.com.br/noticias/project-revenant-recebe-demo-ps5-disponivel-ps-store",
+    "image": "https://i.ytimg.com/vi/FSA0Kohgbcs/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "FSA0Kohgbcs",
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 9191,
@@ -3284,7 +3313,7 @@
     "published_at": "2026-12-25T16:53:38.000Z",
     "link": "https://criticalhits.com.br/anime/a-certain-scientific-railgun-f-ganha-teaser-e-mostra-fuga-de-mikoto",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/a-certain-scientific-railgun-f-ganha-teaser-e-mostra-fuga-de-mikoto-featured.png",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3327,34 +3356,6 @@
     "link": "https://canaltech.com.br/games/conquistas-mais-dificeis-dos-videogames",
     "image": "https://tl.ctcdn.com.br/DBc_Ii_-_ckV4BTop97XC2c0A4Y=/1200x675/smart/filters:format(webp):quality(85)/9ca25fad-4fd9-47bc-a2ae-affa3eba75b5.png",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7539,
-    "title": "Dark Souls III recebe mod de path tracing com iluminação renovada",
-    "excerpt": "A iluminação de Dark Souls III ganhou uma reformulação com a chegada do mod de path tracing DS3LE. O criador Ganaboy, também conhecido como rage_vitamins, anunciou a liberação do projeto em publicação no X; o download é.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-25T15:49:58.000Z",
-    "link": "https://criticalhits.com.br/mods/dark-souls-iii-recebe-mod-de-path-tracing-com-iluminacao-renovada",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dark-souls-iii-recebe-mod-de-path-tracing-com-iluminacao-renovada-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7540,
-    "title": "Kurt Russell e Robert Redford concordaram que esta atriz era a melhor desde Marlon Brando",
-    "excerpt": "\"Simplesmente não existe ninguém na indústria que se compare ao seu talento\"",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-25T15:03:22.000Z",
-    "link": "https://br.ign.com/kurt-russell/158755/kurt-russell-e-robert-redford-concordaram-que-esta-atriz-era-a-melhor-desde-marlon-brando",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/blob_yt97.png",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
