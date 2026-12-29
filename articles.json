@@ -1,5 +1,75 @@
 [
   {
+    "id": 9797,
+    "title": "Capcom aponta testes de PRAGMATA como parte do sucesso do jogo",
+    "excerpt": "Os testes de PRAGMATA foram importantes para ajustar a jogabilidade antes do lançamento, segundo Naoto Oyama, produtor do jogo.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T19:50:45.000Z",
+    "link": "https://criticalhits.com.br/games/capcom-aponta-testes-de-pragmata-como-parte-do-sucesso-do-jogo",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/produtor-de-pragmata-destaca-testes-internos-apos-sucesso-do-jogo-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9798,
+    "title": "17 jogos fod@s que você deixou passar em 2026",
+    "excerpt": "O ano de 2026 foi recheado de jogos insanos, mas alguns ficaram esquecidos pelo público! Veja as gemas escondidas",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T19:44:45.000Z",
+    "link": "https://flowgames.gg/17-jogos-fods-que-voce-deixou-passar-em-2026",
+    "image": "https://flowgames.gg/wp-content/uploads/2026/10/image-47.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9799,
+    "title": "Diretor de Kingdom Come 2 mostra RPG de mundo aberto que está criando sozinho com IA",
+    "excerpt": "Daniel Vávra levou apenas três semanas para desenvolver o primeiro protótipo.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T19:33:36.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/daniel-vavra-kingdom-come-2-prototipo-rpg-ia",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/daniel-vavra-rpg-mundo-aberto-ia.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9800,
+    "title": "GTA 6, ator processa Rockstar por suposto uso indevido da sua imagem",
+    "excerpt": "George Richardson alega que a Rockstar usou sua aparência para criar o personagem Boobie Ike.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T19:20:19.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/ator-processa-rockstar-gta-6",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/ator-processa-rockstar-aparencia-boobie-ike-gta-6-2-1024x576.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9801,
+    "title": "Sony atualiza política de privacidade do PlayStation para treinar IA com dados pessoais dos usuários",
+    "excerpt": "Alguns jogadores só receberam o aviso quase três meses após a mudança.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T19:08:46.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/sony-playstation-dados-jogadores-ia",
+    "image": "https://static.invenglobal.com/upload/image/2026/12/24/i1798151076042710.jpeg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9791,
     "title": "Filme live-action de Zelda pode revelar Demise como ameaça além de Ganondorf",
     "excerpt": "A adaptação live-action de The Legend of Zelda pode colocar Link e Zelda diante de uma ameaça além de Ganondorf.",
@@ -25,7 +95,37 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/10/Diretor-de-Metaphor-ReFantazio-ja-prepara-um-novo-projeto-640x400.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-xbox-em-oferta-na-steam-com-ate-90-de-desconto"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-na-virada-nuuvem-cupom"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-ate-88-de-desconto-3"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-playstation-em-oferta-na-nuuvem-aproveite"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-por-menos-de-r-20-ate-90-de-desconto"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-bandai-namco-em-oferta-na-nuuvem-com-ate-90-de-desconto-9"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-por-menos-de-r-25-ate-90-de-desconto"
+      }
+    ]
   },
   {
     "id": 9793,
@@ -263,6 +363,21 @@
     "has_gallery": false
   },
   {
+    "id": 9806,
+    "title": "Trailer resume trilogia Final Fantasy VII Remake e traz cenas inéditas de Revelation",
+    "excerpt": "Conteúdo traz cenas de gameplay inéditas de Final Fantasy VII Revelation",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Trailers",
+    "published_at": "2026-12-29T16:41:34.000Z",
+    "link": "https://meups.com.br/noticias/trailer-resume-trilogia-final-fantasy-vii-remake-cenas-revelation",
+    "image": "https://i.ytimg.com/vi/2RBJOTo5otQ/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "2RBJOTo5otQ",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9770,
     "title": "Steam divulga os jogos mais vendidos da semana no PC; veja o ranking",
     "excerpt": "Red Dead Redemption 2, EA Sports FC 27 e Grand Theft Auto V Enhanced são alguns jogos entre os mais vendidos da semana na Steam",
@@ -413,6 +528,20 @@
         "url": "https://www.adrenaline.com.br/games/pc-games/jogao-alien-isolation-de-graca-hoje-resgate-agora"
       }
     ]
+  },
+  {
+    "id": 9808,
+    "title": "Mobile Suit Gundam: Battle Operation 2 será desativado; receberá versão offline",
+    "excerpt": "A Bandai Namco anunciou que Mobile Suit Gundam: Battle Operation 2 terá seus servidores desativados no outono brasileiro de 2027 (em algum momento entre março e junho).",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T15:58:36.000Z",
+    "link": "https://psxbrasil.com.br/mobile-suit-gundam-battle-operation-2-sera-desativado-recebera-versao-offline",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/Gundam.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 9739,
@@ -3322,131 +3451,6 @@
         "url": "https://criticalhits.com.br/dicas/knife-for-animals-codigos-dezembro-2026"
       }
     ]
-  },
-  {
-    "id": 8198,
-    "title": "PlayStation 5 – Como recuperar saves na nuvem do PS Plus",
-    "excerpt": "Para recuperar saves do PS5 pela nuvem do PS Plus, abra as configurações de dados salvos no console e baixe a cópia do jogo para o aparelho.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T04:47:50.000Z",
-    "link": "https://criticalhits.com.br/dicas/playstation-5-como-recuperar-saves-na-nuvem-do-ps-plus",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/playstation-5-como-recuperar-saves-na-nuvem-do-ps-plus-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8178,
-    "title": "Essa foi a principal consequência da morte de Gojo sobre Yuji em Jujutsu Kaisen",
-    "excerpt": "A morte de Gojo em Jujutsu Kaisen é definitiva, mas o feiticeiro ainda influencia os acontecimentos até o encerramento do mangá.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-27T04:02:18.000Z",
-    "link": "https://criticalhits.com.br/anime/essa-foi-a-principal-consequencia-da-morte-de-gojo-sobre-yuji-em-jujutsu-kaisen",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/morte-de-gojo-em-jujutsu-kaisen-deixa-o-futuro-nas-maos-de-yuji-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8118,
-    "title": "Os 48 Mangás Indicados ao AnimeJapan 2027 Para Virar Anime",
-    "excerpt": "Os 48 mangás indicados ao AnimeJapan 2027 já estão disponíveis para votação na 10ª edição da pesquisa que escolhe obras que o público gostaria de ver adaptadas para anime.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-27T01:57:06.000Z",
-    "link": "https://criticalhits.com.br/anime/os-48-mangas-indicados-ao-animejapan-2027-para-virar-anime",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/1798317833055.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8006,
-    "title": "Jogos da Xbox em oferta na Steam com até 90% de desconto",
-    "excerpt": "Garanta os principais jogos distribuídos pela Xbox Game Studios com desconto na Steam nesta oferta por tempo limitado",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-26T23:30:28.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-xbox-em-oferta-na-steam-com-ate-90-de-desconto",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/01/forza-horizon-6-veja-requisitos-minimos-para-rodar-o-game-no-pc-cover-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Adrenaline",
-        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-na-virada-nuuvem-cupom"
-      },
-      {
-        "source": "Adrenaline",
-        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-ate-88-de-desconto-3"
-      },
-      {
-        "source": "Adrenaline",
-        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-playstation-em-oferta-na-nuuvem-aproveite"
-      },
-      {
-        "source": "Adrenaline",
-        "url": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-por-menos-de-r-20-ate-90-de-desconto"
-      },
-      {
-        "source": "Adrenaline",
-        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-bandai-namco-em-oferta-na-nuuvem-com-ate-90-de-desconto-9"
-      },
-      {
-        "source": "Adrenaline",
-        "url": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-por-menos-de-r-25-ate-90-de-desconto"
-      }
-    ]
-  },
-  {
-    "id": 8031,
-    "title": "Desenvolvedores fazem DOOM 3 rodar a 30 FPS em uma impressora 3D Snapmaker U1",
-    "excerpt": "O firmware alternativo permite rodar jogos diretamente na impressora, sem modificar o hardware.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T23:23:32.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/doom-3-impressora-3d-snapmaker-u1-fluid-firmware",
-    "image": "https://i.ytimg.com/vi/X2s5ylfPK1M/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "X2s5ylfPK1M",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7993,
-    "title": "Quem são as bruxas de Doutor Destino? Russos explicam",
-    "excerpt": "As Três Haazareth terminaram o novo filme dos Vingadores sem mostrar seus rostos. Agora, os diretores...",
-    "source": "EiNerd",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-26T23:00:00.000Z",
-    "link": "https://www.einerd.com/bruxas-doutor-destino-haazareth",
-    "image": "https://www.einerd.com/wp-content/uploads/2026/12/vingadores-bate-recorde-nos-eua.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7982,
-    "title": "O que você está jogando neste fim de semana? #248",
-    "excerpt": "Com o objetivo de interagir mais com os nossos usuários, queremos saber: o que vocês estão jogando neste fim de semana?",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T22:28:05.000Z",
-    "link": "https://psxbrasil.com.br/o-que-voce-esta-jogando-neste-fim-de-semana-248",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/STAR-WARS-Jedi_-Survivor.jpeg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Games",
