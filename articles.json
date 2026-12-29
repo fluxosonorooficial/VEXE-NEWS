@@ -1,20 +1,5 @@
 [
   {
-    "id": 9726,
-    "title": "Epic Games Store libera o seu 13º jogo de Natal grátis",
-    "excerpt": "Veja qual é o novo jogo gratuito liberado pela Epic Games Store no final de ano de 2026",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-29T16:14:55.000Z",
-    "link": "https://flowgames.gg/epic-games-store-libera-o-seu-13o-jogo-natal-gratis",
-    "image": "https://i.ytimg.com/vi/YsEmt5qKvVk/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "YsEmt5qKvVk",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Games",
     "excerpt": "Mallory Wu, intérprete de Andy em GTA 6, contou que o prédio da Rockstar tinha cartazes proibindo qualquer foto.",
     "image": "https://assets-prd.ignimgs.com/2026/12/29/andy-1798551341323.png",
@@ -41,6 +26,21 @@
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
+  },
+  {
+    "category": "Ofertas",
+    "excerpt": "O 14º jogo misterioso da Epic Games Store é The Survivalists, o sandbox de sobrevivência da Team17 no universo de The Escapists. O resgate grátis no PC vai só até quarta-feira, 30 de dezembro, às 13h no horário de Brasília.",
+    "has_body": true,
+    "has_gallery": false,
+    "has_summary": true,
+    "id": 9726,
+    "image": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
+    "link": "https://store.epicgames.com/pt-BR/p/the-survivalists-a43bfc",
+    "published_at": "2026-12-29T16:12:56Z",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "The Survivalists, de R$ 133,90, está grátis na Epic só até quarta (30) às 13h",
+    "video_id": "k0D5z1sqx6k"
   },
   {
     "id": 9727,
@@ -82,7 +82,13 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/epic-games-libera-the-survivalists-gratis-ate-30-de-dezembro-featured.webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/epic-games-libera-two-skateboards-driving-simulator-gratis-ate-10-de-janeiro"
+      }
+    ]
   },
   {
     "id": 9730,
@@ -110,19 +116,43 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/the-survivalists-640x400.webp",
     "has_body": true,
     "has_summary": true,
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogo-monument-valley-3-de-graca-hoje-resgate-agora"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogao-alien-isolation-de-graca-hoje-resgate-agora"
+      }
+    ]
+  },
+  {
+    "id": 9739,
+    "title": "Comiket 109 recebe 140 mil visitantes no primeiro dia em Tóquio",
+    "excerpt": "A edição de inverno do Comiket 109 recebeu cerca de 140 mil visitantes em 29 de dezembro, no Tokyo Big Sight, em Tóquio. O evento vai até 31 de dezembro e voltou a ter três dias pela primeira vez desde 2019.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-29T15:55:45.000Z",
+    "link": "https://criticalhits.com.br/anime/comiket-109-recebe-140-mil-visitantes-no-primeiro-dia-em-toquio",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/comiket-109-recebe-140-mil-visitantes-no-primeiro-dia-em-toquio-featured.png",
+    "has_body": true,
+    "has_summary": true,
     "has_gallery": false
   },
   {
-    "id": 9733,
-    "title": "Mobile Suit Gundam: Battle Operation 2 será desativado; receberá versão offline",
-    "excerpt": "A Bandai Namco anunciou que Mobile Suit Gundam: Battle Operation 2 terá seus servidores desativados no outono brasileiro de 2027 (em algum momento entre março e junho).",
-    "source": "PSX Brasil",
+    "id": 9740,
+    "title": "Mike Forbs se diz o verdadeiro Boobie de GTA VI e rebate processo",
+    "excerpt": "Creditado como Boobie de GTA VI, Mike Forbs respondeu às acusações de George Anthony Richardson contra a Rockstar Games.",
+    "source": "Critical Hits",
     "source_br": true,
     "category": "Games",
-    "published_at": "2026-12-29T15:58:36.000Z",
-    "link": "https://psxbrasil.com.br/mobile-suit-gundam-battle-operation-2-sera-desativado-recebera-versao-offline",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/Gundam.jpg",
-    "has_body": true,
+    "published_at": "2026-12-29T15:54:41.000Z",
+    "link": "https://criticalhits.com.br/games/mike-forbs-se-diz-o-verdadeiro-boobie-de-gta-vi-e-rebate-processo",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/mike-forbs-se-diz-o-verdadeiro-boobie-de-gta-vi-e-rebate-processo-featured.jpg",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -146,6 +176,20 @@
         "url": "https://criticalhits.com.br/games/square-enix-mostra-novas-cenas-de-final-fantasy-vii-revelation-em-trailer-da-saga"
       }
     ]
+  },
+  {
+    "id": 9743,
+    "title": "Jogos para Xbox em oferta por menos de R$ 25; até 90% de desconto",
+    "excerpt": "Os interessados já podem aproveitar as ofertas na loja do Xbox por tempo limitado e adquirir os jogos da lista de desejos",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-29T15:33:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-por-menos-de-r-25-ate-90-de-desconto",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/05/star-wars-battlefront-2-640x400.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 9717,
@@ -329,7 +373,13 @@
     "image": "https://meups.com.br/wp-content/uploads/2026/12/Mobile-Suit-Gundam-Battle-Operation-2.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/mobile-suit-gundam-battle-operation-2-sera-desativado-recebera-versao-offline"
+      }
+    ]
   },
   {
     "category": "Games",
@@ -1065,20 +1115,6 @@
         "url": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-30-na-promocao-de-ferias-2"
       }
     ]
-  },
-  {
-    "id": 9247,
-    "title": "Epic Games libera Two Skateboards Driving Simulator grátis até 10 de janeiro",
-    "excerpt": "Two Skateboards Driving Simulator está disponível de graça na Epic Games Store até 10 de janeiro.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-28T20:55:32.000Z",
-    "link": "https://criticalhits.com.br/games/epic-games-libera-two-skateboards-driving-simulator-gratis-ate-10-de-janeiro",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/epic-games-libera-two-skateboards-driving-simulator-gratis-ate-10-de-janeiro-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 9248,
@@ -2516,21 +2552,6 @@
     "has_gallery": false
   },
   {
-    "id": 8560,
-    "title": "Epic Games Store libera o seu 11º jogo de Natal grátis",
-    "excerpt": "Visite a Epic Games Store agora mesmo para baixar Monument Valley 3 de graça",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-27T16:52:59.000Z",
-    "link": "https://flowgames.gg/epic-games-store-libera-o-seu-11o-jogo-natal-gratis",
-    "image": "https://i.ytimg.com/vi/R0BGVxbWmHE/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "R0BGVxbWmHE",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 8536,
     "title": "“Podemos copiar a Sega?” GoldenEye 007 nasceu como uma quase cópia de Virtua Cop",
     "excerpt": "A Rare cogitou reproduzir até o sistema de munição do clássico dos fliperamas da Sega.",
@@ -2559,26 +2580,6 @@
     "video_id": "IjZvK67YKCA",
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 8539,
-    "title": "Jogo Monument Valley 3 de graça hoje – resgate agora!",
-    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-o até o dia 28 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T16:48:53.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-monument-valley-3-de-graca-hoje-resgate-agora",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/monument-valley-3-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Adrenaline",
-        "url": "https://www.adrenaline.com.br/games/pc-games/jogao-alien-isolation-de-graca-hoje-resgate-agora"
-      }
-    ]
   },
   {
     "id": 8542,
