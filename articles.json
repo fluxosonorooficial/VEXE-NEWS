@@ -1,5 +1,76 @@
 [
   {
+    "id": 9704,
+    "title": "Digimon World ganha novo remaster de fãs e viraliza",
+    "excerpt": "Uma nova versão remasterizada de Digimon World foi lançada e está fazendo sucesso! Veja como baixar",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T14:56:19.000Z",
+    "link": "https://flowgames.gg/digimon-world-ganha-novo-remaster-de-fas-e-viraliza",
+    "image": "https://i.ytimg.com/vi/sQS3P-NjXw8/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "sQS3P-NjXw8",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9705,
+    "title": "Omega Force prepara vários jogos para anunciar ou lançar em 2027",
+    "excerpt": "A Omega Force trabalha em vários jogos e espera revelar ou lançar alguns deles em 2027.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T14:54:48.000Z",
+    "link": "https://criticalhits.com.br/games/omega-force-prepara-varios-jogos-para-anunciar-ou-lancar-em-2027",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/omega-force-prepara-varios-jogos-para-anunciar-ou-lancar-em-2027-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9708,
+    "title": "10 Mangás com as Artes Mais Impressionantes",
+    "excerpt": "As artes mais impressionantes dos mangás não servem apenas para ilustrar a história: elas também ajudam a construir emoções, ambientes e personagens.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-29T14:44:29.000Z",
+    "link": "https://criticalhits.com.br/anime/10-mangas-com-as-artes-mais-impressionantes",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-mangas-com-as-artes-mais-impressionantes-5.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9709,
+    "title": "Estúdio de Dynasty Warriors trabalha em “vários jogos” e espera anunciá-los em 2027",
+    "excerpt": "Omega Force, conhecida por jogos do gênero \"musou\", tem vários jogos em desenvolvimento",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T14:31:00.000Z",
+    "link": "https://meups.com.br/noticias/estudio-dynasty-warriors-trabalha-varios-jogos-anunciar-2027",
+    "image": "https://meups.com.br/wp-content/uploads/2025/02/Dynasty-Warriors-Origins.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9711,
+    "title": "Após quase 9 anos, Mobile Suit Gundam: Battle Operation 2 vai encerrar os serviços online",
+    "excerpt": "Versão offline já está nos planos da Bandai Namco",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T14:23:29.000Z",
+    "link": "https://meups.com.br/noticias/mobile-suit-gundam-battle-operation-2-fim-servicos-online",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/Mobile-Suit-Gundam-Battle-Operation-2.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "category": "Games",
     "excerpt": "Clipes atribuídos a uma versão antiga de Pokémon Winds and Waves voltaram a circular e levantaram discussão sobre como serão as batalhas. O material não foi confirmado pela Nintendo nem pela Game Freak.",
     "image": "https://assetsio.gnwcdn.com/PokemonWindsWaves_20.jpg?width=690&quality=85&format=jpg&auto=webp",
@@ -84,20 +155,6 @@
     "has_gallery": false
   },
   {
-    "id": 9697,
-    "title": "Shawn Layden diz que “todos os caminhos levam a Miyamoto” ao comemorar prêmio do D. I. C. E.",
-    "excerpt": "Shigeru Miyamoto será o primeiro homenageado com o D. I. C. E. Legend Award, e Shawn Layden comemorou a escolha durante sua participação no podcast Kit & Krysta.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T13:53:50.000Z",
-    "link": "https://criticalhits.com.br/games/shawn-layden-diz-que-todos-os-caminhos-levam-a-miyamoto-ao-comemorar-premio-do-d-i-c-e",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/shigeru-miyamoto-sera-o-primeiro-a-receber-o-d-i-c-e-legend-award-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 9681,
     "title": "Ex-presidente da PlayStation elogia Miyamoto como primeiro vencedor do D. I. C. E. Legend Award",
     "excerpt": "Segundo Shawn Layden, “nos videogames, todos os caminhos levam a Miyamoto ou partem dele”",
@@ -110,7 +167,13 @@
     "has_body": true,
     "video_id": "OB1lxCGF5Hw",
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/shawn-layden-diz-que-todos-os-caminhos-levam-a-miyamoto-ao-comemorar-premio-do-d-i-c-e"
+      }
+    ]
   },
   {
     "id": 9683,
@@ -165,20 +228,6 @@
     "published_at": "2026-12-29T12:43:04.000Z",
     "link": "https://meups.com.br/noticias/desenvolvimento-de-tekken-8-chegando-ao-fim-rumor",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/TEKKEN-8.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9702,
-    "title": "Jogos da Bandai Namco em oferta na Nuuvem com até 90% de desconto",
-    "excerpt": "",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-29T12:40:22.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-bandai-namco-em-oferta-na-nuuvem-com-ate-90-de-desconto-9",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/06/dragon-ball-sparking-zero-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -2906,20 +2955,6 @@
     "has_gallery": false
   },
   {
-    "id": 7970,
-    "title": "Game Freak mantém Pokémon Winds and Waves em desenvolvimento",
-    "excerpt": "Pokémon Winds and Waves continua avançando, afirmou Shigeru Ohmori, diretor e chefe de desenvolvimento da Game Freak, em entrevista à Famitsu.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T21:39:02.000Z",
-    "link": "https://criticalhits.com.br/games/game-freak-mantem-pokemon-winds-and-waves-em-desenvolvimento",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/game-freak-mantem-pokemon-winds-and-waves-em-desenvolvimento-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 7971,
     "title": "Bandai planeja abrir sua primeira loja oficial de Gashapon no Brasil",
     "excerpt": "Famosas máquinas de brinquedos colecionáveis fazem parte dos planos de expansão da empresa",
@@ -3339,34 +3374,6 @@
     "link": "https://criticalhits.com.br/anime/oda-coloca-shanks-no-centro-da-reta-final-de-one-piece",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/oda-coloca-shanks-no-centro-da-reta-final-de-one-piece-featured.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7816,
-    "title": "Na cola de GTA 6, Fable escolheu o momento perfeito para voltar",
-    "excerpt": "Mesmo sem um cachorro, o relançamento do clássico da Lionhead pela Playground é uma das perspectivas mais empolgantes de 2027 De todos os candidatos a se tornar a próxima grande novidade após a maior novidade de todos.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T10:03:20.000Z",
-    "link": "https://br.ign.com/fable-2027/158777/na-cola-de-gta-6-fable-escolheu-o-momento-perfeito-para-voltar",
-    "image": "https://sm.ign.com/ign_br/feature/o/on-the-hee/on-the-heels-of-gta-6-fable-picked-the-perfect-moment-to-ret_gr4x.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7779,
-    "title": "Sem Kratos, God of War: Laufey é uma oportunidade ousada e empolgante para expandir seu universo",
-    "excerpt": "A Santa Monica Studio criou um mundo que se tornou muito mais do que seu morador mais famoso Kratos merece um tempinho de folga.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T09:03:20.000Z",
-    "link": "https://br.ign.com/god-of-war-laufey/158780/sem-kratos-god-of-war-laufey-e-uma-oportunidade-ousada-e-empolgante-para-expandir-seu-universo",
-    "image": "https://sm.ign.com/ign_br/feature/w/without-kr/without-kratos-god-of-war-laufey-is-a-bold-exciting-opportun_s2x9.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
