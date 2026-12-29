@@ -1,5 +1,61 @@
 [
   {
+    "id": 9822,
+    "title": "Filmes de My Hero Academia: a ordem e o novo 5º longa",
+    "excerpt": "A franquia de Kohei Horikoshi soma quatro longas lançados e acaba de confirmar o quinto. O...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-29T21:00:00.000Z",
+    "link": "https://www.einerd.com/filmes-my-hero-academia-ordem-quinto-filme",
+    "image": "https://www.einerd.com/wp-content/uploads/2024/12/my-hero-academia-deku-bakugo.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9823,
+    "title": "Ninja Civilization – Códigos (Dezembro 2026)",
+    "excerpt": "Ninja Civilization é um jogo de sobrevivência e civilização no Roblox, e seus códigos oferecem rerrolagens grátis para ajustar características.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T20:53:53.000Z",
+    "link": "https://criticalhits.com.br/dicas/ninja-civilization-codigos-dezembro-2026",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ninja-civilization-codigos-dezembro-2026-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9824,
+    "title": "Demon Slayer: Castelo Infinito 2 deve eliminar as Luas Superiores restantes",
+    "excerpt": "A história de Castelo Infinito 2 deve avançar para o confronto com as três Luas Superiores que continuam vivas após o primeiro filme: Nakime, Doma e Kokushibo.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-29T20:39:55.000Z",
+    "link": "https://criticalhits.com.br/anime/demon-slayer-castelo-infinito-2-deve-eliminar-as-luas-superiores-restantes",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/demon-slayer-castelo-infinito-2-deve-eliminar-as-luas-superiores-restantes-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9826,
+    "title": "Novas figuras Funko Pop oficializam vilão de Godzilla x Kong: Supernova",
+    "excerpt": "Um vislumbre fofo do design de SpaceGodzilla A nova coleção Funko Pop de Godzilla x Kong: Supernova revelou o design do temido vilão da novo filme da franquia Legendary e, para a surpresa de ninguém, se trata de um.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T20:22:36.000Z",
+    "link": "https://br.ign.com/godzilla-x-kong-supernova/158888/novas-figuras-funko-pop-oficializam-vilao-de-godzilla-x-kong-supernova",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/re-20261229-170932-0000_9njr.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9816,
     "title": "Jailbreak do PS5 \"ElNino\" quebra firmware 14.42 da Sony em apenas nove dias",
     "excerpt": "Jailbreak do PS5 \"ElNino\" quebra firmware 14.42 da Sony em apenas nove dias Um novo jailbreak conseguiu quebrar o recente firmware 14.42 do PlayStation 5 em apenas nove dias, permitindo o desbloqueio do console.",
@@ -81,7 +137,13 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/final-fantasy-tactics-ivalice-chronicles-novo-conteudo-2027-640x400.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/final-fantasy-tactics-the-ivalice-chronicles-recebera-novo-conteudo-em-2027"
+      }
+    ]
   },
   {
     "id": 9809,
@@ -211,20 +273,6 @@
         "url": "https://meups.com.br/noticias/ator-procssa-gta-vi"
       }
     ]
-  },
-  {
-    "id": 9821,
-    "title": "Sony atualiza política de privacidade do PlayStation para treinar IA com dados pessoais dos usuários",
-    "excerpt": "Alguns jogadores só receberam o aviso quase três meses após a mudança.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T19:08:46.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/sony-playstation-dados-jogadores-ia",
-    "image": "https://static.invenglobal.com/upload/image/2026/12/24/i1798151076042710.jpeg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 9791,
@@ -516,6 +564,21 @@
     "link": "https://www.eurogamer.pt/oferece-jogos-a-quem-paga-impostos",
     "image": "https://assetsio.gnwcdn.com/ss_92c997e731c8dd59124c14b4bfbaf45ff50a2711.1920x1080.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9833,
+    "title": "Trailer resume trilogia Final Fantasy VII Remake e traz cenas inéditas de Revelation",
+    "excerpt": "Conteúdo traz cenas de gameplay inéditas de Final Fantasy VII Revelation",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Trailers",
+    "published_at": "2026-12-29T16:41:34.000Z",
+    "link": "https://meups.com.br/noticias/trailer-resume-trilogia-final-fantasy-vii-remake-cenas-revelation",
+    "image": "https://i.ytimg.com/vi/2RBJOTo5otQ/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "2RBJOTo5otQ",
     "has_summary": true,
     "has_gallery": false
   },
@@ -1316,20 +1379,6 @@
     "published_at": "2026-12-29T05:03:53.000Z",
     "link": "https://criticalhits.com.br/anime/filme-de-diarios-de-uma-apotecaria-cai-para-terceiro-lugar-no-japao",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/1798520593563.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9410,
-    "title": "Final Fantasy Tactics: The Ivalice Chronicles receberá novo conteúdo em 2027",
-    "excerpt": "O diretor de Final Fantasy Tactics: The Ivalice Chronicles, Kazutoyo Maehiro, afirmou que novos conteúdos do jogo serão revelados em 2027.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T04:05:41.000Z",
-    "link": "https://psxbrasil.com.br/final-fantasy-tactics-the-ivalice-chronicles-recebera-novo-conteudo-em-2027",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/06/Final-Fantasy-Tactics-The-Ivalice-Chronicles_2025_06-04-25_035.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3425,54 +3474,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Fortnite confirma chefão Sauron em 31 de dezembro valendo o Um Anel"
-  },
-  {
-    "id": 8412,
-    "title": "The Ballad of Bellum libera demo grátis na Steam",
-    "excerpt": "Uma aventura indie com combate inspirado nos jogos clássicos de The Legend of Zelda já pode ser experimentada de graça.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-27T12:39:22.000Z",
-    "link": "https://criticalhits.com.br/games/the-ballad-of-bellum-libera-demo-gratis-na-steam",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-ballad-of-bellum-libera-demo-gratis-na-steam-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8390,
-    "title": "PS Store recebeu cinco jogos gratuitos e você nem viu!",
-    "excerpt": "A lista tem jogo de tiro, corrida em toboágua e até uma fábrica de heróis com cara de batata",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-27T12:01:13.000Z",
-    "link": "https://meups.com.br/noticias/ps-store-cinco-jogos-gratuitos-voce-nem-viu",
-    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0209/8aa9aeaaa350348cafe200f994da347aced12ea4ecbf4ae2.jpg?w=780&thumb=false",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Eurogamer PT",
-        "url": "https://www.eurogamer.pt/playstation-store-recebeu-cinco-novos-jogos-gratuitos-para-ps5-e-ps4"
-      }
-    ]
-  },
-  {
-    "id": 8391,
-    "title": "Foram necessários 7 anos de trabalho para transformar um clássico da estratégia em um Battlefield de ficção científica; e você pode jogá-lo gratuitamente no PC",
-    "excerpt": "A comunidade mantém vivo o legado da Westwood Studios",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T12:00:29.000Z",
-    "link": "https://br.ign.com/command-conquer-renegade/158797/foram-necessarios-7-anos-de-trabalho-para-transformar-um-classico-da-estrategia-em-um-battlefield-de",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/blob_tqgz.png",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Games",
