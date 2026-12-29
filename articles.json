@@ -1,5 +1,47 @@
 [
   {
+    "id": 9772,
+    "title": "Reincarnated as a Sword terá 3ª temporada em produção",
+    "excerpt": "Reincarnated as a Sword já está em produção para sua terceira temporada.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-29T17:55:05.000Z",
+    "link": "https://criticalhits.com.br/anime/reincarnated-as-a-sword-tera-3a-temporada-em-producao",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/reincarnated-as-a-sword-tera-3a-temporada-em-producao-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9773,
+    "title": "Kim Swift funda a Larkspur Interactive para criar jogo multiplayer",
+    "excerpt": "Kim Swift, uma das responsáveis pela criação de Portal, anunciou em 21 de dezembro a fundação da Larkspur Interactive, estúdio independente que está desenvolvendo um jogo multiplayer original.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T17:53:44.000Z",
+    "link": "https://criticalhits.com.br/games/kim-swift-funda-a-larkspur-interactive-para-criar-jogo-multiplayer",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/kim-swift-funda-a-larkspur-interactive-para-criar-jogo-multiplayer-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9774,
+    "title": "Eita! Final Fantasy Tactics terá novidades em 2027",
+    "excerpt": "Embora o remaster de Final Fantasy Tactics tenha saído em 2025, teremos novo conteúdo para 2027",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T17:46:38.000Z",
+    "link": "https://flowgames.gg/eita-final-fantasy-tactics-tera-novidades-em-2027",
+    "image": "https://flowgames.gg/wp-content/uploads/2025/06/image-11.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9759,
     "title": "Suikoden STAR LEAP elogiado pelos japoneses",
     "excerpt": "Suikoden STAR LEAP é uma nova aposta da Konami, que ressuscitou a série com a ajuda da Mythrill. Este é o primeiro novo lançamento na linha principal da série desde 2012, o que representou uma enorme responsabilidade.",
@@ -80,21 +122,6 @@
     "link": "https://www.eurogamer.pt/oferece-jogos-a-quem-paga-impostos",
     "image": "https://assetsio.gnwcdn.com/ss_92c997e731c8dd59124c14b4bfbaf45ff50a2711.1920x1080.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9769,
-    "title": "Trailer resume trilogia Final Fantasy VII Remake e traz cenas inéditas de Revelation",
-    "excerpt": "Conteúdo traz cenas de gameplay inéditas de Final Fantasy VII Revelation",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-29T16:41:34.000Z",
-    "link": "https://meups.com.br/noticias/trailer-resume-trilogia-final-fantasy-vii-remake-cenas-revelation",
-    "image": "https://i.ytimg.com/vi/2RBJOTo5otQ/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "2RBJOTo5otQ",
     "has_summary": true,
     "has_gallery": false
   },
@@ -251,6 +278,20 @@
     ]
   },
   {
+    "id": 9780,
+    "title": "Mobile Suit Gundam: Battle Operation 2 será desativado; receberá versão offline",
+    "excerpt": "A Bandai Namco anunciou que Mobile Suit Gundam: Battle Operation 2 terá seus servidores desativados no outono brasileiro de 2027 (em algum momento entre março e junho).",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T15:58:36.000Z",
+    "link": "https://psxbrasil.com.br/mobile-suit-gundam-battle-operation-2-sera-desativado-recebera-versao-offline",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/Gundam.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9739,
     "title": "Comiket 109 recebe 140 mil visitantes no primeiro dia em Tóquio",
     "excerpt": "A edição de inverno do Comiket 109 recebeu cerca de 140 mil visitantes em 29 de dezembro, no Tokyo Big Sight, em Tóquio. O evento vai até 31 de dezembro e voltou a ter três dias pela primeira vez desde 2019.",
@@ -296,6 +337,10 @@
       {
         "source": "Critical Hits",
         "url": "https://criticalhits.com.br/games/square-enix-mostra-novas-cenas-de-final-fantasy-vii-revelation-em-trailer-da-saga"
+      },
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/trailer-resume-trilogia-final-fantasy-vii-remake-cenas-revelation"
       }
     ]
   },
@@ -2349,7 +2394,7 @@
     "published_at": "2026-12-28T01:39:08.000Z",
     "link": "https://criticalhits.com.br/games/gta-online-traz-de-volta-tiroteio-de-weazel-plaza-inspirado-em-duro-de-matar",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gta-online-traz-de-volta-tiroteio-de-weazel-plaza-inspirado-em-duro-de-matar-featured.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3387,49 +3432,6 @@
     "link": "https://www.einerd.com/capas-variantes-street-verse-winter-marvel",
     "image": "https://www.einerd.com/wp-content/uploads/2026/12/marvel-comics-heroes-bundle-up-in-style-for-inhyuk-lees-new-street-verse-winter-variant-covers-ab231698.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7940,
-    "title": "YouTuber roda GTA 6 em teste de gravidez modificado",
-    "excerpt": "O YouTuber MORPH conseguiu rodar GTA 6 em um teste de gravidez digital adaptado, usando o aparelho como uma tela externa para transmitir a imagem de um Xbox Séries X.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T19:39:06.000Z",
-    "link": "https://criticalhits.com.br/games/youtuber-roda-gta-6-em-teste-de-gravidez-modificado",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/youtuber-roda-gta-6-em-teste-de-gravidez-modificado-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7928,
-    "title": "7 melhores recompilações de jogos feitas em 2026",
-    "excerpt": "7 melhores recompilações de jogos feitas em 2026 O cenário de recompilação, que consiste em traduzir jogos de consoles para PC, explodiu em 2026.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T19:00:00.000Z",
-    "link": "https://canaltech.com.br/games/melhores-recompilacoes-jogos-de-2026",
-    "image": "https://tl.ctcdn.com.br/GdiMLR6mP6b0UFTTjS8zybkRecs=/1200x675/smart/filters:format(webp):quality(85)/79133a9b-d8cc-4daf-a7de-d597c87246e5.png",
-    "has_body": true,
-    "video_id": "0906Cz-59eU",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7919,
-    "title": "Daniel Radcliffe aprova Robert Pattinson como novo James Bond",
-    "excerpt": "Daniel Radcliffe considera que Robert Pattinson combina com o papel de James Bond e disse que aceitaria interpretar um vilão ao lado do ator.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-26T18:14:38.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/daniel-radcliffe-aprova-robert-pattinson-como-novo-james-bond",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/daniel-radcliffe-aprova-robert-pattinson-como-novo-james-bond-featured.webp",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
