@@ -1,15 +1,128 @@
 [
   {
-    "id": 9713,
-    "title": "Square Enix mostra novas cenas de Final Fantasy VII Revelation em trailer da saga",
-    "excerpt": "A Square Enix divulgou um trailer que relembra a história da saga Final Fantasy VII Remake e apresenta novas cenas de gameplay de Final Fantasy VII Revelation. O capítulo final da trilogia chega em 8 de abril de 2027.",
+    "id": 9726,
+    "title": "Epic Games Store libera o seu 13º jogo de Natal grátis",
+    "excerpt": "Veja qual é o novo jogo gratuito liberado pela Epic Games Store no final de ano de 2026",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-29T16:14:55.000Z",
+    "link": "https://flowgames.gg/epic-games-store-libera-o-seu-13o-jogo-natal-gratis",
+    "image": "https://i.ytimg.com/vi/YsEmt5qKvVk/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "YsEmt5qKvVk",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "category": "Games",
+    "excerpt": "Mallory Wu, intérprete de Andy em GTA 6, contou que o prédio da Rockstar tinha cartazes proibindo qualquer foto.",
+    "image": "https://assets-prd.ignimgs.com/2026/12/29/andy-1798551341323.png",
+    "link": "https://www.ign.com/articles/gta-6-andy-actor-details-rockstars-strict-nda",
+    "title": "Atriz de Andy em GTA 6 conta que Rockstar espalhou cartazes proibindo fotos e alertou o elenco após quebra de sigilo",
+    "id": 9724,
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-29T16:13:50Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "category": "Games",
+    "excerpt": "A Owlcat Games adiou Warhammer 40,000: Dark Heresy de 28 de janeiro para 25 de fevereiro de 2027. O RPG chega primeiro ao PlayStation 5, ao Xbox Séries e ao PC, com versão de Switch 2 prevista para depois.",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3710600/library_hero.jpg",
+    "link": "https://www.gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027",
+    "title": "Warhammer 40,000: Dark Heresy é adiado para 25 de fevereiro de 2027",
+    "id": 9725,
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-29T16:13:50Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9727,
+    "title": "Produtor de Sonic quer levar inspiração de Nova York a futuros jogos",
+    "excerpt": "Shun Nakamura, produtor da Sonic Team, quer aproveitar referências de Nova York em futuros jogos da franquia Sonic.",
     "source": "Critical Hits",
     "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-29T15:35:09.000Z",
-    "link": "https://criticalhits.com.br/games/square-enix-mostra-novas-cenas-de-final-fantasy-vii-revelation-em-trailer-da-saga",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/square-enix-mostra-novas-cenas-de-final-fantasy-vii-revelation-em-trailer-da-featured.jpg",
-    "has_body": false,
+    "category": "Games",
+    "published_at": "2026-12-29T16:11:21.000Z",
+    "link": "https://criticalhits.com.br/games/produtor-de-sonic-quer-levar-inspiracao-de-nova-york-a-futuros-jogos",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/produtor-de-sonic-quer-levar-inspiracao-de-nova-york-a-futuros-jogos-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9728,
+    "title": "Paapa Essiedu usa diários de Alan Rickman para interpretar Snape",
+    "excerpt": "Os diários de Alan Rickman estão ajudando Paapa Essiedu a se aproximar de Severus Snape na série de Harry Potter.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Séries",
+    "published_at": "2026-12-29T16:10:12.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/paapa-essiedu-usa-diarios-de-alan-rickman-para-interpretar-snape",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/paapa-essiedu-usa-diarios-de-alan-rickman-para-interpretar-snape-featured-scaled.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9729,
+    "title": "Epic Games libera The Survivalists grátis até 30 de dezembro",
+    "excerpt": "A Epic Games Store liberou The Survivalists grátis para resgate no PC até 30 de dezembro de 2026.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-29T16:08:27.000Z",
+    "link": "https://criticalhits.com.br/games/epic-games-libera-the-survivalists-gratis-ate-30-de-dezembro",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/epic-games-libera-the-survivalists-gratis-ate-30-de-dezembro-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9730,
+    "title": "Eis os mais vitoriosos em Pokémon Champions",
+    "excerpt": "A Pokémon Company revelou os Pokémon que estão a conquistar mais vitórias nos eventos oficiais desta primeira fase do campeonato de 2027 de Pokémon VGC, agora disputado em Pokémon Champions.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T16:07:20.000Z",
+    "link": "https://www.eurogamer.pt/eis-os-mais-vitoriosos-em-pokemon-champions",
+    "image": "https://assetsio.gnwcdn.com/Pokemon_Champions_Key_Art.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9732,
+    "title": "Jogo The Survivalists de graça hoje – resgate agora!",
+    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-o até o dia 30 de dezembro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T15:59:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-the-survivalists-de-graca-hoje-resgate-agora",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/the-survivalists-640x400.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9733,
+    "title": "Mobile Suit Gundam: Battle Operation 2 será desativado; receberá versão offline",
+    "excerpt": "A Bandai Namco anunciou que Mobile Suit Gundam: Battle Operation 2 terá seus servidores desativados no outono brasileiro de 2027 (em algum momento entre março e junho).",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T15:58:36.000Z",
+    "link": "https://psxbrasil.com.br/mobile-suit-gundam-battle-operation-2-sera-desativado-recebera-versao-offline",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/Gundam.jpg",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -26,21 +139,13 @@
     "has_body": true,
     "video_id": "2RBJOTo5otQ",
     "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9715,
-    "title": "Jogos para Xbox em oferta por menos de R$ 25; até 90% de desconto",
-    "excerpt": "Os interessados já podem aproveitar as ofertas na loja do Xbox por tempo limitado e adquirir os jogos da lista de desejos",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-29T15:33:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-por-menos-de-r-25-ate-90-de-desconto",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/05/star-wars-battlefront-2-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/square-enix-mostra-novas-cenas-de-final-fantasy-vii-revelation-em-trailer-da-saga"
+      }
+    ]
   },
   {
     "id": 9717,
@@ -153,6 +258,20 @@
     "image": "https://i.ytimg.com/vi/sQS3P-NjXw8/maxresdefault.jpg",
     "has_body": true,
     "video_id": "sQS3P-NjXw8",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9736,
+    "title": "Dark Souls Bosses Ranked... By IGN Readers",
+    "excerpt": "Confira a matéria completa na fonte original, o link está no final desta página.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T14:55:36.000Z",
+    "link": "https://br.ign.com/gallery/158880/dark-souls-bosses-ranked-by-ign-readers",
+    "image": "https://sm.ign.com/ign_br/gallery/d/dark-souls/dark-souls-bosses-ranked-by-ign-readers_5jhw.jpg",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3022,6 +3141,10 @@
       {
         "source": "Adrenaline",
         "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-bandai-namco-em-oferta-na-nuuvem-com-ate-90-de-desconto-9"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-por-menos-de-r-25-ate-90-de-desconto"
       }
     ]
   },
@@ -3281,99 +3404,6 @@
     "published_at": "2026-12-26T16:25:45.000Z",
     "link": "https://criticalhits.com.br/games/fa-lanca-remaster-em-hd-de-a-link-to-the-past-para-pc",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/fa-lanca-remaster-em-hd-de-a-link-to-the-past-para-pc-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7892,
-    "title": "Shinji Mikami confirma que o primeiro jogo do seu estudio Unbound chegará em 2027",
-    "excerpt": "A Unbound apresentou três projetos durante o The Game Awards, mas apenas um deles tem lançamento previsto para 2027.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T16:22:51.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/shinji-mikami-unbound-primeiro-jogo-2027",
-    "image": "https://i.ytimg.com/vi/BFFgYhD5ZXA/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "BFFgYhD5ZXA",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7880,
-    "title": "Skyrim com path tracing roda entre 45 e 90 FPS em uma RTX 5080 com DLSS",
-    "excerpt": "A modder Kim2091 testou o RPG em 3440 x 1440, com o DLSS no modo Qualidade.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T15:46:13.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/skyrim-rtx-mod-path-tracing",
-    "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Skyrim-PT-4-scaled.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7875,
-    "title": "Novos mods de Final Fantasy VII Rebirth melhoram o combate e os gráficos no PC",
-    "excerpt": "Combat Shortcuts expande os atalhos de combate, enquanto Shader Injector reformula iluminação, sombras e materiais.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T15:18:34.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/final-fantasy-vii-rebirth-mods-combate-graficos",
-    "image": "https://i.ytimg.com/vi/wnhhwU87Dcg/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "wnhhwU87Dcg",
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "MeuPS",
-        "url": "https://meups.com.br/noticias/viloes-caricatos-de-final-fantasy-vii-no-mundo-real"
-      }
-    ]
-  },
-  {
-    "id": 7877,
-    "title": "A SNK está dando aula de suporte a Fatal Fury COTW",
-    "excerpt": "Aos poucos, Fatal Fury City of the Wolves vai virando o melhor jogo de luta da geração",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T15:00:54.000Z",
-    "link": "https://flowgames.gg/fatal-fury-city-of-the-wolves-suporte-snk-excelente",
-    "image": "https://i.ytimg.com/vi/cCfojpKlhn8/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "cCfojpKlhn8",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7865,
-    "title": "Colapso: vendas do Steam Deck em 2026 foram 4 vezes menores do que em 2025",
-    "excerpt": "Problemas de disponibilidade e altas do preço acabaram com embalo do Steam Deck neste ano",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T14:29:50.000Z",
-    "link": "https://www.adrenaline.com.br/hardware/colapso-vendas-do-steam-deck-em-2026-foram-4-vezes-menores-do-que-em-2025",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/steam-deck-vendas-colapso-2026-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7860,
-    "title": "Cho Kaguya Meshi! ganha anime com a equipe do filme",
-    "excerpt": "Cho Kaguya Meshi!, mangá derivado de Cosmic Princess Kaguya!, vai ganhar uma adaptação em anime.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-26T13:59:53.000Z",
-    "link": "https://criticalhits.com.br/anime/cho-kaguya-meshi-ganha-anime-com-a-equipe-do-filme",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/cho-kaguya-meshi-ganha-anime-com-a-equipe-do-filme-featured.png",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
