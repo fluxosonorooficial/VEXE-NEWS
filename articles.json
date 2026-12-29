@@ -1,5 +1,61 @@
 [
   {
+    "id": 9834,
+    "title": "Jakks Pacific revela figuras de Sonic 4: O Filme",
+    "excerpt": "O site IGN revelou com exclusividade as figuras de Sonic 4: O Filme da Jakks Pacific. Como esperado, teremos figuras de tamanho 2,5″ e 5″, assim como pelúcias e sets.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-29T21:47:16.000Z",
+    "link": "https://psxbrasil.com.br/jakks-pacific-revela-figuras-de-sonic-4-o-filme",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/Hau8sW7WcAAeT2i.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9835,
+    "title": "Os 10 Capítulos Mais Lidos do Manga Plus em 2026",
+    "excerpt": "O capítulo final de Chainsaw Man liderou a lista de capítulos mais lidos do Manga Plus em 2026.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-29T21:31:30.000Z",
+    "link": "https://criticalhits.com.br/anime/os-10-capitulos-mais-lidos-do-manga-plus-em-2026",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-10-capitulos-mais-lidos-do-manga-plus-em-2026-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9836,
+    "title": "Grainlock: New Rift mistura Animal Crossing e terror de sobrevivência",
+    "excerpt": "Com lançamento marcado para 15 de fevereiro de 2027, Grainlock: New Rift começa como uma aventura aconchegante de coleta e interação com moradores, mas depois muda para o terror de sobrevivência.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T21:30:26.000Z",
+    "link": "https://criticalhits.com.br/games/grainlock-new-rift-mistura-animal-crossing-e-terror-de-sobrevivencia",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/grainlock-new-rift-mistura-animal-crossing-e-terror-de-sobrevivencia-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9838,
+    "title": "Jogos de PlayStation em oferta por menos de R$ 40 na Promoção de Férias",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-29T21:05:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-40-reais",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/resident-evil-2-1-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9822,
     "title": "Filmes de My Hero Academia: a ordem e o novo 5º longa",
     "excerpt": "A franquia de Kohei Horikoshi soma quatro longas lançados e acaba de confirmar o quinto. O...",
@@ -25,7 +81,21 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ninja-civilization-codigos-dezembro-2026-featured.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/dicas/moped-drag-codigos-dezembro-2026"
+      },
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/dicas/heaven-incremental-codigos-dezembro-2026"
+      },
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/dicas/pull-a-seed-codigos-dezembro-2026"
+      }
+    ]
   },
   {
     "id": 9824,
@@ -189,30 +259,6 @@
     "has_gallery": false
   },
   {
-    "id": 9813,
-    "title": "Moped Drag – Códigos (Dezembro 2026)",
-    "excerpt": "Moped Drag é um simulador de veículos no Roblox em que você disputa corridas e faz manobras com ciclomotores.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T19:56:11.000Z",
-    "link": "https://criticalhits.com.br/dicas/moped-drag-codigos-dezembro-2026",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/1798573942181.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/dicas/heaven-incremental-codigos-dezembro-2026"
-      },
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/dicas/pull-a-seed-codigos-dezembro-2026"
-      }
-    ]
-  },
-  {
     "id": 9797,
     "title": "Capcom aponta testes de PRAGMATA como parte do sucesso do jogo",
     "excerpt": "Os testes de PRAGMATA foram importantes para ajustar a jogabilidade antes do lançamento, segundo Naoto Oyama, produtor do jogo.",
@@ -273,6 +319,20 @@
         "url": "https://meups.com.br/noticias/ator-procssa-gta-vi"
       }
     ]
+  },
+  {
+    "id": 9839,
+    "title": "Sony atualiza política de privacidade do PlayStation para treinar IA com dados pessoais dos usuários",
+    "excerpt": "Alguns jogadores só receberam o aviso quase três meses após a mudança.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T19:08:46.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/sony-playstation-dados-jogadores-ia",
+    "image": "https://static.invenglobal.com/upload/image/2026/12/24/i1798151076042710.jpeg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 9791,
@@ -564,21 +624,6 @@
     "link": "https://www.eurogamer.pt/oferece-jogos-a-quem-paga-impostos",
     "image": "https://assetsio.gnwcdn.com/ss_92c997e731c8dd59124c14b4bfbaf45ff50a2711.1920x1080.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9833,
-    "title": "Trailer resume trilogia Final Fantasy VII Remake e traz cenas inéditas de Revelation",
-    "excerpt": "Conteúdo traz cenas de gameplay inéditas de Final Fantasy VII Revelation",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-29T16:41:34.000Z",
-    "link": "https://meups.com.br/noticias/trailer-resume-trilogia-final-fantasy-vii-remake-cenas-revelation",
-    "image": "https://i.ytimg.com/vi/2RBJOTo5otQ/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "2RBJOTo5otQ",
     "has_summary": true,
     "has_gallery": false
   },
@@ -3414,49 +3459,6 @@
     "published_at": "2026-12-27T13:43:21.000Z",
     "link": "https://criticalhits.com.br/games/dentista-no-mexico-da-desconto-em-troca-de-cartas-de-pokemon",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dentista-no-mexico-da-desconto-em-troca-de-cartas-de-pokemon-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8411,
-    "title": "Mesmo com erros de programação, detalhes específicos fazem com que Minecraft seja um dos melhores jogos da história",
-    "excerpt": "É um jogo com tantas coisas para fazer quanto ideias você puder imaginar",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T13:00:29.000Z",
-    "link": "https://br.ign.com/minecraft/158800/mesmo-com-erros-de-programacao-detalhes-especificos-fazem-com-que-minecraft-seja-um-dos-melhores-jog",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/captura-de-tela-2026-12-23-154101_h6w3.png",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8399,
-    "title": "6 jogos coop divertidos para curtir com a família e amigos",
-    "excerpt": "Veja opções de jogos cooperativos para aproveitar nas férias",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T13:00:18.000Z",
-    "link": "https://flowgames.gg/jogos-coop-divertidos-para-curtir-a-familia-e-amigos",
-    "image": "https://i.ytimg.com/vi/jWtOvbyXuQU/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "jWtOvbyXuQU",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8400,
-    "title": "Produtor de Mega Man espera novidades para os 40 anos da franquia",
-    "excerpt": "O aniversário de 40 anos da franquia Mega Man, em 2027, deve trazer novidades para os fãs, segundo Shingo Izumi, produtor da série na Capcom.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T12:53:48.000Z",
-    "link": "https://criticalhits.com.br/games/produtor-de-mega-man-espera-novidades-para-os-40-anos-da-franquia",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/produtor-de-mega-man-espera-novidades-para-os-40-anos-da-franquia-featured.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
