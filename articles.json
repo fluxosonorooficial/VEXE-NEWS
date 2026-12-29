@@ -1,5 +1,35 @@
 [
   {
+    "id": 9681,
+    "title": "Ex-presidente da PlayStation elogia Miyamoto como primeiro vencedor do D. I. C. E. Legend Award",
+    "excerpt": "Segundo Shawn Layden, “nos videogames, todos os caminhos levam a Miyamoto ou partem dele”",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T13:47:01.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/layden-miyamoto-premio-dice",
+    "image": "https://i.ytimg.com/vi/OB1lxCGF5Hw/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "OB1lxCGF5Hw",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9683,
+    "title": "Tem coragem? 5 jogos de terror para PS5 que vão testar sua coragem em 2027",
+    "excerpt": "Em ILL, as criaturas atacam a poucos centímetros do seu rosto. Em Until Dawn 2, uma decisão pode custar a vida de um amigo. Confira cinco games que chegam em 2027!",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T13:39:36.000Z",
+    "link": "https://meups.com.br/especiais/5-jogos-de-terror-para-ps5-testar-coragem-em-2027",
+    "image": "https://i.ytimg.com/vi/dWvYHzffgEg/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "dWvYHzffgEg",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9672,
     "title": "Produtor de Resident Evil Requiem quer contar histórias de mais personagens da série",
     "excerpt": "Masato Kumazawa explica importância de apresentar novos personagens para a franquia, enquanto ainda conta histórias de heróis já estabelecidos",
@@ -42,20 +72,6 @@
     "has_gallery": false
   },
   {
-    "id": 9677,
-    "title": "Jogos da Bandai Namco em oferta na Nuuvem com até 90% de desconto",
-    "excerpt": "",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-29T12:40:22.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-bandai-namco-em-oferta-na-nuuvem-com-ate-90-de-desconto-9",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/06/dragon-ball-sparking-zero-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 9678,
     "title": "Ferramenta resgata jogos grátis na Steam e Epic, mas gera desconfiança",
     "excerpt": "Ferramenta resgata jogos grátis na Steam e Epic, mas gera desconfiança Epic Games é conhecida por ofertar jogos gratuitos com certa frequência, principalmente em dezembro.",
@@ -70,6 +86,20 @@
     "has_gallery": false
   },
   {
+    "id": 9688,
+    "title": "PC ou console fervendo? Veja como proteger seu setup durante o verão",
+    "excerpt": "Limpeza, circulação de ar e proteção contra raios: os cuidados que evitam superaquecimento e prejuízo nos dias mais quentes",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-29T12:34:54.000Z",
+    "link": "https://br.ign.com/descontos/158867/pc-ou-console-fervendo-veja-como-proteger-seu-setup-durante-o-verao",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/shutterstock-2490148231_u1sn.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9679,
     "title": "Vice Guide: onde encontrar o raro Pegassi Vitello em GTA VI",
     "excerpt": "A versão Splattered aparece nos trailers do jogo",
@@ -79,6 +109,20 @@
     "published_at": "2026-12-29T12:28:30.000Z",
     "link": "https://meups.com.br/noticias/vice-guide-onde-encontrar-o-raro-pegassi-vitello-gta-vi",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/GTA-VI-16.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9689,
+    "title": "Longe de acabar: produtor diz que Silent Hill entrou em nova “onda” de lançamentos",
+    "excerpt": "Motoi Okamoto diz que a série entrará na \"segunda e terceira ondas\" de lançamentos",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Lançamentos",
+    "published_at": "2026-12-29T12:27:03.000Z",
+    "link": "https://meups.com.br/noticias/produtor-diz-que-silent-hill-entrou-nova-onda-lancamentos",
+    "image": "https://meups.com.br/wp-content/uploads/2025/05/SILENT-HILL-F.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -228,20 +272,6 @@
         "url": "https://meups.com.br/noticias/final-fantasy-tactics-novidades-em-2027"
       }
     ]
-  },
-  {
-    "id": 9680,
-    "title": "LEGO explica detalhe de Doom em Vingadores: Doomsday",
-    "excerpt": "Não é à toa que “Vingadores: Offscreen Saga” se tornou no nome usado por parte dos fãs da Marvel Studios quando falam de “Vingadores: Doomsday”.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-29T10:12:00.000Z",
-    "link": "https://www.eurogamer.pt/lego-explica-detalhe-de-doom-em-vingadores-doomsday",
-    "image": "https://assetsio.gnwcdn.com/doctor-doom.webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 9629,
@@ -2679,6 +2709,10 @@
       {
         "source": "Adrenaline",
         "url": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-por-menos-de-r-20-ate-90-de-desconto"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-bandai-namco-em-oferta-na-nuuvem-com-ate-90-de-desconto-9"
       }
     ]
   },
@@ -3335,34 +3369,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Kingdom Hearts IV: codiretor reafirma lançamento em 2027 e promete um dos maiores volumes da série"
-  },
-  {
-    "id": 7628,
-    "title": "Os 10 Melhores RPGs de Dreamcast do Menos ao Mais Imperdível",
-    "excerpt": "A Dreamcast teve uma vida curta, mas deixou uma coleção de RPGs que explorou estilos bem diferentes, do combate em tempo real às aventuras online.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-26T02:04:31.000Z",
-    "link": "https://criticalhits.com.br/games/os-10-melhores-rpgs-de-dreamcast-do-menos-ao-mais-imperdivel",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-10-melhores-rpgs-de-dreamcast-do-menos-ao-mais-imperdivel-5.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 7621,
-    "title": "Sanctuary of Small Things mistura Pokémon e Animal Crossing em demo grátis",
-    "excerpt": "Com criaturas para cuidar e uma hospedaria para administrar, Sanctuary of Small Things combina elementos de Pokémon e Animal Crossing em uma aventura tranquila.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-26T01:41:12.000Z",
-    "link": "https://criticalhits.com.br/games/sanctuary-of-small-things-mistura-pokemon-e-animal-crossing-em-demo-gratis",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/sanctuary-of-small-things-mistura-pokemon-e-animal-crossing-em-demo-gratis-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Séries",
