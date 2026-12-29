@@ -1,5 +1,19 @@
 [
   {
+    "id": 9629,
+    "title": "Série brasileira é um enorme sucesso Netflix",
+    "excerpt": "O final de 2026 da Netflix está ficar marcado pelo sucesso de uma série brasileira, que está a alcançar números superiores à esmagadora maioria das séries, incluindo séries faladas em Inglês.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Séries",
+    "published_at": "2026-12-29T09:44:50.000Z",
+    "link": "https://www.eurogamer.pt/serie-brasileira-e-um-enorme-sucesso-netflix",
+    "image": "https://assetsio.gnwcdn.com/AAAAQRrdnO-LxVWJ2k8y_CjbomWQH7Mkujeu0M9rh9B9XpH7_l9vxiWkeh4IXiRkxxPeb5LFoqKoAwdZ5brrQkk2awxYuzrdqT2zr0WTFn567qnoHbvgenKoIRS4Pth2bIDFPgvzMr9WfnR6hIZtcc4-oNntSDA.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9491,
     "title": "Os 6 Ships de One-Punch Man Mais Marcantes Entre os Fãs",
     "excerpt": "Os ships de One-Punch Man surgem das relações e rivalidades entre heróis que, mesmo sem envolvimento romântico confirmado, conquistaram interpretações próprias entre os fãs.",
@@ -505,6 +519,20 @@
     "has_gallery": false
   },
   {
+    "id": 9639,
+    "title": "Atualização da Política de Privacidade do PlayStation permite que a Sony desenvolva e treine IA com informações pessoais dos usuários",
+    "excerpt": "Mais uma mudança antes do fim do ano A PlayStation acaba de notificar os usuários sobre uma atualização em sua política de privacidade que permite à Sony utilizar suas informações pessoais para o \"desenvolvimento e.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-28T18:51:25.000Z",
+    "link": "https://br.ign.com/playstation-5-2/158853/atualizacao-da-politica-de-privacidade-do-playstation-permite-que-a-sony-desenvolva-e-treine-ia-com",
+    "image": "https://sm.ign.com/ign_br/news/p/playstatio/playstation-privacy-policy-update-allows-sony-to-develop-and_q6x7.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9231,
     "title": "PS5 Digital Console 30th Anniversary Limited Edition",
     "excerpt": "Confira a matéria completa na fonte original, o link está no final desta página.",
@@ -697,21 +725,6 @@
         "url": "https://criticalhits.com.br/games/nintendo-switch-2-desbloqueado-roda-dark-souls-iii-pelo-steamgrator"
       }
     ]
-  },
-  {
-    "id": 9628,
-    "title": "Project Revenant recebe demo para PS5; já disponível na PS Store",
-    "excerpt": "Demo pode ser baixada gratuitamente na PlayStation Store",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T17:00:55.000Z",
-    "link": "https://meups.com.br/noticias/project-revenant-recebe-demo-ps5-disponivel-ps-store",
-    "image": "https://i.ytimg.com/vi/FSA0Kohgbcs/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "FSA0Kohgbcs",
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 9191,
