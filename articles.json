@@ -1,31 +1,31 @@
 [
   {
+    "category": "Séries",
+    "excerpt": "O episódio que encerra a segunda temporada de Dexter: Resurrection apareceu online dias antes da estreia oficial, e spoilers já circulam em vídeos e redes sociais. O roteirista e produtor Scott Reynolds comentou o vazamento.",
+    "has_body": true,
+    "has_gallery": false,
+    "has_summary": true,
+    "id": 10396,
+    "image": "https://assets-prd.ignimgs.com/2026/12/30/dexter-resurrection-ep9-1798654680804.jpg",
+    "link": "https://www.ign.com/articles/dexter-resurrection-season-2-finale-leaks-online-producer-responds",
+    "published_at": "2026-12-30T22:13:40Z",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "Episódio final da 2ª temporada de Dexter: Resurrection vaza na internet e produtor reage"
+  },
+  {
     "category": "Games",
     "excerpt": "São quatro jogos para todos os planos, incluindo o Essential, com resgate de 5 de janeiro a 1º de fevereiro de 2027. O destaque, Ghost of Yōtei Legends, é só o multiplayer, sem a campanha.",
     "has_body": true,
     "has_gallery": false,
     "has_summary": true,
+    "id": 10395,
     "image": "https://blog.playstation.com/tachyon/2026/12/28dedf9cdd3d160debca86f37d18345284a5d4c8.jpg?resize=1088%2C612&crop_strategy=smart",
     "link": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
+    "published_at": "2026-12-30T22:00:12Z",
     "source": "VEXGAME NEWS",
     "source_br": false,
-    "title": "PS Plus de janeiro tem 4 jogos no Essential, com Ghost of Yōtei Legends e Kena",
-    "id": 10395,
-    "published_at": "2026-12-30T22:00:12Z"
-  },
-  {
-    "id": 10396,
-    "title": "Atriz revela mudança em luta de Wanda contra Doutor Destino",
-    "excerpt": "Kendal Oliva Barrett, uma das Bruxas da Latvéria, afirmou ter gravado cenas com Elizabeth Olsen que...",
-    "source": "EiNerd",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-30T22:00:00.000Z",
-    "link": "https://www.einerd.com/vingadores-doutor-destino-mudanca-luta-feiticeira-escarlate",
-    "image": "https://www.einerd.com/wp-content/uploads/2026/12/avengers-doomsday-latverian-witch-actress-reveals-major-doctor-doom-vs-scarlet-witch-change-ab231763.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
+    "title": "PS Plus de janeiro tem 4 jogos no Essential, com Ghost of Yōtei Legends e Kena"
   },
   {
     "id": 10385,
@@ -37,6 +37,20 @@
     "published_at": "2026-12-30T21:48:16.000Z",
     "link": "https://criticalhits.com.br/games/3-testes-gratis-na-steam-reunem-beta-de-natal-e-jogos-de-estrategia",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/3-testes-gratis-na-steam-reunem-beta-de-natal-e-jogos-de-estrategia-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10409,
+    "title": "Jogos de PlayStation em oferta por menos de R$ 45 na Promoção de Férias",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-30T21:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-45-na-promocao-de-ferias-2",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/01/Game-Pass-recebe-Assassins-Creed-Valhalla-e-Resident-Evil-2-em-janeiro-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -61,13 +75,13 @@
     "has_body": true,
     "has_gallery": false,
     "has_summary": true,
+    "id": 10332,
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/730/capsule_616x353.jpg",
     "link": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+    "published_at": "2026-12-30T20:14:47Z",
     "source": "VEXGAME NEWS",
     "source_br": false,
-    "title": "Steam em 2026: os jogos mais jogados do ano foram quase todos antigos, mostra lista da Valve",
-    "id": 10332,
-    "published_at": "2026-12-30T20:14:47Z"
+    "title": "Steam em 2026: os jogos mais jogados do ano foram quase todos antigos, mostra lista da Valve"
   },
   {
     "category": "Games",
@@ -75,13 +89,13 @@
     "has_body": true,
     "has_gallery": false,
     "has_summary": true,
+    "id": 10333,
     "image": "https://assets-prd.ignimgs.com/2026/12/30/j-house-1798649043956.png",
     "link": "https://www.ign.com/articles/youtuber-travels-to-real-key-lento-meets-gta-6-npcs",
+    "published_at": "2026-12-30T20:14:47Z",
     "source": "VEXGAME NEWS",
     "source_br": false,
-    "title": "Youtuber visita Key Largo, a cidade real que inspirou Key Lento em GTA 6, e encontra até personagens do jogo",
-    "id": 10333,
-    "published_at": "2026-12-30T20:14:47Z"
+    "title": "Youtuber visita Key Largo, a cidade real que inspirou Key Lento em GTA 6, e encontra até personagens do jogo"
   },
   {
     "id": 10335,
@@ -94,6 +108,20 @@
     "link": "https://www.einerd.com/china-libera-estreia-duna-parte-3",
     "image": "https://www.einerd.com/wp-content/uploads/2026/12/duna-parte-3.jpg",
     "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10414,
+    "title": "Novo termo do PS5 permite Sony coletar dados para treinar IA",
+    "excerpt": "Os termos do PS5 mudaram e trazem trecho que permite Sony coletar dados dos jogadores para treinar IA",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T19:33:34.000Z",
+    "link": "https://flowgames.gg/novo-termo-ps5-permite-sony-coletar-dados-treinar-ia",
+    "image": "https://flowgames.gg/wp-content/uploads/2026/10/Prism-Collection-PS5-PC-00-00-47-1.png",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -164,20 +192,6 @@
     "published_at": "2026-12-30T18:49:50.000Z",
     "link": "https://www.eurogamer.pt/vingadores-doomsday-ficou-sem-uma-luta-espetacular-confirma-atriz",
     "image": "https://assetsio.gnwcdn.com/doctor-doom.webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10408,
-    "title": "Crimson Desert foi o jogo de 2026 com a maior renda do ano na Steam",
-    "excerpt": "Crimson Desert alcança renda de US$ 330 milhões e consegue superar Resident Evil Requiem na Steam",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T18:45:20.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/crimson-desert-foi-o-jogo-de-2026-com-a-maior-renda-do-ano-na-steam",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/crimson-desert-jogos-mais-vendidos-2026-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
