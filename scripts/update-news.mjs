@@ -732,7 +732,7 @@ function categorize(title, excerpt = "", source = "", link = "") {
   const serieTxt = /\bséries?\b|showrunner|\bpiloto\b|renovação|renovada/.test(all);
   const temporadaTxt = /\btemporada\b|\bepisódios?\b/.test(all);
   const gameSeason = secGames || /\b(jogo|gameplay|atualização|patch|dlc|passe de batalha|bastidores)\b/.test(t);
-if ((animeTitle || secAnime) && /\bjogo\b|\bcódigos\b/.test(t) && !filmeTxt) return "Games";
+if ((animeTitle || secAnime) && /\b(jogo|jogos|gameplay|dlc|skins?|mod|ps5|ps4|xbox|nintendo|switch|steam|ios|android)\b|\bcódigos\b|personagens jogáveis/.test(t) && !filmeTxt) return "Games";
   if (/\bmodder\b/.test(t)) return "Games";
 if (secAnime || animeTitle || /crunchyroll/.test(all)) return "Animes";
   const guardTela = /\b(jogo|jogos|gameplay|dlc|patch|atualização|atualizações|impressões|steam|ps5|ps4|xbox|nintendo|switch|console|skins?|mod|fortnite|roblox)\b/.test(t);
