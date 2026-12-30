@@ -1,5 +1,47 @@
 [
   {
+    "id": 10304,
+    "title": "Grow an Apartment – Códigos (Dezembro 2026)",
+    "excerpt": "Em Grow an Apartment, você começa com um barraco pequeno e pode transformá-lo no melhor prédio da cidade, alugando os cômodos para ganhar dinheiro.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T18:03:17.000Z",
+    "link": "https://criticalhits.com.br/dicas/grow-an-apartment-codigos-dezembro-2026",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/grow-an-apartment-codigos-dezembro-2026-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10305,
+    "title": "Ahsoka: trailer da 2ª temporada vaza com Anakin em ação",
+    "excerpt": "Comercial inédito apareceu antes da hora na TV canadense. A prévia mostra a guerra contra Thrawn...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Séries",
+    "published_at": "2026-12-30T18:00:00.000Z",
+    "link": "https://www.einerd.com/ahsoka-2-temporada-trailer-vaza-anakin",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/12/A33HgWyV_o.jpeg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10307,
+    "title": "Vencedor do GOTY 2024, Astro Bot está com mais de 30% de desconto na Amazon",
+    "excerpt": "Edição física sai R$ 120 mais barata que a digital na PS Store",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-30T17:38:13.000Z",
+    "link": "https://br.ign.com/descontos/158911/vencedor-do-goty-2024-astro-bot-esta-com-mais-de-30-de-desconto-na-amazon",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/blob_fx2t.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10294,
     "title": "PlayStation Plus de janeiro recebe Ghost of Yotei: Legends e mais 3 jogos; veja lista",
     "excerpt": "Saiba quando os novos jogos grátis da PlayStation Plus de janeiro estarão disponíveis e qual o prazo para serem resgatados em sua conta",
@@ -71,20 +113,6 @@
     "has_gallery": false
   },
   {
-    "id": 10299,
-    "title": "PS Plus Janeiro de 2027: Sony começa o ano com 4 jogos!",
-    "excerpt": "Estarão disponíveis na próxima terça-feira, 5 de janeiro",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T16:42:14.000Z",
-    "link": "https://meups.com.br/ps-plus/ps-plus-janeiro-de-2027-com-4-jogos",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/PS-PLUS-1.jpeg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Games",
     "excerpt": "O SWBF3-PC, de KadeFett, recompila a build vazada de Wii do Battlefront 3 da Free Radical e roda no Windows sem emulador, com campanha, online e versão 0.8.1 lançada em 29 de dezembro.",
     "has_body": true,
@@ -111,7 +139,13 @@
     "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/HazP2iuWIAA6QUF.jpeg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/ps-plus/ps-plus-janeiro-de-2027-com-4-jogos"
+      }
+    ]
   },
   {
     "id": 10271,
@@ -250,20 +284,6 @@
     "published_at": "2026-12-30T15:49:31.000Z",
     "link": "https://br.ign.com/a-casa-do-dragao/158901/seguindo-temporadas-anteriores-a-casa-do-dragao-foi-a-serie-mais-pirateada-de-2026",
     "image": "https://sm.ign.com/ign_br/screenshot/default/house-of-the-dragon_4qjr.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10303,
-    "title": "Final Fantasy Tactics Advance vai ganhar versão HD-2D por fã",
-    "excerpt": "Que tal repaginar a arte em pixel de Final Fantasy Tactics Advance em 3D e elementos modernos? Confira",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T15:42:27.000Z",
-    "link": "https://flowgames.gg/final-fantasy-tactics-advance-ganhar-versao-hd-2d-fa",
-    "image": "https://flowgames.gg/wp-content/uploads/2026/12/image-11.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -432,6 +452,20 @@
     "has_gallery": false
   },
   {
+    "id": 10313,
+    "title": "Steam revela os jogos mais vendidos de 2026 com Resident Evil e Forza; veja o ranking",
+    "excerpt": "Steam revela os jogos mais vendidos de 2026 com Resident Evil e Forza; veja o ranking A Valve divulgou os jogos mais rentáveis no Steam durante 2026.",
+    "source": "Canaltech",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T14:11:00.000Z",
+    "link": "https://canaltech.com.br/games/steam-revela-os-jogos-mais-vendidos-de-2026-com-resident-evil-e-forza-veja-o-ranking",
+    "image": "https://tl.ctcdn.com.br/_Eg94WDQYg-xvIkVlChVc_pYuH0=/1200x675/smart/filters:format(webp):quality(85)/6d6ad29d-2d74-4bbc-a15e-f15f855b736a.png",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10209,
     "title": "Stranger Than Heaven tem 1,5 milhão de wishlists e é o jogo mais desejado da história da RGG Studio",
     "excerpt": "Jogo da Ryu Ga Gotoku Studio chega em 15 de janeiro",
@@ -442,6 +476,21 @@
     "link": "https://meups.com.br/noticias/stranger-than-heaven-wishlists-mais-desejado-historia-rgg-studio",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/Stranger-Than-Heaven-4.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10315,
+    "title": "Arcade Archives KUNG-FU TAIKUN chega nesta semana",
+    "excerpt": "A Hamster anunciou o jogo que será lançado nesta semana para a linha Arcade Archives. Arcade Archives KUNG-FU TAIKUN Disponível via Arcade Archives (PS4) e Arcade Archives 2 (PS5), segue uma descrição: “KUNG-FU TAIKUN”.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T14:03:03.000Z",
+    "link": "https://psxbrasil.com.br/arcade-archives-kung-fu-taikun-chega-nesta-semana",
+    "image": "https://i.ytimg.com/vi/CpYDIp2oz5o/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "CpYDIp2oz5o",
     "has_summary": true,
     "has_gallery": false
   },
@@ -3332,59 +3381,6 @@
     "link": "https://meups.com.br/noticias/estudios-de-control-baldurs-gate-3-e-007-first-light-defendem-engines-proprias",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/JOGOS-007-BALDURS-GATE-3-E-CONTROL-RESONANT.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9165,
-    "title": "Política de privacidade atualizada do PlayStation 5 permite dados pessoais para treinamento de IA",
-    "excerpt": "A política de privacidade global do PlayStation 5 foi atualizada e parece sugerir que a Sony pode utilizar os dados dos usuários para treinar ferramentas de inteligência artificial (IA).",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T15:57:18.000Z",
-    "link": "https://psxbrasil.com.br/politica-de-privacidade-atualizada-do-playstation-5-permite-dados-pessoais-para-treinamento-de-ia",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/Playstation-Logo-1.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "IGN Brasil",
-        "url": "https://br.ign.com/playstation-5-2/158853/atualizacao-da-politica-de-privacidade-do-playstation-permite-que-a-sony-desenvolva-e-treine-ia-com"
-      },
-      {
-        "source": "GameVicio",
-        "url": "https://www.gamevicio.com/noticias/2026/12/sony-playstation-dados-jogadores-ia"
-      }
-    ]
-  },
-  {
-    "id": 9168,
-    "title": "Ananta ganha gameplay no estilo de Watch Dogs",
-    "excerpt": "Jogadores poderão hackear pessoas, carros, câmeras e mais",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T15:44:27.000Z",
-    "link": "https://meups.com.br/noticias/ananta-ganha-gameplay-no-estilo-de-watch-dogs",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/ANANTA.jpg.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9155,
-    "title": "Persona 4 Revival: nova versão da música “Snowflakes” é divulgada pela Atlus",
-    "excerpt": "Versão \"Revival\" de \"Snowflakes\" pode ser ouvida em sua versão completa",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T15:34:45.000Z",
-    "link": "https://meups.com.br/noticias/persona-4-revival-versao-snowflakes-e-divulgada-atlus",
-    "image": "https://i.ytimg.com/vi/I3CPCU0rOg4/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "I3CPCU0rOg4",
     "has_summary": true,
     "has_gallery": false
   },
