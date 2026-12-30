@@ -1,5 +1,47 @@
 [
   {
+    "id": 10217,
+    "title": "Square Enix lança jaquetas de Final Fantasy em 8 de janeiro",
+    "excerpt": "A Square Enix vai colocar à venda jaquetas de Final Fantasy em 8 de janeiro de 2027, como parte das comemorações de 40 anos da franquia.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T14:58:10.000Z",
+    "link": "https://criticalhits.com.br/games/square-enix-lanca-jaquetas-de-final-fantasy-em-8-de-janeiro",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/square-enix-lanca-jaquetas-de-final-fantasy-em-8-de-janeiro-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10218,
+    "title": "GTA 6: datamining sugere mudanças na mecânica de romance",
+    "excerpt": "Segundo um dataminer, manter o relacionamento de Jason e Lucia em GTA 6 ficou mais difícil",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T14:55:13.000Z",
+    "link": "https://flowgames.gg/gta-6-datamining-sugere-mudancas-mecanica-de-romance",
+    "image": "https://flowgames.gg/wp-content/uploads/2026/11/GTA-6-29.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10219,
+    "title": "Konami prepara novas vagas de jogos Silent Hill",
+    "excerpt": "Já não é segredo que a Konami quer manter viva a série Silent Hill, com diversos projetos em andamento além do remake de Silent Hill.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T14:28:00.000Z",
+    "link": "https://www.eurogamer.pt/konami-prepara-novas-vagas-de-jogos-silent-hill",
+    "image": "https://assetsio.gnwcdn.com/Silent-Hill-2-remake_i5dvOZM.png?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "category": "Games",
     "excerpt": "Uma conta conhecida por vasculhar dados do jogo afirma que os pontos das atividades caíram e que o tempo para o nível começar a baixar ficou menor.",
     "has_body": true,
@@ -37,20 +79,6 @@
     "published_at": "2026-12-30T14:15:22.000Z",
     "link": "https://criticalhits.com.br/tech/gamesir-lanca-teclado-shadow87-com-switches-magneticos-e-layout-80",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gamesir-lanca-teclado-shadow87-com-switches-magneticos-e-layout-80-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10208,
-    "title": "Steam revela os jogos mais vendidos de 2026 com Resident Evil e Forza; veja o ranking",
-    "excerpt": "Steam revela os jogos mais vendidos de 2026 com Resident Evil e Forza; veja o ranking A Valve divulgou os jogos mais rentáveis no Steam durante 2026.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T14:11:00.000Z",
-    "link": "https://canaltech.com.br/games/steam-revela-os-jogos-mais-vendidos-de-2026-com-resident-evil-e-forza-veja-o-ranking",
-    "image": "https://tl.ctcdn.com.br/_Eg94WDQYg-xvIkVlChVc_pYuH0=/1200x675/smart/filters:format(webp):quality(85)/6d6ad29d-2d74-4bbc-a15e-f15f855b736a.png",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -129,6 +157,20 @@
     "has_gallery": false
   },
   {
+    "id": 10223,
+    "title": "Killzone 3 ganha port não oficial para PC feito por fã",
+    "excerpt": "Com suporte à 4K, HDR, co-op local e botzone offline",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T13:37:43.000Z",
+    "link": "https://meups.com.br/noticias/killzone-3-ganha-port-nao-oficial-para-pc-feito-por-fa",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/KILLZONE-3.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10204,
     "title": "Loja da Alemanha coloca Stranger Than Heaven nas prateleiras antes do lançamento",
     "excerpt": "Os vendedores da varejista, entretanto, recusaram-se a comercializar o game antes da estreia",
@@ -152,20 +194,6 @@
     "published_at": "2026-12-30T13:22:16.000Z",
     "link": "https://www.gamevicio.com/noticias/2026/12/shawn-layden-expedition-33-orcamento-criatividade",
     "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/clair-obscur-expedition-33-modelo-criatividade-shawn-layden-e1798636876704.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10213,
-    "title": "Jogos da Warner Bros. em oferta na Nuuvem com até 95% de desconto",
-    "excerpt": "",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-30T13:06:38.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-warner-bros-em-oferta-na-nuuvem-com-ate-95-de-desconto-9",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/01/mortal-kombat-conjunto-deus-ancestral-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -282,20 +310,6 @@
     "has_gallery": false
   },
   {
-    "id": 10215,
-    "title": "Control Resonant fica melhor no PS5 graças à QSSR",
-    "excerpt": "A tecnologia Quick Spectral Super Resolution da PlayStation no PS5 foi expandida para se tornar compatível com Marvel's Spider-Man 2, Control Resonant e No Man's Sky.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T11:59:40.000Z",
-    "link": "https://www.eurogamer.pt/control-resonant-fica-melhor-na-ps5-gracas-a-qssr",
-    "image": "https://assetsio.gnwcdn.com/CONTROL_Resonant_main.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 10151,
     "title": "Xbox começa 2027 com novo comando",
     "excerpt": "A Xbox anunciou o seu primeiro lançamento para 2027: uma nova variante do comando Xbox para assinalar o Ano Novo Lunar.",
@@ -319,20 +333,6 @@
     "published_at": "2026-12-30T11:38:20.000Z",
     "link": "https://www.eurogamer.pt/loja-alema-colocou-stranger-than-heaven-nas-prateleiras-antes-do-tempo",
     "image": "https://assetsio.gnwcdn.com/STRANGER-THAN-HEAVEN-Ann_05-06-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10216,
-    "title": "Eis os jogos mais vendidos no Steam em 2026",
-    "excerpt": "A Valve revelou as listas com os melhores jogos de 2026 no Steam, de acordo com várias métricas, incluindo os mais vendidos.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T11:38:00.000Z",
-    "link": "https://www.eurogamer.pt/eis-os-jogos-mais-vendidos-no-steam-em-2026",
-    "image": "https://assetsio.gnwcdn.com/forza-horizon-6_3K8RSFV.jpg?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -1510,6 +1510,10 @@
       {
         "source": "Eurogamer PT",
         "url": "https://www.eurogamer.pt/eis-os-jogos-mais-vendidos-no-steam-em-2026"
+      },
+      {
+        "source": "Canaltech",
+        "url": "https://canaltech.com.br/games/steam-revela-os-jogos-mais-vendidos-de-2026-com-resident-evil-e-forza-veja-o-ranking"
       }
     ]
   },
@@ -1609,7 +1613,7 @@
     "published_at": "2026-12-29T16:10:12.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/paapa-essiedu-usa-diarios-de-alan-rickman-para-interpretar-snape",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/paapa-essiedu-usa-diarios-de-alan-rickman-para-interpretar-snape-featured-scaled.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
