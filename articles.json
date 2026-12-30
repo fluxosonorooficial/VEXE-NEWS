@@ -1,5 +1,19 @@
 [
   {
+    "id": 9900,
+    "title": "Funko Pops vazados revelam novo Godzilla em Supernova",
+    "excerpt": "Bonecos colecionáveis teriam escapado antes da hora e entregue um dos maiores segredos do novo filme...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T01:00:00.000Z",
+    "link": "https://www.einerd.com/funko-pops-vazados-godzilla-supernova",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/01/Godzilla-1-e1783609888934.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "category": "Séries",
     "excerpt": "Em entrevista à revista SFX, Dave Filoni afirmou que os personagens que ajudou a criar um dia também foram novidade e que as histórias deles sempre serão novas para alguém. A declaração foi feita durante a divulgação da 2ª temporada de Ahsoka.",
     "image": "https://assets-prd.ignimgs.com/2023/10/13/ahsokafinale-blogroll-1697155213632.jpg",
@@ -37,6 +51,20 @@
     "published_at": "2026-12-30T00:09:12.000Z",
     "link": "https://criticalhits.com.br/anime/let-me-listen-to-your-heartbeat-chega-ao-fim-e-tera-volume-final-em-fevereiro",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/let-me-listen-to-your-heartbeat-chega-ao-fim-e-tera-volume-final-em-fevereiro-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9901,
+    "title": "Produtor compara DLC de Digimon Story Time Stranger à produção de meio jogo",
+    "excerpt": "A próxima DLC de Digimon Story Time Stranger deve ser uma expansão de grande porte, prevista para 2027.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T00:01:17.000Z",
+    "link": "https://criticalhits.com.br/games/produtor-compara-dlc-de-digimon-story-time-stranger-a-producao-de-meio-jogo",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/produtor-compara-dlc-de-digimon-story-time-stranger-a-producao-de-meio-jogo-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -283,20 +311,6 @@
     "published_at": "2026-12-29T21:30:26.000Z",
     "link": "https://criticalhits.com.br/games/grainlock-new-rift-mistura-animal-crossing-e-terror-de-sobrevivencia",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/grainlock-new-rift-mistura-animal-crossing-e-terror-de-sobrevivencia-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9891,
-    "title": "Jogos de PlayStation em oferta por menos de R$ 40 na Promoção de Férias",
-    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-29T21:05:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-40-reais",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/resident-evil-2-1-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -565,20 +579,6 @@
         "url": "https://meups.com.br/noticias/ator-procssa-gta-vi"
       }
     ]
-  },
-  {
-    "id": 9892,
-    "title": "Sony atualiza política de privacidade do PlayStation para treinar IA com dados pessoais dos usuários",
-    "excerpt": "Alguns jogadores só receberam o aviso quase três meses após a mudança.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T19:08:46.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/sony-playstation-dados-jogadores-ia",
-    "image": "https://static.invenglobal.com/upload/image/2026/12/24/i1798151076042710.jpeg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 9791,
@@ -874,6 +874,21 @@
     "has_gallery": false
   },
   {
+    "id": 9908,
+    "title": "Trailer resume trilogia Final Fantasy VII Remake e traz cenas inéditas de Revelation",
+    "excerpt": "Conteúdo traz cenas de gameplay inéditas de Final Fantasy VII Revelation",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Trailers",
+    "published_at": "2026-12-29T16:41:34.000Z",
+    "link": "https://meups.com.br/noticias/trailer-resume-trilogia-final-fantasy-vii-remake-cenas-revelation",
+    "image": "https://i.ytimg.com/vi/2RBJOTo5otQ/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "2RBJOTo5otQ",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9770,
     "title": "Steam divulga os jogos mais vendidos da semana no PC; veja o ranking",
     "excerpt": "Red Dead Redemption 2, EA Sports FC 27 e Grand Theft Auto V Enhanced são alguns jogos entre os mais vendidos da semana na Steam",
@@ -1038,6 +1053,20 @@
         "url": "https://www.adrenaline.com.br/games/pc-games/jogao-alien-isolation-de-graca-hoje-resgate-agora"
       }
     ]
+  },
+  {
+    "id": 9910,
+    "title": "Mobile Suit Gundam: Battle Operation 2 será desativado; receberá versão offline",
+    "excerpt": "A Bandai Namco anunciou que Mobile Suit Gundam: Battle Operation 2 terá seus servidores desativados no outono brasileiro de 2027 (em algum momento entre março e junho).",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T15:58:36.000Z",
+    "link": "https://psxbrasil.com.br/mobile-suit-gundam-battle-operation-2-sera-desativado-recebera-versao-offline",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/Gundam.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 9739,
@@ -3334,34 +3363,6 @@
     "published_at": "2026-12-27T17:43:40.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/cinemas-brasileiros-arrecadam-r-297-bilhoes-e-batem-recorde-em-2026",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/cinemas-brasileiros-arrecadam-r-297-bilhoes-e-batem-recorde-em-2026-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8546,
-    "title": "Rumor: Intergalactic chega no outono",
-    "excerpt": "A Naughty Dog poderá repetir o que fez na anterior geração, ao lançar um novo jogo nas vésperas da chegada de uma nova console da PlayStation.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T17:12:30.000Z",
-    "link": "https://www.eurogamer.pt/rumor-intergalactic-chega-no-outono",
-    "image": "https://assetsio.gnwcdn.com/HREGzgEXsAAcaJH.jpeg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8548,
-    "title": "Modder transforma Xbox Séries S em portátil capaz de rodar GTA 6 por cerca de 1h",
-    "excerpt": "Com uma bateria externa na mochila, o criador diz conseguir dobrar a autonomia.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T17:03:01.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/modder-xbox-series-s-portatil-gta-6",
-    "image": "https://cdn.mos.cms.futurecdn.net/AWu4HVkfLKSHPTW6xKxdCf.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
