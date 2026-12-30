@@ -728,7 +728,7 @@ function categorize(title, excerpt = "", source = "", link = "") {
   const secTela = /\/(cinema-e-tv|filmes?|series?|tv|cinema)\//.test(l);
   const secGames = /\/(games?|dicas|card-games)\//.test(l);
   const animeTitle = /\banimes?\b|mangá|\bmanga\b|crunchyroll|one piece|naruto|dragon ball|demon slayer|jujutsu|attack on titan|shingeki|my hero academia|boku no hero|chainsaw man|spy x family|frieren|solo leveling|black clover/.test(t);
-  const filmeTxt = /\bfilmes?\b|bilheteria|estreia nos cinemas|longa-metragem|live-action|live action/.test(all);
+  const filmeTxt = /\bfilmes?\b|bilheterias?|bilheteiras?|estreia nos cinemas|nos cinemas|longa-metragem|live-action|live action/.test(all);
   const serieTxt = /\bséries?\b|showrunner|\bpiloto\b|renovação|renovada/.test(all);
   const temporadaTxt = /\btemporada\b|\bepisódios?\b/.test(all);
   const gameSeason = secGames || /\b(jogo|gameplay|atualização|patch|dlc|passe de batalha|bastidores)\b/.test(t);
@@ -742,7 +742,7 @@ if (secAnime || animeTitle || /crunchyroll/.test(all)) return "Animes";
     if (serieTxt || (temporadaTxt && !filmeTxt)) return "Séries";
     return "Filmes";
   }
-  const filmeTitle = /\bfilmes?\b|bilheteria|estreia nos cinemas|longa-metragem|live-action|live action/.test(t);
+  const filmeTitle = /\bfilmes?\b|bilheterias?|bilheteiras?|estreia nos cinemas|nos cinemas|longa-metragem|live-action|live action/.test(t);
   const tSerie = t.replace(/xbox séries|séries x\|s/g, "");
   let serieTitle = /\bséries?\b|showrunner/.test(tSerie) ||
     (/\btemporada\b|\bepisódios?\b/.test(t) && !gameSeason &&
