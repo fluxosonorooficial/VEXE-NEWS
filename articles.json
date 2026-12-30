@@ -1,5 +1,103 @@
 [
   {
+    "id": 10160,
+    "title": "Sonic 4: O Filme terá lindos bonecos feitos pela Jakks Pacific",
+    "excerpt": "Figures são articuladas, com certos modelos podendo ser iluminados ou emitir sons",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-30T12:32:12.000Z",
+    "link": "https://meups.com.br/noticias/sonic-4-o-filme-bonecos-jakks-pacific",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/Sonic-4-2.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10162,
+    "title": "Vingadores: Doomsday receberá versão com comentários nos cinemas",
+    "excerpt": "Com a nova versão de “Vingadores: Doomsday”, a Marvel Studios vai apresentar, pela primeira vez, a possibilidade de assistir a um filme seu nos cinemas, com comentários dos realizadores a acompanhar a experiência.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-30T12:13:40.000Z",
+    "link": "https://www.eurogamer.pt/vingadores-doomsday-recebera-versao-com-comentarios-nos-cinemas",
+    "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-12-22%2C-a%CC%80s-11.09.30.png?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10163,
+    "title": "Nuuvem oferece jogos por até R$ 25 e cupom dá mais 10% de desconto",
+    "excerpt": "",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-30T12:13:09.000Z",
+    "link": "https://criticalhits.com.br/ofertas/nuuvem-oferece-jogos-por-ate-r-25-e-cupom-da-mais-10-de-desconto",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/nuuvem-oferece-jogos-por-ate-r-25-e-cupom-da-mais-10-de-desconto-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10164,
+    "title": "Final Fantasy VII Remake ganha mod de ray tracing com alto custo de desempenho",
+    "excerpt": "Final Fantasy VII Remake recebeu um mod de ray tracing criado por LuxSpieler, que adiciona iluminação, sombras, reflexos e oclusão de ambiente calculados em tempo real.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T12:12:23.000Z",
+    "link": "https://criticalhits.com.br/games/final-fantasy-vii-remake-ganha-mod-de-ray-tracing-com-alto-custo-de-desempenho",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/final-fantasy-vii-remake-ganha-mod-de-ray-tracing-com-alto-custo-de-desempenho-featured-scaled.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10165,
+    "title": "Fã recria Final Fantasy Tactics Advance em HD-2D para PC e Android",
+    "excerpt": "O autor já recriou cinco cenários em 3D na Unity 6.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T12:11:29.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/final-fantasy-tactics-advance-hd-2d-pc-android",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/final-fantasy-tactics-advance-hd-2d-unity-6-1024x556.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10166,
+    "title": "Dolphin usa Claude em correção de bug e divide comunidade",
+    "excerpt": "Uma correção simples para estados salvos colocou em debate a política de inteligência artificial do Dolphin.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T12:11:16.000Z",
+    "link": "https://criticalhits.com.br/games/dolphin-usa-claude-em-correcao-de-bug-e-divide-comunidade",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dolphin-usa-claude-em-correcao-de-bug-e-divide-comunidade-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10167,
+    "title": "Control Resonant fica melhor no PS5 graças à QSSR",
+    "excerpt": "A tecnologia Quick Spectral Super Resolution da PlayStation no PS5 foi expandida para se tornar compatível com Marvel's Spider-Man 2, Control Resonant e No Man's Sky.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T11:59:40.000Z",
+    "link": "https://www.eurogamer.pt/control-resonant-fica-melhor-na-ps5-gracas-a-qssr",
+    "image": "https://assetsio.gnwcdn.com/CONTROL_Resonant_main.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10151,
     "title": "Xbox começa 2027 com novo comando",
     "excerpt": "A Xbox anunciou o seu primeiro lançamento para 2027: uma nova variante do comando Xbox para assinalar o Ano Novo Lunar.",
@@ -23,20 +121,6 @@
     "published_at": "2026-12-30T11:38:20.000Z",
     "link": "https://www.eurogamer.pt/loja-alema-colocou-stranger-than-heaven-nas-prateleiras-antes-do-tempo",
     "image": "https://assetsio.gnwcdn.com/STRANGER-THAN-HEAVEN-Ann_05-06-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10153,
-    "title": "Eis os jogos mais vendidos no Steam em 2026",
-    "excerpt": "A Valve revelou as listas com os melhores jogos de 2026 no Steam, de acordo com várias métricas, incluindo os mais vendidos.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T11:38:00.000Z",
-    "link": "https://www.eurogamer.pt/eis-os-jogos-mais-vendidos-no-steam-em-2026",
-    "image": "https://assetsio.gnwcdn.com/forza-horizon-6_3K8RSFV.jpg?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -630,20 +714,6 @@
     "has_gallery": false
   },
   {
-    "id": 10158,
-    "title": "Jogos de PlayStation em oferta por menos de R$ 40 na Promoção de Férias",
-    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-29T21:05:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-40-reais",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/resident-evil-2-1-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 9822,
     "title": "Filmes de My Hero Academia: a ordem e o novo 5º longa",
     "excerpt": "A franquia de Kohei Horikoshi soma quatro longas lançados e acaba de confirmar o quinto. O...",
@@ -907,20 +977,6 @@
         "url": "https://meups.com.br/noticias/ator-procssa-gta-vi"
       }
     ]
-  },
-  {
-    "id": 10159,
-    "title": "Sony atualiza política de privacidade do PlayStation para treinar IA com dados pessoais dos usuários",
-    "excerpt": "Alguns jogadores só receberam o aviso quase três meses após a mudança.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T19:08:46.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/sony-playstation-dados-jogadores-ia",
-    "image": "https://static.invenglobal.com/upload/image/2026/12/24/i1798151076042710.jpeg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 9791,
@@ -1227,7 +1283,13 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/07/Remaster-de-Red-Dead-Redemption-pode-ser-anunciado-em-agosto-RUMOR-640x400.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/eis-os-jogos-mais-vendidos-no-steam-em-2026"
+      }
+    ]
   },
   {
     "id": 9752,
@@ -3280,62 +3342,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "PlayStation diz que pode jogar a caixa do PS5 fora, mas a própria política de devolução pede a embalagem original"
-  },
-  {
-    "id": 9052,
-    "title": "Fortnite pode ganhar skins de seis personagens de Final Fantasy 7",
-    "excerpt": "Uma colaboração entre Fortnite e Final Fantasy 7 pode incluir roupas de seis personagens da franquia quando chegar ao jogo, em janeiro de 2027.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T10:10:45.000Z",
-    "link": "https://criticalhits.com.br/games/fortnite-pode-ganhar-skins-de-seis-personagens-de-final-fantasy-7",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/fortnite-pode-ganhar-skins-de-seis-personagens-de-final-fantasy-7-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9039,
-    "title": "Os 10 Arcos Mais Longos dos Animes, do Menor ao Maior",
-    "excerpt": "Os arcos mais longos dos animes podem dedicar dezenas de episódios a uma única batalha, disputa ou mudança de personagem.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-28T09:44:10.000Z",
-    "link": "https://criticalhits.com.br/anime/os-10-arcos-mais-longos-dos-animes-do-menor-ao-maior",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-10-arcos-mais-longos-dos-animes-do-menor-ao-maior-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9013,
-    "title": "Avengers: Doomsday ultrapassa os $1.5 mil milhões",
-    "excerpt": "“Avengers: Doomsday” deixa metade das ações fora do ecrãe até o Grupo LEGO revela mais informações sobre Doom do que a própria Marvel, mas ainda assim os fãs correm para os cinemas para filme o novo filme da Disney.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-28T08:52:20.000Z",
-    "link": "https://www.eurogamer.pt/avengers-doomsday-ultrapassa-os-15-mil-milhoes",
-    "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-12-22%2C-a%CC%80s-11.09.30.png?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9014,
-    "title": "Jurassic Park Survival segue vivo e tem detalhes revelados",
-    "excerpt": "A Saber comentou mais sobre o futuro de Jurassic Park Survival e a demora por novidades",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T08:49:38.000Z",
-    "link": "https://flowgames.gg/jurassic-park-survival-segue-vivo-detalhes-revelados",
-    "image": "https://flowgames.gg/wp-content/uploads/2023/12/Jurassic-Park-Survival-Announcement-Trailer-00-01-22.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Games",
