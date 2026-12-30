@@ -1,5 +1,47 @@
 [
   {
+    "id": 10126,
+    "title": "Os maiores sucessos de 2026 nos cinemas",
+    "excerpt": "Hollywood desfrutou de um sensacional ano de 2026, graças à chegada de vários blockbusters que conseguiram ultrapassar a barreira dos mil milhões de dólares arrecadados nas bilheteiras.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T10:01:10.000Z",
+    "link": "https://www.eurogamer.pt/os-maiores-sucessos-de-2026-nos-cinemas",
+    "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-04-15%2C-a%CC%80s-13.14.39.png?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10127,
+    "title": "AI Limit terá DLC 2, nova plataforma e atualização gratuita em 2027",
+    "excerpt": "Soulslike terá um novo DLC à pedido dos fãs",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T09:56:56.000Z",
+    "link": "https://meups.com.br/noticias/ai-limit-tera-dlc-2-nova-plataforma-e-mais",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/AI-LIMIT-DESTACADA.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10128,
+    "title": "Os 5 Adversários de Jujutsu Kaisen Que Mais Desafiaram Gojo",
+    "excerpt": "Satoru Gojo é considerado um dos feiticeiros mais fortes de Jujutsu Kaisen, mas alguns adversários conseguiram exigir tudo de suas habilidades.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-30T09:54:55.000Z",
+    "link": "https://criticalhits.com.br/anime/os-5-adversarios-de-jujutsu-kaisen-que-mais-desafiaram-gojo",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-5-adversarios-de-jujutsu-kaisen-que-mais-desafiaram-gojo-5.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10088,
     "title": "Qual foi o jogo de PS1 visualmente mais impressionante que levou o console ao limite?",
     "excerpt": "Os truques técnicos de alguns clássicos para tirar o máximo do PlayStation 1 De Vagrant Story a Crash Bandicoot 3, os games que nos fizeram esquecer as limitações de um console que, em teoria, já estava ultrapassado.",
@@ -442,6 +484,20 @@
     "has_gallery": false
   },
   {
+    "id": 10129,
+    "title": "Jogos de PlayStation em oferta por menos de R$ 40 na Promoção de Férias",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-29T21:05:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-40-reais",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/resident-evil-2-1-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9822,
     "title": "Filmes de My Hero Academia: a ordem e o novo 5º longa",
     "excerpt": "A franquia de Kohei Horikoshi soma quatro longas lançados e acaba de confirmar o quinto. O...",
@@ -705,6 +761,20 @@
         "url": "https://meups.com.br/noticias/ator-procssa-gta-vi"
       }
     ]
+  },
+  {
+    "id": 10130,
+    "title": "Sony atualiza política de privacidade do PlayStation para treinar IA com dados pessoais dos usuários",
+    "excerpt": "Alguns jogadores só receberam o aviso quase três meses após a mudança.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T19:08:46.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/sony-playstation-dados-jogadores-ia",
+    "image": "https://static.invenglobal.com/upload/image/2026/12/24/i1798151076042710.jpeg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 9791,
@@ -1000,21 +1070,6 @@
     "has_gallery": false
   },
   {
-    "id": 10123,
-    "title": "Trailer resume trilogia Final Fantasy VII Remake e traz cenas inéditas de Revelation",
-    "excerpt": "Conteúdo traz cenas de gameplay inéditas de Final Fantasy VII Revelation",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-29T16:41:34.000Z",
-    "link": "https://meups.com.br/noticias/trailer-resume-trilogia-final-fantasy-vii-remake-cenas-revelation",
-    "image": "https://i.ytimg.com/vi/2RBJOTo5otQ/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "2RBJOTo5otQ",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 9770,
     "title": "Steam divulga os jogos mais vendidos da semana no PC; veja o ranking",
     "excerpt": "Red Dead Redemption 2, EA Sports FC 27 e Grand Theft Auto V Enhanced são alguns jogos entre os mais vendidos da semana na Steam",
@@ -1179,20 +1234,6 @@
         "url": "https://www.adrenaline.com.br/games/pc-games/jogao-alien-isolation-de-graca-hoje-resgate-agora"
       }
     ]
-  },
-  {
-    "id": 10125,
-    "title": "Mobile Suit Gundam: Battle Operation 2 será desativado; receberá versão offline",
-    "excerpt": "A Bandai Namco anunciou que Mobile Suit Gundam: Battle Operation 2 terá seus servidores desativados no outono brasileiro de 2027 (em algum momento entre março e junho).",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T15:58:36.000Z",
-    "link": "https://psxbrasil.com.br/mobile-suit-gundam-battle-operation-2-sera-desativado-recebera-versao-offline",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/Gundam.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 9739,
@@ -3348,49 +3389,6 @@
     "link": "https://criticalhits.com.br/games/pm-studios-escolheu-cartuchos-completos-para-seus-jogos-de-switch-2",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/pm-studios-escolheu-cartuchos-completos-para-seus-jogos-de-switch-2-featured.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8621,
-    "title": "Ascensão chinesa: 6 jogos que comprovam que a China é uma força no mercado",
-    "excerpt": "Ascensão chinesa: 6 jogos que comprovam que a China é uma força no mercado O mercado chinês de games é um dos maiores do mundo, se não for o maior em geral. Em jogos mobile, eles dominam de forma absoluta.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T21:00:09.000Z",
-    "link": "https://canaltech.com.br/games/ascensao-chinesa-jogos-que-mostram-a-china-como-forca-nos-games",
-    "image": "https://tl.ctcdn.com.br/OMsDzWvCeTRXWPZlTeJmeogufxA=/1200x675/smart/filters:format(webp):quality(85)/1c63685a-5680-4e81-8fce-2d2253ab67c7.png",
-    "has_body": true,
-    "video_id": "pnSsgRJmsCc",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8622,
-    "title": "8 franquias da SEGA que fazem falta",
-    "excerpt": "8 franquias da SEGA que fazem falta A SEGA está em uma jornada gloriosa de trazer suas grandes franquias de volta, com títulos como Golden Axe, Ecco the Dolphin, Jet Set Radio, Crazy Taxi e outros sucessos a caminho.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T21:00:00.000Z",
-    "link": "https://canaltech.com.br/games/franquias-da-sega-que-fazem-falta",
-    "image": "https://tl.ctcdn.com.br/bF5mq_X6zH7rTj2ytHbuojcr-Hs=/1200x675/smart/filters:format(webp):quality(85)/efc79362-bd1d-4c6a-b60d-7015278bdb7a.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8608,
-    "title": "Amazon dá 37% de desconto no headset sem fio Redragon Zeus Pro",
-    "excerpt": "Modelo tem áudio 7.1 virtual e três opções de conexão",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-27T20:35:01.000Z",
-    "link": "https://br.ign.com/descontos/158817/amazon-da-37-de-desconto-no-headset-sem-fio-redragon-zeus-pro",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/redragon-zeus-pro-capa-1280x720_ymv2.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
