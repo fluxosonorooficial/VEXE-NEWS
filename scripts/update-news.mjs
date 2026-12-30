@@ -1989,6 +1989,7 @@ function capaLocalValida(buf){try{if(buf.length>24&&buf[0]===0x89&&buf[1]===0x50
   let done = 0;
   for (const a of [...articles].sort((x, y) => Number(y.source === "VEXGAME NEWS") - Number(x.source === "VEXGAME NEWS"))) {
     if (done >= 25) break;
+    if (isBrandCover(a.image)) continue; // capa da marca NUNCA vira og/<id>.jpg (bug 10423/10424: vex-og copiado e travado)
     const file = join(ROOT, "og", `${a.id}.jpg`);
     if ((existsSync(file) && capaLocalValida(readFileSync(file))) || (existsSync(file.replace(/\.jpg$/, ".png")) && capaLocalValida(readFileSync(file.replace(/\.jpg$/, ".png"))))) continue;
     const url = shareOgImage(a);
@@ -2817,6 +2818,7 @@ async function main() {
     const { img, viaOg, via } = await resolveImage(a);
     if (img && !isBrandCover(img)) {
       a.image = img;
+      try { rmSync(join(ROOT, "og", `${a.id}.jpg`), { force: true }); rmSync(join(ROOT, "og", `${a.id}.png`), { force: true }); } catch {} // og da marca fora: ensureOgImages regenera da capa real
       imgStats.backfilled++;
       if (viaOg) imgStats.newOg++;
       if (img.includes("images.weserv.nl")) imgStats.backfillWeserv++;
