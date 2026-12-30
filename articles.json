@@ -5,7 +5,7 @@
     "has_body": true,
     "has_gallery": false,
     "has_summary": true,
-    "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-30-at-14.44.12.png?width=1200&quality=85&format=jpg&auto=webp",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/730/capsule_616x353.jpg",
     "link": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
     "source": "VEXGAME NEWS",
     "source_br": false,
@@ -38,6 +38,20 @@
     "link": "https://www.einerd.com/china-libera-estreia-duna-parte-3",
     "image": "https://www.einerd.com/wp-content/uploads/2026/12/duna-parte-3.jpg",
     "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10349,
+    "title": "Novo termo do PS5 permite Sony coletar dados para treinar IA",
+    "excerpt": "Os termos do PS5 mudaram e trazem trecho que permite Sony coletar dados dos jogadores para treinar IA",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T19:33:34.000Z",
+    "link": "https://flowgames.gg/novo-termo-ps5-permite-sony-coletar-dados-treinar-ia",
+    "image": "https://flowgames.gg/wp-content/uploads/2026/10/Prism-Collection-PS5-PC-00-00-47-1.png",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -127,16 +141,16 @@
     "has_gallery": false
   },
   {
-    "id": 10339,
-    "title": "Crimson Desert foi o jogo de 2026 com a maior renda do ano na Steam",
-    "excerpt": "Crimson Desert alcança renda de US$ 330 milhões e consegue superar Resident Evil Requiem na Steam",
-    "source": "Adrenaline",
+    "id": 10350,
+    "title": "PS Plus de janeiro traz Kena, Ghost of Yotei Legends e mais!",
+    "excerpt": "Confira os jogos que serão liberados para download na PS Plus Essencial em janeiro de 2027",
+    "source": "Flow Games",
     "source_br": true,
     "category": "Games",
-    "published_at": "2026-12-30T18:45:20.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/crimson-desert-foi-o-jogo-de-2026-com-a-maior-renda-do-ano-na-steam",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/crimson-desert-jogos-mais-vendidos-2026-640x400.jpg",
-    "has_body": true,
+    "published_at": "2026-12-30T18:48:19.000Z",
+    "link": "https://flowgames.gg/ps-plus-de-janeiro-2027-traz-kena-mais-jogos",
+    "image": "https://flowgames.gg/wp-content/uploads/2025/03/kena-bridge-of-spirits-steam_2.jpg",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -179,20 +193,6 @@
     "link": "https://www.eurogamer.pt/playstation-plus-vai-perder-estes-3-jogos-em-janeiro",
     "image": "https://assetsio.gnwcdn.com/PLus.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10342,
-    "title": "Revelados os jogos PlayStation Plus de janeiro",
-    "excerpt": "A PlayStation anunciou os jogos mensais do PlayStation Plus para janeiro. São quatro títulos: Ghost of Y&omacr; tei Legends, Kena: Bridge of Spirits, Party Animals e Tails of Iron 2: Whiskers of Winter.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T18:07:50.000Z",
-    "link": "https://www.eurogamer.pt/revelados-os-jogos-playstation-plus-de-janeiro",
-    "image": "https://assetsio.gnwcdn.com/ps_plus_2026.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -334,20 +334,6 @@
     "link": "https://br.ign.com/descontos/158904/ultimas-unidades-wo-long-fallen-dynasty-para-ps5-em-oferta-na-amazon",
     "image": "https://sm.ign.com/ign_br/review/w/wo-long-fa/wo-long-fallen-dynasty-review_qrjc.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10344,
-    "title": "PS Plus Janeiro de 2027: Sony começa o ano com 4 jogos!",
-    "excerpt": "Estarão disponíveis na próxima terça-feira, 5 de janeiro",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T16:42:14.000Z",
-    "link": "https://meups.com.br/ps-plus/ps-plus-janeiro-de-2027-com-4-jogos",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/PS-PLUS-1.jpeg",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -1029,20 +1015,6 @@
     "published_at": "2026-12-30T10:01:10.000Z",
     "link": "https://www.eurogamer.pt/os-maiores-sucessos-de-2026-nos-cinemas",
     "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-04-15%2C-a%CC%80s-13.14.39.png?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10133,
-    "title": "Mesmo que você consiga escapar com seis estrelas em GTA 6, não se atreva a sair de casa depois disso",
-    "excerpt": "Uma alternativa que parece não funcionar mais como antes Eliminar seis estrelas de procurado no GTA 6 é considerado quase impossível. Se você conseguir, será procurado por todo o mapa depois disso.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T10:00:31.000Z",
-    "link": "https://br.ign.com/grand-theft-auto-vi/158856/mesmo-que-voce-consiga-escapar-com-seis-estrelas-em-gta-6-nao-se-atreva-a-sair-de-casa-depois-disso",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_wemr.jpg",
     "has_body": false,
     "has_summary": true,
     "has_gallery": false
@@ -1901,7 +1873,7 @@
     "published_at": "2026-12-29T18:09:51.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/godzilla-e-kong-supernova-revela-visuais-de-spacegodzilla-e-outros-kaiju",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/godzilla-e-kong-supernova-revela-visuais-de-spacegodzilla-e-outros-kaiju-featured.png",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -1943,7 +1915,7 @@
     "published_at": "2026-12-29T17:53:44.000Z",
     "link": "https://criticalhits.com.br/games/kim-swift-funda-a-larkspur-interactive-para-criar-jogo-multiplayer",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/kim-swift-funda-a-larkspur-interactive-para-criar-jogo-multiplayer-featured.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -2054,30 +2026,6 @@
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 9770,
-    "title": "Steam divulga os jogos mais vendidos da semana no PC; veja o ranking",
-    "excerpt": "Red Dead Redemption 2, EA Sports FC 27 e Grand Theft Auto V Enhanced são alguns jogos entre os mais vendidos da semana na Steam",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T16:31:47.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/steam-divulga-os-jogos-mais-vendidos-da-semana-no-pc-veja-o-ranking-2",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/07/Remaster-de-Red-Dead-Redemption-pode-ser-anunciado-em-agosto-RUMOR-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Eurogamer PT",
-        "url": "https://www.eurogamer.pt/eis-os-jogos-mais-vendidos-no-steam-em-2026"
-      },
-      {
-        "source": "Canaltech",
-        "url": "https://canaltech.com.br/games/steam-revela-os-jogos-mais-vendidos-de-2026-com-resident-evil-e-forza-veja-o-ranking"
-      }
-    ]
   },
   {
     "id": 9752,
