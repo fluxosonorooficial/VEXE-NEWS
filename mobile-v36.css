@@ -48,7 +48,6 @@
  /* cards enxutos */
  body .grid{gap:10px!important}
  body .card{border-radius:14px!important}
- body .card .cover{aspect-ratio:21/10!important}
  body .card .body{padding:10px 12px 12px!important}
  body .card h3{font-size:15.5px!important;line-height:1.3!important;margin:5px 0 4px!important}
  body .card p{font-size:13px!important;line-height:1.45!important}
