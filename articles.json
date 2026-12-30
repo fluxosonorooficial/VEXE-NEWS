@@ -1,5 +1,61 @@
 [
   {
+    "id": 10146,
+    "title": "Mangá Dōshi Shōjo yo, Teki o Ute entra no arco final",
+    "excerpt": "O mangá Dōshi Shōjo yo, Teki o Ute está chegando ao seu arco final.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-30T11:01:08.000Z",
+    "link": "https://criticalhits.com.br/anime/manga-doshi-shojo-yo-teki-o-ute-entra-no-arco-final",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/manga-doshi-shojo-yo-teki-o-ute-entra-no-arco-final-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10147,
+    "title": "O que eu gostaria de ver nos próximos dez anos dos esports na América Latina",
+    "excerpt": "O que eu gostaria de ver nos próximos dez anos dos esports na América Latina Já entrei em campeonato de CS sabendo que ia perder.",
+    "source": "Canaltech",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T11:00:04.000Z",
+    "link": "https://canaltech.com.br/games/o-que-eu-gostaria-de-ver-nos-proximos-dez-anos-dos-esports-na-america-latina",
+    "image": "https://tl.ctcdn.com.br/26fIQhMGJIilCK0mBkJcYVhqu4o=/1200x675/smart/filters:format(webp):quality(85)/a99f7dbc-27b3-4a73-9bb9-3e5118525916.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10149,
+    "title": "Sony abate filme Demon Slayer feito por IA",
+    "excerpt": "Um fã de Demon Slayer usou a inteligência artificial para criar um filme de 103 minutos, no qual mostra uma adaptação do resto do arco do Castelo Infinite.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-30T10:56:10.000Z",
+    "link": "https://www.eurogamer.pt/sony-abate-filme-demon-slayer-feito-por-ia",
+    "image": "https://assetsio.gnwcdn.com/Demon-Slayer_6yt0M2n.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10150,
+    "title": "Indie japonês vendeu 22 milhões de unidades",
+    "excerpt": "Meccha Chameleon é um exemplo perfeito da era atual dos videojogos: um trabalho de dois japoneses, jogabilidade fácil de aprender e jogar, lançado a baixo preço que alcançou mais de 22 milhões de unidades vendidas em 6.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T10:33:50.000Z",
+    "link": "https://www.eurogamer.pt/indie-japones-vendeu-22-milhoes-de-unidades",
+    "image": "https://assetsio.gnwcdn.com/meccha-chameleon-gameplay-screen-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10132,
     "title": "Vingadores: Doomsday à frente de Spider-Man: Brand New Day",
     "excerpt": "“Vingadores: Doomsday” já alcançou os $1.6 mil milhões arrecadados nas bilheteiras mundiais, com um ritmo de venda de bilhetes que está a superar os resultados alcançados com “Spider-Man: Brand New Day”.",
@@ -518,20 +574,6 @@
     "has_gallery": false
   },
   {
-    "id": 10144,
-    "title": "Jogos de PlayStation em oferta por menos de R$ 40 na Promoção de Férias",
-    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-29T21:05:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-40-reais",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/resident-evil-2-1-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 9822,
     "title": "Filmes de My Hero Academia: a ordem e o novo 5º longa",
     "excerpt": "A franquia de Kohei Horikoshi soma quatro longas lançados e acaba de confirmar o quinto. O...",
@@ -795,20 +837,6 @@
         "url": "https://meups.com.br/noticias/ator-procssa-gta-vi"
       }
     ]
-  },
-  {
-    "id": 10145,
-    "title": "Sony atualiza política de privacidade do PlayStation para treinar IA com dados pessoais dos usuários",
-    "excerpt": "Alguns jogadores só receberam o aviso quase três meses após a mudança.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T19:08:46.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/sony-playstation-dados-jogadores-ia",
-    "image": "https://static.invenglobal.com/upload/image/2026/12/24/i1798151076042710.jpeg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 9791,
@@ -3333,20 +3361,6 @@
     "link": "https://criticalhits.com.br/games/gta-online-traz-de-volta-tiroteio-de-weazel-plaza-inspirado-em-duro-de-matar",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gta-online-traz-de-volta-tiroteio-de-weazel-plaza-inspirado-em-duro-de-matar-featured.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8752,
-    "title": "Popular anime de 2026, “Even the Student Council Has Its Holes!” tem jogo anunciado",
-    "excerpt": "Anime acaba de ser concluído e tem um jogo para consoles anunciado",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T01:18:53.000Z",
-    "link": "https://meups.com.br/noticias/even-the-student-council-has-its-holes-jogo-anunciado",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/Even-the-Student-Council-Has-Its-Holes.jpg",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
