@@ -1,5 +1,33 @@
 [
   {
+    "category": "Games",
+    "excerpt": "São quatro jogos para todos os planos, incluindo o Essential, com resgate de 5 de janeiro a 1º de fevereiro de 2027. O destaque, Ghost of Yōtei Legends, é só o multiplayer, sem a campanha.",
+    "has_body": true,
+    "has_gallery": false,
+    "has_summary": true,
+    "image": "https://blog.playstation.com/tachyon/2026/12/28dedf9cdd3d160debca86f37d18345284a5d4c8.jpg?resize=1088%2C612&crop_strategy=smart",
+    "link": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "PS Plus de janeiro tem 4 jogos no Essential, com Ghost of Yōtei Legends e Kena",
+    "id": 10395,
+    "published_at": "2026-12-30T22:00:12Z"
+  },
+  {
+    "id": 10396,
+    "title": "Atriz revela mudança em luta de Wanda contra Doutor Destino",
+    "excerpt": "Kendal Oliva Barrett, uma das Bruxas da Latvéria, afirmou ter gravado cenas com Elizabeth Olsen que...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-30T22:00:00.000Z",
+    "link": "https://www.einerd.com/vingadores-doutor-destino-mudanca-luta-feiticeira-escarlate",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/12/avengers-doomsday-latverian-witch-actress-reveals-major-doctor-doom-vs-scarlet-witch-change-ab231763.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10385,
     "title": "3 Testes Grátis na Steam Reúnem Beta de Natal e Jogos de Estratégia",
     "excerpt": "Três testes grátis na Steam oferecem opções diferentes para quem quer experimentar jogos independentes sem comprar nada.",
@@ -9,6 +37,20 @@
     "published_at": "2026-12-30T21:48:16.000Z",
     "link": "https://criticalhits.com.br/games/3-testes-gratis-na-steam-reunem-beta-de-natal-e-jogos-de-estrategia",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/3-testes-gratis-na-steam-reunem-beta-de-natal-e-jogos-de-estrategia-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10397,
+    "title": "Jogos de PlayStation em oferta por menos de R$ 45 na Promoção de Férias",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-30T21:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-45-na-promocao-de-ferias-2",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/01/Game-Pass-recebe-Assassins-Creed-Valhalla-e-Resident-Evil-2-em-janeiro-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -66,6 +108,20 @@
     "link": "https://www.einerd.com/china-libera-estreia-duna-parte-3",
     "image": "https://www.einerd.com/wp-content/uploads/2026/12/duna-parte-3.jpg",
     "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10402,
+    "title": "Novo termo do PS5 permite Sony coletar dados para treinar IA",
+    "excerpt": "Os termos do PS5 mudaram e trazem trecho que permite Sony coletar dados dos jogadores para treinar IA",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T19:33:34.000Z",
+    "link": "https://flowgames.gg/novo-termo-ps5-permite-sony-coletar-dados-treinar-ia",
+    "image": "https://flowgames.gg/wp-content/uploads/2026/10/Prism-Collection-PS5-PC-00-00-47-1.png",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -155,20 +211,6 @@
     "has_gallery": false
   },
   {
-    "id": 10389,
-    "title": "Crimson Desert foi o jogo de 2026 com a maior renda do ano na Steam",
-    "excerpt": "Crimson Desert alcança renda de US$ 330 milhões e consegue superar Resident Evil Requiem na Steam",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T18:45:20.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/crimson-desert-foi-o-jogo-de-2026-com-a-maior-renda-do-ano-na-steam",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/crimson-desert-jogos-mais-vendidos-2026-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 10318,
     "title": "Jogo Anna’s Quest de graça neste fim de ano – resgate em sua conta!",
     "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na GOG e resgate-o para a sua conta até o dia 2 de janeiro",
@@ -207,20 +249,6 @@
     "link": "https://www.eurogamer.pt/playstation-plus-vai-perder-estes-3-jogos-em-janeiro",
     "image": "https://assetsio.gnwcdn.com/PLus.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10392,
-    "title": "Revelados os jogos PlayStation Plus de janeiro",
-    "excerpt": "A PlayStation anunciou os jogos mensais do PlayStation Plus para janeiro. São quatro títulos: Ghost of Y&omacr; tei Legends, Kena: Bridge of Spirits, Party Animals e Tails of Iron 2: Whiskers of Winter.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T18:07:50.000Z",
-    "link": "https://www.eurogamer.pt/revelados-os-jogos-playstation-plus-de-janeiro",
-    "image": "https://assetsio.gnwcdn.com/ps_plus_2026.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -377,7 +405,17 @@
     "image": "https://meups.com.br/wp-content/uploads/2026/12/PS-PLUS-1.jpeg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/ps-plus-essential-janeiro-de-2027"
+      },
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/ps-plus/ps-plus-janeiro-de-2027-com-4-jogos"
+      }
+    ]
   },
   {
     "category": "Games",
@@ -393,26 +431,6 @@
     "source_br": false,
     "title": "Battlefront 3 cancelado roda nativo no PC em projeto de fãs e ganhou atualização grande",
     "video_id": "bEPvI26SkAo"
-  },
-  {
-    "id": 10282,
-    "title": "PS Plus Essential Janeiro de 2027: anúncio oficial dos jogos",
-    "excerpt": "O texto abaixo foi publicado no PlayStation. Blog brasileiro. Enfrente guerreiros sobrenaturais, cultive espíritos, aventure-se por uma terra devastada pela neve e prepare-se para ação com os jogos mensais do PS Plus.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T16:37:24.000Z",
-    "link": "https://psxbrasil.com.br/ps-plus-essential-janeiro-de-2027",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/HazP2iuWIAA6QUF.jpeg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "MeuPS",
-        "url": "https://meups.com.br/ps-plus/ps-plus-janeiro-de-2027-com-4-jogos"
-      }
-    ]
   },
   {
     "id": 10271,
@@ -1915,7 +1933,7 @@
     "published_at": "2026-12-29T18:09:51.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/godzilla-e-kong-supernova-revela-visuais-de-spacegodzilla-e-outros-kaiju",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/godzilla-e-kong-supernova-revela-visuais-de-spacegodzilla-e-outros-kaiju-featured.png",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -1957,7 +1975,7 @@
     "published_at": "2026-12-29T17:53:44.000Z",
     "link": "https://criticalhits.com.br/games/kim-swift-funda-a-larkspur-interactive-para-criar-jogo-multiplayer",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/kim-swift-funda-a-larkspur-interactive-para-criar-jogo-multiplayer-featured.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
