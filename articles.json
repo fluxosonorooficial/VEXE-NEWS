@@ -14,20 +14,6 @@
     "has_gallery": false
   },
   {
-    "id": 10170,
-    "title": "Jogos da Warner Bros. em oferta na Nuuvem com até 95% de desconto",
-    "excerpt": "",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-30T13:06:38.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-warner-bros-em-oferta-na-nuuvem-com-ate-95-de-desconto-9",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/01/mortal-kombat-conjunto-deus-ancestral-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 10171,
     "title": "Control Resonant fica ainda melhor com QSSR no PS5, diz Digital Foundry",
     "excerpt": "Jogo da Remedy é um dos que melhor aproveita a nova tecnologia do PS5 base",
@@ -40,7 +26,13 @@
     "has_body": true,
     "video_id": "bJOCy5eqIOo",
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/control-resonant-fica-melhor-na-ps5-gracas-a-qssr"
+      }
+    ]
   },
   {
     "id": 10160,
@@ -133,20 +125,6 @@
     "has_gallery": false
   },
   {
-    "id": 10167,
-    "title": "Control Resonant fica melhor no PS5 graças à QSSR",
-    "excerpt": "A tecnologia Quick Spectral Super Resolution da PlayStation no PS5 foi expandida para se tornar compatível com Marvel's Spider-Man 2, Control Resonant e No Man's Sky.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T11:59:40.000Z",
-    "link": "https://www.eurogamer.pt/control-resonant-fica-melhor-na-ps5-gracas-a-qssr",
-    "image": "https://assetsio.gnwcdn.com/CONTROL_Resonant_main.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 10151,
     "title": "Xbox começa 2027 com novo comando",
     "excerpt": "A Xbox anunciou o seu primeiro lançamento para 2027: uma nova variante do comando Xbox para assinalar o Ano Novo Lunar.",
@@ -170,20 +148,6 @@
     "published_at": "2026-12-30T11:38:20.000Z",
     "link": "https://www.eurogamer.pt/loja-alema-colocou-stranger-than-heaven-nas-prateleiras-antes-do-tempo",
     "image": "https://assetsio.gnwcdn.com/STRANGER-THAN-HEAVEN-Ann_05-06-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10173,
-    "title": "Eis os jogos mais vendidos no Steam em 2026",
-    "excerpt": "A Valve revelou as listas com os melhores jogos de 2026 no Steam, de acordo com várias métricas, incluindo os mais vendidos.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T11:38:00.000Z",
-    "link": "https://www.eurogamer.pt/eis-os-jogos-mais-vendidos-no-steam-em-2026",
-    "image": "https://assetsio.gnwcdn.com/forza-horizon-6_3K8RSFV.jpg?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -264,7 +228,7 @@
     "excerpt": "Com o mundo focado em “Vingadores: Doomsday”, a Warner Bros. provavelmente está a pensar se devia ter seguido em frente com a estreia de “Duna: Parte 3” na mesma semana.",
     "source": "Eurogamer PT",
     "source_br": true,
-    "category": "Games",
+    "category": "Filmes",
     "published_at": "2026-12-30T10:21:40.000Z",
     "link": "https://www.eurogamer.pt/duna-3-podera-dar-prejuizo-a-warner-bros",
     "image": "https://assetsio.gnwcdn.com/zendaya-dune-3.webp?width=690&quality=85&format=jpg&auto=webp",
@@ -749,6 +713,20 @@
     "has_gallery": false
   },
   {
+    "id": 10185,
+    "title": "Jakks Pacific revela figuras de Sonic 4: O Filme",
+    "excerpt": "O site IGN revelou com exclusividade as figuras de Sonic 4: O Filme da Jakks Pacific. Como esperado, teremos figuras de tamanho 2,5″ e 5″, assim como pelúcias e sets.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-29T21:47:16.000Z",
+    "link": "https://psxbrasil.com.br/jakks-pacific-revela-figuras-de-sonic-4-o-filme",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/Hau8sW7WcAAeT2i.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9835,
     "title": "Os 10 Capítulos Mais Lidos do Manga Plus em 2026",
     "excerpt": "O capítulo final de Chainsaw Man liderou a lista de capítulos mais lidos do Manga Plus em 2026.",
@@ -772,20 +750,6 @@
     "published_at": "2026-12-29T21:30:26.000Z",
     "link": "https://criticalhits.com.br/games/grainlock-new-rift-mistura-animal-crossing-e-terror-de-sobrevivencia",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/grainlock-new-rift-mistura-animal-crossing-e-terror-de-sobrevivencia-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10178,
-    "title": "Jogos de PlayStation em oferta por menos de R$ 40 na Promoção de Férias",
-    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-29T21:05:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-40-reais",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/resident-evil-2-1-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -1056,20 +1020,6 @@
     ]
   },
   {
-    "id": 10179,
-    "title": "Sony atualiza política de privacidade do PlayStation para treinar IA com dados pessoais dos usuários",
-    "excerpt": "Alguns jogadores só receberam o aviso quase três meses após a mudança.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T19:08:46.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/sony-playstation-dados-jogadores-ia",
-    "image": "https://static.invenglobal.com/upload/image/2026/12/24/i1798151076042710.jpeg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 9791,
     "title": "Filme live-action de Zelda pode revelar Demise como ameaça além de Ganondorf",
     "excerpt": "A adaptação live-action de The Legend of Zelda pode colocar Link e Zelda diante de uma ameaça além de Ganondorf.",
@@ -1124,6 +1074,10 @@
       {
         "source": "Adrenaline",
         "url": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-por-menos-de-r-25-ate-90-de-desconto"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-warner-bros-em-oferta-na-nuuvem-com-ate-95-de-desconto-9"
       }
     ]
   },
