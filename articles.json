@@ -1,5 +1,48 @@
 [
   {
+    "category": "Games",
+    "excerpt": "O SWBF3-PC, de KadeFett, recompila a build vazada de Wii do Battlefront 3 da Free Radical e roda no Windows sem emulador, com campanha, online e versão 0.8.1 lançada em 29 de dezembro.",
+    "has_body": true,
+    "has_gallery": false,
+    "has_summary": true,
+    "id": 10270,
+    "image": "https://i.ytimg.com/vi/bEPvI26SkAo/maxresdefault.jpg",
+    "link": "https://github.com/xbenjames/SWBF3-PC",
+    "published_at": "2026-12-30T16:40:00Z",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "Battlefront 3 cancelado roda nativo no PC em projeto de fãs e ganhou atualização grande",
+    "video_id": "bEPvI26SkAo"
+  },
+  {
+    "id": 10271,
+    "title": "GTA 6 inclui cena alternativa após jogadores matarem Gil Reynolds",
+    "excerpt": "Uma cena alternativa de GTA 6 muda uma conversa telefônica durante a missão “Safe Word” caso o jogador mate Gil Reynolds.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T16:30:10.000Z",
+    "link": "https://criticalhits.com.br/games/gta-6-inclui-cena-alternativa-apos-jogadores-matarem-gil-reynolds",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gta-6-inclui-cena-alternativa-apos-jogadores-matarem-gil-reynolds-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10272,
+    "title": "Uma boa resolução de ano novo gamer: engenheiro aeroespacial transformou sonho em realidade convertendo seu PC gamer em um computador de mesa totalmente funcional",
+    "excerpt": "Senhoras e senhores, apresento-lhes: a mesa gamer O início de um sonho: você está prestes a montar seu computador gamer, o que não é tarefa nada fácil, muito menos barata no panorama tecnológico que vivemos atualmente.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T16:25:34.000Z",
+    "link": "https://br.ign.com/pc/158903/uma-boa-resolucao-de-ano-novo-gamer-engenheiro-aeroespacial-transformou-sonho-em-realidade-converten",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/blob_j796.png",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "category": "Ofertas",
     "excerpt": "O 15º jogo misterioso da Epic Games Store é Another Crab's Treasure, o soulslike subaquático da Aggro Crab. O resgate grátis no PC vai só até quinta-feira, 31 de dezembro, às 13h no horário de Brasília.",
     "has_body": true,
@@ -13,21 +56,6 @@
     "source_br": false,
     "title": "Another Crab's Treasure, de R$ 89,99, está grátis na Epic só até quinta (31) às 13h",
     "video_id": "l_lR8Rbqbq0"
-  },
-  {
-    "id": 10258,
-    "title": "Epic Games Store libera o seu 14º jogo de Natal grátis",
-    "excerpt": "Veja qual é o novo jogo gratuito liberado pela Epic Games Store no final de ano de 2026",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-30T16:14:26.000Z",
-    "link": "https://flowgames.gg/epic-games-store-libera-o-seu-14o-jogo-natal-gratis",
-    "image": "https://i.ytimg.com/vi/Qi4WtfIvj7Q/maxresdefault.jpg",
-    "has_body": false,
-    "video_id": "Qi4WtfIvj7Q",
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Games",
@@ -54,20 +82,6 @@
     "link": "https://br.ign.com/ps5/158902/o-ps5-mais-em-conta-da-historia-jogador-arremata-console-com-ssd-de-4-tb-lotado-de-jogos-por-uma-bag",
     "image": "https://sm.ign.com/ign_br/screenshot/default/blob_4zut.png",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10259,
-    "title": "Jogo de ação soulslike de graça por 24 horas – resgate agora!",
-    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-o até o dia 31 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T16:00:51.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-de-acao-soulslike-de-graca-por-24-horas-resgate-agora",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/another-crabs-treasure-game-640x400.jpg",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -137,6 +151,20 @@
     "published_at": "2026-12-30T15:49:31.000Z",
     "link": "https://br.ign.com/a-casa-do-dragao/158901/seguindo-temporadas-anteriores-a-casa-do-dragao-foi-a-serie-mais-pirateada-de-2026",
     "image": "https://sm.ign.com/ign_br/screenshot/default/house-of-the-dragon_4qjr.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10273,
+    "title": "Final Fantasy Tactics Advance vai ganhar versão HD-2D por fã",
+    "excerpt": "Que tal repaginar a arte em pixel de Final Fantasy Tactics Advance em 3D e elementos modernos? Confira",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T15:42:27.000Z",
+    "link": "https://flowgames.gg/final-fantasy-tactics-advance-ganhar-versao-hd-2d-fa",
+    "image": "https://flowgames.gg/wp-content/uploads/2026/12/image-11.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -305,6 +333,20 @@
     "has_gallery": false
   },
   {
+    "id": 10276,
+    "title": "Steam revela os jogos mais vendidos de 2026 com Resident Evil e Forza; veja o ranking",
+    "excerpt": "Steam revela os jogos mais vendidos de 2026 com Resident Evil e Forza; veja o ranking A Valve divulgou os jogos mais rentáveis no Steam durante 2026.",
+    "source": "Canaltech",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T14:11:00.000Z",
+    "link": "https://canaltech.com.br/games/steam-revela-os-jogos-mais-vendidos-de-2026-com-resident-evil-e-forza-veja-o-ranking",
+    "image": "https://tl.ctcdn.com.br/_Eg94WDQYg-xvIkVlChVc_pYuH0=/1200x675/smart/filters:format(webp):quality(85)/6d6ad29d-2d74-4bbc-a15e-f15f855b736a.png",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10209,
     "title": "Stranger Than Heaven tem 1,5 milhão de wishlists e é o jogo mais desejado da história da RGG Studio",
     "excerpt": "Jogo da Ryu Ga Gotoku Studio chega em 15 de janeiro",
@@ -315,6 +357,21 @@
     "link": "https://meups.com.br/noticias/stranger-than-heaven-wishlists-mais-desejado-historia-rgg-studio",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/Stranger-Than-Heaven-4.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10278,
+    "title": "Arcade Archives KUNG-FU TAIKUN chega nesta semana",
+    "excerpt": "A Hamster anunciou o jogo que será lançado nesta semana para a linha Arcade Archives. Arcade Archives KUNG-FU TAIKUN Disponível via Arcade Archives (PS4) e Arcade Archives 2 (PS5), segue uma descrição: “KUNG-FU TAIKUN”.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T14:03:03.000Z",
+    "link": "https://psxbrasil.com.br/arcade-archives-kung-fu-taikun-chega-nesta-semana",
+    "image": "https://i.ytimg.com/vi/CpYDIp2oz5o/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "CpYDIp2oz5o",
     "has_summary": true,
     "has_gallery": false
   },
@@ -363,20 +420,6 @@
     "has_gallery": false
   },
   {
-    "id": 10265,
-    "title": "Killzone 3 ganha port não oficial para PC feito por fã",
-    "excerpt": "Com suporte à 4K, HDR, co-op local e botzone offline",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T13:37:43.000Z",
-    "link": "https://meups.com.br/noticias/killzone-3-ganha-port-nao-oficial-para-pc-feito-por-fa",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/KILLZONE-3.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 10204,
     "title": "Loja da Alemanha coloca Stranger Than Heaven nas prateleiras antes do lançamento",
     "excerpt": "Os vendedores da varejista, entretanto, recusaram-se a comercializar o game antes da estreia",
@@ -400,6 +443,20 @@
     "published_at": "2026-12-30T13:22:16.000Z",
     "link": "https://www.gamevicio.com/noticias/2026/12/shawn-layden-expedition-33-orcamento-criatividade",
     "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/clair-obscur-expedition-33-modelo-criatividade-shawn-layden-e1798636876704.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10281,
+    "title": "Jogos da Warner Bros. em oferta na Nuuvem com até 95% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-30T13:06:38.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-warner-bros-em-oferta-na-nuuvem-com-ate-95-de-desconto-9",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/01/mortal-kombat-conjunto-deus-ancestral-640x400.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -522,20 +579,6 @@
     "has_gallery": false
   },
   {
-    "id": 10268,
-    "title": "Control Resonant fica melhor no PS5 graças à QSSR",
-    "excerpt": "A tecnologia Quick Spectral Super Resolution da PlayStation no PS5 foi expandida para se tornar compatível com Marvel's Spider-Man 2, Control Resonant e No Man's Sky.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T11:59:40.000Z",
-    "link": "https://www.eurogamer.pt/control-resonant-fica-melhor-na-ps5-gracas-a-qssr",
-    "image": "https://assetsio.gnwcdn.com/CONTROL_Resonant_main.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 10151,
     "title": "Xbox começa 2027 com novo comando",
     "excerpt": "A Xbox anunciou o seu primeiro lançamento para 2027: uma nova variante do comando Xbox para assinalar o Ano Novo Lunar.",
@@ -559,20 +602,6 @@
     "published_at": "2026-12-30T11:38:20.000Z",
     "link": "https://www.eurogamer.pt/loja-alema-colocou-stranger-than-heaven-nas-prateleiras-antes-do-tempo",
     "image": "https://assetsio.gnwcdn.com/STRANGER-THAN-HEAVEN-Ann_05-06-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10269,
-    "title": "Eis os jogos mais vendidos no Steam em 2026",
-    "excerpt": "A Valve revelou as listas com os melhores jogos de 2026 no Steam, de acordo com várias métricas, incluindo os mais vendidos.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T11:38:00.000Z",
-    "link": "https://www.eurogamer.pt/eis-os-jogos-mais-vendidos-no-steam-em-2026",
-    "image": "https://assetsio.gnwcdn.com/forza-horizon-6_3K8RSFV.jpg?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3365,27 +3394,6 @@
       {
         "source": "PSX Brasil",
         "url": "https://psxbrasil.com.br/the-awakener-battle-tendency-esta-disponivel-para-ps5"
-      }
-    ]
-  },
-  {
-    "id": 9141,
-    "title": "Novo trailer de Fate/EXTRA Record mostra heróis em trajes de banho",
-    "excerpt": "Skins fazem parte de um conteúdo pago à parte do jogo",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-28T15:02:42.000Z",
-    "link": "https://meups.com.br/noticias/novo-trailer-de-fate-extra-record-trajes-de-baho",
-    "image": "https://i.ytimg.com/vi/OHRt2vSwaGs/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "OHRt2vSwaGs",
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "PSX Brasil",
-        "url": "https://psxbrasil.com.br/novo-trailer-de-fate-extra-record-focado-nas-arenas-e-algumas-roupas-dlc"
       }
     ]
   },
