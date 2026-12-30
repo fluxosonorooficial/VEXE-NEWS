@@ -7,6 +7,18 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://vexgamenews.com.br/noticia/9911/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vexgamenews.com.br/noticia/9912/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://vexgamenews.com.br/noticia/9900/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -133,6 +145,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://vexgamenews.com.br/noticia/9913/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://vexgamenews.com.br/noticia/9822/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -230,6 +248,12 @@
   </url>
   <url>
     <loc>https://vexgamenews.com.br/noticia/9800/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vexgamenews.com.br/noticia/9914/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -343,12 +367,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vexgamenews.com.br/noticia/9908/</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://vexgamenews.com.br/noticia/9770/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -410,12 +428,6 @@
   </url>
   <url>
     <loc>https://vexgamenews.com.br/noticia/9732/</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://vexgamenews.com.br/noticia/9910/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1328,18 +1340,6 @@
   </url>
   <url>
     <loc>https://vexgamenews.com.br/noticia/8558/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://vexgamenews.com.br/noticia/8559/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://vexgamenews.com.br/noticia/8545/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
