@@ -727,7 +727,7 @@ function categorize(title, excerpt = "", source = "", link = "") {
   const secAnime = /\/(animes?|quadrinhos|manga)\//.test(l);
   const secTela = /\/(cinema-e-tv|filmes?|series?|tv|cinema)\//.test(l);
   const secGames = /\/(games?|dicas|card-games)\//.test(l);
-  const animeTitle = /\banimes?\b|mangá|\bmanga\b|crunchyroll|one piece|naruto|dragon ball|demon slayer|jujutsu|attack on titan|shingeki|my hero academia|boku no hero|chainsaw man|spy x family|frieren|solo leveling/.test(t);
+  const animeTitle = /\banimes?\b|mangá|\bmanga\b|crunchyroll|one piece|naruto|dragon ball|demon slayer|jujutsu|attack on titan|shingeki|my hero academia|boku no hero|chainsaw man|spy x family|frieren|solo leveling|black clover/.test(t);
   const filmeTxt = /\bfilmes?\b|bilheteria|estreia nos cinemas|longa-metragem|live-action|live action/.test(all);
   const serieTxt = /\bséries?\b|showrunner|\bpiloto\b|renovação|renovada/.test(all);
   const temporadaTxt = /\btemporada\b|\bepisódios?\b/.test(all);
