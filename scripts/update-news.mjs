@@ -734,7 +734,10 @@ function categorize(title, excerpt = "", source = "", link = "") {
   const gameSeason = secGames || /\b(jogo|gameplay|atualização|patch|dlc|passe de batalha|bastidores)\b/.test(t);
 if ((animeTitle || secAnime) && /\bjogo\b|\bcódigos\b/.test(t) && !filmeTxt) return "Games";
   if (/\bmodder\b/.test(t)) return "Games";
-  if (secAnime || animeTitle || /crunchyroll/.test(all)) return "Animes";
+if (secAnime || animeTitle || /crunchyroll/.test(all)) return "Animes";
+  const guardTela = /\b(jogo|jogos|gameplay|dlc|patch|atualização|atualizações|impressões|steam|ps5|ps4|xbox|nintendo|switch|console|skins?|mod|fortnite|roblox)\b/.test(t);
+  if (!guardTela && /demolidor: renascido|\bahsoka\b|o mandaloriano|the mandalorian|harry potter.*(season|temporada|série)|wandavision|loki.*(temporada|série)|the last of us.*(hbo|série|temporada)|fallout.*(prime video|série|temporada)|stranger things|the boys|house of the dragon|a casa do dragão|game of thrones.*(hbo|série|temporada|spin-off)|the witcher.*(netflix|série|temporada)/.test(t)) return "Séries";
+  if (!guardTela && /homem-aranha: um novo dia|godzilla|king kong|monsterverse/.test(t)) return "Filmes";
   if (secTela) {
     if (serieTxt || (temporadaTxt && !filmeTxt)) return "Séries";
     return "Filmes";
@@ -744,7 +747,7 @@ if ((animeTitle || secAnime) && /\bjogo\b|\bcódigos\b/.test(t) && !filmeTxt) re
   let serieTitle = /\bséries?\b|showrunner/.test(tSerie) ||
     (/\btemporada\b|\bepisódios?\b/.test(t) && !gameSeason &&
      /\b(netflix|hbo|disney|prime video|streaming|filmagens|elenco|ator|atriz)\b/.test(all));
-  if (serieTitle && /lançamento|diretor de|volumes da série|fim da série|série sonic|série de tv/.test(t) &&
+  if (serieTitle && /lançamento|diretor de|volumes da série|fim da série|série sonic|série de tv|personagens da série|produtor de .* quer contar/.test(t) &&
       !/netflix|hbo|streaming/.test(all)) serieTitle = false;
   if (filmeTitle && !serieTitle) {
     if (/sequência|novo jogo|gameplay/.test(all) && /não terá ligação com o filme|fala do filme/.test(t)) return "Games";
@@ -753,9 +756,9 @@ if ((animeTitle || secAnime) && /\bjogo\b|\bcódigos\b/.test(t) && !filmeTxt) re
   if (serieTitle && !filmeTitle) return "Séries";
   if (filmeTitle && serieTitle)
     return t.search(/\bfilmes?\b|bilheteria/) < t.search(/\bséries?\b|\btemporada\b/) ? "Filmes" : "Séries";
-  const gameGuard = /\b(jogo|jogos|gameplay|dlc|patch|atualização|steam|ps5|ps4|xbox|nintendo|switch|console|game pass|ps plus|skins?|mod|modder|injustice|arkham|marvel rivals|midnight suns|fortnite|roblox)\b/.test(t) ||
+  const gameGuard = /\b(jogo|jogos|gameplay|dlc|patch|atualização|atualizações|impressões|pós-lançamento|prévia|beta|demo|acesso antecipado|steam|ps5|ps4|xbox|nintendo|switch|console|game pass|ps plus|skins?|mod|modder|injustice|arkham|marvel rivals|midnight suns|fortnite|roblox)\b/.test(t) ||
     (/\b(jogo|gameplay)\b/.test(x) && !filmeTxt);
-  const telaFranquia = /capitão américa|mjolnir|vingadores|avengers|doutor destino|doomsday|x-men|stan lee|homem-aranha|jean grey|lobis-homem|star wars|\bmarvel\b|\bdc\b|\bdcu\b|batman|superman|\bthor\b|oscorp|alan ritchson|joe russo|irmãos russo|\brussos\b|godzilla|mechagodzilla|king kong|monsterverse/.test(t);
+  const telaFranquia = /capitão américa|mjolnir|vingadores|avengers|doutor destino|doomsday|x-men|stan lee|homem-aranha|jean grey|lobis-homem|star wars|\bmarvel\b|\bdc\b|\bdcu\b|batman|superman|\bthor\b|oscorp|alan ritchson|joe russo|irmãos russo|\brussos\b|godzilla|mechagodzilla|king kong|monsterverse|spacegodzilla|galactus|guerras secretas|\bmcu\b|quarteto fantástico|pantera negra|homem de ferro|capitão marvel|doutor estranho|guardiões da galáxia|deadpool|senhor dos anéis|o hobbit|jurassic world|transformers|tartarugas ninja|power rangers|mortal kombat.*filme|street fighter.*filme|kevin feige|james gunn/.test(t);
   if (telaFranquia && !gameGuard) return "Filmes";
   if (/harry potter|snape|hogwarts/.test(t) && /série|hbo/.test(all) && !gameGuard) return "Séries";
   if (/\/reviews?\//.test(l) || /\breview\b|\banálise\b|reviewed/.test(t)) return "Reviews";
@@ -764,6 +767,7 @@ if ((animeTitle || secAnime) && /\bjogo\b|\bcódigos\b/.test(t) && !filmeTxt) re
     if (/recebe .*gratuito|atualização gratuita/.test(all)) return "Games";
     return "Ofertas";
   }
+  if (/impressões|pós-lançamento/.test(t)) return "Games";
   if (/\btrailer\b/.test(t)) return "Trailers";
   if (/\blaunch\b|launches\b|released\b|release date\b|coming out|lançamento/.test(t)) return "Lançamentos";
   return "Games";
