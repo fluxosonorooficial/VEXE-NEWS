@@ -1,5 +1,61 @@
 [
   {
+    "category": "Séries",
+    "excerpt": "Em entrevista à revista SFX, Dave Filoni afirmou que os personagens que ajudou a criar um dia também foram novidade e que as histórias deles sempre serão novas para alguém. A declaração foi feita durante a divulgação da 2ª temporada de Ahsoka.",
+    "image": "https://assets-prd.ignimgs.com/2023/10/13/ahsokafinale-blogroll-1697155213632.jpg",
+    "link": "https://www.ign.com/articles/dave-filoni-insists-returning-to-clone-wars-and-rebels-characters-doesnt-mean-star-wars-is-playing-it-safe",
+    "title": "Dave Filoni rebate crítica de que Star Wars vive do passado e defende retorno de personagens de Clone Wars e Rebels",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "has_body": true,
+    "has_summary": true,
+    "id": 9886,
+    "published_at": "2026-12-30T00:14:58Z",
+    "has_gallery": false
+  },
+  {
+    "category": "Games",
+    "excerpt": "A atualização gratuita The Pallid's End celebra o primeiro aniversário do RPG e traz quatro mapas novos, as operadoras Warfarin e Namtch, a região de Gypsosia e a nave Rhodes Island em 3D. O conteúdo chega em 7 de janeiro de 2027.",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Arknights-Endfield-2-0-Update_12-29-26.jpg",
+    "link": "https://www.gematsu.com/2026/12/arknights-endfield-version-2-0-update-the-pallids-end-launches-january-7-2027",
+    "title": "Arknights: Endfield recebe versão 2.0 em 7 de janeiro de 2027 com nova região, Rhodes Island e duas operadoras",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "has_body": true,
+    "has_summary": true,
+    "id": 9887,
+    "published_at": "2026-12-30T00:14:58Z",
+    "has_gallery": false
+  },
+  {
+    "id": 9888,
+    "title": "Let Me Listen to Your Heartbeat chega ao fim e terá volume final em fevereiro",
+    "excerpt": "O mangá Let Me Listen to Your Heartbeat está chegando ao fim: Kō Toriya publicou a primeira parte do capítulo final na plataforma Gene pixiv.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-30T00:09:12.000Z",
+    "link": "https://criticalhits.com.br/anime/let-me-listen-to-your-heartbeat-chega-ao-fim-e-tera-volume-final-em-fevereiro",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/let-me-listen-to-your-heartbeat-chega-ao-fim-e-tera-volume-final-em-fevereiro-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9889,
+    "title": "Fãs elegem os melhores filmes e séries de heróis de 2026",
+    "excerpt": "A enquete reúne os grandes acertos e os tropeços de Marvel e DC. Cabe ao público...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-30T00:00:00.000Z",
+    "link": "https://www.einerd.com/melhores-filmes-series-herois-2026",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/12/poll-what-were-the-best-comic-book-movies-and-tv-shows-in-2026-heres-your-chance-to-decide-ab231731.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9874,
     "title": "Veja quais foram os jogos dados no PS Plus Essential em 2026",
     "excerpt": "O plano PS Plus Essential é uma oferta que muitos jogadores de PS4 e de PS5 aproveitam, seja apenas para jogar online ou ter backup de seus saves (principalmente no PS5), seja para aproveitar os jogos mensais.",
@@ -54,7 +110,21 @@
     "has_body": true,
     "video_id": "s_TJ11mYAis",
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/final-fantasy-vii-revelation-explicara-misterio-do-final-do-jogo-original"
+      },
+      {
+        "source": "MeuPS",
+        "url": "https://meups.com.br/noticias/final-fantasy-vii-revelation-resolvera-antigo-misterio-original"
+      },
+      {
+        "source": "Flow Games",
+        "url": "https://flowgames.gg/final-fantasy-7-revelation-revelar-misterio-30-anos"
+      }
+    ]
   },
   {
     "id": 9878,
@@ -67,6 +137,20 @@
     "link": "https://www.gamevicio.com/noticias/2026/12/obbe-vermeij-gta-3-liberty-city",
     "image": "https://www.gamevicio.com/wp-content/uploads/2025/11/GTA-3.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9890,
+    "title": "Teoria explica por que Doutor Destino tem rosto de Stark",
+    "excerpt": "Uma teoria que ganhou força nas redes pode finalmente explicar por que o Doutor Destino de...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-29T23:00:00.000Z",
+    "link": "https://www.einerd.com/doutor-destino-variante-tony-stark-teoria",
+    "image": "https://www.einerd.com/wp-content/uploads/2025/12/Gemini_Generated_Image_aviuqiaviuqiaviu.jpg",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -199,6 +283,20 @@
     "published_at": "2026-12-29T21:30:26.000Z",
     "link": "https://criticalhits.com.br/games/grainlock-new-rift-mistura-animal-crossing-e-terror-de-sobrevivencia",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/grainlock-new-rift-mistura-animal-crossing-e-terror-de-sobrevivencia-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9891,
+    "title": "Jogos de PlayStation em oferta por menos de R$ 40 na Promoção de Férias",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-29T21:05:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-40-reais",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/resident-evil-2-1-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -467,6 +565,20 @@
         "url": "https://meups.com.br/noticias/ator-procssa-gta-vi"
       }
     ]
+  },
+  {
+    "id": 9892,
+    "title": "Sony atualiza política de privacidade do PlayStation para treinar IA com dados pessoais dos usuários",
+    "excerpt": "Alguns jogadores só receberam o aviso quase três meses após a mudança.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T19:08:46.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/sony-playstation-dados-jogadores-ia",
+    "image": "https://static.invenglobal.com/upload/image/2026/12/24/i1798151076042710.jpeg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 9791,
@@ -762,21 +874,6 @@
     "has_gallery": false
   },
   {
-    "id": 9885,
-    "title": "Trailer resume trilogia Final Fantasy VII Remake e traz cenas inéditas de Revelation",
-    "excerpt": "Conteúdo traz cenas de gameplay inéditas de Final Fantasy VII Revelation",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-29T16:41:34.000Z",
-    "link": "https://meups.com.br/noticias/trailer-resume-trilogia-final-fantasy-vii-remake-cenas-revelation",
-    "image": "https://i.ytimg.com/vi/2RBJOTo5otQ/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "2RBJOTo5otQ",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 9770,
     "title": "Steam divulga os jogos mais vendidos da semana no PC; veja o ranking",
     "excerpt": "Red Dead Redemption 2, EA Sports FC 27 e Grand Theft Auto V Enhanced são alguns jogos entre os mais vendidos da semana na Steam",
@@ -900,6 +997,20 @@
     "published_at": "2026-12-29T16:07:20.000Z",
     "link": "https://www.eurogamer.pt/eis-os-mais-vitoriosos-em-pokemon-champions",
     "image": "https://assetsio.gnwcdn.com/Pokemon_Champions_Key_Art.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 9899,
+    "title": "Epic Games traz 15 jogos GRÁTIS no fim de 2026; veja lista COMPLETA",
+    "excerpt": "Presentes de final do ano da Epic Games Store continuam e os jogos grátis não param! Veja a lista",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-29T16:00:35.000Z",
+    "link": "https://flowgames.gg/epic-games-traz-16-jogos-gratis-no-fim-de-2026-lista",
+    "image": "https://flowgames.gg/wp-content/uploads/2024/12/Epic-Games-Store-proximo-jogo-misterioso.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3242,30 +3353,6 @@
     "has_gallery": false
   },
   {
-    "id": 8547,
-    "title": "Final Fantasy VII Revelation explicará mistério do final do jogo original",
-    "excerpt": "A Square Enix compartilhou algumas palavras sobre o que esperar do final de Final Fantasy VII Revelation.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T17:03:13.000Z",
-    "link": "https://psxbrasil.com.br/final-fantasy-vii-revelation-explicara-misterio-do-final-do-jogo-original",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/Final-Fantasy-VII-Revelation_2026_12-10-26_014-1024x576.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "MeuPS",
-        "url": "https://meups.com.br/noticias/final-fantasy-vii-revelation-resolvera-antigo-misterio-original"
-      },
-      {
-        "source": "Flow Games",
-        "url": "https://flowgames.gg/final-fantasy-7-revelation-revelar-misterio-30-anos"
-      }
-    ]
-  },
-  {
     "id": 8548,
     "title": "Modder transforma Xbox Séries S em portátil capaz de rodar GTA 6 por cerca de 1h",
     "excerpt": "Com uma bateria externa na mochila, o criador diz conseguir dobrar a autonomia.",
@@ -3276,64 +3363,6 @@
     "link": "https://www.gamevicio.com/noticias/2026/12/modder-xbox-series-s-portatil-gta-6",
     "image": "https://cdn.mos.cms.futurecdn.net/AWu4HVkfLKSHPTW6xKxdCf.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8549,
-    "title": "Disney é líder em Hollywood com a ajuda de Vingadores: Doomsday",
-    "excerpt": "A Disney é líder nos cinemas em 2026, graças a diversas novidades que foram lançadas ao longo destes 12 meses, mas com um especial contributo de dois dos seus maiores nomes: Toy Story e Marvel.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-27T17:01:20.000Z",
-    "link": "https://www.eurogamer.pt/disney-e-lider-em-hollywood-com-a-ajuda-de-vingadores-doomsday",
-    "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-12-22%2C-a%CC%80s-11.32.15.png?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8535,
-    "title": "Lobis-Homem arrecada US$ 20 milhões na estreia nos EUA",
-    "excerpt": "Lobis-Homem arrecadou US$ 20 milhões na estreia nos EUA, no Natal de 2026, e garantiu a segunda maior abertura da carreira do diretor Robert Eggers.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-27T16:54:30.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/lobis-homem-arrecada-us-20-milhoes-na-estreia-nos-eua",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/lobis-homem-arrecada-us-20-milhoes-na-estreia-nos-eua-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8536,
-    "title": "“Podemos copiar a Sega?” GoldenEye 007 nasceu como uma quase cópia de Virtua Cop",
-    "excerpt": "A Rare cogitou reproduzir até o sistema de munição do clássico dos fliperamas da Sega.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T16:52:45.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/goldeneye-007-clone-virtua-cop-documentos",
-    "image": "https://i.ytimg.com/vi/6Dm16-_Mehg/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "6Dm16-_Mehg",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8537,
-    "title": "Ever Fables é anunciado para PS5",
-    "excerpt": "A NorthStar Games, um estúdio independente sediado na Cidade de Ho Chi Minh, no Vietnã, anunciou Ever Fables, um jogo de aventura baseado em contos de fadas sombrios.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-27T16:52:37.000Z",
-    "link": "https://psxbrasil.com.br/ever-fables-e-anunciado-para-ps5",
-    "image": "https://i.ytimg.com/vi/IjZvK67YKCA/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "IjZvK67YKCA",
     "has_summary": true,
     "has_gallery": false
   },
