@@ -755,7 +755,7 @@ if ((animeTitle || secAnime) && /\bjogo\b|\bcódigos\b/.test(t) && !filmeTxt) re
     return t.search(/\bfilmes?\b|bilheteria/) < t.search(/\bséries?\b|\btemporada\b/) ? "Filmes" : "Séries";
   const gameGuard = /\b(jogo|jogos|gameplay|dlc|patch|atualização|steam|ps5|ps4|xbox|nintendo|switch|console|game pass|ps plus|skins?|mod|modder|injustice|arkham|marvel rivals|midnight suns|fortnite|roblox)\b/.test(t) ||
     (/\b(jogo|gameplay)\b/.test(x) && !filmeTxt);
-  const telaFranquia = /capitão américa|mjolnir|vingadores|avengers|doutor destino|doomsday|x-men|stan lee|homem-aranha|jean grey|lobis-homem|star wars|\bmarvel\b|\bdc\b|\bdcu\b|batman|superman|\bthor\b|oscorp|alan ritchson|joe russo|irmãos russo|\brussos\b/.test(t);
+  const telaFranquia = /capitão américa|mjolnir|vingadores|avengers|doutor destino|doomsday|x-men|stan lee|homem-aranha|jean grey|lobis-homem|star wars|\bmarvel\b|\bdc\b|\bdcu\b|batman|superman|\bthor\b|oscorp|alan ritchson|joe russo|irmãos russo|\brussos\b|godzilla|mechagodzilla|king kong|monsterverse/.test(t);
   if (telaFranquia && !gameGuard) return "Filmes";
   if (/harry potter|snape|hogwarts/.test(t) && /série|hbo/.test(all) && !gameGuard) return "Séries";
   if (/\/reviews?\//.test(l) || /\breview\b|\banálise\b|reviewed/.test(t)) return "Reviews";
