@@ -759,6 +759,7 @@ if (secAnime || animeTitle || /crunchyroll/.test(all)) return "Animes";
   const gameGuard = /\b(jogo|jogos|gameplay|dlc|patch|atualização|atualizações|impressões|pós-lançamento|prévia|beta|demo|acesso antecipado|steam|ps5|ps4|xbox|nintendo|switch|console|game pass|ps plus|skins?|mod|modder|injustice|arkham|marvel rivals|midnight suns|fortnite|roblox)\b/.test(t) ||
     (/\b(jogo|gameplay)\b/.test(x) && !filmeTxt);
     if (/cole young/.test(all) && !gameGuard) return "Filmes";
+  if (/duna: parte|\bduna 3\b|dune: part/.test(all) && !gameGuard) return "Filmes";
   const telaFranquia = /capitão américa|mjolnir|vingadores|avengers|doutor destino|doomsday|x-men|stan lee|homem-aranha|jean grey|lobis-homem|star wars|\bmarvel\b|\bdc\b|\bdcu\b|batman|superman|\bthor\b|oscorp|alan ritchson|joe russo|irmãos russo|\brussos\b|godzilla|mechagodzilla|king kong|monsterverse|spacegodzilla|galactus|guerras secretas|\bmcu\b|quarteto fantástico|pantera negra|homem de ferro|capitão marvel|doutor estranho|guardiões da galáxia|deadpool|senhor dos anéis|o hobbit|jurassic world|transformers|tartarugas ninja|power rangers|mortal kombat.*filme|street fighter.*filme|kevin feige|james gunn/.test(t);
   if (telaFranquia && !gameGuard) return "Filmes";
   if (/harry potter|snape|hogwarts/.test(t) && /série|hbo/.test(all) && !gameGuard) return "Séries";
