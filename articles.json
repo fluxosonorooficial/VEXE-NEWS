@@ -1,5 +1,89 @@
 [
   {
+    "id": 10316,
+    "title": "Vingadores: Doomsday ficou sem uma luta espetacular, confirma atriz",
+    "excerpt": "É mais do que sabido que os irmãos Russo deixaram uma enorme quantidade de cenas fora do filme “Vingadores: Doomsday”, incluindo algumas importantes cenas de luta.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2026-12-30T18:49:50.000Z",
+    "link": "https://www.eurogamer.pt/vingadores-doomsday-ficou-sem-uma-luta-espetacular-confirma-atriz",
+    "image": "https://assetsio.gnwcdn.com/doctor-doom.webp?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10317,
+    "title": "Crimson Desert foi o jogo de 2026 com a maior renda do ano na Steam",
+    "excerpt": "Crimson Desert alcança renda de US$ 330 milhões e consegue superar Resident Evil Requiem na Steam",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T18:45:20.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/crimson-desert-foi-o-jogo-de-2026-com-a-maior-renda-do-ano-na-steam",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/crimson-desert-jogos-mais-vendidos-2026-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10318,
+    "title": "Jogo Anna’s Quest de graça neste fim de ano – resgate em sua conta!",
+    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na GOG e resgate-o para a sua conta até o dia 2 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T18:32:48.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-annas-quest-de-graca-neste-fim-de-ano-resgate-em-sua-conta",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/annas-quest-2-640x400.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10321,
+    "title": "Novo mangá de Mikase Hayashi estreia em janeiro na LaLa",
+    "excerpt": "A autora Mikase Hayashi vai estrear um novo mangá na revista LaLa em 22 de janeiro de 2027. A série, chamada Ao wa Megutte Haru ni Naru, terá capítulo inicial de 60 páginas e uma página colorida de abertura, conforme.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2026-12-30T18:17:37.000Z",
+    "link": "https://criticalhits.com.br/anime/novo-manga-de-mikase-hayashi-estreia-em-janeiro-na-lala",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/novo-manga-de-mikase-hayashi-estreia-em-janeiro-na-lala-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10322,
+    "title": "PlayStation Plus vai perder estes 3 jogos em janeiro",
+    "excerpt": "Quem tem PlayStation Plus está nos últimos dias para guardar os jogos de dezembro. O prazo acaba na próxima segunda-feira, 4 de janeiro de 2027, último dia para juntar os três jogos à biblioteca.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T18:14:00.000Z",
+    "link": "https://www.eurogamer.pt/playstation-plus-vai-perder-estes-3-jogos-em-janeiro",
+    "image": "https://assetsio.gnwcdn.com/PLus.webp?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10323,
+    "title": "Revelados os jogos PlayStation Plus de janeiro",
+    "excerpt": "A PlayStation anunciou os jogos mensais do PlayStation Plus para janeiro. São quatro títulos: Ghost of Y&omacr; tei Legends, Kena: Bridge of Spirits, Party Animals e Tails of Iron 2: Whiskers of Winter.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T18:07:50.000Z",
+    "link": "https://www.eurogamer.pt/revelados-os-jogos-playstation-plus-de-janeiro",
+    "image": "https://assetsio.gnwcdn.com/ps_plus_2026.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10304,
     "title": "Grow an Apartment – Códigos (Dezembro 2026)",
     "excerpt": "Em Grow an Apartment, você começa com um barraco pequeno e pode transformá-lo no melhor prédio da cidade, alugando os cômodos para ganhar dinheiro.",
@@ -11,7 +95,25 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/grow-an-apartment-codigos-dezembro-2026-featured.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/dicas/ninja-civilization-codigos-dezembro-2026"
+      },
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/dicas/moped-drag-codigos-dezembro-2026"
+      },
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/dicas/heaven-incremental-codigos-dezembro-2026"
+      },
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/dicas/pull-a-seed-codigos-dezembro-2026"
+      }
+    ]
   },
   {
     "id": 10305,
@@ -109,6 +211,20 @@
     "link": "https://br.ign.com/descontos/158904/ultimas-unidades-wo-long-fallen-dynasty-para-ps5-em-oferta-na-amazon",
     "image": "https://sm.ign.com/ign_br/review/w/wo-long-fa/wo-long-fallen-dynasty-review_qrjc.jpg",
     "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10324,
+    "title": "PS Plus Janeiro de 2027: Sony começa o ano com 4 jogos!",
+    "excerpt": "Estarão disponíveis na próxima terça-feira, 5 de janeiro",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T16:42:14.000Z",
+    "link": "https://meups.com.br/ps-plus/ps-plus-janeiro-de-2027-com-4-jogos",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/PS-PLUS-1.jpeg",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -452,20 +568,6 @@
     "has_gallery": false
   },
   {
-    "id": 10313,
-    "title": "Steam revela os jogos mais vendidos de 2026 com Resident Evil e Forza; veja o ranking",
-    "excerpt": "Steam revela os jogos mais vendidos de 2026 com Resident Evil e Forza; veja o ranking A Valve divulgou os jogos mais rentáveis no Steam durante 2026.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T14:11:00.000Z",
-    "link": "https://canaltech.com.br/games/steam-revela-os-jogos-mais-vendidos-de-2026-com-resident-evil-e-forza-veja-o-ranking",
-    "image": "https://tl.ctcdn.com.br/_Eg94WDQYg-xvIkVlChVc_pYuH0=/1200x675/smart/filters:format(webp):quality(85)/6d6ad29d-2d74-4bbc-a15e-f15f855b736a.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 10209,
     "title": "Stranger Than Heaven tem 1,5 milhão de wishlists e é o jogo mais desejado da história da RGG Studio",
     "excerpt": "Jogo da Ryu Ga Gotoku Studio chega em 15 de janeiro",
@@ -476,21 +578,6 @@
     "link": "https://meups.com.br/noticias/stranger-than-heaven-wishlists-mais-desejado-historia-rgg-studio",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/Stranger-Than-Heaven-4.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10315,
-    "title": "Arcade Archives KUNG-FU TAIKUN chega nesta semana",
-    "excerpt": "A Hamster anunciou o jogo que será lançado nesta semana para a linha Arcade Archives. Arcade Archives KUNG-FU TAIKUN Disponível via Arcade Archives (PS4) e Arcade Archives 2 (PS5), segue uma descrição: “KUNG-FU TAIKUN”.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T14:03:03.000Z",
-    "link": "https://psxbrasil.com.br/arcade-archives-kung-fu-taikun-chega-nesta-semana",
-    "image": "https://i.ytimg.com/vi/CpYDIp2oz5o/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "CpYDIp2oz5o",
     "has_summary": true,
     "has_gallery": false
   },
@@ -1318,34 +1405,6 @@
     "has_body": false,
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 9823,
-    "title": "Ninja Civilization – Códigos (Dezembro 2026)",
-    "excerpt": "Ninja Civilization é um jogo de sobrevivência e civilização no Roblox, e seus códigos oferecem rerrolagens grátis para ajustar características.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T20:53:53.000Z",
-    "link": "https://criticalhits.com.br/dicas/ninja-civilization-codigos-dezembro-2026",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ninja-civilization-codigos-dezembro-2026-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/dicas/moped-drag-codigos-dezembro-2026"
-      },
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/dicas/heaven-incremental-codigos-dezembro-2026"
-      },
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/dicas/pull-a-seed-codigos-dezembro-2026"
-      }
-    ]
   },
   {
     "id": 9824,
@@ -3300,34 +3359,6 @@
     "has_gallery": false
   },
   {
-    "id": 9183,
-    "title": "Sony tira do YouTube filme de IA de 103 minutos de Kimetsu no Yaiba",
-    "excerpt": "Um filme de IA de 103 minutos baseado em Kimetsu no Yaiba foi removido do YouTube após um pedido de direitos autorais feito pela Sony Music Entertainment (Japan) Inc.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-28T16:41:05.000Z",
-    "link": "https://criticalhits.com.br/anime/sony-tira-do-youtube-filme-de-ia-de-103-minutos-de-kimetsu-no-yaiba",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/sony-tira-do-youtube-filme-de-ia-de-103-minutos-de-kimetsu-no-yaiba-featured.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9184,
-    "title": "Doutor Destino: fotos revelam os soldados da Oscorp",
-    "excerpt": "Imagens de bastidores compartilhadas por um ator do elenco mostram em detalhes os uniformes das tropas...",
-    "source": "EiNerd",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-28T16:31:16.000Z",
-    "link": "https://www.einerd.com/soldados-oscorp-vingadores-doutor-destino",
-    "image": "https://www.einerd.com/wp-content/uploads/2026/03/Duende-Verde.webp",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Ofertas",
     "excerpt": "O 13º jogo misterioso da Epic Games Store é Alien: Isolation, o terror de sobrevivência da Creative Assembly. O resgate grátis no PC vai só até terça-feira, 29 de dezembro, às 13h no horário de Brasília.",
     "has_body": true,
@@ -3343,20 +3374,6 @@
     "video_id": "trPIYFR-zAk"
   },
   {
-    "id": 9186,
-    "title": "Não, provavelmente você não vai poder jogar como Chris Redfield no DLC “Echoes of Spencer” de Resident Evil Requiem",
-    "excerpt": "“Esperamos que, por meio dessa história, Canine se torne mais um personagem que os fãs passem a adorar” O tão aguardado DLC de história de Resident Evil Requiem, “Echoes of Spencer”, foi finalmente revelado no Game.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T16:18:35.000Z",
-    "link": "https://br.ign.com/resident-evil-requiem/158833/nao-provavelmente-voce-nao-vai-poder-jogar-como-chris-redfield-no-dlc-echoes-of-spencer-de-resident",
-    "image": "https://sm.ign.com/ign_br/news/n/no-you-pro/no-you-probably-wont-get-to-play-as-chris-redfield-in-reside_8cfk.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Games",
     "excerpt": "Atores e mestres de espada passaram 20 dias úteis gravando golpes, defesas e contra-ataques para dar peso ao choque de lâminas do jogo da Capcom.",
     "has_body": true,
@@ -3369,20 +3386,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Capcom gravou cerca de 160 horas de captura de movimentos para os duelos de Onimusha: Way of the Sword"
-  },
-  {
-    "id": 9163,
-    "title": "Estúdios de Control, Baldur’s Gate 3 e 007 First Light defendem engines próprias",
-    "excerpt": "Companhias explicam como as tecnologias podem ser aprimoradas e dominadas internamente",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T16:12:10.000Z",
-    "link": "https://meups.com.br/noticias/estudios-de-control-baldurs-gate-3-e-007-first-light-defendem-engines-proprias",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/JOGOS-007-BALDURS-GATE-3-E-CONTROL-RESONANT.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Games",
