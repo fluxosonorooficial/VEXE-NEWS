@@ -1,19 +1,5 @@
 [
   {
-    "id": 10131,
-    "title": "AI LIMIT terá segunda DLC, nova plataforma e atualização grátis em 2027",
-    "excerpt": "AI LIMIT prepara uma segunda DLC que deve concluir a história do RPG de ação, além de uma atualização gratuita e da chegada a uma nova plataforma em 2027.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T10:12:27.000Z",
-    "link": "https://criticalhits.com.br/games/ai-limit-tera-segunda-dlc-nova-plataforma-e-atualizacao-gratis-em-2027",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ai-limit-tera-segunda-dlc-nova-plataforma-e-atualizacao-gratis-em-2027-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 10132,
     "title": "Vingadores: Doomsday à frente de Spider-Man: Brand New Day",
     "excerpt": "“Vingadores: Doomsday” já alcançou os $1.6 mil milhões arrecadados nas bilheteiras mundiais, com um ritmo de venda de bilhetes que está a superar os resultados alcançados com “Spider-Man: Brand New Day”.",
@@ -67,7 +53,13 @@
     "image": "https://meups.com.br/wp-content/uploads/2026/12/AI-LIMIT-DESTACADA.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/ai-limit-tera-segunda-dlc-nova-plataforma-e-atualizacao-gratis-em-2027"
+      }
+    ]
   },
   {
     "id": 10128,
@@ -526,6 +518,20 @@
     "has_gallery": false
   },
   {
+    "id": 10144,
+    "title": "Jogos de PlayStation em oferta por menos de R$ 40 na Promoção de Férias",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-29T21:05:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-40-reais",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/resident-evil-2-1-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9822,
     "title": "Filmes de My Hero Academia: a ordem e o novo 5º longa",
     "excerpt": "A franquia de Kohei Horikoshi soma quatro longas lançados e acaba de confirmar o quinto. O...",
@@ -789,6 +795,20 @@
         "url": "https://meups.com.br/noticias/ator-procssa-gta-vi"
       }
     ]
+  },
+  {
+    "id": 10145,
+    "title": "Sony atualiza política de privacidade do PlayStation para treinar IA com dados pessoais dos usuários",
+    "excerpt": "Alguns jogadores só receberam o aviso quase três meses após a mudança.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T19:08:46.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/sony-playstation-dados-jogadores-ia",
+    "image": "https://static.invenglobal.com/upload/image/2026/12/24/i1798151076042710.jpeg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 9791,
@@ -1084,21 +1104,6 @@
     "has_gallery": false
   },
   {
-    "id": 10140,
-    "title": "Trailer resume trilogia Final Fantasy VII Remake e traz cenas inéditas de Revelation",
-    "excerpt": "Conteúdo traz cenas de gameplay inéditas de Final Fantasy VII Revelation",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Trailers",
-    "published_at": "2026-12-29T16:41:34.000Z",
-    "link": "https://meups.com.br/noticias/trailer-resume-trilogia-final-fantasy-vii-remake-cenas-revelation",
-    "image": "https://i.ytimg.com/vi/2RBJOTo5otQ/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "2RBJOTo5otQ",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 9770,
     "title": "Steam divulga os jogos mais vendidos da semana no PC; veja o ranking",
     "excerpt": "Red Dead Redemption 2, EA Sports FC 27 e Grand Theft Auto V Enhanced são alguns jogos entre os mais vendidos da semana na Steam",
@@ -1263,20 +1268,6 @@
         "url": "https://www.adrenaline.com.br/games/pc-games/jogao-alien-isolation-de-graca-hoje-resgate-agora"
       }
     ]
-  },
-  {
-    "id": 10142,
-    "title": "Mobile Suit Gundam: Battle Operation 2 será desativado; receberá versão offline",
-    "excerpt": "A Bandai Namco anunciou que Mobile Suit Gundam: Battle Operation 2 terá seus servidores desativados no outono brasileiro de 2027 (em algum momento entre março e junho).",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T15:58:36.000Z",
-    "link": "https://psxbrasil.com.br/mobile-suit-gundam-battle-operation-2-sera-desativado-recebera-versao-offline",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2025/01/Gundam.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 9739,
