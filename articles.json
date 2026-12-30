@@ -1,5 +1,48 @@
 [
   {
+    "id": 10168,
+    "title": "Expedition 33 mostra como a criatividade compensa um orçamento menor, diz ex-chefe da PlayStation",
+    "excerpt": "Shawn Layden elogiou os personagens de Clair Obscur: Expedition 33 e disse que tem dificuldade para terminar jogos com campanhas de 80 horas.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T13:22:16.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/shawn-layden-expedition-33-orcamento-criatividade",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/clair-obscur-expedition-33-modelo-criatividade-shawn-layden-e1798636876704.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10170,
+    "title": "Jogos da Warner Bros. em oferta na Nuuvem com até 95% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-30T13:06:38.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-warner-bros-em-oferta-na-nuuvem-com-ate-95-de-desconto-9",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/01/mortal-kombat-conjunto-deus-ancestral-640x400.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10171,
+    "title": "Control Resonant fica ainda melhor com QSSR no PS5, diz Digital Foundry",
+    "excerpt": "Jogo da Remedy é um dos que melhor aproveita a nova tecnologia do PS5 base",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T13:03:34.000Z",
+    "link": "https://meups.com.br/noticias/control-resonant-melhor-com-qssr-digital-foundry",
+    "image": "https://i.ytimg.com/vi/bJOCy5eqIOo/maxresdefault.jpg",
+    "has_body": true,
+    "video_id": "bJOCy5eqIOo",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10160,
     "title": "Sonic 4: O Filme terá lindos bonecos feitos pela Jakks Pacific",
     "excerpt": "Figures são articuladas, com certos modelos podendo ser iluminados ou emitir sons",
@@ -11,7 +54,13 @@
     "image": "https://meups.com.br/wp-content/uploads/2026/12/Sonic-4-2.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "PSX Brasil",
+        "url": "https://psxbrasil.com.br/jakks-pacific-revela-figuras-de-sonic-4-o-filme"
+      }
+    ]
   },
   {
     "id": 10162,
@@ -126,6 +175,20 @@
     "has_gallery": false
   },
   {
+    "id": 10173,
+    "title": "Eis os jogos mais vendidos no Steam em 2026",
+    "excerpt": "A Valve revelou as listas com os melhores jogos de 2026 no Steam, de acordo com várias métricas, incluindo os mais vendidos.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T11:38:00.000Z",
+    "link": "https://www.eurogamer.pt/eis-os-jogos-mais-vendidos-no-steam-em-2026",
+    "image": "https://assetsio.gnwcdn.com/forza-horizon-6_3K8RSFV.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10156,
     "title": "Jogadores descobrem pistas de possíveis expansões de GTA VI",
     "excerpt": "Jogadores investigam conteúdos descartados de GTA VI e descobrem cidades e atividades que poderiam retornar em futuras expansões.",
@@ -191,6 +254,20 @@
     "published_at": "2026-12-30T10:33:50.000Z",
     "link": "https://www.eurogamer.pt/indie-japones-vendeu-22-milhoes-de-unidades",
     "image": "https://assetsio.gnwcdn.com/meccha-chameleon-gameplay-screen-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10176,
+    "title": "Duna 3 poderá dar prejuízo à Warner Bros.",
+    "excerpt": "Com o mundo focado em “Vingadores: Doomsday”, a Warner Bros. provavelmente está a pensar se devia ter seguido em frente com a estreia de “Duna: Parte 3” na mesma semana.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T10:21:40.000Z",
+    "link": "https://www.eurogamer.pt/duna-3-podera-dar-prejuizo-a-warner-bros",
+    "image": "https://assetsio.gnwcdn.com/zendaya-dune-3.webp?width=690&quality=85&format=jpg&auto=webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -672,20 +749,6 @@
     "has_gallery": false
   },
   {
-    "id": 9834,
-    "title": "Jakks Pacific revela figuras de Sonic 4: O Filme",
-    "excerpt": "O site IGN revelou com exclusividade as figuras de Sonic 4: O Filme da Jakks Pacific. Como esperado, teremos figuras de tamanho 2,5″ e 5″, assim como pelúcias e sets.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-29T21:47:16.000Z",
-    "link": "https://psxbrasil.com.br/jakks-pacific-revela-figuras-de-sonic-4-o-filme",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/Hau8sW7WcAAeT2i.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 9835,
     "title": "Os 10 Capítulos Mais Lidos do Manga Plus em 2026",
     "excerpt": "O capítulo final de Chainsaw Man liderou a lista de capítulos mais lidos do Manga Plus em 2026.",
@@ -709,6 +772,20 @@
     "published_at": "2026-12-29T21:30:26.000Z",
     "link": "https://criticalhits.com.br/games/grainlock-new-rift-mistura-animal-crossing-e-terror-de-sobrevivencia",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/grainlock-new-rift-mistura-animal-crossing-e-terror-de-sobrevivencia-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10178,
+    "title": "Jogos de PlayStation em oferta por menos de R$ 40 na Promoção de Férias",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-29T21:05:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-40-reais",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/resident-evil-2-1-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -977,6 +1054,20 @@
         "url": "https://meups.com.br/noticias/ator-procssa-gta-vi"
       }
     ]
+  },
+  {
+    "id": 10179,
+    "title": "Sony atualiza política de privacidade do PlayStation para treinar IA com dados pessoais dos usuários",
+    "excerpt": "Alguns jogadores só receberam o aviso quase três meses após a mudança.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T19:08:46.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/sony-playstation-dados-jogadores-ia",
+    "image": "https://static.invenglobal.com/upload/image/2026/12/24/i1798151076042710.jpeg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 9791,
@@ -3241,91 +3332,6 @@
     "link": "https://br.ign.com/fable-2027/158821/divorcio-em-fable-sera-tao-caro-que-pode-impedir-jogadores-de-se-casarem-com-todos-os-npcs",
     "image": "https://sm.ign.com/ign_br/news/f/fable-make/fable-makes-divorce-so-expensive-that-you-probably-wont-be-a_56bd.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9087,
-    "title": "Samsung Essential S3 de 24\" tem 45% de desconto para renovar o setup ainda este ano",
-    "excerpt": "Monitor de 24 polegadas tem resolução Full HD, painel IPS, taxa de atualização de 120 Hz e tempo de resposta de 5 ms",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-28T11:58:18.000Z",
-    "link": "https://br.ign.com/descontos/158822/samsung-essential-s3-de-24-tem-45-de-desconto-para-renovar-o-setup-ainda-este-ano",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_4jda.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9088,
-    "title": "Diretor de Devil May Cry e Dragon’s Dogma quer revelar seu novo jogo em 2027",
-    "excerpt": "Novo jogo de ação de Hideaki Itsuno pode vir a público em algum momento de 2027",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T11:56:35.000Z",
-    "link": "https://meups.com.br/noticias/diretor-de-devil-may-cry-revelar-seu-novo-jogo-2027",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/Hideaki-Itsuno.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9089,
-    "title": "GTA VI tem uma missão Nota 10 e sete quase perfeitas",
-    "excerpt": "Com 91 missões principais distribuídas em cinco capítulos, GTA VI oferece uma das campanhas mais aclamadas da história.",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T11:52:59.000Z",
-    "link": "https://meups.com.br/noticias/gta-vi-tem-uma-missao-nota-10-e-sete-quase-perfeitas",
-    "image": "https://meups.com.br/wp-content/uploads/2026/11/GTA-VI_launch_gallery_15-scaled.avif",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9077,
-    "title": "Ever Fables, jogo de conto de fadas sombrio, é anunciado para PS5",
-    "excerpt": "Jogo ainda não possui data de lançamento, mas trará um conto de fadas sombrio ao PS5",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T11:21:59.000Z",
-    "link": "https://meups.com.br/noticias/ever-fables-conto-de-fadas-sombrio-anunciado-ps5",
-    "image": "https://i.ytimg.com/vi/b3FUAXx0ARI/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "b3FUAXx0ARI",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9063,
-    "title": "Doom já é um deus em Vingadores: Doomsday",
-    "excerpt": "“Vingadores: Doomsday” continua a suscitar o interesse da audiência e a dar que falar entre os que já foram ao cinema ver o filme, mas as palavras dos seus realizadores também estão a despertar muito interesse.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-28T10:30:50.000Z",
-    "link": "https://www.eurogamer.pt/doom-ja-e-um-deus-em-vingadores-doomsday",
-    "image": "https://assetsio.gnwcdn.com/Marvel-Avengers-Doomsday.webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9064,
-    "title": "Fable permite ter vários casamentos",
-    "excerpt": "A Playground Games está a trabalhar para assegurar que o seu Fable respeita os jogos originais, um esforço que passa por permitir um elevado nível de liberdade na interação com o mundo de jogo.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T10:25:30.000Z",
-    "link": "https://www.eurogamer.pt/fable-permite-ter-varios-casamentos",
-    "image": "https://assetsio.gnwcdn.com/Fable-Gameplay_08-26-26-1440x810.png?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
