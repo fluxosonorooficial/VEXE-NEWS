@@ -1,5 +1,61 @@
 [
   {
+    "id": 10151,
+    "title": "Xbox começa 2027 com novo comando",
+    "excerpt": "A Xbox anunciou o seu primeiro lançamento para 2027: uma nova variante do comando Xbox para assinalar o Ano Novo Lunar.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T11:44:50.000Z",
+    "link": "https://www.eurogamer.pt/xbox-comeca-2027-com-novo-comando",
+    "image": "https://assetsio.gnwcdn.com/Lunar_16x9-d87feaa6eb875be91ece.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10152,
+    "title": "Loja alemã colocou Stranger Than Heaven nas prateleiras antes do tempo",
+    "excerpt": "Uma loja na Alemanha já colocou à venda nas prateleiras Stranger Than Heaven para a PlayStation 5, mas os clientes não as conseguem comprar antes do lançamento.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T11:38:20.000Z",
+    "link": "https://www.eurogamer.pt/loja-alema-colocou-stranger-than-heaven-nas-prateleiras-antes-do-tempo",
+    "image": "https://assetsio.gnwcdn.com/STRANGER-THAN-HEAVEN-Ann_05-06-26-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10153,
+    "title": "Eis os jogos mais vendidos no Steam em 2026",
+    "excerpt": "A Valve revelou as listas com os melhores jogos de 2026 no Steam, de acordo com várias métricas, incluindo os mais vendidos.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T11:38:00.000Z",
+    "link": "https://www.eurogamer.pt/eis-os-jogos-mais-vendidos-no-steam-em-2026",
+    "image": "https://assetsio.gnwcdn.com/forza-horizon-6_3K8RSFV.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10156,
+    "title": "Jogadores descobrem pistas de possíveis expansões de GTA VI",
+    "excerpt": "Jogadores investigam conteúdos descartados de GTA VI e descobrem cidades e atividades que poderiam retornar em futuras expansões.",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-30T11:05:31.000Z",
+    "link": "https://meups.com.br/noticias/gta-vi-conteudos-descartados-possiveis-expansoes",
+    "image": "https://meups.com.br/wp-content/uploads/2020/03/MeuPlayStation.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10146,
     "title": "Mangá Dōshi Shōjo yo, Teki o Ute entra no arco final",
     "excerpt": "O mangá Dōshi Shōjo yo, Teki o Ute está chegando ao seu arco final.",
@@ -574,6 +630,20 @@
     "has_gallery": false
   },
   {
+    "id": 10158,
+    "title": "Jogos de PlayStation em oferta por menos de R$ 40 na Promoção de Férias",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-29T21:05:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-40-reais",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/resident-evil-2-1-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 9822,
     "title": "Filmes de My Hero Academia: a ordem e o novo 5º longa",
     "excerpt": "A franquia de Kohei Horikoshi soma quatro longas lançados e acaba de confirmar o quinto. O...",
@@ -837,6 +907,20 @@
         "url": "https://meups.com.br/noticias/ator-procssa-gta-vi"
       }
     ]
+  },
+  {
+    "id": 10159,
+    "title": "Sony atualiza política de privacidade do PlayStation para treinar IA com dados pessoais dos usuários",
+    "excerpt": "Alguns jogadores só receberam o aviso quase três meses após a mudança.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-29T19:08:46.000Z",
+    "link": "https://www.gamevicio.com/noticias/2026/12/sony-playstation-dados-jogadores-ia",
+    "image": "https://static.invenglobal.com/upload/image/2026/12/24/i1798151076042710.jpeg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 9791,
@@ -3254,34 +3338,6 @@
     "has_gallery": false
   },
   {
-    "id": 9016,
-    "title": "Nothing Phone (4c) apresentado",
-    "excerpt": "A Nothing revelou e lançou o Nothing Phone (4c) na Índia, um novo celular de preço acessível. Com um design minimalista e elementos translúcidos, promete diferenciar-se ao estilo Nothing.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T08:42:30.000Z",
-    "link": "https://www.eurogamer.pt/nothing-phone-4c-apresentado",
-    "image": "https://assetsio.gnwcdn.com/gsmarena_003_7Ttsppr.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8969,
-    "title": "Ultra Ego de Vegeta surge como forma de maior poder bruto em Dragon Ball Super",
-    "excerpt": "Entre as transformações de Dragon Ball Super, o Ultra Ego de Vegeta se destaca pelo potencial de causar mais dano que as formas de Goku e Gohan.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-28T07:20:48.000Z",
-    "link": "https://criticalhits.com.br/anime/ultra-ego-de-vegeta-surge-como-forma-de-maior-poder-bruto-em-dragon-ball-super",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2024/01/Vegeta-in-Ultra-Ego-Form.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Games",
     "excerpt": "O código-fonte original de Sonic 1 e Sonic 2 foi publicado no Natal com mais de 5 mil arquivos de desenvolvimento. Yuji Naka reagiu ao achado e explicou por que a banda cortada do primeiro jogo deu lugar ao grito \"SEGA!\".",
     "has_body": true,
@@ -3294,75 +3350,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Código-fonte de Sonic 1 e 2 aparece no Natal e Yuji Naka reage: \"que vergonha\""
-  },
-  {
-    "id": 8816,
-    "title": "Gang of Dragon estava em fase alpha quando Nagoshi Studio foi fechado",
-    "excerpt": "A Famitsu realizou, no dia 27 de dezembro, o “Game Kaiwai Idobata Kaigi 2026 Dai Bounenkai” (“Festa de Fim de Ano e Roda de Conversa da Comunidade de Jogos 2026”).",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T03:39:56.000Z",
-    "link": "https://psxbrasil.com.br/gang-of-dragon-estava-em-fase-alpha-quando-nagoshi-studio-foi-fechado",
-    "image": "https://i.ytimg.com/vi/KX2pzle9dkE/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "nDg_9oLOCcM",
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "MeuPS",
-        "url": "https://meups.com.br/noticias/gang-of-dragon-estava-em-versao-alpha-antes-de-ser-cancelado"
-      }
-    ]
-  },
-  {
-    "id": 8775,
-    "title": "Diretor de Persona e Metaphor: ReFantazio quer inventar o “JRPG 3.0”",
-    "excerpt": "Katsura Hashino trabalha em um novo jogo que espera se tornar o \"JRPG 3.0\"",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T02:12:46.000Z",
-    "link": "https://meups.com.br/noticias/diretor-persona-metaphor-refantazio-inventar-jrpg-3-0",
-    "image": "https://meups.com.br/wp-content/uploads/2026/06/PErsona-6.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 8777,
-    "title": "Baldur’s Gate 3 ganhará livro sobre o passado de Shadowheart",
-    "excerpt": "Baldur’s Gate 3 ganhará um livro oficial sobre o passado de Shadowheart, explorando sua relação com Shar e muito mais.",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T01:43:47.000Z",
-    "link": "https://meups.com.br/noticias/baldurs-gate-3-ganhara-livro-sobre-o-passado-de-shadowheart",
-    "image": "https://meups.com.br/wp-content/uploads/2024/09/Baldurs-Gate-3.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/games/baldurs-gate-3-tera-livro-de-shadowheart-em-junho-de-2027"
-      }
-    ]
-  },
-  {
-    "id": 8778,
-    "title": "GTA Online traz de volta tiroteio de Weazel Plaza inspirado em Duro de Matar",
-    "excerpt": "A Rockstar Games trouxe de volta o tiroteio de Weazel Plaza ao GTA Online durante o evento de festas, disponível de 17 de dezembro a 6 de janeiro.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T01:39:08.000Z",
-    "link": "https://criticalhits.com.br/games/gta-online-traz-de-volta-tiroteio-de-weazel-plaza-inspirado-em-duro-de-matar",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gta-online-traz-de-volta-tiroteio-de-weazel-plaza-inspirado-em-duro-de-matar-featured.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Games",
