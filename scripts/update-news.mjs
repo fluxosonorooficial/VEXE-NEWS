@@ -711,7 +711,7 @@ async function pickCoverCandidate(candidates, link) {
 }
 
 // Categorias do site (12/12/2026, pedido do Wagner): Games / Filmes /
-// Séries / Animes + formatos (Ofertas/Trailers/Lançamentos/Reviews).
+// Séries / Animes / Livros + formatos (Ofertas/Trailers/Lançamentos/Reviews).
 // Antes quase tudo caía em "Notícias" (177/200). Regras em PT-BR usando
 // título, resumo e a seção do link (Critical Hits entrega a editoria na
 // URL: /anime/, /cinema-e-tv/, /games/). Fora da editoria de tela, filme/
@@ -727,6 +727,8 @@ function categorize(title, excerpt = "", source = "", link = "") {
   const secAnime = /\/(animes?|quadrinhos|manga)\//.test(l);
   const secTela = /\/(cinema-e-tv|filmes?|series?|tv|cinema)\//.test(l);
   const secGames = /\/(games?|dicas|card-games)\//.test(l);
+  const secLivros = /\/(livros?|literatura)\//.test(l);
+  const livroTitle = /^\d*\s*livros?\b|\blivro (de|do|da|dos|das|novo|ganha|entra|chega)\b|\blivros (de|para|que|mais)\b/.test(t);
   const animeTitle = /\banimes?\b|mangá|\bmanga\b|crunchyroll|one piece|naruto|dragon ball|demon slayer|jujutsu|attack on titan|shingeki|my hero academia|boku no hero|chainsaw man|spy x family|frieren|solo leveling|black clover/.test(t);
   const filmeTxt = /\bfilmes?\b|bilheterias?|bilheteiras?|estreia nos cinemas|nos cinemas|longa-metragem|live-action|live action/.test(all);
   const serieTxt = /\bséries?\b|showrunner|\bpiloto\b|renovação|renovada/.test(all);
@@ -735,6 +737,11 @@ function categorize(title, excerpt = "", source = "", link = "") {
 if ((animeTitle || secAnime) && /\b(jogo|jogos|gameplay|dlc|skins?|mod|ps5|ps4|xbox|nintendo|switch|steam|ios|android)\b|\bcódigos\b|personagens jogáveis/.test(t) && !filmeTxt) return "Games";
   if (/\bmodder\b/.test(t)) return "Games";
 if (secAnime || animeTitle || /crunchyroll/.test(all)) return "Animes";
+  // Livros (31/12/2026, aprovado pelo Wagner): seção /livros/ ou título
+  // de livro, com trava de jogo: jogo baseado em livro continua Games e
+  // mangá segue Animes (regra acima). "Livro de regras" de RPG de mesa
+  // sem plataforma também cai aqui, é livro mesmo.
+  if ((secLivros || livroTitle) && !/\b(jogo|jogos|gameplay|dlc|skins?|mod|ps5|ps4|xbox|nintendo|switch|steam|ios|android|console)\b/.test(t)) return "Livros";
   const guardTela = /\b(jogo|jogos|gameplay|dlc|patch|atualização|atualizações|impressões|steam|ps5|ps4|xbox|nintendo|switch|console|skins?|mod|fortnite|roblox)\b/.test(t);
   if (!guardTela && /demolidor: renascido|\bahsoka\b|o mandaloriano|the mandalorian|harry potter.*(season|temporada|série)|wandavision|loki.*(temporada|série)|the last of us.*(hbo|série|temporada)|fallout.*(prime video|série|temporada)|stranger things|ficheiros secretos|arquivo x|the x-files|the boys|house of the dragon|a casa do dragão|game of thrones.*(hbo|série|temporada|spin-off)|the witcher.*(netflix|série|temporada)/.test(t)) return "Séries";
   if (!guardTela && /homem-aranha: um novo dia|godzilla|king kong|monsterverse/.test(t)) return "Filmes";
@@ -2979,7 +2986,7 @@ async function main() {
   const catCount = {};
   for (const a of merged) {
     const manualCategory = manualById.get(String(a.id))?.category;
-    a.category = ["Filmes", "Séries", "Animes"].includes(manualCategory) 
+    a.category = ["Filmes", "Séries", "Animes", "Livros"].includes(manualCategory) 
         ? manualCategory
       : categorize(a.title, a.excerpt, a.source, a.link);
     catCount[a.category] = (catCount[a.category] || 0) + 1;
