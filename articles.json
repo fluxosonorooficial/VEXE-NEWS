@@ -1,5 +1,63 @@
 [
   {
+    "category": "Games",
+    "excerpt": "A OtherSide Entertainment liberou o código-fonte de Thick as Thieves no GitHub e encerrou o desenvolvimento ativo do jogo de furtividade. A versão da Steam continua no ar, com modo solo e cooperativo entre jogadores.",
+    "has_body": true,
+    "has_gallery": false,
+    "has_summary": true,
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341000/1bb597a16a8b245b9849e8d14368d99ad46e3e24/header.jpg?t=1797417527",
+    "link": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "Thick as Thieves, jogo de Warren Spector, vira código aberto após o fim do desenvolvimento",
+    "video_id": null,
+    "id": 10882,
+    "published_at": "2026-12-31T18:13:32Z"
+  },
+  {
+    "category": "Filmes",
+    "excerpt": "O órgão de certificação de filmes da Índia recusou liberar Werwulf para os cinemas do país, sem pedir cortes. Com isso, a estreia marcada para 1º de janeiro de 2027 foi cancelada.",
+    "has_body": true,
+    "has_gallery": false,
+    "has_summary": true,
+    "image": "https://onesheet.org/api/download?key=posters%2Fcurrent%2F2026%2Fwerwulf-2026-us-international.jpg&name=werwulf-2026-2.jpg",
+    "link": "https://www.ign.com/articles/werwulf-refused-certification-in-india",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "Índia barra Werwulf, novo filme de Robert Eggers, e cancela a estreia no país",
+    "video_id": null,
+    "id": 10883,
+    "published_at": "2026-12-31T18:13:32Z"
+  },
+  {
+    "id": 10884,
+    "title": "PlayStation Game Music 2026 premia as trilhas sonoras de jogos mais populares no Spotify",
+    "excerpt": "A Sony do Japão divulgou os resultados da PlayStation Game Music 2026, que é voltado para conteúdos musicais que estão presentes na plataforma PlayStation.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-31T18:11:34.000Z",
+    "link": "https://psxbrasil.com.br/playstation-game-music-2026-premia-as-trilhas-sonoras-de-jogos-mais-populares-no-spotify",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/PlayStation-Game-Music.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10885,
+    "title": "\"Nunca haverá nada igual\": GTA 6 pode muito bem marcar o fim de uma era na indústria dos games",
+    "excerpt": "O primeiro e último jogo bilionário desenvolvido por milhares de pessoas ao longo de uma década Para muitos desenvolvedores, GTA 6 é o auge e o canto do cisne de uma forma de criar jogos que se tornou insustentável nos.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-31T18:00:24.000Z",
+    "link": "https://br.ign.com/grand-theft-auto-vi/158927/nunca-havera-nada-igual-gta-6-pode-muito-bem-marcar-o-fim-de-uma-era-na-industria-dos-games",
+    "image": "https://sm.ign.com/ign_br/photo/default/grand-theft-auto-vi-20261116190427-1794995516104_61en.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10865,
     "title": "8 simuladores imperdíveis lançados em 2026",
     "excerpt": "O Flow Games preparou uma lista com 8 simuladores incrivelmente divertidos que foram lançados em 2026. Confira!",
@@ -155,6 +213,20 @@
     "link": "https://br.ign.com/bioshock/158921/uma-conversa-de-meia-hora-homem-que-transformou-bioshock-em-uma-obra-prima-praticamente-nao-teve-env",
     "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_sqeu.jpg",
     "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10888,
+    "title": "Jogo PAYDAY 3 de graça hoje – resgate em sua conta!",
+    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-o até o dia 7 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-31T15:59:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-payday-3-de-graca-hoje-resgate-em-sua-conta",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/09/PAYDAY-3-remove-Denuvo-poucos-dias-antes-de-seu-lancamento-640x400.jpg",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -400,16 +472,16 @@
     "has_gallery": false
   },
   {
-    "id": 10881,
-    "title": "\"Eu sou o estúdio agora\": diretor de Kingdom Come Deliverance 2 trabalha sozinho em RPG de mundo aberto usando IA",
-    "excerpt": "Daniel Vávra disse que a IA foi um dos motivos da saída dele da Warhorse O diretor de Kingdom Come: Deliverance demonstra o quanto se pode alcançar hoje em dia sem uma grande equipe de desenvolvimento.",
-    "source": "IGN Brasil",
+    "id": 10892,
+    "title": "Jogos da SEGA em oferta na Nuuvem com até 85% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
     "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-31T13:00:31.000Z",
-    "link": "https://br.ign.com/kingdom-come-deliverance-ii/158920/eu-sou-o-estudio-agora-diretor-de-kingdom-come-deliverance-2-trabalha-sozinho-em-rpg-de-mundo-aberto",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_khwc.jpg",
-    "has_body": false,
+    "category": "Ofertas",
+    "published_at": "2026-12-31T13:10:14.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-sega-em-oferta-na-nuuvem-com-ate-85-de-desconto-4",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/10/Metaphor-refantazio-vendeu-1-milhao-de-unidades-640x400.jpg",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -2702,7 +2774,7 @@
     "published_at": "2026-12-29T17:53:44.000Z",
     "link": "https://criticalhits.com.br/games/kim-swift-funda-a-larkspur-interactive-para-criar-jogo-multiplayer",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/kim-swift-funda-a-larkspur-interactive-para-criar-jogo-multiplayer-featured.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3406,26 +3478,6 @@
     "has_gallery": false
   },
   {
-    "id": 9689,
-    "title": "Longe de acabar: produtor diz que Silent Hill entrou em nova “onda” de lançamentos",
-    "excerpt": "Motoi Okamoto diz que a série entrará na \"segunda e terceira ondas\" de lançamentos",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Lançamentos",
-    "published_at": "2026-12-29T12:27:03.000Z",
-    "link": "https://meups.com.br/noticias/produtor-diz-que-silent-hill-entrou-nova-onda-lancamentos",
-    "image": "https://meups.com.br/wp-content/uploads/2025/05/SILENT-HILL-F.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "PSX Brasil",
-        "url": "https://psxbrasil.com.br/produtor-de-silent-hill-diz-que-entramos-na-proxima-fase-de-lancamentos-da-serie"
-      }
-    ]
-  },
-  {
     "category": "Games",
     "excerpt": "Bobby Moynihan contou que, em seis anos de trabalho em GTA 6, tirou uma única foto nos bastidores. Ele postou a imagem na noite do lançamento e, cinco minutos depois, recebeu o pedido para removê-la.",
     "has_body": true,
@@ -3437,20 +3489,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Ator de Cal em GTA 6 diz que Rockstar mandou tirar do ar selfie de captura de movimento",
-    "has_gallery": false
-  },
-  {
-    "id": 9664,
-    "title": "Os 7 jogos a que demos nota máxima",
-    "excerpt": "Quando olhamos para trás e fazemos as contas ao que jogámos em 2026 aqui na redação do Eurogamer Portugal, vemos que tivemos mais um ano em grande.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T12:09:40.000Z",
-    "link": "https://www.eurogamer.pt/os-7-jogos-a-que-demos-nota-maxima-em-2026",
-    "image": "https://assetsio.gnwcdn.com/Eurogamer-5-estrelas_2.png?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
     "has_gallery": false
   },
   {
