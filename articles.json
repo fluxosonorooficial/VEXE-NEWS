@@ -1,5 +1,47 @@
 [
   {
+    "title": "Diretor de PRAGMATA diz que cabe ao jogador decidir se Diana é uma pessoa de verdade",
+    "excerpt": "Cho Yonghee, diretor de PRAGMATA, afirmou em entrevista que a decisão de aceitar Diana como pessoa real fica com o jogador. Ele também contou qual é a posição pessoal dele sobre a androide.",
+    "category": "Games",
+    "image": "https://assets-prd.ignimgs.com/2026/05/07/ss-9699288b90d0aad320e998f107b59edd27e9ea61-1920x1080-1778147420246.jpg",
+    "link": "https://www.ign.com/articles/pragmata-director-says-its-up-to-the-player-to-decide-whether-to-accept-diana-as-a-real-person-reveals-his-stance",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-31T12:15:22Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false,
+    "id": 10752
+  },
+  {
+    "title": "Ator de Kordell em GTA 6 esclarece fala sobre videogame ser perda de tempo",
+    "excerpt": "Michael Jai White, o Kordell Grant de GTA 6, voltou ao assunto após a repercussão da entrevista em que chamou jogar videogame de definição de tempo perdido. Ele afirmou que falava de si mesmo, como alguém que não joga.",
+    "category": "Games",
+    "image": "https://assets-prd.ignimgs.com/2026/12/28/etnve4new6dncgqs4eohwt-1798481412703.jpg",
+    "link": "https://www.ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "published_at": "2026-12-31T12:15:22Z",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false,
+    "id": 10753
+  },
+  {
+    "id": 10755,
+    "title": "\"Ser o original é uma responsabilidade\": game criador do gênero agulha no palheiro ganha data de lançamento",
+    "excerpt": "O jogo foi clonado tantas vezes que eles tiveram que criar um novo modo Nas Nakarus alcançou 50 milhões de visualizações, criou um gênero e ainda não viu um centavo por conta de tantos clones.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Lançamentos",
+    "published_at": "2026-12-31T12:00:26.000Z",
+    "link": "https://br.ign.com/steam/158889/ser-o-original-e-uma-responsabilidade-game-criador-do-genero-agulha-no-palheiro-ganha-data-de-lancam",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_4fz9.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10735,
     "title": "\"Tem gráficos melhores que metade dos jogos do Steam\": criadores do ChatGPT produziram dois jogos gratuitos em tempo recorde",
     "excerpt": "Para eles, jáé um marco na indústria de games A OpenAI afirma que o GPT-Ada precisou de apenas cerca de uma hora para transformar uma ideia em um projeto jogável na Unreal Engine.",
@@ -295,6 +337,20 @@
     "has_gallery": false
   },
   {
+    "id": 10760,
+    "title": "Jogos de PlayStation em oferta por menos de R$ 45 na Promoção de Férias",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-30T21:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-45-na-promocao-de-ferias-2",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/01/Game-Pass-recebe-Assassins-Creed-Valhalla-e-Resident-Evil-2-em-janeiro-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10378,
     "title": "Doutor Destino de 1994 senta no trono de Doom e cobra Marvel",
     "excerpt": "Joseph Culp visitou a sala do trono de Vingadores: Doutor Destino e registrou tudo em fotos...",
@@ -431,20 +487,6 @@
     "published_at": "2026-12-30T18:49:50.000Z",
     "link": "https://www.eurogamer.pt/vingadores-doomsday-ficou-sem-uma-luta-espetacular-confirma-atriz",
     "image": "https://assetsio.gnwcdn.com/doctor-doom.webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10751,
-    "title": "Crimson Desert foi o jogo de 2026 com a maior renda do ano na Steam",
-    "excerpt": "Crimson Desert alcança renda de US$ 330 milhões e consegue superar Resident Evil Requiem na Steam",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T18:45:20.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/crimson-desert-foi-o-jogo-de-2026-com-a-maior-renda-do-ano-na-steam",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/crimson-desert-jogos-mais-vendidos-2026-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -2180,7 +2222,7 @@
     "published_at": "2026-12-29T17:53:44.000Z",
     "link": "https://criticalhits.com.br/games/kim-swift-funda-a-larkspur-interactive-para-criar-jogo-multiplayer",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/kim-swift-funda-a-larkspur-interactive-para-criar-jogo-multiplayer-featured.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3422,20 +3464,6 @@
     "published_at": "2026-12-28T19:42:56.000Z",
     "link": "https://meups.com.br/noticias/apos-ser-ignorado-pela-rockstar-soulja-boy-cria-jogo-com-ia",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/Soulja-Boy-Trap-City.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9222,
-    "title": "Gege Akutami não pretende revelar o futuro de Megumi",
-    "excerpt": "O futuro de Megumi Fushiguro não será desenvolvido em novas histórias de Jujutsu Kaisen, segundo uma resposta de Gege Akutami na exposição final da série.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-28T19:38:27.000Z",
-    "link": "https://criticalhits.com.br/anime/gege-akutami-nao-pretende-revelar-o-futuro-de-megumi",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gege-akutami-nao-pretende-revelar-o-futuro-de-megumi-featured.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
