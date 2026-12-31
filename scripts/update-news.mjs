@@ -736,7 +736,7 @@ if ((animeTitle || secAnime) && /\b(jogo|jogos|gameplay|dlc|skins?|mod|ps5|ps4|x
   if (/\bmodder\b/.test(t)) return "Games";
 if (secAnime || animeTitle || /crunchyroll/.test(all)) return "Animes";
   const guardTela = /\b(jogo|jogos|gameplay|dlc|patch|atualização|atualizações|impressões|steam|ps5|ps4|xbox|nintendo|switch|console|skins?|mod|fortnite|roblox)\b/.test(t);
-  if (!guardTela && /demolidor: renascido|\bahsoka\b|o mandaloriano|the mandalorian|harry potter.*(season|temporada|série)|wandavision|loki.*(temporada|série)|the last of us.*(hbo|série|temporada)|fallout.*(prime video|série|temporada)|stranger things|the boys|house of the dragon|a casa do dragão|game of thrones.*(hbo|série|temporada|spin-off)|the witcher.*(netflix|série|temporada)/.test(t)) return "Séries";
+  if (!guardTela && /demolidor: renascido|\bahsoka\b|o mandaloriano|the mandalorian|harry potter.*(season|temporada|série)|wandavision|loki.*(temporada|série)|the last of us.*(hbo|série|temporada)|fallout.*(prime video|série|temporada)|stranger things|ficheiros secretos|arquivo x|the x-files|the boys|house of the dragon|a casa do dragão|game of thrones.*(hbo|série|temporada|spin-off)|the witcher.*(netflix|série|temporada)/.test(t)) return "Séries";
   if (!guardTela && /homem-aranha: um novo dia|godzilla|king kong|monsterverse/.test(t)) return "Filmes";
   if (secTela) {
     if (serieTxt || (temporadaTxt && !filmeTxt)) return "Séries";
