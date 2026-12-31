@@ -1,5 +1,19 @@
 [
   {
+    "id": 10735,
+    "title": "\"Tem gráficos melhores que metade dos jogos do Steam\": criadores do ChatGPT produziram dois jogos gratuitos em tempo recorde",
+    "excerpt": "Para eles, jáé um marco na indústria de games A OpenAI afirma que o GPT-Ada precisou de apenas cerca de uma hora para transformar uma ideia em um projeto jogável na Unreal Engine.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-31T11:00:31.000Z",
+    "link": "https://br.ign.com/games/158885/tem-graficos-melhores-que-metade-dos-jogos-do-steam-criadores-do-chatgpt-produziram-dois-jogos-gratu",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_d5ws.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10719,
     "title": "Criador de Silent Hill vai lançar novo jogo na Nintendo Switch 2",
     "excerpt": "Slitterhead da Bokeh Studio é o mais recente trabalho de Keiichiro Toyama, criador de Silent Hill e Siren.",
@@ -281,6 +295,20 @@
     "has_gallery": false
   },
   {
+    "id": 10740,
+    "title": "Jogos de PlayStation em oferta por menos de R$ 45 na Promoção de Férias",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-30T21:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-45-na-promocao-de-ferias-2",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/01/Game-Pass-recebe-Assassins-Creed-Valhalla-e-Resident-Evil-2-em-janeiro-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10378,
     "title": "Doutor Destino de 1994 senta no trono de Doom e cobra Marvel",
     "excerpt": "Joseph Culp visitou a sala do trono de Vingadores: Doutor Destino e registrou tudo em fotos...",
@@ -417,20 +445,6 @@
     "published_at": "2026-12-30T18:49:50.000Z",
     "link": "https://www.eurogamer.pt/vingadores-doomsday-ficou-sem-uma-luta-espetacular-confirma-atriz",
     "image": "https://assetsio.gnwcdn.com/doctor-doom.webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10734,
-    "title": "Crimson Desert foi o jogo de 2026 com a maior renda do ano na Steam",
-    "excerpt": "Crimson Desert alcança renda de US$ 330 milhões e consegue superar Resident Evil Requiem na Steam",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T18:45:20.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/crimson-desert-foi-o-jogo-de-2026-com-a-maior-renda-do-ano-na-steam",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/crimson-desert-jogos-mais-vendidos-2026-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3422,20 +3436,6 @@
     "published_at": "2026-12-28T19:38:27.000Z",
     "link": "https://criticalhits.com.br/anime/gege-akutami-nao-pretende-revelar-o-futuro-de-megumi",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gege-akutami-nao-pretende-revelar-o-futuro-de-megumi-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9226,
-    "title": "Mod de Phantom Blade Zero adiciona modo roguelike com torre de 20 andares",
-    "excerpt": "O modder usou Codex e Claude para desenvolver o Nightfall.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-28T19:16:41.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/phantom-blade-zero-mod-nightfall",
-    "image": "https://staticdelivery.nexusmods.com/mods/10614/images/2195/2195-1798357620-518430338.png",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
