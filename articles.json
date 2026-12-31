@@ -1,5 +1,62 @@
 [
   {
+    "id": 10922,
+    "title": "Meccha Chameleon supera 22 milhões de cópias no ano fiscal de 2026",
+    "excerpt": "A Lemorion informou em seu site oficial, em 30 de dezembro, que Meccha Chameleon ultrapassou 22 milhões de cópias vendidas no ano fiscal de 2026.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-31T20:14:35.000Z",
+    "link": "https://criticalhits.com.br/games/meccha-chameleon-supera-22-milhoes-de-copias-no-ano-fiscal-de-2026",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/meccha-chameleon-supera-22-milhoes-de-copias-no-ano-fiscal-de-2026-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "title": "Sony processa o governo dos Estados Unidos para receber reembolso integral das tarifas",
+    "excerpt": "A Sony entrou na Justiça americana em 28 de dezembro para cobrar a devolução completa das tarifas pagas nos Estados Unidos. A empresa afirma que ainda não recebeu todo o valor, mesmo depois de a Suprema Corte considerar as tarifas inconstitucionais.",
+    "category": "Games",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "link": "https://www.ign.com/articles/sony-sues-us-government-to-get-full-tariff-refund-back",
+    "image": "https://cdn.mos.cms.futurecdn.net/6WLzZkYnGEZSXr5wsUrafQ-1200-80.png",
+    "video_id": null,
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false,
+    "id": 10921,
+    "published_at": "2026-12-31T20:14:15Z"
+  },
+  {
+    "id": 10925,
+    "title": "THE FINALS recebe atualização de fim de ano com novo evento e cosméticos",
+    "excerpt": "Atualização de fim de ano traz evento por tempo limitado, recompensas exclusivas e novos cosméticos",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-31T20:10:29.000Z",
+    "link": "https://meups.com.br/noticias/the-finals-recebe-atualizacao-fim-ano",
+    "image": "https://meups.com.br/wp-content/uploads/2026/12/THE-FINALS-FIM-DE-ANO.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 10926,
+    "title": "Jogos de Corrida para PlayStation em oferta; até 90% de desconto",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-31T20:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-corrida-para-playstation-em-oferta-ate-90-de-desconto-2",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/05/Forza-Horizon-5-ultrapassa-marca-de-30-milhoes-de-jogadores-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10911,
     "title": "Diretor da Remedy indica que Sam Lake trabalha em novo Alan Wake",
     "excerpt": "A possibilidade de um novo Alan Wake ganhou força após Mikael Kasurinen, diretor de Control Resonant, dizer que Sam Lake está focado na série.",
@@ -25,7 +82,13 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dead-island-2-no-nintendo-switch-2-recebe-classificacao-em-taiwan-featured.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Eurogamer PT",
+        "url": "https://www.eurogamer.pt/dead-island-2-avistado-para-a-nintendo-switch-2"
+      }
+    ]
   },
   {
     "id": 10901,
@@ -303,6 +366,20 @@
     "has_gallery": false
   },
   {
+    "id": 10929,
+    "title": "Jogo PAYDAY 3 de graça hoje – resgate em sua conta!",
+    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-o até o dia 7 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-31T15:59:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-payday-3-de-graca-hoje-resgate-em-sua-conta",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/09/PAYDAY-3-remove-Denuvo-poucos-dias-antes-de-seu-lancamento-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10842,
     "title": "Veja a abertura de Fate/EXTRA Record",
     "excerpt": "A publisher Aniplex e as desenvolvedoras Meteorise e TYPE-MOON divulgaram um novo trailer com a abertura de Fate/EXTRA Record.",
@@ -412,20 +489,6 @@
     "link": "https://br.ign.com/descontos/158930/comece-2027-com-um-nintendo-switch-2-combo-com-jogo-sai-por-menos-de-r-4-mil",
     "image": "https://sm.ign.com/ign_br/screenshot/default/nintendo-switch-2-sports-resort-produto-1280x720_7edq.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10800,
-    "title": "Dead Island 2 avistado para a Nintendo Switch 2",
-    "excerpt": "A Nintendo Switch 2 parece totalmente pronta para receber mais ports de jogos third-party já existentes, para dar continuidade aos esforços que as parceiras da Nintendo têm feito desde junho de 2025.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-31T14:44:00.000Z",
-    "link": "https://www.eurogamer.pt/dead-island-2-avistado-para-a-nintendo-switch-2",
-    "image": "https://assetsio.gnwcdn.com/DE-2-original.png?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -544,16 +607,16 @@
     "has_gallery": false
   },
   {
-    "id": 10920,
-    "title": "\"Eu sou o estúdio agora\": diretor de Kingdom Come Deliverance 2 trabalha sozinho em RPG de mundo aberto usando IA",
-    "excerpt": "Daniel Vávra disse que a IA foi um dos motivos da saída dele da Warhorse O diretor de Kingdom Come: Deliverance demonstra o quanto se pode alcançar hoje em dia sem uma grande equipe de desenvolvimento.",
-    "source": "IGN Brasil",
+    "id": 10933,
+    "title": "Jogos da SEGA em oferta na Nuuvem com até 85% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
     "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-31T13:00:31.000Z",
-    "link": "https://br.ign.com/kingdom-come-deliverance-ii/158920/eu-sou-o-estudio-agora-diretor-de-kingdom-come-deliverance-2-trabalha-sozinho-em-rpg-de-mundo-aberto",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_khwc.jpg",
-    "has_body": false,
+    "category": "Ofertas",
+    "published_at": "2026-12-31T13:10:14.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-sega-em-oferta-na-nuuvem-com-ate-85-de-desconto-4",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/10/Metaphor-refantazio-vendeu-1-milhao-de-unidades-640x400.jpg",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3435,49 +3498,6 @@
         "url": "https://criticalhits.com.br/games/shawn-layden-diz-que-todos-os-caminhos-levam-a-miyamoto-ao-comemorar-premio-do-d-i-c-e"
       }
     ]
-  },
-  {
-    "id": 9683,
-    "title": "Tem coragem? 5 jogos de terror para PS5 que vão testar sua coragem em 2027",
-    "excerpt": "Em ILL, as criaturas atacam a poucos centímetros do seu rosto. Em Until Dawn 2, uma decisão pode custar a vida de um amigo. Confira cinco games que chegam em 2027!",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T13:39:36.000Z",
-    "link": "https://meups.com.br/especiais/5-jogos-de-terror-para-ps5-testar-coragem-em-2027",
-    "image": "https://i.ytimg.com/vi/dWvYHzffgEg/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "dWvYHzffgEg",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9672,
-    "title": "Produtor de Resident Evil Requiem quer contar histórias de mais personagens da série",
-    "excerpt": "Masato Kumazawa explica importância de apresentar novos personagens para a franquia, enquanto ainda conta histórias de heróis já estabelecidos",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T12:53:49.000Z",
-    "link": "https://meups.com.br/noticias/produtor-resident-evil-requiem-contar-historias-mais-personagens",
-    "image": "https://meups.com.br/wp-content/uploads/2026/03/resident-evil-requiem-4-scaled.jpg.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9673,
-    "title": "In Pictures: Harry Potter Season 1 Characters Full List",
-    "excerpt": "Confira a matéria completa na fonte original, o link está no final desta página.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Séries",
-    "published_at": "2026-12-29T12:51:23.000Z",
-    "link": "https://br.ign.com/harry-potter-the-series/158874/in-pictures-harry-potter-season-1-characters-full-list",
-    "image": "https://sm.ign.com/ign_br/gallery/i/in-picture/in-pictures-harry-potter-season-1-characters-full-list_nr6g.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Games",
