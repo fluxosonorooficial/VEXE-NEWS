@@ -30,6 +30,21 @@
     "published_at": "2026-12-31T16:14:14Z"
   },
   {
+    "category": "Ofertas",
+    "excerpt": "O 16º e último jogo misterioso da Epic Games Store é PAYDAY 3, o jogo de assaltos cooperativos da Starbreeze. O resgate grátis no PC vai até quinta-feira, 7 de janeiro de 2027, às 13h no horário de Brasília.",
+    "has_body": true,
+    "has_gallery": false,
+    "has_summary": true,
+    "id": 10819,
+    "image": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg",
+    "link": "https://store.epicgames.com/pt-BR/p/payday-3",
+    "published_at": "2026-12-31T16:11:39Z",
+    "source": "VEXGAME NEWS",
+    "source_br": false,
+    "title": "PAYDAY 3 fecha os jogos misteriosos da Epic e fica grátis até 7 de janeiro às 13h",
+    "video_id": "dc5gw3ctb0o"
+  },
+  {
     "id": 10839,
     "title": "Equipe de Final Fantasy deseja Feliz 2027 com arte de Tifa, Aerith e Yuffie",
     "excerpt": "A equipe de Final Fantasy da Square Enix divulgou uma arte com Tifa, Aerith e Yuffie para celebrar a chegada de 2027. Veja a mensagem na íntegra a seguir (via site oficial). Feliz Ano Novo de 2027!",
@@ -44,6 +59,20 @@
     "has_gallery": false
   },
   {
+    "id": 10848,
+    "title": "Mouse gamer Logitech G403 HERO está 34% mais barato na loja oficial do Mercado Livre",
+    "excerpt": "Modelo com fio tem sensor HERO 25K, seis botões programáveis e laterais emborrachadas",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-31T16:08:03.000Z",
+    "link": "https://br.ign.com/descontos/158932/mouse-gamer-logitech-g403-hero-esta-34-mais-barato-na-loja-oficial-do-mercado-livre",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/g403_y1az.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10840,
     "title": "\"Uma conversa de meia hora\": homem que transformou BioShock em uma obra-prima praticamente não teve envolvimento no remake",
     "excerpt": "Apesar de não estar envolvido no game, Ken Levine deu seus pitacos Equipe agora liderada por Rod Fergusson entrou em contato com Levine para saber as opiniões dele sobre o remake do game.",
@@ -54,20 +83,6 @@
     "link": "https://br.ign.com/bioshock/158921/uma-conversa-de-meia-hora-homem-que-transformou-bioshock-em-uma-obra-prima-praticamente-nao-teve-env",
     "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_sqeu.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10841,
-    "title": "Jogo PAYDAY 3 de graça hoje – resgate em sua conta!",
-    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-o até o dia 7 de janeiro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-31T15:59:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-payday-3-de-graca-hoje-resgate-em-sua-conta",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/09/PAYDAY-3-remove-Denuvo-poucos-dias-antes-de-seu-lancamento-640x400.jpg",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -309,20 +324,6 @@
     "link": "https://br.ign.com/descontos/158929/hyperx-cloud-jet-em-oferta-headset-sem-fio-para-pc-e-ps5-com-mais-de-30-off-na-amazon",
     "image": "https://sm.ign.com/ign_br/screenshot/default/headset_n9sr.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10846,
-    "title": "Jogos da SEGA em oferta na Nuuvem com até 85% de desconto",
-    "excerpt": "",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-31T13:10:14.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-sega-em-oferta-na-nuuvem-com-ate-85-de-desconto-4",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/10/Metaphor-refantazio-vendeu-1-milhao-de-unidades-640x400.jpg",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -2573,7 +2574,7 @@
     "published_at": "2026-12-29T18:09:51.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/godzilla-e-kong-supernova-revela-visuais-de-spacegodzilla-e-outros-kaiju",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/godzilla-e-kong-supernova-revela-visuais-de-spacegodzilla-e-outros-kaiju-featured.png",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -2615,7 +2616,7 @@
     "published_at": "2026-12-29T17:53:44.000Z",
     "link": "https://criticalhits.com.br/games/kim-swift-funda-a-larkspur-interactive-para-criar-jogo-multiplayer",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/kim-swift-funda-a-larkspur-interactive-para-criar-jogo-multiplayer-featured.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -2865,6 +2866,10 @@
       {
         "source": "Adrenaline",
         "url": "https://www.adrenaline.com.br/games/pc-games/jogo-de-acao-soulslike-de-graca-por-24-horas-resgate-agora"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogo-payday-3-de-graca-hoje-resgate-em-sua-conta"
       }
     ]
   },
