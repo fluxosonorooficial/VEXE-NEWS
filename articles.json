@@ -1,11 +1,25 @@
 [
   {
+    "id": 10719,
+    "title": "Criador de Silent Hill vai lançar novo jogo na Nintendo Switch 2",
+    "excerpt": "Slitterhead da Bokeh Studio é o mais recente trabalho de Keiichiro Toyama, criador de Silent Hill e Siren.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-31T10:55:30.000Z",
+    "link": "https://www.eurogamer.pt/criador-de-silent-hill-vai-lancar-novo-jogo-na-nintendo-switch-2",
+    "image": "https://assetsio.gnwcdn.com/slitterhead-2.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10708,
     "title": "Johnny Depp não será o protagonista de Piratas das Caraíbas 6",
     "excerpt": "A franquia Piratas das Caraíbas está a dormir desde 2017, mas continuam a surgir relatos não oficiais que a Disney está altamente interessada no seu regresso com o sexto filme.",
     "source": "Eurogamer PT",
     "source_br": true,
-    "category": "Games",
+    "category": "Filmes",
     "published_at": "2026-12-31T10:49:20.000Z",
     "link": "https://www.eurogamer.pt/johnny-depp-nao-sera-o-protagonista-de-piratas-das-caraibas-6",
     "image": "https://assetsio.gnwcdn.com/Johnny-Depp-as-Jack-Sparrow-in-Pirates-of-the-Caribbean.webp?width=690&quality=85&format=jpg&auto=webp",
@@ -267,6 +281,20 @@
     "has_gallery": false
   },
   {
+    "id": 10724,
+    "title": "Jogos de PlayStation em oferta por menos de R$ 45 na Promoção de Férias",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-30T21:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-45-na-promocao-de-ferias-2",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/01/Game-Pass-recebe-Assassins-Creed-Valhalla-e-Resident-Evil-2-em-janeiro-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10378,
     "title": "Doutor Destino de 1994 senta no trono de Doom e cobra Marvel",
     "excerpt": "Joseph Culp visitou a sala do trono de Vingadores: Doutor Destino e registrou tudo em fotos...",
@@ -403,20 +431,6 @@
     "published_at": "2026-12-30T18:49:50.000Z",
     "link": "https://www.eurogamer.pt/vingadores-doomsday-ficou-sem-uma-luta-espetacular-confirma-atriz",
     "image": "https://assetsio.gnwcdn.com/doctor-doom.webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10718,
-    "title": "Crimson Desert foi o jogo de 2026 com a maior renda do ano na Steam",
-    "excerpt": "Crimson Desert alcança renda de US$ 330 milhões e consegue superar Resident Evil Requiem na Steam",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T18:45:20.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/crimson-desert-foi-o-jogo-de-2026-com-a-maior-renda-do-ano-na-steam",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/crimson-desert-jogos-mais-vendidos-2026-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3422,20 +3436,6 @@
     "published_at": "2026-12-28T19:16:41.000Z",
     "link": "https://www.gamevicio.com/noticias/2026/12/phantom-blade-zero-mod-nightfall",
     "image": "https://staticdelivery.nexusmods.com/mods/10614/images/2195/2195-1798357620-518430338.png",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9228,
-    "title": "Jogos da Capcom na Promoção de Fim de Ano da Steam; até 85% de desconto",
-    "excerpt": "Garanta os principais jogos distribuídos pela Capcom com desconto na Steam nesta oferta por tempo limitado",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-28T19:02:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-na-promocao-de-fim-de-ano-da-steam-ate-85-de-desconto",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/03/review-resident-evil-requiem-e-o-jogo-que-todo-fa-de-longa-data-sempre-pediu-cover-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
