@@ -5,14 +5,22 @@
     <link>https://vexgamenews.com.br/</link>
     <description>Notícias de games, atualizadas a cada 5 minutos — lançamentos, trailers, ofertas e reviews.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 18:13:32 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:16:43 GMT</lastBuildDate>
+    <item>
+      <title>Fã remasteriza Final Fantasy VI do SNES com ultrawide e extras do GBA</title>
+      <link>https://vexgamenews.com.br/noticia/10893/</link>
+      <description>O projeto também permite importar as cenas de abertura e encerramento do PlayStation.</description>
+      <pubDate>Thu, 31 Dec 2026 18:16:43 GMT</pubDate>
+      <guid isPermaLink="true">https://vexgamenews.com.br/noticia/10893/</guid>
+      <media:content url="https://images.weserv.nl/?url=raw.githubusercontent.com/jeff-strutb/ff6/main/docs/ff6/native/shots/wide-narshe.png&amp;w=1200&amp;h=630&amp;fit=cover&amp;output=jpg&amp;v=20261230" medium="image" />
+    </item>
     <item>
       <title>Thick as Thieves, jogo de Warren Spector, vira código aberto após o fim do desenvolvimento</title>
       <link>https://vexgamenews.com.br/noticia/10882/</link>
       <description>A OtherSide Entertainment liberou o código-fonte de Thick as Thieves no GitHub e encerrou o desenvolvimento ativo do jogo de furtividade. A versão da Steam continua no ar, com modo solo e cooperativo entre jogadores.</description>
       <pubDate>Thu, 31 Dec 2026 18:13:32 GMT</pubDate>
       <guid isPermaLink="true">https://vexgamenews.com.br/noticia/10882/</guid>
-      <media:content url="https://images.weserv.nl/?url=shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341000/1bb597a16a8b245b9849e8d14368d99ad46e3e24/header.jpg&amp;w=1200&amp;h=630&amp;fit=cover&amp;output=jpg&amp;v=20261230" medium="image" />
+      <media:content url="https://vexgamenews.com.br/og/10882.jpg?v=20261230" medium="image" />
     </item>
     <item>
       <title>Índia barra Werwulf, novo filme de Robert Eggers, e cancela a estreia no país</title>
@@ -28,7 +36,7 @@
       <description>A Sony do Japão divulgou os resultados da PlayStation Game Music 2026, que é voltado para conteúdos musicais que estão presentes na plataforma PlayStation.</description>
       <pubDate>Thu, 31 Dec 2026 18:11:34 GMT</pubDate>
       <guid isPermaLink="true">https://vexgamenews.com.br/noticia/10884/</guid>
-      <media:content url="https://images.weserv.nl/?url=psxbrasil.com.br/wp-content/uploads/2026/12/PlayStation-Game-Music.jpg&amp;w=1200&amp;h=630&amp;fit=cover&amp;output=jpg&amp;v=20261230" medium="image" />
+      <media:content url="https://vexgamenews.com.br/og/10884.jpg?v=20261230" medium="image" />
     </item>
     <item>
       <title>&quot;Nunca haverá nada igual&quot;: GTA 6 pode muito bem marcar o fim de uma era na indústria dos games</title>
@@ -36,7 +44,7 @@
       <description>O primeiro e último jogo bilionário desenvolvido por milhares de pessoas ao longo de uma década Para muitos desenvolvedores, GTA 6 é o auge e o canto do cisne de uma forma de criar jogos que se tornou insustentável nos.</description>
       <pubDate>Thu, 31 Dec 2026 18:00:24 GMT</pubDate>
       <guid isPermaLink="true">https://vexgamenews.com.br/noticia/10885/</guid>
-      <media:content url="https://images.weserv.nl/?url=sm.ign.com/ign_br/photo/default/grand-theft-auto-vi-20261116190427-1794995516104_61en.jpg&amp;w=1200&amp;h=630&amp;fit=cover&amp;output=jpg&amp;v=20261230" medium="image" />
+      <media:content url="https://vexgamenews.com.br/og/10885.jpg?v=20261230" medium="image" />
     </item>
     <item>
       <title>8 simuladores imperdíveis lançados em 2026</title>
@@ -125,14 +133,6 @@
       <pubDate>Thu, 31 Dec 2026 16:00:30 GMT</pubDate>
       <guid isPermaLink="true">https://vexgamenews.com.br/noticia/10840/</guid>
       <media:content url="https://vexgamenews.com.br/og/10840.jpg?v=20261230" medium="image" />
-    </item>
-    <item>
-      <title>Jogo PAYDAY 3 de graça hoje – resgate em sua conta!</title>
-      <link>https://vexgamenews.com.br/noticia/10888/</link>
-      <description>Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-o até o dia 7 de janeiro</description>
-      <pubDate>Thu, 31 Dec 2026 15:59:00 GMT</pubDate>
-      <guid isPermaLink="true">https://vexgamenews.com.br/noticia/10888/</guid>
-      <media:content url="https://images.weserv.nl/?url=www.adrenaline.com.br/wp-content/uploads/2023/09/PAYDAY-3-remove-Denuvo-poucos-dias-antes-de-seu-lancamento-640x400.jpg&amp;w=1200&amp;h=630&amp;fit=cover&amp;output=jpg&amp;v=20261230" medium="image" />
     </item>
     <item>
       <title>Veja a abertura de Fate/EXTRA Record</title>
@@ -271,12 +271,12 @@
       <media:content url="https://vexgamenews.com.br/og/10764.jpg?v=20261230" medium="image" />
     </item>
     <item>
-      <title>Jogos da SEGA em oferta na Nuuvem com até 85% de desconto</title>
-      <link>https://vexgamenews.com.br/noticia/10892/</link>
-      <description>Notícia de games no VEXGAME NEWS.</description>
-      <pubDate>Thu, 31 Dec 2026 13:10:14 GMT</pubDate>
-      <guid isPermaLink="true">https://vexgamenews.com.br/noticia/10892/</guid>
-      <media:content url="https://images.weserv.nl/?url=www.adrenaline.com.br/wp-content/uploads/2024/10/Metaphor-refantazio-vendeu-1-milhao-de-unidades-640x400.jpg&amp;w=1200&amp;h=630&amp;fit=cover&amp;output=jpg&amp;v=20261230" medium="image" />
+      <title>&quot;Eu sou o estúdio agora&quot;: diretor de Kingdom Come Deliverance 2 trabalha sozinho em RPG de mundo aberto usando IA</title>
+      <link>https://vexgamenews.com.br/noticia/10900/</link>
+      <description>Daniel Vávra disse que a IA foi um dos motivos da saída dele da Warhorse O diretor de Kingdom Come: Deliverance demonstra o quanto se pode alcançar hoje em dia sem uma grande equipe de desenvolvimento.</description>
+      <pubDate>Thu, 31 Dec 2026 13:00:31 GMT</pubDate>
+      <guid isPermaLink="true">https://vexgamenews.com.br/noticia/10900/</guid>
+      <media:content url="https://images.weserv.nl/?url=sm.ign.com/ign_br/screenshot/default/imagem_khwc.jpg&amp;w=1200&amp;h=630&amp;fit=cover&amp;output=jpg&amp;v=20261230" medium="image" />
     </item>
     <item>
       <title>Mensagem de Natal da Bit Reactor reacende a expectativa por atualizações de Star Wars Zero Company</title>
