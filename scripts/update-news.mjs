@@ -1362,6 +1362,7 @@ const BLOCKED_AGGREGATED = [{ id: 4979, linkPart: "/diz-o-que-vais-jogar-neste-f
   { id: 10258, linkPart: "/epic-games-store-libera-o-seu-14o-jogo-natal-gratis", redirectTo: 10235 }, // duplicada da própria 10235 (Another Crab's Treasure grátis na Epic), remover em 30/12/2026
   { id: 10259, linkPart: "/games/pc-games/jogo-de-acao-soulslike-de-graca-por-24-horas-resgate-agora", redirectTo: 10235 }, // duplicada da própria 10235 (Another Crab's Treasure grátis na Epic), remover em 30/12/2026
   { id: 10282, linkPart: "/ps-plus-essential-janeiro-de-2027", redirectTo: 10395 }, // duplicada da própria 10395 (PS Plus janeiro 2027), Wagner aprovou remover em 30/12/2026
+  { id: 10471, linkPart: "/ai-limit-recebe-dlc-e-atualizacao-em-2027", redirectTo: 10127 }, // duplicada agrupada da 10127 (AI Limit DLC 2027, MeuPS mantida, PSX Brasil em also_in); 10423 saiu no agrupamento e voltou como 10471, remover em 30/12/2026
 ];
 function isBlockedAggregated(a) {
   const link = String(a?.link || "");
