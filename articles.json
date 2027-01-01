@@ -1,5 +1,35 @@
 [
   {
+    "id": 11324,
+    "title": "8 remakes de jogos mais aguardados para 2027",
+    "excerpt": "8 remakes de jogos mais aguardados para 2027 Não é segredo para ninguém que os remakes têm dominado a indústria nos últimos anos.",
+    "source": "Canaltech",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-01T17:00:00.000Z",
+    "link": "https://canaltech.com.br/games/remakes-jogos-mais-aguardados-2027",
+    "image": "https://tl.ctcdn.com.br/GHS5Ai19EjNuV_KkeRc-dgR7g7g=/1200x675/smart/filters:format(webp):quality(85)/8abd6afb-6db0-470c-85a9-a584e7e52e3e.png",
+    "has_body": true,
+    "video_id": "HMdg9Q3O2j0",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11326,
+    "title": "PlayStation lista 14 jogos de PS5 para ficar de olho no início de 2027",
+    "excerpt": "O texto abaixo foi publicado no PlayStation. Blog brasileiro. Em 2026, tivemos uma verdadeira avalanche de grandes jogos no PS5.",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-01T16:27:42.000Z",
+    "link": "https://psxbrasil.com.br/playstation-lista-14-jogos-de-ps5-para-ficar-de-olho-no-inicio-de-2027",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2027/01/PS5-Inicio-2027.jpg",
+    "has_body": true,
+    "video_id": "6tk_yEGjXyU",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11312,
     "title": "Druckmann posta imagem de Intergalactic: The Heretic Prophet em seu Instagram para o Ano Novo",
     "excerpt": "Neil Druckmann, da Naughty Dog, divulgou uma imagem de Intergalactic: The Heretic Prophet em seu Instagram para celebrar o Ano Novo.",
@@ -54,7 +84,13 @@
     "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/bloodborne-port-pc-novo-motor-desempenho-2-2048x1152.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/port-de-bloodborne-ganha-motor-nao-oficial-para-pc-e-chega-a-467-fps"
+      }
+    ]
   },
   {
     "id": 11315,
@@ -198,20 +234,6 @@
     "has_gallery": false
   },
   {
-    "id": 11274,
-    "title": "Port de Bloodborne ganha motor não oficial para PC e chega a 467 FPS",
-    "excerpt": "Uma versão experimental do motor não oficial para PC de Bloodborne chegou a 467 FPS em um teste de desempenho, sem usar geração de quadros.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2027-01-01T13:56:00.000Z",
-    "link": "https://criticalhits.com.br/games/port-de-bloodborne-ganha-motor-nao-oficial-para-pc-e-chega-a-467-fps",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/bloodborne-ganha-motor-nao-oficial-para-pc-e-alcanca-467-fps-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 11275,
     "title": "Asmongold lança AI Game Jam com 100 mil dólares em prémios",
     "excerpt": "O streamer Asmongold começou 2027 com a AI Game Jam, um desafio de 28 dias que dá 100 mil dólares em dinheiro e 5 mil subscrições no Twitch a quem fizer o melhor jogo.",
@@ -292,6 +314,20 @@
     "link": "https://br.ign.com/gallery/158842/messages-shared-between-openais-rogue-ai-agents",
     "image": "https://sm.ign.com/ign_br/gallery/m/messages-s/messages-shared-between-openais-rogue-ai-agents_duzp.jpg",
     "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11333,
+    "title": "Jogos da Capcom em oferta na Nuuvem; até 88% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2027-01-01T12:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-ate-88-de-desconto-4",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -529,21 +565,6 @@
         "url": "https://criticalhits.com.br/games/diretor-da-remedy-indica-que-sam-lake-trabalha-em-novo-alan-wake"
       }
     ]
-  },
-  {
-    "id": 11323,
-    "title": "10 melhores jogos lançados em 2026",
-    "excerpt": "10 melhores jogos lançados em 2026 O ano de 2026 foi repleto de bons jogos, que elevaram a barra do mercado e até consolidaram a atual geração, algo que demorou longos anos, mas que finalmente aconteceu.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-31T22:57:00.000Z",
-    "link": "https://canaltech.com.br/games/melhores-jogos-lancados-2026",
-    "image": "https://tl.ctcdn.com.br/zeHz9Ms3MuknA8eIsyyRSpzCREE=/1200x675/smart/filters:format(webp):quality(85)/03db0e18-dfe5-4dc3-b052-d8808c9270a0.jpg",
-    "has_body": true,
-    "video_id": "ZRgOG0Phue8",
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 10988,
@@ -3410,21 +3431,6 @@
     "link": "https://www.einerd.com/estelar-novo-visual-serie-starfire-dc",
     "image": "https://www.einerd.com/wp-content/uploads/2026/12/starfires-2027-redesign-see-beln-ortegas-draft-and-our-ranking-of-koris-best-costumes-ab231735.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9795,
-    "title": "Prudutor quer novas ondas de jogos de Silent Hill",
-    "excerpt": "Motoi Okamoto pinta bom futuro para Silent Hill na revista Famitsu",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T18:41:51.000Z",
-    "link": "https://flowgames.gg/silent-hill-produtor-promete-novas-ondas-jogos",
-    "image": "https://i.ytimg.com/vi/qw57fR-zatE/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "qw57fR-zatE",
     "has_summary": true,
     "has_gallery": false
   },
