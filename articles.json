@@ -1,5 +1,33 @@
 [
   {
+    "id": 11236,
+    "title": "Será que Final Fantasy 7: Revelation fará jus à excelente história original?",
+    "excerpt": "Sabemos como isso termina… ou será que sabemos? “Sete segundos até o fim”, diz Sephiroth a Cloud no final de Final Fantasy 7 Remake, enfatizando a destruição iminente causada pelo Meteor que se abate sobre o mundo deles.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-01T10:03:19.000Z",
+    "link": "https://br.ign.com/final-fantasy-vii-revelation/158835/sera-que-final-fantasy-7-revelation-fara-jus-a-excelente-historia-original",
+    "image": "https://sm.ign.com/ign_br/feature/c/can-final-/can-final-fantasy-7-revelation-do-the-great-original-story-j_t159.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11237,
+    "title": "Pokémon: Ventos e Ondas pode revitalizar completamente a franquia em 2027",
+    "excerpt": "A 10ª geração precisa ser algo realmente especial Ainda há muitas coisas que não sabemos sobre Pokémon Ventos e Ondas.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-01T09:03:20.000Z",
+    "link": "https://br.ign.com/pokemon-winds-waves/158831/pokemon-ventos-e-ondas-pode-revitalizar-completamente-a-franquia-em-2027",
+    "image": "https://sm.ign.com/ign_br/feature/p/pokemon-wi/pokemon-winds-and-waves-could-completely-revitalize-the-fran_xmpy.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11139,
     "title": "Feliz 2027! Sorteios de jogos nesta notícia!",
     "excerpt": "Caros leitores do PSX Brasil: Feliz 2027! A equipe do site espera que todos tenham um ano repleto de saúde, sucesso, felicidade e muitos jogos em suas vidas!",
@@ -148,6 +176,21 @@
         "url": "https://criticalhits.com.br/games/diretor-da-remedy-indica-que-sam-lake-trabalha-em-novo-alan-wake"
       }
     ]
+  },
+  {
+    "id": 11239,
+    "title": "10 melhores jogos lançados em 2026",
+    "excerpt": "10 melhores jogos lançados em 2026 O ano de 2026 foi repleto de bons jogos, que elevaram a barra do mercado e até consolidaram a atual geração, algo que demorou longos anos, mas que finalmente aconteceu.",
+    "source": "Canaltech",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-31T22:57:00.000Z",
+    "link": "https://canaltech.com.br/games/melhores-jogos-lancados-2026",
+    "image": "https://tl.ctcdn.com.br/zeHz9Ms3MuknA8eIsyyRSpzCREE=/1200x675/smart/filters:format(webp):quality(85)/03db0e18-dfe5-4dc3-b052-d8808c9270a0.jpg",
+    "has_body": true,
+    "video_id": "ZRgOG0Phue8",
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 10988,
@@ -615,6 +658,20 @@
     "has_gallery": false
   },
   {
+    "id": 11244,
+    "title": "Jogo PAYDAY 3 de graça hoje – resgate em sua conta!",
+    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-o até o dia 7 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-31T15:59:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-payday-3-de-graca-hoje-resgate-em-sua-conta",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/09/PAYDAY-3-remove-Denuvo-poucos-dias-antes-de-seu-lancamento-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10842,
     "title": "Veja a abertura de Fate/EXTRA Record",
     "excerpt": "A publisher Aniplex e as desenvolvedoras Meteorise e TYPE-MOON divulgaram um novo trailer com a abertura de Fate/EXTRA Record.",
@@ -838,20 +895,6 @@
     "link": "https://br.ign.com/descontos/158929/hyperx-cloud-jet-em-oferta-headset-sem-fio-para-pc-e-ps5-com-mais-de-30-off-na-amazon",
     "image": "https://sm.ign.com/ign_br/screenshot/default/headset_n9sr.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 11234,
-    "title": "Jogos da SEGA em oferta na Nuuvem com até 85% de desconto",
-    "excerpt": "",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-31T13:10:14.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-sega-em-oferta-na-nuuvem-com-ate-85-de-desconto-4",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/10/Metaphor-refantazio-vendeu-1-milhao-de-unidades-640x400.jpg",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -2889,7 +2932,7 @@
     "published_at": "2026-12-29T19:50:45.000Z",
     "link": "https://criticalhits.com.br/games/capcom-aponta-testes-de-pragmata-como-parte-do-sucesso-do-jogo",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/produtor-de-pragmata-destaca-testes-internos-apos-sucesso-do-jogo-featured.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3456,20 +3499,6 @@
     "published_at": "2026-12-29T15:29:20.000Z",
     "link": "https://www.eurogamer.pt/aniplex-oferece-jogos",
     "image": "https://assetsio.gnwcdn.com/20261228-775000003.webp?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9719,
-    "title": "GTA 6 já tem recurso requisitado por fãs escondido no código",
-    "excerpt": "GTA 6 pode receber em breve uma nova atualização que adiciona um recurso muito requisitado",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T15:23:20.000Z",
-    "link": "https://flowgames.gg/gta-6-tem-recurso-requisitado-fas-escondido-codigo",
-    "image": "https://flowgames.gg/wp-content/uploads/2026/11/GTA-6-chuva.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
