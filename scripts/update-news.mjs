@@ -488,6 +488,7 @@ function isGenericPortalCover(raw) {
 // o próprio og manual e nenhuma camada mexe nele.
 const MANUAL_COVER_OVERRIDES = {
   11042: "https://vexgamenews.com.br/og/11042.jpg", // GTA VI, arte oficial Rockstar enquadrada (fonte só traz logo genérico MeuPS)
+  11139: "https://vexgamenews.com.br/og/11139.jpg", // Feliz 2027 PSX: og real da fonte (fogos PlayStation); RSS só trouxe miniatura de vídeo embutido (Order Automatica)
 };
 function manualCover(a) {
   const url = a && MANUAL_COVER_OVERRIDES[a.id];
@@ -2732,7 +2733,11 @@ async function main() {
     const brand = () => brandCoverUrl(item.title, categorize(item.title, item.excerpt || "", item.source, item.link), item.source);
     // 1º: imagem do RSS (media/enclosure/img do corpo/miniatura YouTube).
     const rssImg = rssImageByLink.get(key) || normalizeImageUrl(item.image, item.link);
-    if (rssImg) {
+    // Miniatura de vídeo embutido no corpo NÃO é a capa da matéria
+    // (11139: sorteio Feliz 2027 com capa "Order Automatica" do vídeo):
+    // segura como último recurso e tenta página/WP/Microlink antes.
+    const rssIsYtThumb = rssImg && rssImg.includes("i.ytimg.com/vi/");
+    if (rssImg && !rssIsYtThumb) {
       const v = await verifyCoverCandidate(rssImg);
       if (v) return { img: v, viaOg: false, via: "rss" };
     }
@@ -2746,6 +2751,10 @@ async function main() {
       if (!imageBudgetLeft()) break;
       const img = await pickCoverCandidate(await fn(), item.link);
       if (img) return { img, viaOg: via === "pagina", via };
+    }
+    if (rssIsYtThumb) {
+      const v = await verifyCoverCandidate(rssImg);
+      if (v) return { img: v, viaOg: false, via: "rss-video" };
     }
     // 5º: capa da marca — nenhuma matéria entra sem capa; o backfill
     // continua tentando a capa real nas próximas rodadas.
