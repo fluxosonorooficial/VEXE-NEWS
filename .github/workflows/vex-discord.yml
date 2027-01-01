@@ -1,0 +1,54 @@
+# Posta no servidor VEXGAME NEWS (noticias/jogos-gratuitos/promocoes/trailers)
+# pelos webhooks do mascote Vex. Canal sem secret e pulado pelo script.
+# Secrets esperados: DISCORD_VEX_NEWS_WEBHOOK, DISCORD_VEX_FREE_GAMES_WEBHOOK,
+# DISCORD_VEX_PROMOS_WEBHOOK, DISCORD_VEX_TRAILERS_WEBHOOK.
+name: Discord VEXGAME NEWS
+
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+    inputs:
+      canal:
+        description: 'Canal (todos, noticias, jogos-gratuitos, promocoes, trailers)'
+        required: false
+        default: 'todos'
+      forcar:
+        description: 'Forcar 1 post de noticias ignorando o intervalo de 2h'
+        required: false
+        default: 'nao'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vex-discord
+  cancel-in-progress: false
+
+jobs:
+  postar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Postar nos canais VEXGAME (secret ausente pula o canal)
+        env:
+          DISCORD_VEX_NEWS_WEBHOOK: ${{ secrets.DISCORD_VEX_NEWS_WEBHOOK }}
+          DISCORD_VEX_FREE_GAMES_WEBHOOK: ${{ secrets.DISCORD_VEX_FREE_GAMES_WEBHOOK }}
+          DISCORD_VEX_PROMOS_WEBHOOK: ${{ secrets.DISCORD_VEX_PROMOS_WEBHOOK }}
+          DISCORD_VEX_TRAILERS_WEBHOOK: ${{ secrets.DISCORD_VEX_TRAILERS_WEBHOOK }}
+          VEX_CHANNEL: ${{ inputs.canal || 'todos' }}
+          VEX_FORCE: ${{ inputs.forcar == 'sim' && '1' || '0' }}
+        run: node scripts/post-vex-discord.mjs
+      - name: Commit dos ledgers VEX
+        if: always()
+        run: |
+          git config user.name 'vexgame-bot'
+          git config user.email 'actions@github.com'
+          git add discord-posted-vex-*.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo 'Ledgers VEX sem mudanca.'; exit 0; fi
+          git commit -m 'chore(discord): atualiza ledgers do servidor VEXGAME NEWS'
+          git pull --rebase origin main || true
+          git push
