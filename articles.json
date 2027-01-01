@@ -1,5 +1,19 @@
 [
   {
+    "id": 11304,
+    "title": "Logan e Green Book inspiraram a relação de Hugh e Diana em PRAGMATA, diz diretor",
+    "excerpt": "A equipe se dividiu sobre tratar a androide como uma criança.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-01T15:39:49.000Z",
+    "link": "https://www.gamevicio.com/noticias/2027/01/pragmata-diretor-inspiracao-logan-green-book",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/8913ab7128c72ddd1b407c274e9615b2f6e658a2/ss_8913ab7128c72ddd1b407c274e9615b2f6e658a2.1920x1080.jpg?t=1797909207",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11293,
     "title": "Amanda Seyfried dá pista sobre volta de Megan Fox em Garota Infernal 2",
     "excerpt": "A sequência de Garota Infernal (Jennifer’s Body) pode trazer Megan Fox de volta como Jennifer, mas Amanda Seyfried não revelou como a personagem aparecerá.",
@@ -19,10 +33,10 @@
     "excerpt": "A oferta de Fim de Ano da Steam traz diversos jogos com descontos de até 90%; confira",
     "source": "Flow Games",
     "source_br": true,
-    "category": "Games",
+    "category": "Ofertas",
     "published_at": "2027-01-01T15:00:28.000Z",
     "link": "https://flowgames.gg/ofertas-da-steam-veja-15-jogos-por-menos-de-r-60",
-    "image": "https://flowgames.gg/wp-content/uploads/2026/12/Captura-de-Tela-2026-12-21-a%CC%80s-10.50.37.jpg",
+    "image": "https://vexgamenews.com.br/og/11295.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -193,6 +207,20 @@
     "link": "https://br.ign.com/gallery/158842/messages-shared-between-openais-rogue-ai-agents",
     "image": "https://sm.ign.com/ign_br/gallery/m/messages-s/messages-shared-between-openais-rogue-ai-agents_duzp.jpg",
     "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11310,
+    "title": "Jogos da Capcom em oferta na Nuuvem; até 88% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2027-01-01T12:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-ate-88-de-desconto-4",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -430,21 +458,6 @@
         "url": "https://criticalhits.com.br/games/diretor-da-remedy-indica-que-sam-lake-trabalha-em-novo-alan-wake"
       }
     ]
-  },
-  {
-    "id": 11301,
-    "title": "10 melhores jogos lançados em 2026",
-    "excerpt": "10 melhores jogos lançados em 2026 O ano de 2026 foi repleto de bons jogos, que elevaram a barra do mercado e até consolidaram a atual geração, algo que demorou longos anos, mas que finalmente aconteceu.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-31T22:57:00.000Z",
-    "link": "https://canaltech.com.br/games/melhores-jogos-lancados-2026",
-    "image": "https://tl.ctcdn.com.br/zeHz9Ms3MuknA8eIsyyRSpzCREE=/1200x675/smart/filters:format(webp):quality(85)/03db0e18-dfe5-4dc3-b052-d8808c9270a0.jpg",
-    "has_body": true,
-    "video_id": "ZRgOG0Phue8",
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 10988,
@@ -1985,7 +1998,7 @@
     "published_at": "2026-12-30T15:53:15.000Z",
     "link": "https://www.adrenaline.com.br/games/gift-cards-nintendo-e-xbox-com-10-de-desconto-na-nuuvem-por-tempo-limitado",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/gift-card-nintendo-xbox-640x400.webp",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -2162,7 +2175,7 @@
     "published_at": "2026-12-30T14:15:22.000Z",
     "link": "https://criticalhits.com.br/tech/gamesir-lanca-teclado-shadow87-com-switches-magneticos-e-layout-80",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gamesir-lanca-teclado-shadow87-com-switches-magneticos-e-layout-80-featured.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3410,20 +3423,6 @@
     "link": "https://criticalhits.com.br/anime/reincarnated-as-a-sword-tera-3a-temporada-em-producao",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/reincarnated-as-a-sword-tera-3a-temporada-em-producao-featured.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9773,
-    "title": "Kim Swift funda a Larkspur Interactive para criar jogo multiplayer",
-    "excerpt": "Kim Swift, uma das responsáveis pela criação de Portal, anunciou em 21 de dezembro a fundação da Larkspur Interactive, estúdio independente que está desenvolvendo um jogo multiplayer original.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T17:53:44.000Z",
-    "link": "https://criticalhits.com.br/games/kim-swift-funda-a-larkspur-interactive-para-criar-jogo-multiplayer",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/kim-swift-funda-a-larkspur-interactive-para-criar-jogo-multiplayer-featured.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
