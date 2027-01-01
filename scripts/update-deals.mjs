@@ -736,7 +736,7 @@ async function main() {
     ...xbox,
     ...playstation,
     ...nintendo,
-    ...epic.current,
+    ...freeCurrent,
     ...epic.upcoming.map((d) => ({ ...d, _soon: true })),
     ...f2p,
   ];
