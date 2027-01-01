@@ -1,5 +1,19 @@
 [
   {
+    "id": 11354,
+    "title": "Jogos da Ubisoft em oferta no Nintendo Switch 1 & 2; até 80% de desconto",
+    "excerpt": "Confira a lista de jogos em oferta no Nintendo Switch e não perca a oportunidade de comprar estes jogos com desconto por tempo limitado",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2027-01-01T19:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/nintendo/jogos-da-ubisoft-em-oferta-no-nintendo-switch-1-2-ate-80-de-desconto-2",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2025/11/Assassins-Creed-Shadows-Chega-Switch-2-30-FPS-Ray-Tracing-640x400.jpeg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11344,
     "title": "Melhores Jogos de 2026 – PSX Brasil",
     "excerpt": "2026 foi um ano com ótimos jogos, mas um específico se destacou – e aqui não seria diferente. Vamos conferir os vencedores!",
@@ -663,6 +677,21 @@
         "url": "https://criticalhits.com.br/games/diretor-da-remedy-indica-que-sam-lake-trabalha-em-novo-alan-wake"
       }
     ]
+  },
+  {
+    "id": 11363,
+    "title": "10 melhores jogos lançados em 2026",
+    "excerpt": "10 melhores jogos lançados em 2026 O ano de 2026 foi repleto de bons jogos, que elevaram a barra do mercado e até consolidaram a atual geração, algo que demorou longos anos, mas que finalmente aconteceu.",
+    "source": "Canaltech",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-31T22:57:00.000Z",
+    "link": "https://canaltech.com.br/games/melhores-jogos-lancados-2026",
+    "image": "https://tl.ctcdn.com.br/zeHz9Ms3MuknA8eIsyyRSpzCREE=/1200x675/smart/filters:format(webp):quality(85)/03db0e18-dfe5-4dc3-b052-d8808c9270a0.jpg",
+    "has_body": true,
+    "video_id": "ZRgOG0Phue8",
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 10988,
@@ -2380,7 +2409,7 @@
     "published_at": "2026-12-30T14:15:22.000Z",
     "link": "https://criticalhits.com.br/tech/gamesir-lanca-teclado-shadow87-com-switches-magneticos-e-layout-80",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gamesir-lanca-teclado-shadow87-com-switches-magneticos-e-layout-80-featured.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3348,35 +3377,6 @@
     "link": "https://meups.com.br/noticias/gta-vi-media-17-milhoes-de-jogadores-ativos-ps5-natal",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/Infografico-de-usuarios-ativos-em-jogos-no-Natal.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9810,
-    "title": "Marvel revela quando se passa o fim de Demolidor: Renascido",
-    "excerpt": "Disney confirmou em qual ponto da cronologia do MCU a última temporada acontece. A resposta muda...",
-    "source": "EiNerd",
-    "source_br": true,
-    "category": "Séries",
-    "published_at": "2026-12-29T20:00:00.000Z",
-    "link": "https://www.einerd.com/demolidor-renascido-3-temporada-antes-doutor-destino",
-    "image": "https://www.einerd.com/wp-content/uploads/2026/03/Demolidor-Homem-Aranha.jpeg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9811,
-    "title": "Marvel Studios está trabalhando em um \"Mapa do Cânone\" para que roteiristas utilizem durante a criação de novas histórias",
-    "excerpt": "Tecnologia poderá ser utilizada para consultar todos os mínimos detalhes dos filmes da Marvel O Marvel Studios está trabalhando em uma nova ferramenta tecnológica chamada \"Mapa do Cânone\", que permitirá aos roteiristas.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-29T19:57:40.000Z",
-    "link": "https://br.ign.com/avengers-doomsday/158886/marvel-studios-esta-trabalhando-em-um-mapa-do-canone-para-que-roteiristas-utilizem-durante-a-criacao",
-    "image": "https://sm.ign.com/ign_br/news/k/kevin-feig/kevin-feige-says-marvel-studios-is-working-on-new-tech-calle_ts46.jpg",
-    "has_body": false,
-    "video_id": "AYJb2HVLPHY",
     "has_summary": true,
     "has_gallery": false
   },
