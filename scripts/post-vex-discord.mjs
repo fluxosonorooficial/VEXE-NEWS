@@ -55,7 +55,7 @@ async function runNews() {
     .filter((a) => a && a.id && a.title)
     .sort((a, b) => Date.parse(b.published_at || 0) - Date.parse(a.published_at || 0));
   const posted = new Set(ledger.posted.map(String));
-  const article = articles.find((a) => !posted.has(String(a.id)) && (force || Date.now() - Date.parse(a.published_at || 0) < 72 * 3600e3));
+  const candidates = articles.filter((a) => !posted.has(String(a.id)) && (force || Date.now() - Date.parse(a.published_at || 0) < 72 * 3600e3));       const article = candidates.find((a) => a.source === 'VEXGAME NEWS' && Date.now() - Date.parse(a.published_at || 0) < 72 * 3600e3) || candidates[0];
   if (!article) { console.log('[vex:noticias] nenhuma materia nova para postar.'); return; }
   const link = `https://vexgamenews.com.br/noticia/?id=${article.id}`;
   const res = await fetch(url, {
