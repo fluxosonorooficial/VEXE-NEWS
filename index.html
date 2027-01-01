@@ -54,9 +54,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="preconnect" href="https://images.weserv.nl" crossorigin>
-<script src="articles.js?v=49"></script>
-<script src="vex-canal.js?v=49"></script>
-<script src="nostalgia-canal.js?v=49"></script>
+<script src="articles.js?v=50"></script>
+<script src="vex-canal.js?v=50"></script>
+<script src="nostalgia-canal.js?v=50"></script>
 <style>
 :root{--bg:#0b0b14;--card:#171724;--card2:#1f1f30;--text:#f2f2f8;--muted:#a9a9c0;--red:#e63946;--purple:#7b2ff7;--line:#2a2a40}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -1504,8 +1504,8 @@ img{max-width:100%}
     <div id="my-alerts"></div>
     <div class="filters" id="deal-filters"></div>
     <div id="free-sec">
-    <h3 class="deal-sec">🎁 Jogos grátis</h3>
-    <p class="deal-sec-sub">Jogos gratuitos por tempo limitado na Epic Games Store, resgate antes do prazo acabar.</p>
+    <h3 class="deal-sec">🎁 Grátis pra resgatar</h3>
+    <p class="deal-sec-sub">Jogos gratuitos por tempo limitado em varias lojas (Epic, GOG, Steam, Xbox e mais): resgate e fique com eles na biblioteca, resgate antes do prazo acabar.</p>
     <div class="deal-grid" id="free-grid"></div>
     </div>
     <div id="f2p-sec">
@@ -1889,9 +1889,9 @@ function renderDeals(){
   const countEl = document.getElementById('deal-count-label');
   if(countEl) countEl.textContent = (qn||activeMaxPrice) ? (grid.length + (grid.length===1?' oferta encontrada':' ofertas encontradas')) : '';
   document.getElementById('deal-grid-br').innerHTML = grid.map(dealCard).join('') || ('<p class="empty">' + (qn ? '😕 Nenhuma oferta de "'+esc(activeDealQuery)+'" neste filtro. Tente outro nome ou limpe a busca. <button class="btn ghost" type="button" onclick="clearDealSearch()">Limpar busca</button>' : 'Nenhuma oferta neste filtro. <button class="btn ghost" type="button" onclick="clearDealFilters()">Limpar filtros e ver tudo</button>') + '</p>');
-  const freeNow = [...(fg.epic_current||[]), ...(fg.epic_upcoming||[]).map(d=>({...d, _soon:true}))];
+  const freeSeen=new Set(); const freeSub=(fg.subscription||[]).filter(g=>!g.until||new Date(g.until)>new Date()); const freeNow=[...(fg.current||[]),...(fg.epic_current||[]),...(fg.epic_upcoming||[]).map(d=>({...d,_soon:true}))].filter(g=>{if(g.requires_subscription)return false; if(g.until&&new Date(g.until)<=new Date())return false; const k=[g.store||"Epic Games",g.slug||String(g.title||"").toLowerCase().replace(/[^a-z0-9]+/g,"-"),g.until?new Date(g.until).toISOString():""].join("|").toLowerCase(); if(freeSeen.has(k))return false; freeSeen.add(k); return true;}).sort((a,b)=>((a._soon?1:0)-(b._soon?1:0))||((a.until?new Date(a.until):Infinity)-(b.until?new Date(b.until):Infinity)));
   document.getElementById('free-grid').innerHTML = freeNow.length
-    ? freeNow.map(d=>freeCard(d, d._soon)).join('') + freeCountdownHtml(fg)
+    ? freeNow.map(d=>freeCard(d, d._soon)).join('') + (freeSub.length?'<h3 class="free-sub">Exige assinatura</h3>'+freeSub.map(d=>freeCard(d,false)).join(''):'') + freeCountdownHtml(fg)
     : '<p class="empty">Nenhum jogo grátis por tempo limitado no momento, volte na próxima atualização.</p>';
   document.getElementById('f2p-grid').innerHTML = (fg.steam_f2p||[]).map(d=>`
     <article class="deal-card" data-deal="${slugify(d.title)}">

@@ -2919,7 +2919,7 @@ window.VEX_DEALS = {
   }
  ],
  "free_games": {
-  "epic_current": [
+  "current": [{"title":"Anna's Quest","store":"GOG","platform":"PC","link":"https://www.gog.com/en/game/annas_quest","image":"","originalLabel":"","until":"2027-01-02T14:00:00.000Z","untilLabel":"02/01, 11h (Brasilia)","keep_forever":true,"requires_subscription":false,"source_url":"https://www.gog.com/en/game/annas_quest","first_seen":"2027-01-01","slug":"annas-quest"},{"title":"I Missed the Apocalypse","store":"Steam","platform":"PC","link":"https://store.steampowered.com/app/4901850/I_Missed_the_Apocalypse/","image":"","originalLabel":"","until":"2027-01-12","untilLabel":"12/01","keep_forever":true,"requires_subscription":false,"source_url":"https://store.steampowered.com/app/4901850/I_Missed_the_Apocalypse/","first_seen":"2027-01-01","slug":"i-missed-the-apocalypse"},{"title":"Crackdown","store":"Xbox","platform":"Xbox","link":"https://www.xbox.com/pt-BR/games/store/crackdown/c3vnjhhd7mm4","image":"","originalLabel":"","until":null,"untilLabel":"Permanente","keep_forever":true,"requires_subscription":false,"source_url":"https://www.xbox.com/pt-BR/games/store/crackdown/c3vnjhhd7mm4","first_seen":"2027-01-01","slug":"crackdown"},{"title":"Crackdown 2","store":"Xbox","platform":"Xbox","link":"https://www.xbox.com/pt-BR/games/store/crackdown-2/c0mkh58nbhrg","image":"","originalLabel":"","until":null,"untilLabel":"Permanente","keep_forever":true,"requires_subscription":false,"source_url":"https://www.xbox.com/pt-BR/games/store/crackdown-2/c0mkh58nbhrg","first_seen":"2027-01-01","slug":"crackdown-2"}], "subscription": [], "epic_current": [
    {
     "title": "PAYDAY 3",
     "image": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg",
