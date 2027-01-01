@@ -463,6 +463,22 @@ async function verifyYoutubeThumb(url) {
 // troca http por https, converte embed de vídeo para a capa do vídeo,
 // descarta o que não é imagem e proxa Kotaku / GameSpot. Devolve null
 // quando não há capa usável — nunca inventa URL.
+
+// Logo genérico de portal NUNCA vira capa (bug 11042/10156: og:image do
+// MeuPS é o logo MeuPlayStation.jpg de 2020, sem a palavra "logo" no nome,
+// então passava no filtro /logo[-_.]/ e travava como capa real, sem
+// backfill). Nome de arquivo = marca do portal, ou caminho conhecido de
+// logo/placeholder de fonte, é descartado em toda camada (RSS, página,
+// WP, Microlink) e o fluxo cai para a próxima candidata/capa da marca.
+const GENERIC_PORTAL_COVER_RE = /(?:^|\/)(?:meuplaystation|meups|psxbrasil|psx-brasil|gamevicio|criticalhits|critical-hits|flowgames|flow-games|einerd|adrenaline|canaltech|eurogamer|ign|gamespot)(?:[-_.](?:logo|brand|placeholder|default|og|share|social|avatar|icon))?\.(?:jpe?g|png|webp|gif|avif)(?:\?|#|&|$)/i;
+function isGenericPortalCover(raw) {
+  if (!raw || typeof raw !== "string") return false;
+  let u = raw.trim();
+  try { u = decodeURIComponent(u); } catch {}
+  // weserv/photon: o caminho real vai embutido na URL do proxy.
+  return GENERIC_PORTAL_COVER_RE.test(u) || /meups\.com\.br\/wp-content\/uploads\/2020\/03\/MeuPlayStation\.jpg/i.test(u);
+}
+
 function normalizeImageUrl(raw, link) {
   if (!raw) return null;
   let url = decodeEntities(String(raw).trim());
@@ -481,6 +497,7 @@ function normalizeImageUrl(raw, link) {
   if (ytId) return youtubeThumbUrl(ytId);
   if (/\.svg(\?|$)/i.test(url)) return null;
   if (/\/logo[-_.]/i.test(url) || /placeholder/i.test(url)) return null;
+  if (isGenericPortalCover(url)) return null; // logo genérico de portal não é capa (11042)
   if (url.includes("images.weserv.nl")) return url; // já proxada: idempotente
   // A URL precisa parecer imagem: sem extensão de imagem no caminho, é
   // página HTML (ou outro arquivo) — não serve como capa. Devolve null
@@ -1827,7 +1844,7 @@ function photonImage(u,w){try{const x=new URL(u);if(!/^https?:$/.test(x.protocol
 
   if (SHARE_IMAGE_FIX[a.id]) return SHARE_IMAGE_FIX[a.id];
   const raw = String(a.image || "").trim();
-  if (!raw || isBrandCover(raw)) return `${SITE_URL}/vex-og.jpg`;
+  if (!raw || isBrandCover(raw) || isGenericPortalCover(raw)) return `${SITE_URL}/vex-og.jpg`;
   if (/\/embed\//.test(raw) || /\.mp4(\?|$)/i.test(raw)) {
     const emb = raw.match(/\/embed\/([A-Za-z0-9_-]{6,})/);
     if (emb) return `https://i.ytimg.com/vi/${emb[1]}/hqdefault.jpg`;
@@ -1851,7 +1868,7 @@ function shareTwitterImage(a) {
   try { if ((existsSync(join(ROOT, "og", `${a.id}.jpg`)) && capaLocalValida(readFileSync(join(ROOT, "og", `${a.id}.jpg`))))) return `${SITE_URL}/og/${a.id}.jpg`; const p2 = join(ROOT, "og", `${a.id}.png`); if (existsSync(p2) && capaLocalValida(readFileSync(p2))) return `${SITE_URL}/og/${a.id}.png`; } catch {}
   if (SHARE_IMAGE_FIX[a.id]) return SHARE_IMAGE_FIX[a.id];
   const raw = String(a.image || "").trim();
-  if (!raw || isBrandCover(raw)) return `${SITE_URL}/vex-og.jpg`;
+  if (!raw || isBrandCover(raw) || isGenericPortalCover(raw)) return `${SITE_URL}/vex-og.jpg`;
   if (/\/embed\//.test(raw) || /\.mp4(\?|$)/i.test(raw)) {
     const emb = raw.match(/\/embed\/([A-Za-z0-9_-]{6,})/);
     if (emb) return `https://i.ytimg.com/vi/${emb[1]}/hqdefault.jpg`;
@@ -1999,6 +2016,7 @@ function capaLocalValida(buf){try{if(buf.length>24&&buf[0]===0x89&&buf[1]===0x50
   for (const a of [...articles].sort((x, y) => Number(y.source === "VEXGAME NEWS") - Number(x.source === "VEXGAME NEWS"))) {
     if (done >= 25) break;
     if (isBrandCover(a.image)) continue; // capa da marca NUNCA vira og/<id>.jpg (bug 10423/10424: vex-og copiado e travado)
+    if (isGenericPortalCover(a.image)) continue; // logo genérico de portal NUNCA vira og/<id>.jpg (bug 11042)
     const file = join(ROOT, "og", `${a.id}.jpg`);
     if ((existsSync(file) && capaLocalValida(readFileSync(file))) || (existsSync(file.replace(/\.jpg$/, ".png")) && capaLocalValida(readFileSync(file.replace(/\.jpg$/, ".png"))))) continue;
     const url = shareOgImage(a);
@@ -2812,6 +2830,7 @@ async function main() {
     if (!fixed) {
       console.log(`  Capa inválida removida: "${a.title.slice(0, 60)}..." (${a.source}) — era ${String(a.image).slice(0, 70)}`);
       a.image = null;
+      try { rmSync(join(ROOT, "og", `${a.id}.jpg`), { force: true }); rmSync(join(ROOT, "og", `${a.id}.png`), { force: true }); } catch {} // og inválido/genérico fora: card não trava no logo antigo, ensureOgImages regenera da capa real
       imgStats.repaired++;
       continue;
     }
