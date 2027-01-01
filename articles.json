@@ -150,21 +150,6 @@
     ]
   },
   {
-    "id": 11218,
-    "title": "10 melhores jogos lançados em 2026",
-    "excerpt": "10 melhores jogos lançados em 2026 O ano de 2026 foi repleto de bons jogos, que elevaram a barra do mercado e até consolidaram a atual geração, algo que demorou longos anos, mas que finalmente aconteceu.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-31T22:57:00.000Z",
-    "link": "https://canaltech.com.br/games/melhores-jogos-lancados-2026",
-    "image": "https://tl.ctcdn.com.br/zeHz9Ms3MuknA8eIsyyRSpzCREE=/1200x675/smart/filters:format(webp):quality(85)/03db0e18-dfe5-4dc3-b052-d8808c9270a0.jpg",
-    "has_body": true,
-    "video_id": "ZRgOG0Phue8",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 10988,
     "title": "Nova série de Arquivo X leva investigação paranormal a Chicago em 2027",
     "excerpt": "A nova série de Arquivo X, liderada pelo cineasta Ryan Coogler, deve transferir a investigação de fenômenos inexplicáveis para Chicago.",
@@ -630,20 +615,6 @@
     "has_gallery": false
   },
   {
-    "id": 11223,
-    "title": "Jogo PAYDAY 3 de graça hoje – resgate em sua conta!",
-    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-o até o dia 7 de janeiro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-31T15:59:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-payday-3-de-graca-hoje-resgate-em-sua-conta",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/09/PAYDAY-3-remove-Denuvo-poucos-dias-antes-de-seu-lancamento-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 10842,
     "title": "Veja a abertura de Fate/EXTRA Record",
     "excerpt": "A publisher Aniplex e as desenvolvedoras Meteorise e TYPE-MOON divulgaram um novo trailer com a abertura de Fate/EXTRA Record.",
@@ -867,6 +838,20 @@
     "link": "https://br.ign.com/descontos/158929/hyperx-cloud-jet-em-oferta-headset-sem-fio-para-pc-e-ps5-com-mais-de-30-off-na-amazon",
     "image": "https://sm.ign.com/ign_br/screenshot/default/headset_n9sr.jpg",
     "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11234,
+    "title": "Jogos da SEGA em oferta na Nuuvem com até 85% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-31T13:10:14.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-sega-em-oferta-na-nuuvem-com-ate-85-de-desconto-4",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/10/Metaphor-refantazio-vendeu-1-milhao-de-unidades-640x400.jpg",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3109,7 +3094,7 @@
     "published_at": "2026-12-29T18:09:51.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/godzilla-e-kong-supernova-revela-visuais-de-spacegodzilla-e-outros-kaiju",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/godzilla-e-kong-supernova-revela-visuais-de-spacegodzilla-e-outros-kaiju-featured.png",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
