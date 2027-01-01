@@ -1,5 +1,19 @@
 [
   {
+    "id": 11379,
+    "title": "Desenvolvedor de Antopolis nega ter criado suposta versão de terror",
+    "excerpt": "Antopolis: The Ant Colony Simulator virou assunto nas redes sociais após relatos sobre uma suposta versão de terror que mudaria o comportamento da colônia.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-01T21:37:44.000Z",
+    "link": "https://criticalhits.com.br/games/desenvolvedor-de-antopolis-nega-ter-criado-suposta-versao-de-terror",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/desenvolvedor-de-antopolis-nega-ter-criado-suposta-versao-de-terror-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11367,
     "title": "Jogos de Luta para PlayStation em oferta; até 90% de desconto",
     "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
@@ -11,7 +25,13 @@
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/marvel-tokon-640x400.webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/playstation/jogos-de-corrida-para-playstation-em-oferta-ate-90-de-desconto-2"
+      }
+    ]
   },
   {
     "id": 11368,
@@ -24,21 +44,6 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/virtual-love-ganha-primeiro-trailer-com-lee-min-ho-e-park-gyu-young",
     "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/virtual-love-ganha-primeiro-trailer-com-lee-min-ho-e-park-gyu-young-featured.webp",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 11369,
-    "title": "Zenless Zone Zero 3.5 chega em 13 de janeiro com duas novas agentes de classe S",
-    "excerpt": "A repórter Hugie Hermond só estreia na segunda metade da atualização.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2027-01-01T20:45:34.000Z",
-    "link": "https://www.gamevicio.com/noticias/2027/01/zenless-zone-zero-3-5-13-janeiro",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/zenless-35-cecilia.webp",
-    "has_body": true,
-    "video_id": "M2vNqmd_R_Q",
     "has_summary": true,
     "has_gallery": false
   },
@@ -522,20 +527,6 @@
     "has_gallery": false
   },
   {
-    "id": 11376,
-    "title": "Jogos da Capcom em oferta na Nuuvem; até 88% de desconto",
-    "excerpt": "",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2027-01-01T12:00:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-ate-88-de-desconto-4",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 11257,
     "title": "Overclock do Switch 2 roda GTA IV em 1440p e Demon’s Souls a 60 FPS",
     "excerpt": "Uma ferramenta de modificação permite elevar o desempenho do Nintendo Switch 2 e rodar jogos de PC e de PlayStation 3 no console.",
@@ -771,21 +762,6 @@
     ]
   },
   {
-    "id": 11378,
-    "title": "10 melhores jogos lançados em 2026",
-    "excerpt": "10 melhores jogos lançados em 2026 O ano de 2026 foi repleto de bons jogos, que elevaram a barra do mercado e até consolidaram a atual geração, algo que demorou longos anos, mas que finalmente aconteceu.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-31T22:57:00.000Z",
-    "link": "https://canaltech.com.br/games/melhores-jogos-lancados-2026",
-    "image": "https://tl.ctcdn.com.br/zeHz9Ms3MuknA8eIsyyRSpzCREE=/1200x675/smart/filters:format(webp):quality(85)/03db0e18-dfe5-4dc3-b052-d8808c9270a0.jpg",
-    "has_body": true,
-    "video_id": "ZRgOG0Phue8",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 10988,
     "title": "Nova série de Arquivo X leva investigação paranormal a Chicago em 2027",
     "excerpt": "A nova série de Arquivo X, liderada pelo cineasta Ryan Coogler, deve transferir a investigação de fenômenos inexplicáveis para Chicago.",
@@ -951,20 +927,6 @@
     "published_at": "2026-12-31T20:10:29.000Z",
     "link": "https://meups.com.br/noticias/the-finals-recebe-atualizacao-fim-ano",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/THE-FINALS-FIM-DE-ANO.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10926,
-    "title": "Jogos de Corrida para PlayStation em oferta; até 90% de desconto",
-    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-31T20:00:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-corrida-para-playstation-em-oferta-ate-90-de-desconto-2",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/05/Forza-Horizon-5-ultrapassa-marca-de-30-milhoes-de-jogadores-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -2532,7 +2494,13 @@
     "has_body": true,
     "video_id": "M2vNqmd_R_Q",
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "GameVicio",
+        "url": "https://www.gamevicio.com/noticias/2027/01/zenless-zone-zero-3-5-13-janeiro"
+      }
+    ]
   },
   {
     "id": 10201,
