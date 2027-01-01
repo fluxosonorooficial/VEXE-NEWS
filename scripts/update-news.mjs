@@ -1388,6 +1388,9 @@ const BLOCKED_AGGREGATED = [{ id: 4979, linkPart: "/diz-o-que-vais-jogar-neste-f
   { id: 10259, linkPart: "/games/pc-games/jogo-de-acao-soulslike-de-graca-por-24-horas-resgate-agora", redirectTo: 10235 }, // duplicada da própria 10235 (Another Crab's Treasure grátis na Epic), remover em 30/12/2026
   { id: 10282, linkPart: "/ps-plus-essential-janeiro-de-2027", redirectTo: 10395 }, // duplicada da própria 10395 (PS Plus janeiro 2027), Wagner aprovou remover em 30/12/2026
   { id: 10471, linkPart: "/ai-limit-recebe-dlc-e-atualizacao-em-2027", redirectTo: 10127 }, // duplicada agrupada da 10127 (AI Limit DLC 2027, MeuPS mantida, PSX Brasil em also_in); 10423 saiu no agrupamento e voltou como 10471, remover em 30/12/2026
+  { id: 11091, linkPart: "/gta-6-ja-tera-passado-os-65-milhoes-de-copias-vendidas", redirectTo: 11042 }, // duplicada agrupada da 11042 (GTA 6, 65 milhoes; Eurogamer PT ja em also_in), remover em 01/01/2027
+  { id: 11097, linkPart: "/dead-island-2-avistado-para-a-nintendo-switch-2", redirectTo: 10912 }, // duplicada agrupada da 10912 (Dead Island 2 Switch 2; Eurogamer PT ja em also_in), remover em 01/01/2027
+  { id: 11099, linkPart: "/kingdom-come-deliverance-ii/158920/", redirectTo: 9799 }, // duplicada agrupada da 9799 (diretor de Kingdom Come 2, RPG com IA; IGN Brasil ja em also_in), remover em 01/01/2027
 ];
 function isBlockedAggregated(a) {
   const link = String(a?.link || "");
