@@ -489,6 +489,7 @@ function isGenericPortalCover(raw) {
 const MANUAL_COVER_OVERRIDES = {
   11042: "https://vexgamenews.com.br/og/11042.jpg", // GTA VI, arte oficial Rockstar enquadrada (fonte só traz logo genérico MeuPS)
   11139: "https://vexgamenews.com.br/og/11139.jpg", // Feliz 2027 PSX: og real da fonte (fogos PlayStation); RSS só trouxe miniatura de vídeo embutido (Order Automatica)
+  11295: "https://vexgamenews.com.br/og/11295.jpg", // Ofertas Steam: banner largo da fonte cortava o texto no og gerado; og manual com a arte inteira sobre fundo desfocado
 };
 function manualCover(a) {
   const url = a && MANUAL_COVER_OVERRIDES[a.id];
@@ -810,7 +811,7 @@ if (secAnime || animeTitle || /crunchyroll/.test(all)) return "Animes";
   if (telaFranquia && !gameGuard) return "Filmes";
   if (/harry potter|snape|hogwarts/.test(t) && /série|hbo/.test(all) && !gameGuard) return "Séries";
   if (/\/reviews?\//.test(l) || /\breview\b|\banálise\b|reviewed/.test(t)) return "Reviews";
-  if (/\/ofertas?\/|\/descontos?\//.test(l) || /\bdeal\b|\bdiscount\b|\bsale\b|\boferta\b|\bdesconto\b|\bpromoção\b|free\b.*\bgame\b|\bgrátis\b|\bgratuito\b|jogos gratuitos/.test(t)) {
+  if (/\/ofertas?\/|\/descontos?\//.test(l) || /\bdeal\b|\bdiscount\b|\bsale\b|\bofertas?\b|\bdescontos?\b|\bpromoç(?:ão|ões)\b|free\b.*\bgame\b|\bgrátis\b|\bgratuito\b|jogos gratuitos/.test(t)) {
     if (/\bgratuito\b/.test(t) && /estreia|lançamento/.test(t) && !/está grátis|grátis na|grátis até/.test(t)) return "Lançamentos";
     if (/recebe .*gratuito|atualização gratuita/.test(all)) return "Games";
     return "Ofertas";
