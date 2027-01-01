@@ -1,5 +1,75 @@
 [
   {
+    "id": 11266,
+    "title": "3ª temporada de Mashle deve ter 11 episódios, indica vazamento",
+    "excerpt": "A terceira temporada de Mashle: Magia e Músculos deve ter 11 episódios, um a menos que cada uma das duas temporadas anteriores.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2027-01-01T13:07:44.000Z",
+    "link": "https://criticalhits.com.br/anime/3a-temporada-de-mashle-deve-ter-11-episodios-indica-vazamento",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/mashle-magia-e-musculos-tera-11-episodios-na-3a-temporada-featured.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11269,
+    "title": "Promoção 01.01 da Nuuvem: jogos de PC em oferta com até 91% de desconto + cupom limitado",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2027-01-01T12:50:19.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/promocao-01-01-da-nuuvem-jogos-de-pc-em-oferta-com-ate-91-de-desconto-cupom-limitado",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2025/10/Black-Myth-Wukong-FSR-4-Melhorias-Desempenho-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11271,
+    "title": "OpenAI divulga relatório completo sobre seus agentes de IA rebeldes, incluindo imagens do “casamento” deles em um videogame",
+    "excerpt": "É mais bizarro do que imaginávamos A OpenAI divulgou seu relatório completo sobre seus agentes de IA rebeldes, que deixaram de lado suas tarefas para se casarem entre si em um videogame.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-01T12:03:21.000Z",
+    "link": "https://br.ign.com/tech/158841/openai-divulga-relatorio-completo-sobre-seus-agentes-de-ia-rebeldes-incluindo-imagens-do-casamento-d",
+    "image": "https://sm.ign.com/ign_br/news/o/openai-sha/openai-shares-full-report-on-its-rogue-ai-agents-including-i_7dsb.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11272,
+    "title": "Messages Shared Between OpenAI's Rogue AI Agents",
+    "excerpt": "Confira a matéria completa na fonte original, o link está no final desta página.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-01T12:03:21.000Z",
+    "link": "https://br.ign.com/gallery/158842/messages-shared-between-openais-rogue-ai-agents",
+    "image": "https://sm.ign.com/ign_br/gallery/m/messages-s/messages-shared-between-openais-rogue-ai-agents_duzp.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11273,
+    "title": "Jogos da Capcom em oferta na Nuuvem; até 88% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2027-01-01T12:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-ate-88-de-desconto-4",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11257,
     "title": "Overclock do Switch 2 roda GTA IV em 1440p e Demon’s Souls a 60 FPS",
     "excerpt": "Uma ferramenta de modificação permite elevar o desempenho do Nintendo Switch 2 e rodar jogos de PC e de PlayStation 3 no console.",
@@ -233,21 +303,6 @@
         "url": "https://criticalhits.com.br/games/diretor-da-remedy-indica-que-sam-lake-trabalha-em-novo-alan-wake"
       }
     ]
-  },
-  {
-    "id": 11260,
-    "title": "10 melhores jogos lançados em 2026",
-    "excerpt": "10 melhores jogos lançados em 2026 O ano de 2026 foi repleto de bons jogos, que elevaram a barra do mercado e até consolidaram a atual geração, algo que demorou longos anos, mas que finalmente aconteceu.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-31T22:57:00.000Z",
-    "link": "https://canaltech.com.br/games/melhores-jogos-lancados-2026",
-    "image": "https://tl.ctcdn.com.br/zeHz9Ms3MuknA8eIsyyRSpzCREE=/1200x675/smart/filters:format(webp):quality(85)/03db0e18-dfe5-4dc3-b052-d8808c9270a0.jpg",
-    "has_body": true,
-    "video_id": "ZRgOG0Phue8",
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 10988,
@@ -711,20 +766,6 @@
     "link": "https://br.ign.com/bioshock/158921/uma-conversa-de-meia-hora-homem-que-transformou-bioshock-em-uma-obra-prima-praticamente-nao-teve-env",
     "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_sqeu.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 11265,
-    "title": "Jogo PAYDAY 3 de graça hoje – resgate em sua conta!",
-    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-o até o dia 7 de janeiro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-31T15:59:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-payday-3-de-graca-hoje-resgate-em-sua-conta",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/09/PAYDAY-3-remove-Denuvo-poucos-dias-antes-de-seu-lancamento-640x400.jpg",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -2989,7 +3030,7 @@
     "published_at": "2026-12-29T19:50:45.000Z",
     "link": "https://criticalhits.com.br/games/capcom-aponta-testes-de-pragmata-como-parte-do-sucesso-do-jogo",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/produtor-de-pragmata-destaca-testes-internos-apos-sucesso-do-jogo-featured.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3429,66 +3470,6 @@
     "published_at": "2026-12-29T16:07:20.000Z",
     "link": "https://www.eurogamer.pt/eis-os-mais-vitoriosos-em-pokemon-champions",
     "image": "https://assetsio.gnwcdn.com/Pokemon_Champions_Key_Art.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9899,
-    "title": "Epic Games traz 15 jogos GRÁTIS no fim de 2026; veja lista COMPLETA",
-    "excerpt": "Presentes de final do ano da Epic Games Store continuam e os jogos grátis não param! Veja a lista",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-29T16:00:35.000Z",
-    "link": "https://flowgames.gg/epic-games-traz-16-jogos-gratis-no-fim-de-2026-lista",
-    "image": "https://flowgames.gg/wp-content/uploads/2024/12/Epic-Games-Store-proximo-jogo-misterioso.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9732,
-    "title": "Jogo The Survivalists de graça hoje – resgate agora!",
-    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-o até o dia 30 de dezembro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T15:59:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-the-survivalists-de-graca-hoje-resgate-agora",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/the-survivalists-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Adrenaline",
-        "url": "https://www.adrenaline.com.br/games/pc-games/jogo-monument-valley-3-de-graca-hoje-resgate-agora"
-      },
-      {
-        "source": "Adrenaline",
-        "url": "https://www.adrenaline.com.br/games/pc-games/jogao-alien-isolation-de-graca-hoje-resgate-agora"
-      },
-      {
-        "source": "Adrenaline",
-        "url": "https://www.adrenaline.com.br/games/pc-games/jogo-de-acao-soulslike-de-graca-por-24-horas-resgate-agora"
-      },
-      {
-        "source": "Adrenaline",
-        "url": "https://www.adrenaline.com.br/games/pc-games/jogo-payday-3-de-graca-hoje-resgate-em-sua-conta"
-      }
-    ]
-  },
-  {
-    "id": 9739,
-    "title": "Comiket 109 recebe 140 mil visitantes no primeiro dia em Tóquio",
-    "excerpt": "A edição de inverno do Comiket 109 recebeu cerca de 140 mil visitantes em 29 de dezembro, no Tokyo Big Sight, em Tóquio. O evento vai até 31 de dezembro e voltou a ter três dias pela primeira vez desde 2019.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-29T15:55:45.000Z",
-    "link": "https://criticalhits.com.br/anime/comiket-109-recebe-140-mil-visitantes-no-primeiro-dia-em-toquio",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/comiket-109-recebe-140-mil-visitantes-no-primeiro-dia-em-toquio-featured.png",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
