@@ -1,5 +1,61 @@
 [
   {
+    "id": 11344,
+    "title": "Melhores Jogos de 2026 – PSX Brasil",
+    "excerpt": "2026 foi um ano com ótimos jogos, mas um específico se destacou – e aqui não seria diferente. Vamos conferir os vencedores!",
+    "source": "PSX Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-01T18:25:12.000Z",
+    "link": "https://psxbrasil.com.br/melhores-jogos-de-2026-psx-brasil",
+    "image": "https://psxbrasil.com.br/wp-content/uploads/2027/01/Melhores-Jogos-de-2026-PSX-Brasil.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11345,
+    "title": "Beyblade X volta ao Sábado Animado do SBT em 2 de janeiro",
+    "excerpt": "Beyblade X retorna à programação do SBT neste sábado, 2 de janeiro, quando o Sábado Animado inicia uma nova fase sem apresentadores.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2027-01-01T18:22:50.000Z",
+    "link": "https://criticalhits.com.br/anime/beyblade-x-volta-ao-sabado-animado-do-sbt-em-2-de-janeiro",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/beyblade-x-volta-ao-sabado-animado-do-sbt-em-2-de-janeiro-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11346,
+    "title": "Christian Whitehead propôs à SEGA recriar o mundo de Sonic Mania em 3D",
+    "excerpt": "Ao ver a demonstração, Takashi Iizuka se lembrou de Sonic Adventure.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-01T18:12:39.000Z",
+    "link": "https://www.gamevicio.com/noticias/2027/01/sonic-mania-proposta-3d",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/sonic-mania-green-hill.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11347,
+    "title": "Zelda Ocarina of Time: por 28 anos, todos entraram no castelo da mesma maneira, mas existe outro caminho",
+    "excerpt": "Ocarina of Time continua a fascinar jogadores, mesmo 28 anos após seu lançamento",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-01T18:03:21.000Z",
+    "link": "https://br.ign.com/the-legend-of-zelda-ocarina-of-time-2026/158869/zelda-ocarina-of-time-por-28-anos-todos-entraram-no-castelo-da-mesma-maneira-mas-existe-outro-caminh",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/blob_hu7s.png",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11334,
     "title": "Pânico 8 deve começar a ser filmado em março de 2027",
     "excerpt": "As filmagens de Pânico 8 devem começar em março de 2027. A produtora Marianne Maddalena teria mencionado o período durante uma sessão especial de Pânico 4 realizada em dezembro de 2026, mas o cronograma ainda não foi.",
@@ -360,6 +416,20 @@
     "has_gallery": false
   },
   {
+    "id": 11353,
+    "title": "Jogos da Capcom em oferta na Nuuvem; até 88% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2027-01-01T12:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-ate-88-de-desconto-4",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11257,
     "title": "Overclock do Switch 2 roda GTA IV em 1440p e Demon’s Souls a 60 FPS",
     "excerpt": "Uma ferramenta de modificação permite elevar o desempenho do Nintendo Switch 2 e rodar jogos de PC e de PlayStation 3 no console.",
@@ -593,21 +663,6 @@
         "url": "https://criticalhits.com.br/games/diretor-da-remedy-indica-que-sam-lake-trabalha-em-novo-alan-wake"
       }
     ]
-  },
-  {
-    "id": 11343,
-    "title": "10 melhores jogos lançados em 2026",
-    "excerpt": "10 melhores jogos lançados em 2026 O ano de 2026 foi repleto de bons jogos, que elevaram a barra do mercado e até consolidaram a atual geração, algo que demorou longos anos, mas que finalmente aconteceu.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-31T22:57:00.000Z",
-    "link": "https://canaltech.com.br/games/melhores-jogos-lancados-2026",
-    "image": "https://tl.ctcdn.com.br/zeHz9Ms3MuknA8eIsyyRSpzCREE=/1200x675/smart/filters:format(webp):quality(85)/03db0e18-dfe5-4dc3-b052-d8808c9270a0.jpg",
-    "has_body": true,
-    "video_id": "ZRgOG0Phue8",
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 10988,
@@ -2148,7 +2203,7 @@
     "published_at": "2026-12-30T15:53:15.000Z",
     "link": "https://www.adrenaline.com.br/games/gift-cards-nintendo-e-xbox-com-10-de-desconto-na-nuuvem-por-tempo-limitado",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/gift-card-nintendo-xbox-640x400.webp",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3324,74 +3379,6 @@
     "video_id": "AYJb2HVLPHY",
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 9797,
-    "title": "Capcom aponta testes de PRAGMATA como parte do sucesso do jogo",
-    "excerpt": "Os testes de PRAGMATA foram importantes para ajustar a jogabilidade antes do lançamento, segundo Naoto Oyama, produtor do jogo.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T19:50:45.000Z",
-    "link": "https://criticalhits.com.br/games/capcom-aponta-testes-de-pragmata-como-parte-do-sucesso-do-jogo",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/produtor-de-pragmata-destaca-testes-internos-apos-sucesso-do-jogo-featured.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9798,
-    "title": "17 jogos fod@s que você deixou passar em 2026",
-    "excerpt": "O ano de 2026 foi recheado de jogos insanos, mas alguns ficaram esquecidos pelo público! Veja as gemas escondidas",
-    "source": "Flow Games",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T19:44:45.000Z",
-    "link": "https://flowgames.gg/17-jogos-fods-que-voce-deixou-passar-em-2026",
-    "image": "https://flowgames.gg/wp-content/uploads/2026/10/image-47.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9799,
-    "title": "Diretor de Kingdom Come 2 mostra RPG de mundo aberto que está criando sozinho com IA",
-    "excerpt": "Daniel Vávra levou apenas três semanas para desenvolver o primeiro protótipo.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T19:33:36.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/daniel-vavra-kingdom-come-2-prototipo-rpg-ia",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/daniel-vavra-rpg-mundo-aberto-ia.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "IGN Brasil",
-        "url": "https://br.ign.com/kingdom-come-deliverance-ii/158920/eu-sou-o-estudio-agora-diretor-de-kingdom-come-deliverance-2-trabalha-sozinho-em-rpg-de-mundo-aberto"
-      }
-    ]
-  },
-  {
-    "id": 9800,
-    "title": "GTA 6, ator processa Rockstar por suposto uso indevido da sua imagem",
-    "excerpt": "George Richardson alega que a Rockstar usou sua aparência para criar o personagem Boobie Ike.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T19:20:19.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/ator-processa-rockstar-gta-6",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/ator-processa-rockstar-aparencia-boobie-ike-gta-6-2-1024x576.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "MeuPS",
-        "url": "https://meups.com.br/noticias/ator-procssa-gta-vi"
-      }
-    ]
   },
   {
     "category": "Games",
