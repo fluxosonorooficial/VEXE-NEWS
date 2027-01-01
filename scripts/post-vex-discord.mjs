@@ -92,3 +92,38 @@ runDelegated({ channel: 'jogos-gratuitos', secret: 'DISCORD_VEX_FREE_GAMES_WEBHO
 runDelegated({ channel: 'promocoes', secret: 'DISCORD_VEX_PROMOS_WEBHOOK', oldEnv: 'DISCORD_WEBHOOK_PROMOS_URL', script: 'scripts/post-promos-discord.mjs', oldLedger: 'discord-posted-promos.json', vexLedger: 'discord-posted-vex-promos.json' });
 runDelegated({ channel: 'trailers', secret: 'DISCORD_VEX_TRAILERS_WEBHOOK', oldEnv: 'DISCORD_WEBHOOK_TRAILERS_URL', script: 'scripts/post-trailers-discord.mjs', oldLedger: 'discord-posted-videos.json', vexLedger: 'discord-posted-vex-videos.json' });
 if (failures) process.exit(1);
+
+
+// Forcar trailers fora do resumo 12h/18h: posta 1 trailer real agora,
+// respeitando o ledger VEX para nao repetir.
+if (force && wanted('trailers') && process.env.DISCORD_VEX_TRAILERS_WEBHOOK) {
+  const ledgerFile = 'discord-posted-vex-videos.json';
+  let ledger = { posted: [], digest_slots: [] };
+  try { ledger = { ...ledger, ...JSON.parse(fs.readFileSync(ledgerFile, 'utf8')) }; } catch { /* primeiro uso */ }
+  const raw = fs.readFileSync('videos.js', 'utf8');
+  const videos = JSON.parse(raw.slice(raw.indexOf('['), raw.lastIndexOf(']') + 1));
+  const posted = new Set((ledger.posted || []).map(String));
+  const video = videos
+    .filter((v) => v && v.id && v.title && /trailer/i.test(v.type || 'Trailer'))
+    .sort((a, b) => Date.parse(b.published_at || 0) - Date.parse(a.published_at || 0))
+    .find((v) => !posted.has(String(v.id)));
+  if (!video) {
+    console.log('[vex:trailers] nenhum trailer novo para forcar.');
+  } else {
+    const res = await fetch(process.env.DISCORD_VEX_TRAILERS_WEBHOOK, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        username: 'VEXGAME NEWS',
+        avatar_url: 'https://vexgamenews.com.br/vex-avatar.webp',
+        content: `🎬 **${String(video.title).slice(0, 200)}**\nhttps://www.youtube.com/watch?v=${video.id}`,
+      }),
+    });
+    if (!res.ok) { console.error(`[vex:trailers] webhook respondeu ${res.status}`); process.exit(1); }
+    ledger.posted = [...(ledger.posted || []), String(video.id)].slice(-500);
+    ledger.last_posted_at = new Date().toISOString();
+    ledger.updated = ledger.last_posted_at;
+    fs.writeFileSync(ledgerFile, JSON.stringify(ledger, null, 2) + '\n');
+    console.log(`[vex:trailers] postado (forcado): ${video.title}`);
+  }
+}
