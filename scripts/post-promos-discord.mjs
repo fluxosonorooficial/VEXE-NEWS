@@ -4,7 +4,7 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const WEBHOOK = process.env.DISCORD_WEBHOOK_PROMOS_URL;
-const DRY = process.env.DRY_RUN === '1';const SINGLE = ['1', 'true'].includes(String(process.env.SINGLE_TOP || '').toLowerCase());const PROMO_TITLE = process.env.PROMO_TITLE || '';
+const DRY = process.env.DRY_RUN === '1';const FORCE = process.env.VEX_FORCE === '1';const SINGLE = ['1', 'true'].includes(String(process.env.SINGLE_TOP || '').toLowerCase());const PROMO_TITLE = process.env.PROMO_TITLE || '';
 if (!WEBHOOK && !DRY) { console.log('Sem DISCORD_WEBHOOK_PROMOS_URL; nada a fazer.'); process.exit(0); }
 
 const raw = readFileSync('deals.js', 'utf8');
@@ -37,7 +37,7 @@ const deadline = d => {
 const STATE = 'discord-posted-promos.json';
 const state = existsSync(STATE) ? JSON.parse(readFileSync(STATE, 'utf8')) : { lastDate: '', posted: {} };
 const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Sao_Paulo' });
-if (state.lastDate === today && !DRY && !SINGLE) { console.log('Já postou hoje (' + today + '); anti-flood.'); process.exit(0); }
+if (state.lastDate === today && !DRY && !SINGLE && !FORCE) { console.log('Já postou hoje (' + today + '); anti-flood.'); process.exit(0); }
 
 const picked = []; const all = [];
 const seenTitles = new Set();
