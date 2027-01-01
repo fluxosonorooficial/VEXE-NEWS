@@ -61,12 +61,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vexgamenews.com.br/noticia/11142/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://vexgamenews.com.br/noticia/10988/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
@@ -259,12 +253,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vexgamenews.com.br/noticia/11147/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://vexgamenews.com.br/noticia/10842/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
@@ -356,6 +344,12 @@
   </url>
   <url>
     <loc>https://vexgamenews.com.br/noticia/10764/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vexgamenews.com.br/noticia/11158/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
