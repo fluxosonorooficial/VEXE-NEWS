@@ -479,6 +479,26 @@ function isGenericPortalCover(raw) {
   return GENERIC_PORTAL_COVER_RE.test(u) || /meups\.com\.br\/wp-content\/uploads\/2020\/03\/MeuPlayStation\.jpg/i.test(u);
 }
 
+// Capa manual hospedada no próprio site (og/<id>.jpg conferida e subida
+// na mão): vale como capa real da matéria e NUNCA é apagada pelo reparo/
+// backfill. Regressão 11042 (01/01/2027): a trava do logo genérico
+// invalidou a image do MeuPS e o reparo apagou junto o og manual bom
+// (arte GTA VI), o backfill não achou capa real na fonte e a matéria
+// caiu na capa da marca com og 404. Com o override, a image passa a ser
+// o próprio og manual e nenhuma camada mexe nele.
+const MANUAL_COVER_OVERRIDES = {
+  11042: "https://vexgamenews.com.br/og/11042.jpg", // GTA VI, arte oficial Rockstar enquadrada (fonte só traz logo genérico MeuPS)
+};
+function manualCover(a) {
+  const url = a && MANUAL_COVER_OVERRIDES[a.id];
+  if (!url) return null;
+  try {
+    const f = join(ROOT, "og", `${a.id}.jpg`);
+    if (existsSync(f) && capaLocalValida(readFileSync(f))) return url;
+  } catch {}
+  return null; // sem o arquivo válido no repo, não aponta para 404
+}
+
 function normalizeImageUrl(raw, link) {
   if (!raw) return null;
   let url = decodeEntities(String(raw).trim());
@@ -2018,6 +2038,7 @@ function capaLocalValida(buf){try{if(buf.length>24&&buf[0]===0x89&&buf[1]===0x50
   let done = 0;
   for (const a of [...articles].sort((x, y) => Number(y.source === "VEXGAME NEWS") - Number(x.source === "VEXGAME NEWS"))) {
     if (done >= 25) break;
+    if (manualCover(a)) continue; // og manual já válido no repo (11042): nada a gerar nem apagar
     if (isBrandCover(a.image)) continue; // capa da marca NUNCA vira og/<id>.jpg (bug 10423/10424: vex-og copiado e travado)
     if (isGenericPortalCover(a.image)) continue; // logo genérico de portal NUNCA vira og/<id>.jpg (bug 11042)
     const file = join(ROOT, "og", `${a.id}.jpg`);
@@ -2828,6 +2849,8 @@ async function main() {
   // URL de página HTML) é limpa para o backfill tentar RSS/og:image
   // nesta mesma rodada — nunca fica URL quebrada guardada.
   for (const a of existing) {
+    const mc = manualCover(a);
+    if (mc) { if (a.image !== mc) { a.image = mc; imgStats.repaired++; } continue; } // capa manual: não invalida, não apaga og (regressão 11042)
     if (!a.image || isBrandCover(a.image)) continue;
     const fixed = normalizeImageUrl(a.image, a.link);
     if (!fixed) {
@@ -2846,6 +2869,7 @@ async function main() {
   const imageless = existing.filter((a) => !a.image || isBrandCover(a.image));
   const toBackfill = imageless.slice(0, MAX_IMAGE_BACKFILL_PER_RUN);
   for (const a of toBackfill) {
+    if (manualCover(a)) continue; // capa manual hospedada: backfill não troca nem apaga og (11042)
     const { img, viaOg, via } = await resolveImage(a);
     if (img && !isBrandCover(img)) {
       a.image = img;
