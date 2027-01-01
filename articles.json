@@ -1,5 +1,33 @@
 [
   {
+    "id": 11274,
+    "title": "Port de Bloodborne ganha motor não oficial para PC e chega a 467 FPS",
+    "excerpt": "Uma versão experimental do motor não oficial para PC de Bloodborne chegou a 467 FPS em um teste de desempenho, sem usar geração de quadros.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-01T13:56:00.000Z",
+    "link": "https://criticalhits.com.br/games/port-de-bloodborne-ganha-motor-nao-oficial-para-pc-e-chega-a-467-fps",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/bloodborne-ganha-motor-nao-oficial-para-pc-e-alcanca-467-fps-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11275,
+    "title": "Asmongold lança AI Game Jam com 100 mil dólares em prémios",
+    "excerpt": "O streamer Asmongold começou 2027 com a AI Game Jam, um desafio de 28 dias que dá 100 mil dólares em dinheiro e 5 mil subscrições no Twitch a quem fizer o melhor jogo.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-01T13:16:30.000Z",
+    "link": "https://www.eurogamer.pt/asmongold-lanca-ai-game-jam-com-100-mil-dolares-em-premios",
+    "image": "https://assetsio.gnwcdn.com/Asmongold.png?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11266,
     "title": "3ª temporada de Mashle deve ter 11 episódios, indica vazamento",
     "excerpt": "A terceira temporada de Mashle: Magia e Músculos deve ter 11 episódios, um a menos que cada uma das duas temporadas anteriores.",
@@ -28,6 +56,20 @@
     "has_gallery": false
   },
   {
+    "id": 11279,
+    "title": "OpenAI's Video Game Wedding",
+    "excerpt": "Confira a matéria completa na fonte original, o link está no final desta página.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-01T12:03:21.000Z",
+    "link": "https://br.ign.com/gallery/158843/openais-video-game-wedding",
+    "image": "https://sm.ign.com/ign_br/gallery/o/openais-vi/openais-video-game-wedding_db6c.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11271,
     "title": "OpenAI divulga relatório completo sobre seus agentes de IA rebeldes, incluindo imagens do “casamento” deles em um videogame",
     "excerpt": "É mais bizarro do que imaginávamos A OpenAI divulgou seu relatório completo sobre seus agentes de IA rebeldes, que deixaram de lado suas tarefas para se casarem entre si em um videogame.",
@@ -52,20 +94,6 @@
     "link": "https://br.ign.com/gallery/158842/messages-shared-between-openais-rogue-ai-agents",
     "image": "https://sm.ign.com/ign_br/gallery/m/messages-s/messages-shared-between-openais-rogue-ai-agents_duzp.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 11273,
-    "title": "Jogos da Capcom em oferta na Nuuvem; até 88% de desconto",
-    "excerpt": "",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2027-01-01T12:00:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-ate-88-de-desconto-4",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -303,6 +331,21 @@
         "url": "https://criticalhits.com.br/games/diretor-da-remedy-indica-que-sam-lake-trabalha-em-novo-alan-wake"
       }
     ]
+  },
+  {
+    "id": 11282,
+    "title": "10 melhores jogos lançados em 2026",
+    "excerpt": "10 melhores jogos lançados em 2026 O ano de 2026 foi repleto de bons jogos, que elevaram a barra do mercado e até consolidaram a atual geração, algo que demorou longos anos, mas que finalmente aconteceu.",
+    "source": "Canaltech",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-31T22:57:00.000Z",
+    "link": "https://canaltech.com.br/games/melhores-jogos-lancados-2026",
+    "image": "https://tl.ctcdn.com.br/zeHz9Ms3MuknA8eIsyyRSpzCREE=/1200x675/smart/filters:format(webp):quality(85)/03db0e18-dfe5-4dc3-b052-d8808c9270a0.jpg",
+    "has_body": true,
+    "video_id": "ZRgOG0Phue8",
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 10988,
@@ -3151,6 +3194,10 @@
       {
         "source": "Adrenaline",
         "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-sega-em-oferta-na-nuuvem-com-ate-85-de-desconto-4"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-ate-88-de-desconto-4"
       }
     ]
   },
@@ -3431,48 +3478,6 @@
     "source_br": false,
     "title": "The Survivalists, de R$ 133,90, está grátis na Epic só até quarta (30) às 13h",
     "video_id": "k0D5z1sqx6k"
-  },
-  {
-    "id": 9727,
-    "title": "Produtor de Sonic quer levar inspiração de Nova York a futuros jogos",
-    "excerpt": "Shun Nakamura, produtor da Sonic Team, quer aproveitar referências de Nova York em futuros jogos da franquia Sonic.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T16:11:21.000Z",
-    "link": "https://criticalhits.com.br/games/produtor-de-sonic-quer-levar-inspiracao-de-nova-york-a-futuros-jogos",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/produtor-de-sonic-quer-levar-inspiracao-de-nova-york-a-futuros-jogos-featured.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9728,
-    "title": "Paapa Essiedu usa diários de Alan Rickman para interpretar Snape",
-    "excerpt": "Os diários de Alan Rickman estão ajudando Paapa Essiedu a se aproximar de Severus Snape na série de Harry Potter.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Séries",
-    "published_at": "2026-12-29T16:10:12.000Z",
-    "link": "https://criticalhits.com.br/cinema-e-tv/paapa-essiedu-usa-diarios-de-alan-rickman-para-interpretar-snape",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/paapa-essiedu-usa-diarios-de-alan-rickman-para-interpretar-snape-featured-scaled.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9730,
-    "title": "Eis os mais vitoriosos em Pokémon Champions",
-    "excerpt": "A Pokémon Company revelou os Pokémon que estão a conquistar mais vitórias nos eventos oficiais desta primeira fase do campeonato de 2027 de Pokémon VGC, agora disputado em Pokémon Champions.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T16:07:20.000Z",
-    "link": "https://www.eurogamer.pt/eis-os-mais-vitoriosos-em-pokemon-champions",
-    "image": "https://assetsio.gnwcdn.com/Pokemon_Champions_Key_Art.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Games",
