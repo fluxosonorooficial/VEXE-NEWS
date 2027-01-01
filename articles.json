@@ -23,7 +23,7 @@
     "category": "Games",
     "published_at": "2027-01-01T02:08:18.000Z",
     "link": "https://meups.com.br/noticias/gta-vi-ja-teria-vendido-mais-de-65-milhoes-de-copias",
-    "image": "https://meups.com.br/wp-content/uploads/2020/03/MeuPlayStation.jpg",
+    "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20data-brand%3D%22vexgame-news-brand%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%22675%22%20viewBox%3D%220%200%201200%20675%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231b0f2e%22%2F%3E%3Cstop%20offset%3D%22.55%22%20stop-color%3D%22%230b0b14%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%232b0a1e%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22n%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%220%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ff2e63%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238b5cf6%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%22675%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%221050%22%20cy%3D%2290%22%20r%3D%22260%22%20fill%3D%22%238b5cf6%22%20opacity%3D%22.18%22%2F%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%22620%22%20r%3D%22220%22%20fill%3D%22%23ff2e63%22%20opacity%3D%22.15%22%2F%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%221200%22%20height%3D%2210%22%20fill%3D%22url(%23n)%22%2F%3E%3Crect%20x%3D%2280%22%20y%3D%2270%22%20width%3D%22150%22%20height%3D%2246%22%20rx%3D%2223%22%20fill%3D%22url(%23n)%22%2F%3E%3Ctext%20x%3D%22102%22%20y%3D%22101%22%20font-family%3D%22Arial%2CHelvetica%2Csans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%20letter-spacing%3D%222%22%3EGAMES%3C%2Ftext%3E%3Ctext%20x%3D%2280%22%20y%3D%22301%22%20font-family%3D%22Arial%2CHelvetica%2Csans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%3E%3Ctspan%20x%3D%2280%22%20dy%3D%220%22%3EGTA%20VI%20j%C3%A1%20teria%20vendido%20mais%3C%2Ftspan%3E%3Ctspan%20x%3D%2280%22%20dy%3D%2278%22%3Ede%2065%20milh%C3%B5es%20de%20c%C3%B3pias%3C%2Ftspan%3E%3C%2Ftext%3E%3Ctext%20x%3D%2280%22%20y%3D%22605%22%20font-family%3D%22Arial%2CHelvetica%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%3EVEXGAME%20%3Ctspan%20fill%3D%22%23ff2e63%22%3ENEWS%3C%2Ftspan%3E%3C%2Ftext%3E%3Ctext%20x%3D%221120%22%20y%3D%22605%22%20text-anchor%3D%22end%22%20font-family%3D%22Arial%2CHelvetica%2Csans-serif%22%20font-size%3D%2224%22%20fill%3D%22%23b8b8cc%22%3EMeuPS%3C%2Ftext%3E%3C%2Fsvg%3E",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false,
@@ -129,21 +129,6 @@
         "url": "https://criticalhits.com.br/games/diretor-da-remedy-indica-que-sam-lake-trabalha-em-novo-alan-wake"
       }
     ]
-  },
-  {
-    "id": 11056,
-    "title": "10 melhores jogos lançados em 2026",
-    "excerpt": "10 melhores jogos lançados em 2026 O ano de 2026 foi repleto de bons jogos, que elevaram a barra do mercado e até consolidaram a atual geração, algo que demorou longos anos, mas que finalmente aconteceu.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-31T22:57:00.000Z",
-    "link": "https://canaltech.com.br/games/melhores-jogos-lancados-2026",
-    "image": "https://tl.ctcdn.com.br/zeHz9Ms3MuknA8eIsyyRSpzCREE=/1200x675/smart/filters:format(webp):quality(85)/03db0e18-dfe5-4dc3-b052-d8808c9270a0.jpg",
-    "has_body": true,
-    "video_id": "ZRgOG0Phue8",
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 10988,
@@ -481,6 +466,20 @@
     "has_gallery": false
   },
   {
+    "id": 11068,
+    "title": "GTA 6 já terá passado os 65 milhões de cópias vendidas",
+    "excerpt": "GTA 6 já terá passado os 65 milhões de cópias vendidas desde que chegou às lojas a 19 de novembro. A estimativa é da Alinea Analytics, que aponta para 65,4 milhões de cópias na PlayStation e na Xbox, num total de 5,7.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-31T17:59:30.000Z",
+    "link": "https://www.eurogamer.pt/gta-6-ja-tera-passado-os-65-milhoes-de-copias-vendidas",
+    "image": "https://assetsio.gnwcdn.com/Jason_Duval_17.0tp7hiuz.e385.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10867,
     "title": "Curiosidade: Yuzo Koshiro divulga “versões” da trilha sonora de Sonic de Master System",
     "excerpt": "Para celebrar os 35 anos da versão de Master System e Game Gear de Sonic the Hedgehog, o compositor Yuzo Koshiro divulgou remixes inéditos das músicas que compôs.",
@@ -611,20 +610,6 @@
     "has_gallery": false
   },
   {
-    "id": 11060,
-    "title": "Jogo PAYDAY 3 de graça hoje – resgate em sua conta!",
-    "excerpt": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-o até o dia 7 de janeiro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-31T15:59:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogo-payday-3-de-graca-hoje-resgate-em-sua-conta",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/09/PAYDAY-3-remove-Denuvo-poucos-dias-antes-de-seu-lancamento-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 10842,
     "title": "Veja a abertura de Fate/EXTRA Record",
     "excerpt": "A publisher Aniplex e as desenvolvedoras Meteorise e TYPE-MOON divulgaram um novo trailer com a abertura de Fate/EXTRA Record.",
@@ -734,6 +719,20 @@
     "link": "https://br.ign.com/descontos/158930/comece-2027-com-um-nintendo-switch-2-combo-com-jogo-sai-por-menos-de-r-4-mil",
     "image": "https://sm.ign.com/ign_br/screenshot/default/nintendo-switch-2-sports-resort-produto-1280x720_7edq.jpg",
     "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11074,
+    "title": "Dead Island 2 avistado para a Nintendo Switch 2",
+    "excerpt": "A Nintendo Switch 2 parece totalmente pronta para receber mais ports de jogos third-party já existentes, para dar continuidade aos esforços que as parceiras da Nintendo têm feito desde junho de 2025.",
+    "source": "Eurogamer PT",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-31T14:44:00.000Z",
+    "link": "https://www.eurogamer.pt/dead-island-2-avistado-para-a-nintendo-switch-2",
+    "image": "https://assetsio.gnwcdn.com/DE-2-original.png?width=690&quality=85&format=jpg&auto=webp",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -852,16 +851,16 @@
     "has_gallery": false
   },
   {
-    "id": 11064,
-    "title": "Jogos da SEGA em oferta na Nuuvem com até 85% de desconto",
-    "excerpt": "",
-    "source": "Adrenaline",
+    "id": 11076,
+    "title": "\"Eu sou o estúdio agora\": diretor de Kingdom Come Deliverance 2 trabalha sozinho em RPG de mundo aberto usando IA",
+    "excerpt": "Daniel Vávra disse que a IA foi um dos motivos da saída dele da Warhorse O diretor de Kingdom Come: Deliverance demonstra o quanto se pode alcançar hoje em dia sem uma grande equipe de desenvolvimento.",
+    "source": "IGN Brasil",
     "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-31T13:10:14.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-sega-em-oferta-na-nuuvem-com-ate-85-de-desconto-4",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2024/10/Metaphor-refantazio-vendeu-1-milhao-de-unidades-640x400.jpg",
-    "has_body": true,
+    "category": "Games",
+    "published_at": "2026-12-31T13:00:31.000Z",
+    "link": "https://br.ign.com/kingdom-come-deliverance-ii/158920/eu-sou-o-estudio-agora-diretor-de-kingdom-come-deliverance-2-trabalha-sozinho-em-rpg-de-mundo-aberto",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_khwc.jpg",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -2133,7 +2132,7 @@
     "category": "Games",
     "published_at": "2026-12-30T11:05:31.000Z",
     "link": "https://meups.com.br/noticias/gta-vi-conteudos-descartados-possiveis-expansoes",
-    "image": "https://meups.com.br/wp-content/uploads/2020/03/MeuPlayStation.jpg",
+    "image": "https://meups.com.br/wp-content/uploads/2026/11/GTA-VI-4.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
