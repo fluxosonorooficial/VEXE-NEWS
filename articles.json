@@ -1,5 +1,33 @@
 [
   {
+    "id": 11909,
+    "title": "Ruri Dragon ultrapassa 1,7 milhão de cópias em circulação",
+    "excerpt": "Ruri Dragon passou de 1,7 milhão de cópias em circulação, segundo uma atualização atribuída à Shueisha e compartilhada pelo Shonen Jump News.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Animes",
+    "published_at": "2027-01-02T18:09:34.000Z",
+    "link": "https://criticalhits.com.br/anime/ruri-dragon-ultrapassa-17-milhao-de-copias-em-circulacao",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/ruri-dragon-ultrapassa-17-milhao-de-copias-em-circulacao-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11910,
+    "title": "Caixa do LEGO Star Wars com logo do Switch 2 aparece na GameStop, mas há um porém",
+    "excerpt": "No catálogo da GameStop, o código impresso na capa corresponde à edição padrão do jogo para o primeiro Switch.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-02T18:07:21.000Z",
+    "link": "https://www.gamevicio.com/noticias/2027/01/lego-star-wars-skywalker-saga-caixa-switch-2-gamestop",
+    "image": "https://i.redd.it/favgfc0eo5bi1.jpeg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11891,
     "title": "Skyrim Nanite melhora cenários distantes e reduz pop-ins",
     "excerpt": "Um novo mod para The Elder Scrolls V: Skyrim aprimora a aparência de montanhas, florestas e cidades vistas de longe, reduzindo o efeito de elementos que surgem de repente na tela.",
@@ -25,7 +53,13 @@
     "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/netease-mostra-ananta-ao-vivo-em-9-de-janeiro-featured.webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "GameVicio",
+        "url": "https://www.gamevicio.com/noticias/2027/01/ananta-live-9-janeiro"
+      }
+    ]
   },
   {
     "id": 11889,
@@ -38,21 +72,6 @@
     "link": "https://criticalhits.com.br/games/bandai-lanca-boneco-de-zygarde-que-muda-entre-duas-formas",
     "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/bandai-lanca-boneco-de-zygarde-que-muda-entre-duas-formas-featured.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 11890,
-    "title": "NetEase Games marca apresentação ao vivo de ANANTA para 9 de janeiro",
-    "excerpt": "A transmissão no YouTube começa às 9h pelo horário de Brasília.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2027-01-02T17:44:13.000Z",
-    "link": "https://www.gamevicio.com/noticias/2027/01/ananta-live-9-janeiro",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/ananta-nova-city.webp",
-    "has_body": true,
-    "video_id": "r6eWYbJFdKs",
     "has_summary": true,
     "has_gallery": false
   },
@@ -1243,20 +1262,6 @@
     "link": "https://br.ign.com/gallery/158842/messages-shared-between-openais-rogue-ai-agents",
     "image": "https://sm.ign.com/ign_br/gallery/m/messages-s/messages-shared-between-openais-rogue-ai-agents_duzp.jpg",
     "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 11908,
-    "title": "Jogos da Capcom em oferta na Nuuvem; até 88% de desconto",
-    "excerpt": "",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2027-01-01T12:00:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-ate-88-de-desconto-4",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
-    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -2826,7 +2831,7 @@
     "published_at": "2026-12-30T16:55:06.000Z",
     "link": "https://criticalhits.com.br/anime/as-10-idades-de-goku-em-dragon-ball-saga-a-saga",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-10-idades-de-goku-em-dragon-ball-saga-a-saga-7.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
