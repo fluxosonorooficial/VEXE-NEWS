@@ -1,15 +1,15 @@
 [
   {
-    "id": 11911,
-    "title": "Jogos de Ação para PlayStation em oferta; até 90% de desconto",
-    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
-    "source": "Adrenaline",
+    "id": 11916,
+    "title": "‘Supernova’ revela SpaceGodzilla e o Godzilla Galáctico",
+    "excerpt": "Bonecos oficiais da Playmates Toys colocaram os fãs cara a cara com os novos visuais dos...",
+    "source": "EiNerd",
     "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2027-01-02T18:11:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-acao-para-playstation-em-oferta-ate-90-de-desconto-2",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/05/007-First-Light-Gameplay-60-FPS-640x400.jpg",
-    "has_body": true,
+    "category": "Filmes",
+    "published_at": "2027-01-02T18:30:00.000Z",
+    "link": "https://www.einerd.com/supernova-revela-spacegodzilla-e-o-godzilla-galactico",
+    "image": "https://www.einerd.com/wp-content/uploads/2026/08/godzilla-kong-supernova-e1787586978672.jpeg",
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -36,7 +36,7 @@
     "category": "Games",
     "published_at": "2027-01-02T18:07:21.000Z",
     "link": "https://www.gamevicio.com/noticias/2027/01/lego-star-wars-skywalker-saga-caixa-switch-2-gamestop",
-    "image": "https://i.redd.it/favgfc0eo5bi1.jpeg",
+    "image": "https://vexgamenews.com.br/og/11910.jpg?v=20270102capa",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -100,21 +100,6 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/ahsoka-vai-mudar-o-visual-de-dathomir-na-2a-temporada",
     "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/ahsoka-vai-mudar-o-visual-de-dathomir-na-2a-temporada-featured-scaled.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 11913,
-    "title": "NetEase Games marca apresentação ao vivo de ANANTA para 9 de janeiro",
-    "excerpt": "A transmissão no YouTube começa às 9h pelo horário de Brasília.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2027-01-02T17:44:13.000Z",
-    "link": "https://www.gamevicio.com/noticias/2027/01/ananta-live-9-janeiro",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/ananta-nova-city.webp",
-    "has_body": true,
-    "video_id": "r6eWYbJFdKs",
     "has_summary": true,
     "has_gallery": false
   },
@@ -543,6 +528,21 @@
     "has_gallery": false
   },
   {
+    "id": 11921,
+    "title": "Tides of Annihilation terá em janeiro um anúncio sobre a data de lançamento",
+    "excerpt": "Quase dois anos após a apresentação, a estreia em 2027 segue sem confirmação do estúdio.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Lançamentos",
+    "published_at": "2027-01-02T11:33:07.000Z",
+    "link": "https://www.gamevicio.com/noticias/2027/01/tides-of-annihilation-anuncio-data-lancamento-janeiro",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/tides-of-annihilation-eclipse-glow-485311.webp",
+    "has_body": true,
+    "video_id": "FEUjBGWiUa4",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11768,
     "title": "Kojima detalha a próxima etapa de OD e os planos para Physint",
     "excerpt": "Ainda faltam algumas gravações para o novo jogo de terror do estúdio.",
@@ -798,6 +798,10 @@
       {
         "source": "Adrenaline",
         "url": "https://www.adrenaline.com.br/games/playstation/jogos-de-corrida-para-playstation-em-oferta-ate-90-de-desconto-2"
+      },
+      {
+        "source": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/playstation/jogos-de-acao-para-playstation-em-oferta-ate-90-de-desconto-2"
       }
     ]
   },
@@ -2874,7 +2878,7 @@
     "published_at": "2026-12-30T16:55:06.000Z",
     "link": "https://criticalhits.com.br/anime/as-10-idades-de-goku-em-dragon-ball-saga-a-saga",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-10-idades-de-goku-em-dragon-ball-saga-a-saga-7.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
