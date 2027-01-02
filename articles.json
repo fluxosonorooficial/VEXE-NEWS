@@ -1,5 +1,34 @@
 [
   {
+    "id": 11889,
+    "title": "Bandai lança boneco de Zygarde que muda entre duas formas",
+    "excerpt": "A Bandai colocou à venda um boneco de Zygarde que alterna entre a Forma 50% e a Forma Completa. Chamada Pokémon Change: Zygarde, a peça pode ser encontrada no site oficial da empresa por ¥3.850, cerca de US$ 23,72.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-02T17:48:41.000Z",
+    "link": "https://criticalhits.com.br/games/bandai-lanca-boneco-de-zygarde-que-muda-entre-duas-formas",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/bandai-lanca-boneco-de-zygarde-que-muda-entre-duas-formas-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11890,
+    "title": "NetEase Games marca apresentação ao vivo de ANANTA para 9 de janeiro",
+    "excerpt": "A transmissão no YouTube começa às 9h pelo horário de Brasília.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-02T17:44:13.000Z",
+    "link": "https://www.gamevicio.com/noticias/2027/01/ananta-live-9-janeiro",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/ananta-nova-city.webp",
+    "has_body": true,
+    "video_id": "r6eWYbJFdKs",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11887,
     "title": "Hot Toys revela Armored Batman de O Cavaleiro das Trevas",
     "excerpt": "A armadura que Bruce Wayne usou para enfrentar o Superman ganhou uma versão colecionável em escala...",
@@ -25,7 +54,17 @@
     "image": "https://raw.githubusercontent.com/jeff-strutb/ff7/main/docs/native/shots/cinematic-original.png",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "GameVicio",
+        "url": "https://www.gamevicio.com/noticias/2026/12/final-fantasy-tactics-advance-hd-2d-pc-android"
+      },
+      {
+        "source": "Flow Games",
+        "url": "https://flowgames.gg/final-fantasy-tactics-advance-ganhar-versao-hd-2d-fa"
+      }
+    ]
   },
   {
     "id": 11884,
@@ -3266,40 +3305,6 @@
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 10164,
-    "title": "Final Fantasy VII Remake ganha mod de ray tracing com alto custo de desempenho",
-    "excerpt": "Final Fantasy VII Remake recebeu um mod de ray tracing criado por LuxSpieler, que adiciona iluminação, sombras, reflexos e oclusão de ambiente calculados em tempo real.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T12:12:23.000Z",
-    "link": "https://criticalhits.com.br/games/final-fantasy-vii-remake-ganha-mod-de-ray-tracing-com-alto-custo-de-desempenho",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/final-fantasy-vii-remake-ganha-mod-de-ray-tracing-com-alto-custo-de-desempenho-featured-scaled.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10165,
-    "title": "Fã recria Final Fantasy Tactics Advance em HD-2D para PC e Android",
-    "excerpt": "O autor já recriou cinco cenários em 3D na Unity 6.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T12:11:29.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/final-fantasy-tactics-advance-hd-2d-pc-android",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/final-fantasy-tactics-advance-hd-2d-unity-6-1024x556.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Flow Games",
-        "url": "https://flowgames.gg/final-fantasy-tactics-advance-ganhar-versao-hd-2d-fa"
-      }
-    ]
   },
   {
     "category": "Games",
