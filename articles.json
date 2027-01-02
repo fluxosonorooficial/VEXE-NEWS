@@ -160,21 +160,6 @@
     "has_gallery": false
   },
   {
-    "id": 11559,
-    "title": "Zenless Zone Zero 3.5 chega em 13 de janeiro com duas novas agentes de classe S",
-    "excerpt": "A repórter Hugie Hermond só estreia na segunda metade da atualização.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2027-01-01T20:45:34.000Z",
-    "link": "https://www.gamevicio.com/noticias/2027/01/zenless-zone-zero-3-5-13-janeiro",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/zenless-35-cecilia.webp",
-    "has_body": true,
-    "video_id": "M2vNqmd_R_Q",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Games",
     "excerpt": "O RPG steampunk da inXile é um dos dois jogos anunciados pelo Xbox como exclusivos de console que não vão para o PlayStation, e o VGC avalia que o resultado dele em 2027 vai pesar na nova estratégia da marca.",
     "has_body": true,
@@ -654,20 +639,6 @@
     "has_gallery": false
   },
   {
-    "id": 11566,
-    "title": "Jogos da Capcom em oferta na Nuuvem; até 88% de desconto",
-    "excerpt": "",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2027-01-01T12:00:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-ate-88-de-desconto-4",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 11257,
     "title": "Overclock do Switch 2 roda GTA IV em 1440p e Demon’s Souls a 60 FPS",
     "excerpt": "Uma ferramenta de modificação permite elevar o desempenho do Nintendo Switch 2 e rodar jogos de PC e de PlayStation 3 no console.",
@@ -903,6 +874,21 @@
     ]
   },
   {
+    "id": 11576,
+    "title": "10 melhores jogos lançados em 2026",
+    "excerpt": "10 melhores jogos lançados em 2026 O ano de 2026 foi repleto de bons jogos, que elevaram a barra do mercado e até consolidaram a atual geração, algo que demorou longos anos, mas que finalmente aconteceu.",
+    "source": "Canaltech",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-31T22:57:00.000Z",
+    "link": "https://canaltech.com.br/games/melhores-jogos-lancados-2026",
+    "image": "https://tl.ctcdn.com.br/zeHz9Ms3MuknA8eIsyyRSpzCREE=/1200x675/smart/filters:format(webp):quality(85)/03db0e18-dfe5-4dc3-b052-d8808c9270a0.jpg",
+    "has_body": true,
+    "video_id": "ZRgOG0Phue8",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 10988,
     "title": "Nova série de Arquivo X leva investigação paranormal a Chicago em 2027",
     "excerpt": "A nova série de Arquivo X, liderada pelo cineasta Ryan Coogler, deve transferir a investigação de fenômenos inexplicáveis para Chicago.",
@@ -1068,6 +1054,20 @@
     "published_at": "2026-12-31T20:10:29.000Z",
     "link": "https://meups.com.br/noticias/the-finals-recebe-atualizacao-fim-ano",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/THE-FINALS-FIM-DE-ANO.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11578,
+    "title": "Jogos de Corrida para PlayStation em oferta; até 90% de desconto",
+    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2026-12-31T20:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-corrida-para-playstation-em-oferta-ate-90-de-desconto-2",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/05/Forza-Horizon-5-ultrapassa-marca-de-30-milhoes-de-jogadores-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
