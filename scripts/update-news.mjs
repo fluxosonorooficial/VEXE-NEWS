@@ -490,6 +490,7 @@ const MANUAL_COVER_OVERRIDES = {
   11042: "https://vexgamenews.com.br/og/11042.jpg", // GTA VI, arte oficial Rockstar enquadrada (fonte só traz logo genérico MeuPS)
   11139: "https://vexgamenews.com.br/og/11139.jpg", // Feliz 2027 PSX: og real da fonte (fogos PlayStation); RSS só trouxe miniatura de vídeo embutido (Order Automatica)
   11295: "https://vexgamenews.com.br/og/11295.jpg", // Ofertas Steam: banner largo da fonte cortava o texto no og gerado; og manual com a arte inteira sobre fundo desfocado
+  11864: "https://vexgamenews.com.br/og/11864.jpg", // Vingadores/Wolverine EiNerd: entrou sem foto (capa da marca, og 404); og manual com a arte oficial da fonte inteira sobre fundo desfocado
 };
 function manualCover(a) {
   const url = a && MANUAL_COVER_OVERRIDES[a.id];
