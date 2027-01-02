@@ -1,5 +1,33 @@
 [
   {
+    "id": 11855,
+    "title": "Até impressora 3D roda GTA: Vice City atinge quase 45 FPS sem precisar de um PC",
+    "excerpt": "Dupla destravou a GPU Mali da Snapmaker U1; veja como os três clássicos se saíram, o que falta para jogar em casa.",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-02T15:04:03.000Z",
+    "link": "https://www.adrenaline.com.br/games/impressora-3d-roda-gta-vice-city-snapmaker-u1",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2027/01/impressora-3d-roda-gta-vice-city-snapmaker-u1-640x400.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11856,
+    "title": "RTX 3060 volta ao topo entre as placas mais usadas na Steam",
+    "excerpt": "A RTX 3060 voltou a liderar entre as placas mais usadas na Steam, quase seis anos após chegar ao mercado.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-02T14:48:57.000Z",
+    "link": "https://criticalhits.com.br/tech/rtx-3060-volta-ao-topo-entre-as-placas-mais-usadas-na-steam",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/rtx-3060-volta-ao-topo-entre-as-placas-mais-usadas-na-steam-featured.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11843,
     "title": "Demissões na indústria de games sobem 51% e chegam a 13.924 em 2026",
     "excerpt": "Amir Satvat, fundador da ASGC, prevê 20 mil cortes em 2027.",
@@ -192,6 +220,21 @@
     "link": "https://criticalhits.com.br/anime/5-projetos-do-studio-ghibli-podem-virar-sets-de-lego-em-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/5-projetos-de-studio-ghibli-podem-virar-sets-de-lego-em-2027-6.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11859,
+    "title": "Tides of Annihilation terá em janeiro um anúncio sobre a data de lançamento",
+    "excerpt": "Quase dois anos após a apresentação, a estreia em 2027 segue sem confirmação do estúdio.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Lançamentos",
+    "published_at": "2027-01-02T11:33:07.000Z",
+    "link": "https://www.gamevicio.com/noticias/2027/01/tides-of-annihilation-anuncio-data-lancamento-janeiro",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/tides-of-annihilation-eclipse-glow-485311.webp",
+    "has_body": true,
+    "video_id": "FEUjBGWiUa4",
     "has_summary": true,
     "has_gallery": false
   },
@@ -465,6 +508,21 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/virtual-love-ganha-primeiro-trailer-com-lee-min-ho-e-park-gyu-young",
     "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/virtual-love-ganha-primeiro-trailer-com-lee-min-ho-e-park-gyu-young-featured.webp",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11861,
+    "title": "Zenless Zone Zero 3.5 chega em 13 de janeiro com duas novas agentes de classe S",
+    "excerpt": "A repórter Hugie Hermond só estreia na segunda metade da atualização.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-01T20:45:34.000Z",
+    "link": "https://www.gamevicio.com/noticias/2027/01/zenless-zone-zero-3-5-13-janeiro",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/zenless-35-cecilia.webp",
+    "has_body": true,
+    "video_id": "M2vNqmd_R_Q",
     "has_summary": true,
     "has_gallery": false
   },
@@ -1195,21 +1253,6 @@
         "url": "https://criticalhits.com.br/games/diretor-da-remedy-indica-que-sam-lake-trabalha-em-novo-alan-wake"
       }
     ]
-  },
-  {
-    "id": 11853,
-    "title": "10 melhores jogos lançados em 2026",
-    "excerpt": "10 melhores jogos lançados em 2026 O ano de 2026 foi repleto de bons jogos, que elevaram a barra do mercado e até consolidaram a atual geração, algo que demorou longos anos, mas que finalmente aconteceu.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-31T22:57:00.000Z",
-    "link": "https://canaltech.com.br/games/melhores-jogos-lancados-2026",
-    "image": "https://tl.ctcdn.com.br/zeHz9Ms3MuknA8eIsyyRSpzCREE=/1200x675/smart/filters:format(webp):quality(85)/03db0e18-dfe5-4dc3-b052-d8808c9270a0.jpg",
-    "has_body": true,
-    "video_id": "ZRgOG0Phue8",
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 10988,
@@ -2556,7 +2599,7 @@
     "published_at": "2026-12-30T16:55:06.000Z",
     "link": "https://criticalhits.com.br/anime/as-10-idades-de-goku-em-dragon-ball-saga-a-saga",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-10-idades-de-goku-em-dragon-ball-saga-a-saga-7.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -2736,7 +2779,7 @@
     "published_at": "2026-12-30T15:53:15.000Z",
     "link": "https://www.adrenaline.com.br/games/gift-cards-nintendo-e-xbox-com-10-de-desconto-na-nuuvem-por-tempo-limitado",
     "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/gift-card-nintendo-xbox-640x400.webp",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3251,44 +3294,6 @@
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
-  },
-  {
-    "id": 10126,
-    "title": "Os maiores sucessos de 2026 nos cinemas",
-    "excerpt": "Hollywood desfrutou de um sensacional ano de 2026, graças à chegada de vários blockbusters que conseguiram ultrapassar a barreira dos mil milhões de dólares arrecadados nas bilheteiras.",
-    "source": "Eurogamer PT",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-30T10:01:10.000Z",
-    "link": "https://www.eurogamer.pt/os-maiores-sucessos-de-2026-nos-cinemas",
-    "image": "https://assetsio.gnwcdn.com/Captura-de-ecra%CC%83-2026-04-15%2C-a%CC%80s-13.14.39.png?width=690&quality=85&format=jpg&auto=webp",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10127,
-    "title": "AI Limit terá DLC 2, nova plataforma e atualização gratuita em 2027",
-    "excerpt": "Soulslike terá um novo DLC à pedido dos fãs",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T09:56:56.000Z",
-    "link": "https://meups.com.br/noticias/ai-limit-tera-dlc-2-nova-plataforma-e-mais",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/AI-LIMIT-DESTACADA.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/games/ai-limit-tera-segunda-dlc-nova-plataforma-e-atualizacao-gratis-em-2027"
-      },
-      {
-        "source": "PSX Brasil",
-        "url": "https://psxbrasil.com.br/ai-limit-recebe-dlc-e-atualizacao-em-2027"
-      }
-    ]
   },
   {
     "category": "Games",
