@@ -1,5 +1,33 @@
 [
   {
+    "id": 11884,
+    "title": "Novo lote do Gigaleak revela suposta lista interna da Nintendo",
+    "excerpt": "Um novo lote de dados atribuído ao Gigaleak da Nintendo teria exposto documentos internos produzidos entre 2015 e 2017, incluindo uma lista de hackers e desenvolvedores de homebrew.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-02T17:25:02.000Z",
+    "link": "https://criticalhits.com.br/games/novo-lote-do-gigaleak-revela-suposta-lista-interna-da-nintendo",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/novo-lote-do-gigaleak-revela-suposta-lista-interna-da-nintendo-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11885,
+    "title": "Meccha Chameleon vende mais de 22 milhões de cópias em menos de sete meses",
+    "excerpt": "A LEMORION quer levar o esconde-esconde a mais plataformas e já desenvolve outro multiplayer competitivo.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-02T17:22:18.000Z",
+    "link": "https://www.gamevicio.com/noticias/2027/01/meccha-chameleon-22-milhoes-copias-novo-jogo-competitivo",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/meccha-chameleon-lemorion.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11875,
     "title": "Novo trailer de Second Stone mostra as suas inspirações",
     "excerpt": "A publisher Headup e a desenvolvedora Skyward Entertainment divulgaram um novo trailer de Second Stone que mostra as suas inspirações em jogos como Alundra e Castlevania: Symphony of the Night.",
@@ -63,7 +91,7 @@
     "excerpt": "A adaptação live-action de Killer Peter está em produção, e o ator Kang Song deve interpretar o protagonista.",
     "source": "Critical Hits",
     "source_br": true,
-    "category": "Animes",
+    "category": "Séries",
     "published_at": "2027-01-02T16:38:35.000Z",
     "link": "https://criticalhits.com.br/anime/killer-peter-deve-virar-serie-live-action-com-kang-song",
     "image": "https://vexgamenews.com.br/og/11874.jpg",
@@ -352,21 +380,6 @@
     "has_gallery": false
   },
   {
-    "id": 11881,
-    "title": "Tides of Annihilation terá em janeiro um anúncio sobre a data de lançamento",
-    "excerpt": "Quase dois anos após a apresentação, a estreia em 2027 segue sem confirmação do estúdio.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Lançamentos",
-    "published_at": "2027-01-02T11:33:07.000Z",
-    "link": "https://www.gamevicio.com/noticias/2027/01/tides-of-annihilation-anuncio-data-lancamento-janeiro",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/tides-of-annihilation-eclipse-glow-485311.webp",
-    "has_body": true,
-    "video_id": "FEUjBGWiUa4",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 11768,
     "title": "Kojima detalha a próxima etapa de OD e os planos para Physint",
     "excerpt": "Ainda faltam algumas gravações para o novo jogo de terror do estúdio.",
@@ -636,21 +649,6 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/virtual-love-ganha-primeiro-trailer-com-lee-min-ho-e-park-gyu-young",
     "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/virtual-love-ganha-primeiro-trailer-com-lee-min-ho-e-park-gyu-young-featured.webp",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 11883,
-    "title": "Zenless Zone Zero 3.5 chega em 13 de janeiro com duas novas agentes de classe S",
-    "excerpt": "A repórter Hugie Hermond só estreia na segunda metade da atualização.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2027-01-01T20:45:34.000Z",
-    "link": "https://www.gamevicio.com/noticias/2027/01/zenless-zone-zero-3-5-13-janeiro",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/zenless-35-cecilia.webp",
-    "has_body": true,
-    "video_id": "M2vNqmd_R_Q",
     "has_summary": true,
     "has_gallery": false
   },
