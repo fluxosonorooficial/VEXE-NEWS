@@ -2414,7 +2414,7 @@ function openArticle(id){
     <a class="btn" href="${esc(a.link)}" target="_blank" rel="noopener">Abrir matéria original (${esc(a.source==='VEXGAME NEWS'&&originalSourceName(a.link)?originalSourceName(a.link):a.source)}) ↗</a>
     ${readAlsoHtml(a)}<button class="btn ghost" onclick="closeModal('reader')">← Voltar</button>`;
   document.getElementById('reader').classList.add('open');
-  try{ history.pushState({reader:id}, '', articleUrl(id)); }catch(e){}
+  try{ history.pushState({reader:id}, '', articleUrl(id)); }catch(e){} var _seoTitle=a.title+': VEXGAME NEWS'; if(document.title!==_seoTitle){ document.title=_seoTitle; if(window.gtag) gtag('event','page_view',{page_title:_seoTitle,page_location:articleUrl(id),page_path:'/noticia/'+id+'/'}); }
 }
 
 /* ===== NOVAS FEATURES ===== */
@@ -2898,7 +2898,7 @@ function openVideo(vid){
   document.getElementById('player').classList.add('open');
 }
 function openAbout(){ document.getElementById('about').classList.add('open'); }
-function closeModal(id){document.getElementById(id).classList.remove('open');if(id==='player')document.getElementById('player-content').innerHTML='';if(id==='reader'){ try{ history.replaceState(null, '', SITE_URL + '/'); }catch(e){} }}
+function closeModal(id){ if(id==='reader'&&document.title!=='VEXGAME NEWS: Notícias de games'){ document.title='VEXGAME NEWS: Notícias de games'; if(window.gtag) gtag('event','page_view',{page_title:document.title,page_location:location.origin+'/',page_path:'/'}); }document.getElementById(id).classList.remove('open');if(id==='player')document.getElementById('player-content').innerHTML='';if(id==='reader'){ try{ history.replaceState(null, '', SITE_URL + '/'); }catch(e){} }}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal('reader');closeModal('player');closeModal('about');closeGame();}else if(!document.getElementById('reader').classList.contains('open') && !document.getElementById('player').classList.contains('open') && !document.getElementById('about').classList.contains('open')){if(e.key==='ArrowLeft')carGo(carIdx-1,true);if(e.key==='ArrowRight')carGo(carIdx+1,true);}});
 document.getElementById('reader').addEventListener('click',e=>{if(e.target.id==='reader')closeModal('reader')});
 document.getElementById('player').addEventListener('click',e=>{if(e.target.id==='player')closeModal('player')});
@@ -3351,13 +3351,13 @@ render();
 renderTga();
 // Link direto para uma matéria: https://vexgamenews.com.br/?noticia=<id>
 // (é o link que os botões de compartilhar usam). Abre a matéria na hora.
-window.addEventListener('popstate', function(){ const r=document.getElementById('reader'); if(r && r.classList.contains('open')){ r.classList.remove('open'); } });
+window.addEventListener('popstate', function(){ const r=document.getElementById('reader'); if(r && r.classList.contains('open')){ r.classList.remove('open'); } if(document.title!=='VEXGAME NEWS: Notícias de games'){ document.title='VEXGAME NEWS: Notícias de games'; if(window.gtag) gtag('event','page_view',{page_title:document.title,page_location:location.origin+'/',page_path:'/'}); } });
 (function(){ try{ const q = new URLSearchParams(location.search); const id = parseInt(q.get('noticia') || '', 10); if(id && ARTICLES.some(a=>a.id===id)){ try{ history.replaceState(null,'',SITE_URL+'/'); }catch(e){} openArticle(id); } /* Link direto #promocoes (letreiro aberto em aba nova): abre Promoções, com prioridade sobre ?aba=. Sem link direto, abrir/atualizar cai no Início (a aba não é guardada). */ const aba=(location.hash==='#promocoes'?'deals':q.get('aba'))||''; if(['videos','vexyt','nostalgia','galerias','deals','rel','reviews','tga'].includes(aba)) showTab(aba); const rid = q.get('lancamento') || ''; if(rid && REL.some(g=>g.id===rid)){ showTab('rel'); openRel(rid); } const pid = q.get('promocao') || ''; if(pid){ showTab('deals'); setTimeout(function(){ const el = document.querySelector('[data-deal="'+pid+'"]'); if(el){ el.scrollIntoView({behavior:'smooth', block:'center'}); el.classList.add('flash'); setTimeout(function(){ el.classList.remove('flash'); }, 3000); } }, 300); } }catch(e){} })();
 </script>
 <script>
   if ('serviceWorker' in navigator) { var hadController=!!navigator.serviceWorker.controller; var swReloaded=false; navigator.serviceWorker.addEventListener('controllerchange',function(){ if(hadController&&!swReloaded){swReloaded=true;location.reload();} });
     window.addEventListener('load', function () {
-      navigator.serviceWorker.register('/sw.js?v=51',{updateViaCache:'none'})
+      navigator.serviceWorker.register('/sw.js?v=52',{updateViaCache:'none'})
         .then(function (reg) { reg.update(); console.log('[VEXGAME] Service Worker registrado:', reg.scope); })
         .catch(function (err) { console.warn('[VEXGAME] Falha ao registrar Service Worker:', err); });
     });
