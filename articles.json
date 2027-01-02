@@ -1,5 +1,19 @@
 [
   {
+    "id": 11843,
+    "title": "Demissões na indústria de games sobem 51% e chegam a 13.924 em 2026",
+    "excerpt": "Amir Satvat, fundador da ASGC, prevê 20 mil cortes em 2027.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-02T14:35:17.000Z",
+    "link": "https://www.gamevicio.com/noticias/2027/01/demissoes-industria-games-2026",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/amir-satvat-gamescom-dev-2026.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11808,
     "title": "Battlestate adia medidas contra SPT e promete suporte oficial a mods em Tarkov",
     "excerpt": "A Battlestate Games vai adiar as medidas legais contra o SPT, projeto que permite jogar Escape from Tarkov em uma experiência modificada para um jogador.",
@@ -178,21 +192,6 @@
     "link": "https://criticalhits.com.br/anime/5-projetos-do-studio-ghibli-podem-virar-sets-de-lego-em-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/5-projetos-de-studio-ghibli-podem-virar-sets-de-lego-em-2027-6.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 11834,
-    "title": "Tides of Annihilation terá em janeiro um anúncio sobre a data de lançamento",
-    "excerpt": "Quase dois anos após a apresentação, a estreia em 2027 segue sem confirmação do estúdio.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Lançamentos",
-    "published_at": "2027-01-02T11:33:07.000Z",
-    "link": "https://www.gamevicio.com/noticias/2027/01/tides-of-annihilation-anuncio-data-lancamento-janeiro",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/tides-of-annihilation-eclipse-glow-485311.webp",
-    "has_body": true,
-    "video_id": "FEUjBGWiUa4",
     "has_summary": true,
     "has_gallery": false
   },
@@ -466,21 +465,6 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/virtual-love-ganha-primeiro-trailer-com-lee-min-ho-e-park-gyu-young",
     "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/virtual-love-ganha-primeiro-trailer-com-lee-min-ho-e-park-gyu-young-featured.webp",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 11836,
-    "title": "Zenless Zone Zero 3.5 chega em 13 de janeiro com duas novas agentes de classe S",
-    "excerpt": "A repórter Hugie Hermond só estreia na segunda metade da atualização.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2027-01-01T20:45:34.000Z",
-    "link": "https://www.gamevicio.com/noticias/2027/01/zenless-zone-zero-3-5-13-janeiro",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/zenless-35-cecilia.webp",
-    "has_body": true,
-    "video_id": "M2vNqmd_R_Q",
     "has_summary": true,
     "has_gallery": false
   },
@@ -978,20 +962,6 @@
     "has_gallery": false
   },
   {
-    "id": 11842,
-    "title": "Jogos da Capcom em oferta na Nuuvem; até 88% de desconto",
-    "excerpt": "",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2027-01-01T12:00:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-ate-88-de-desconto-4",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 11257,
     "title": "Overclock do Switch 2 roda GTA IV em 1440p e Demon’s Souls a 60 FPS",
     "excerpt": "Uma ferramenta de modificação permite elevar o desempenho do Nintendo Switch 2 e rodar jogos de PC e de PlayStation 3 no console.",
@@ -1225,6 +1195,21 @@
         "url": "https://criticalhits.com.br/games/diretor-da-remedy-indica-que-sam-lake-trabalha-em-novo-alan-wake"
       }
     ]
+  },
+  {
+    "id": 11853,
+    "title": "10 melhores jogos lançados em 2026",
+    "excerpt": "10 melhores jogos lançados em 2026 O ano de 2026 foi repleto de bons jogos, que elevaram a barra do mercado e até consolidaram a atual geração, algo que demorou longos anos, mas que finalmente aconteceu.",
+    "source": "Canaltech",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2026-12-31T22:57:00.000Z",
+    "link": "https://canaltech.com.br/games/melhores-jogos-lancados-2026",
+    "image": "https://tl.ctcdn.com.br/zeHz9Ms3MuknA8eIsyyRSpzCREE=/1200x675/smart/filters:format(webp):quality(85)/03db0e18-dfe5-4dc3-b052-d8808c9270a0.jpg",
+    "has_body": true,
+    "video_id": "ZRgOG0Phue8",
+    "has_summary": true,
+    "has_gallery": false
   },
   {
     "id": 10988,
