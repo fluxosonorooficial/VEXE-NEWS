@@ -1,5 +1,19 @@
 [
   {
+    "id": 11645,
+    "title": "The Thaumaturge cai para R$ 10,19 na Steam com 90% de desconto",
+    "excerpt": "The Thaumaturge está com 90% de desconto na Steam e sai por R$ 10,19 até 4 de janeiro. O preço normal do RPG é R$ 101,99, então a oferta reduz o valor em R$ 91,80.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2027-01-02T06:19:02.000Z",
+    "link": "https://criticalhits.com.br/ofertas/the-thaumaturge-cai-para-r-1019-na-steam-com-90-de-desconto",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/the-thaumaturge-cai-para-r-1019-na-steam-com-90-de-desconto-2.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11479,
     "title": "BLACKBELL libera demo grátis com modo The Spire na Steam",
     "excerpt": "A demo grátis de BLACKBELL já permite testar The Spire, modo de combate em torre que coloca a montagem da equipe no centro da estratégia.",
@@ -156,6 +170,21 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/virtual-love-ganha-primeiro-trailer-com-lee-min-ho-e-park-gyu-young",
     "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/virtual-love-ganha-primeiro-trailer-com-lee-min-ho-e-park-gyu-young-featured.webp",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11647,
+    "title": "Zenless Zone Zero 3.5 chega em 13 de janeiro com duas novas agentes de classe S",
+    "excerpt": "A repórter Hugie Hermond só estreia na segunda metade da atualização.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-01T20:45:34.000Z",
+    "link": "https://www.gamevicio.com/noticias/2027/01/zenless-zone-zero-3-5-13-janeiro",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/zenless-35-cecilia.webp",
+    "has_body": true,
+    "video_id": "M2vNqmd_R_Q",
     "has_summary": true,
     "has_gallery": false
   },
@@ -470,6 +499,20 @@
     "has_gallery": false
   },
   {
+    "id": 11649,
+    "title": "Spyro nem sempre foi roxo: Insomniac testou mais de uma dúzia de cores antes de encontrar a definitiva",
+    "excerpt": "Existem personagens de videogames que ficam gravados em nossa memória por causa de sua imagem icônica",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-01T15:03:21.000Z",
+    "link": "https://br.ign.com/spyro-a-realm-beyond/158863/spyro-nem-sempre-foi-roxo-insomniac-testou-mais-de-uma-duzia-de-cores-antes-de-encontrar-a-definitiv",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/blob_jt13.png",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11295,
     "title": "Ofertas da Steam: veja 15 jogos por menos de R$ 60",
     "excerpt": "A oferta de Fim de Ano da Steam traz diversos jogos com descontos de até 90%; confira",
@@ -635,6 +678,20 @@
     "link": "https://br.ign.com/gallery/158842/messages-shared-between-openais-rogue-ai-agents",
     "image": "https://sm.ign.com/ign_br/gallery/m/messages-s/messages-shared-between-openais-rogue-ai-agents_duzp.jpg",
     "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11654,
+    "title": "Jogos da Capcom em oferta na Nuuvem; até 88% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2027-01-01T12:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-ate-88-de-desconto-4",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -874,21 +931,6 @@
     ]
   },
   {
-    "id": 11642,
-    "title": "10 melhores jogos lançados em 2026",
-    "excerpt": "10 melhores jogos lançados em 2026 O ano de 2026 foi repleto de bons jogos, que elevaram a barra do mercado e até consolidaram a atual geração, algo que demorou longos anos, mas que finalmente aconteceu.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-31T22:57:00.000Z",
-    "link": "https://canaltech.com.br/games/melhores-jogos-lancados-2026",
-    "image": "https://tl.ctcdn.com.br/zeHz9Ms3MuknA8eIsyyRSpzCREE=/1200x675/smart/filters:format(webp):quality(85)/03db0e18-dfe5-4dc3-b052-d8808c9270a0.jpg",
-    "has_body": true,
-    "video_id": "ZRgOG0Phue8",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 10988,
     "title": "Nova série de Arquivo X leva investigação paranormal a Chicago em 2027",
     "excerpt": "A nova série de Arquivo X, liderada pelo cineasta Ryan Coogler, deve transferir a investigação de fenômenos inexplicáveis para Chicago.",
@@ -1054,20 +1096,6 @@
     "published_at": "2026-12-31T20:10:29.000Z",
     "link": "https://meups.com.br/noticias/the-finals-recebe-atualizacao-fim-ano",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/THE-FINALS-FIM-DE-ANO.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 11644,
-    "title": "Jogos de Corrida para PlayStation em oferta; até 90% de desconto",
-    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-31T20:00:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-corrida-para-playstation-em-oferta-ate-90-de-desconto-2",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/05/Forza-Horizon-5-ultrapassa-marca-de-30-milhoes-de-jogadores-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3357,41 +3385,6 @@
     "source_br": false,
     "title": "Vingadores: Doutor Destino ganha comentário dos irmãos Russo no cinema dos EUA, Canadá e Porto Rico em 1º de janeiro de 2027",
     "has_gallery": false
-  },
-  {
-    "id": 9858,
-    "title": "Vazamento aponta set LEGO de Blastoise para 2027",
-    "excerpt": "Um novo set LEGO de Blastoise pode chegar em 2027, segundo uma publicação de Brick Tap no X. A informação ainda não foi confirmada oficialmente, mas indica que o Pokémon receberia sua primeira versão vendida como.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T22:10:19.000Z",
-    "link": "https://criticalhits.com.br/games/vazamento-aponta-set-lego-de-blastoise-para-2027",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vazamento-aponta-set-lego-de-blastoise-para-2027-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9852,
-    "title": "Warren Spector assume “70% da culpa” pelos problemas no desenvolvimento de System Shock 3",
-    "excerpt": "A equipe da OtherSide Entertainment escreveu 23 versões da história do jogo.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-29T22:02:32.000Z",
-    "link": "https://www.gamevicio.com/noticias/2026/12/warren-spector-culpa-problemas-system-shock-3",
-    "image": "https://i.ytimg.com/vi/HVTYY8QWdY8/maxresdefault.jpg",
-    "has_body": true,
-    "video_id": "HVTYY8QWdY8",
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Critical Hits",
-        "url": "https://criticalhits.com.br/games/warren-spector-assume-70-da-culpa-pelos-problemas-de-system-shock-3"
-      }
-    ]
   },
   {
     "category": "Games",
