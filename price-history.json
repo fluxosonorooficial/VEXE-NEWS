@@ -1,7 +1,7 @@
 {
  "Steam|dyinglight2stayhumanreloadededition": {
   "lowest": 24.9,
-  "rounds": 565,
+  "rounds": 566,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
@@ -13,7 +13,7 @@
  },
  "Steam|assassinscreedvalhalla": {
   "lowest": 19.99,
-  "rounds": 565,
+  "rounds": 566,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
@@ -73,13 +73,13 @@
  },
  "Steam|arksurvivalascended": {
   "lowest": 55,
-  "rounds": 559,
+  "rounds": 560,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
  "Steam|residentevil4": {
   "lowest": 42.25,
-  "rounds": 565,
+  "rounds": 566,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
@@ -109,7 +109,7 @@
  },
  "Steam|cyberpunk2077": {
   "lowest": 59.97,
-  "rounds": 466,
+  "rounds": 467,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
@@ -127,7 +127,7 @@
  },
  "Steam|easportsfc27": {
   "lowest": 119.6,
-  "rounds": 508,
+  "rounds": 509,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
@@ -139,7 +139,7 @@
  },
  "Steam|reddeadredemption": {
   "lowest": 99.8,
-  "rounds": 562,
+  "rounds": 563,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
@@ -181,7 +181,7 @@
  },
  "Steam|deadbydaylight": {
   "lowest": 27.99,
-  "rounds": 453,
+  "rounds": 454,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
@@ -193,49 +193,49 @@
  },
  "Nuuvem|suicidesquadkillthejusticeleague": {
   "lowest": 12.51,
-  "rounds": 565,
+  "rounds": 566,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
  "Nuuvem|mortalkombat11": {
   "lowest": 11.49,
-  "rounds": 565,
+  "rounds": 566,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
  "Nuuvem|legodcsupervillainsdeluxeedition": {
   "lowest": 12.74,
-  "rounds": 565,
+  "rounds": 566,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
  "Nuuvem|suicidesquadkillthejusticeleaguedeluxeedition": {
   "lowest": 19.99,
-  "rounds": 565,
+  "rounds": 566,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
  "Nuuvem|legobatman3beyondgothampremiumedition": {
   "lowest": 11.19,
-  "rounds": 565,
+  "rounds": 566,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
  "Nuuvem|legodcsupervillains": {
   "lowest": 12.59,
-  "rounds": 565,
+  "rounds": 566,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
  "Nuuvem|legobatmantrilogy": {
   "lowest": 20,
-  "rounds": 565,
+  "rounds": 566,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
  "Nuuvem|batmanarkhamcollection": {
   "lowest": 24.49,
-  "rounds": 565,
+  "rounds": 566,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
@@ -324,64 +324,64 @@
   "newLow": false
  },
  "Instant Gaming|sidmeierscivilizationviisettlersedition": {
-  "lowest": 353.79,
-  "rounds": 565,
+  "lowest": 353.11,
+  "rounds": 566,
   "firstSeen": "10/12/2026",
-  "newLow": false
+  "newLow": true
  },
  "Instant Gaming|fairytail2ultimateedition": {
-  "lowest": 390.02,
-  "rounds": 565,
+  "lowest": 389.28,
+  "rounds": 566,
   "firstSeen": "10/12/2026",
-  "newLow": false
+  "newLow": true
  },
  "Instant Gaming|easportscollegefootball27deluxeedition": {
-  "lowest": 336.28,
-  "rounds": 565,
+  "lowest": 335.64,
+  "rounds": 566,
   "firstSeen": "10/12/2026",
-  "newLow": false
+  "newLow": true
  },
  "Instant Gaming|streetfighter6ultimateedition": {
-  "lowest": 361.04,
-  "rounds": 565,
+  "lowest": 360.35,
+  "rounds": 566,
   "firstSeen": "10/12/2026",
-  "newLow": false
+  "newLow": true
  },
  "Instant Gaming|starfielddigitalpremiumedition": {
-  "lowest": 348.36,
-  "rounds": 565,
+  "lowest": 347.69,
+  "rounds": 566,
   "firstSeen": "10/12/2026",
-  "newLow": false
+  "newLow": true
  },
  "Instant Gaming|microsoftflightsimulator2024aviatoredition": {
-  "lowest": 751.72,
-  "rounds": 565,
+  "lowest": 750.29,
+  "rounds": 566,
   "firstSeen": "10/12/2026",
-  "newLow": false
+  "newLow": true
  },
  "Instant Gaming|suicidesquadkillthejusticeleaguedigitaldeluxeedition": {
-  "lowest": 344.13,
-  "rounds": 565,
+  "lowest": 343.47,
+  "rounds": 566,
   "firstSeen": "10/12/2026",
-  "newLow": false
+  "newLow": true
  },
  "Instant Gaming|skullandbonespremiumedition": {
   "lowest": 389.42,
-  "rounds": 565,
+  "rounds": 566,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
  "Instant Gaming|microsoftflightsimulator2024premiumdeluxeedition": {
   "lowest": 475.25,
-  "rounds": 564,
+  "rounds": 565,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
  "Instant Gaming|nioh3digitaldeluxeedition": {
-  "lowest": 443.76,
-  "rounds": 565,
+  "lowest": 442.92,
+  "rounds": 566,
   "firstSeen": "10/12/2026",
-  "newLow": false
+  "newLow": true
  },
  "Instant Gaming|battlefield6phantomedition": {
   "lowest": 376.67,
@@ -390,40 +390,40 @@
   "newLow": false
  },
  "Instant Gaming|diabloivdigitaldeluxeedition": {
-  "lowest": 370.7,
-  "rounds": 565,
+  "lowest": 369.99,
+  "rounds": 566,
   "firstSeen": "10/12/2026",
-  "newLow": false
+  "newLow": true
  },
  "Instant Gaming|mortalkombat1khaosreignkollection": {
-  "lowest": 339.3,
-  "rounds": 554,
+  "lowest": 338.65,
+  "rounds": 555,
   "firstSeen": "10/12/2026",
-  "newLow": false
+  "newLow": true
  },
  "Instant Gaming|indianajonesandthegreatcirclepremiumedition": {
-  "lowest": 415.38,
-  "rounds": 471,
+  "lowest": 414.59,
+  "rounds": 472,
   "firstSeen": "10/12/2026",
-  "newLow": false
+  "newLow": true
  },
  "Instant Gaming|antstreamarcadelifetimepassedition": {
-  "lowest": 379.76,
-  "rounds": 317,
+  "lowest": 379.03,
+  "rounds": 318,
   "firstSeen": "10/12/2026",
-  "newLow": false
+  "newLow": true
  },
  "Instant Gaming|marveltokonfightingsoulsdeluxeedition": {
-  "lowest": 361.64,
-  "rounds": 142,
+  "lowest": 360.95,
+  "rounds": 143,
   "firstSeen": "10/12/2026",
-  "newLow": false
+  "newLow": true
  },
  "Instant Gaming|marveltokonfightingsoulsultimateedition": {
-  "lowest": 422.63,
-  "rounds": 129,
+  "lowest": 421.82,
+  "rounds": 130,
   "firstSeen": "10/12/2026",
-  "newLow": false
+  "newLow": true
  },
  "GOG|outwarddefinitiveedition": {
   "lowest": 11.24,
@@ -439,7 +439,7 @@
  },
  "GOG|thesaboteur": {
   "lowest": 11.24,
-  "rounds": 416,
+  "rounds": 417,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
@@ -451,7 +451,7 @@
  },
  "GOG|hitmanbloodmoney": {
   "lowest": 5.59,
-  "rounds": 295,
+  "rounds": 296,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
@@ -475,37 +475,37 @@
  },
  "GOG|tombraiderunderworld": {
   "lowest": 5.59,
-  "rounds": 500,
+  "rounds": 501,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
  "GOG|tombraideranniversary": {
   "lowest": 5.59,
-  "rounds": 439,
+  "rounds": 440,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
  "GOG|tombraiderlegend": {
   "lowest": 5.59,
-  "rounds": 430,
+  "rounds": 431,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
  "GOG|thewitcher2assassinsofkingsenhancededition": {
   "lowest": 16.89,
-  "rounds": 562,
+  "rounds": 563,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
  "GOG|thewitcherenhancededition": {
   "lowest": 8.42,
-  "rounds": 559,
+  "rounds": 560,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
  "GOG|tombraidergoty": {
   "lowest": 16.89,
-  "rounds": 232,
+  "rounds": 233,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
@@ -541,7 +541,7 @@
  },
  "GOG|chainedechoes": {
   "lowest": 28.18,
-  "rounds": 110,
+  "rounds": 111,
   "firstSeen": "10/12/2026",
   "newLow": false
  },
@@ -679,13 +679,13 @@
  },
  "GOG|sleepingdogsdefinitiveedition": {
   "lowest": 16.89,
-  "rounds": 492,
+  "rounds": 493,
   "firstSeen": "12/12/2026",
   "newLow": false
  },
  "GOG|madmax": {
   "lowest": 16.89,
-  "rounds": 388,
+  "rounds": 389,
   "firstSeen": "12/12/2026",
   "newLow": false
  },
@@ -697,7 +697,7 @@
  },
  "GOG|dungeonkeepergold": {
   "lowest": 5.59,
-  "rounds": 439,
+  "rounds": 440,
   "firstSeen": "12/12/2026",
   "newLow": false
  },
@@ -709,13 +709,13 @@
  },
  "GOG|theelderscrollsvskyrimspecialedition": {
   "lowest": 45.13,
-  "rounds": 521,
+  "rounds": 522,
   "firstSeen": "12/12/2026",
   "newLow": false
  },
  "GOG|doom": {
   "lowest": 22.54,
-  "rounds": 236,
+  "rounds": 237,
   "firstSeen": "12/12/2026",
   "newLow": false
  },
@@ -733,7 +733,7 @@
  },
  "GOG|simcity3000unlimited": {
   "lowest": 11.24,
-  "rounds": 473,
+  "rounds": 474,
   "firstSeen": "12/12/2026",
   "newLow": false
  },
@@ -769,7 +769,7 @@
  },
  "GOG|rayman3hoodlumhavoc": {
   "lowest": 7.85,
-  "rounds": 216,
+  "rounds": 217,
   "firstSeen": "12/12/2026",
   "newLow": false
  },
@@ -841,7 +841,7 @@
  },
  "Xbox|finalfantasyviirebirth": {
   "lowest": 42.73,
-  "rounds": 498,
+  "rounds": 499,
   "firstSeen": "12/12/2026",
   "newLow": false
  },
@@ -1021,7 +1021,7 @@
  },
  "Nintendo|farmtycoon": {
   "lowest": 11.99,
-  "rounds": 561,
+  "rounds": 562,
   "firstSeen": "12/12/2026",
   "newLow": false
  },
@@ -1146,10 +1146,10 @@
   "newLow": false
  },
  "Instant Gaming|nba2k26superstaredition": {
-  "lowest": 392.44,
-  "rounds": 98,
+  "lowest": 391.69,
+  "rounds": 99,
   "firstSeen": "12/12/2026",
-  "newLow": false
+  "newLow": true
  },
  "Instant Gaming|attackontitan3aot3digitaldeluxeedition": {
   "lowest": 365.89,
@@ -1183,7 +1183,7 @@
  },
  "GOG|planetoflana": {
   "lowest": 11.24,
-  "rounds": 59,
+  "rounds": 60,
   "firstSeen": "12/12/2026",
   "newLow": false
  },
@@ -1279,7 +1279,7 @@
  },
  "Xbox|edicaoultimatedoeasportsfc27paraxboxoneexboxseriesxs": {
   "lowest": 199.6,
-  "rounds": 493,
+  "rounds": 494,
   "firstSeen": "12/12/2026",
   "newLow": false
  },
@@ -1291,7 +1291,7 @@
  },
  "Xbox|edicaostandarddoeasportsfc27paraxboxonexboxseriesxs": {
   "lowest": 139.6,
-  "rounds": 391,
+  "rounds": 392,
   "firstSeen": "12/12/2026",
   "newLow": false
  },
@@ -1489,7 +1489,7 @@
  },
  "Nuuvem|dyinglight2stayhumanreloadededition": {
   "lowest": 22.4,
-  "rounds": 542,
+  "rounds": 543,
   "firstSeen": "12/12/2026",
   "newLow": false
  },
@@ -1549,7 +1549,7 @@
  },
  "GOG|sidmeiersalphacentauriplanetarypack": {
   "lowest": 5.59,
-  "rounds": 126,
+  "rounds": 127,
   "firstSeen": "12/12/2026",
   "newLow": false
  },
@@ -1657,7 +1657,7 @@
  },
  "Nintendo|cattails": {
   "lowest": 11.99,
-  "rounds": 293,
+  "rounds": 294,
   "firstSeen": "13/12/2026",
   "newLow": false
  },
@@ -1687,7 +1687,7 @@
  },
  "Steam|icarus": {
   "lowest": 10.99,
-  "rounds": 495,
+  "rounds": 496,
   "firstSeen": "14/12/2026",
   "newLow": false
  },
@@ -1723,7 +1723,7 @@
  },
  "Xbox|dyinglight2stayhumanreloadededition": {
   "lowest": 26.49,
-  "rounds": 541,
+  "rounds": 542,
   "firstSeen": "14/12/2026",
   "newLow": false
  },
@@ -1867,31 +1867,31 @@
  },
  "Xbox|hogwartslegacyedicaodigitaldeluxe": {
   "lowest": 34.99,
-  "rounds": 478,
+  "rounds": 479,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
  "Xbox|fallout76": {
   "lowest": 39.99,
-  "rounds": 478,
+  "rounds": 479,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
  "Xbox|reddeadredemption2": {
   "lowest": 74.97,
-  "rounds": 478,
+  "rounds": 479,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
  "Xbox|borderlands4": {
   "lowest": 125.36,
-  "rounds": 478,
+  "rounds": 479,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
  "Xbox|grandtheftautoiv": {
   "lowest": 27.65,
-  "rounds": 361,
+  "rounds": 362,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
@@ -1903,13 +1903,13 @@
  },
  "Nintendo|blasphemous": {
   "lowest": 13.39,
-  "rounds": 478,
+  "rounds": 479,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
  "Instant Gaming|tomclancysrainbowsixsiegeultimateedition": {
   "lowest": 326.91,
-  "rounds": 477,
+  "rounds": 478,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
@@ -1921,13 +1921,13 @@
  },
  "Xbox|nba2k27edicaostandard": {
   "lowest": 139.6,
-  "rounds": 141,
+  "rounds": 142,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
  "Xbox|easportscollegefootball27": {
   "lowest": 139.6,
-  "rounds": 48,
+  "rounds": 49,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
@@ -1939,13 +1939,13 @@
  },
  "Nintendo|monsterharvest": {
   "lowest": 11.99,
-  "rounds": 468,
+  "rounds": 469,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
  "Nintendo|alexkiddinmiracleworlddx": {
   "lowest": 11.99,
-  "rounds": 468,
+  "rounds": 469,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
@@ -1957,7 +1957,7 @@
  },
  "Steam|eurotrucksimulator2": {
   "lowest": 16.74,
-  "rounds": 467,
+  "rounds": 468,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
@@ -1969,25 +1969,25 @@
  },
  "Steam|nba2k27": {
   "lowest": 139.6,
-  "rounds": 467,
+  "rounds": 468,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
  "Steam|reddeadredemption2": {
   "lowest": 74.97,
-  "rounds": 466,
+  "rounds": 467,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
  "Steam|blackdesert": {
   "lowest": 5.23,
-  "rounds": 367,
+  "rounds": 368,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
  "GOG|divinedivinity": {
   "lowest": 5.03,
-  "rounds": 341,
+  "rounds": 342,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
@@ -2005,7 +2005,7 @@
  },
  "Steam|sekiroshadowsdietwicegotyedition": {
   "lowest": 137,
-  "rounds": 261,
+  "rounds": 262,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
@@ -2017,13 +2017,13 @@
  },
  "Instant Gaming|microsoftflightsimulator2024deluxeedition": {
   "lowest": 376.74,
-  "rounds": 465,
+  "rounds": 466,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
  "GOG|divinity2developerscut": {
   "lowest": 11.24,
-  "rounds": 343,
+  "rounds": 344,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
@@ -2041,7 +2041,7 @@
  },
  "Steam|seaofthieves2026edition": {
   "lowest": 27.49,
-  "rounds": 464,
+  "rounds": 465,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
@@ -2053,13 +2053,13 @@
  },
  "Steam|godofwar": {
   "lowest": 79.96,
-  "rounds": 461,
+  "rounds": 462,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
  "Steam|thelastofuspartei": {
   "lowest": 124.95,
-  "rounds": 152,
+  "rounds": 153,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
@@ -2071,13 +2071,13 @@
  },
  "Steam|silenthill2": {
   "lowest": 79.9,
-  "rounds": 430,
+  "rounds": 431,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
  "Steam|kingdomcomedeliveranceii": {
   "lowest": 89.7,
-  "rounds": 460,
+  "rounds": 461,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
@@ -2089,7 +2089,7 @@
  },
  "Steam|ghostoftsushimadirectorscut": {
   "lowest": 124.95,
-  "rounds": 212,
+  "rounds": 213,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
@@ -2107,25 +2107,25 @@
  },
  "Steam|marvelsspidermanremastered": {
   "lowest": 99.96,
-  "rounds": 461,
+  "rounds": 462,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
  "Steam|readyornot": {
   "lowest": 52.79,
-  "rounds": 422,
+  "rounds": 423,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
  "Steam|ittakestwo": {
   "lowest": 39.8,
-  "rounds": 460,
+  "rounds": 461,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
  "Steam|warhammer40000spacemarine2": {
   "lowest": 47.97,
-  "rounds": 459,
+  "rounds": 460,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
@@ -2143,13 +2143,13 @@
  },
  "Steam|forzahorizon5": {
   "lowest": 99.6,
-  "rounds": 459,
+  "rounds": 460,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
  "Steam|sonsoftheforest": {
   "lowest": 24.02,
-  "rounds": 458,
+  "rounds": 459,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
@@ -2173,7 +2173,7 @@
  },
  "Steam|hogwartslegacy": {
   "lowest": 24.99,
-  "rounds": 456,
+  "rounds": 457,
   "firstSeen": "17/12/2026",
   "newLow": false
  },
@@ -2215,7 +2215,7 @@
  },
  "Steam|theelderscrollsvskyrimspecialedition": {
   "lowest": 29.8,
-  "rounds": 334,
+  "rounds": 335,
   "firstSeen": "18/12/2026",
   "newLow": false
  },
@@ -2257,7 +2257,7 @@
  },
  "Steam|daysgone": {
   "lowest": 65.83,
-  "rounds": 220,
+  "rounds": 221,
   "firstSeen": "19/12/2026",
   "newLow": false
  },
@@ -2269,7 +2269,7 @@
  },
  "PlayStation|masseffectlegendaryedition": {
   "lowest": 29.89,
-  "rounds": 392,
+  "rounds": 393,
   "firstSeen": "20/12/2026",
   "newLow": false
  },
@@ -2299,25 +2299,25 @@
  },
  "PlayStation|hogwartslegacyversaops5": {
   "lowest": 29.99,
-  "rounds": 354,
+  "rounds": 355,
   "firstSeen": "21/12/2026",
   "newLow": false
  },
  "PlayStation|hogwartslegacyversaops4": {
   "lowest": 24.99,
-  "rounds": 354,
+  "rounds": 355,
   "firstSeen": "21/12/2026",
   "newLow": false
  },
  "PlayStation|terramediasombrasdaguerra": {
   "lowest": 21.95,
-  "rounds": 354,
+  "rounds": 355,
   "firstSeen": "21/12/2026",
   "newLow": false
  },
  "PlayStation|mortalkombat11": {
   "lowest": 19.99,
-  "rounds": 354,
+  "rounds": 355,
   "firstSeen": "21/12/2026",
   "newLow": false
  },
@@ -2341,31 +2341,31 @@
  },
  "Nintendo|encodya": {
   "lowest": 11.99,
-  "rounds": 345,
+  "rounds": 346,
   "firstSeen": "21/12/2026",
   "newLow": false
  },
  "Nintendo|dyinglightplatinumedition": {
   "lowest": 24.9,
-  "rounds": 345,
+  "rounds": 346,
   "firstSeen": "21/12/2026",
   "newLow": false
  },
  "Nintendo|lacuna": {
   "lowest": 11.99,
-  "rounds": 345,
+  "rounds": 346,
   "firstSeen": "21/12/2026",
   "newLow": false
  },
  "Nintendo|panzerdragoonremake": {
   "lowest": 11.99,
-  "rounds": 345,
+  "rounds": 346,
   "firstSeen": "21/12/2026",
   "newLow": false
  },
  "Xbox|spaceinvadersig": {
   "lowest": 5.54,
-  "rounds": 341,
+  "rounds": 342,
   "firstSeen": "21/12/2026",
   "newLow": false
  },
@@ -2377,7 +2377,7 @@
  },
  "Steam|payday2": {
   "lowest": 2.99,
-  "rounds": 315,
+  "rounds": 316,
   "firstSeen": "21/12/2026",
   "newLow": false
  },
@@ -2401,7 +2401,7 @@
  },
  "PlayStation|deadspace": {
   "lowest": 33.89,
-  "rounds": 331,
+  "rounds": 332,
   "firstSeen": "22/12/2026",
   "newLow": false
  },
@@ -2467,7 +2467,7 @@
  },
  "Nintendo|brawlout": {
   "lowest": 11.99,
-  "rounds": 317,
+  "rounds": 318,
   "firstSeen": "22/12/2026",
   "newLow": false
  },
@@ -2521,7 +2521,7 @@
  },
  "PlayStation|dyinglight2stayhumanps4ps5": {
   "lowest": 26.49,
-  "rounds": 301,
+  "rounds": 302,
   "firstSeen": "23/12/2026",
   "newLow": false
  },
@@ -2533,13 +2533,13 @@
  },
  "PlayStation|dragonballfighterzps4ps5": {
   "lowest": 29.99,
-  "rounds": 298,
+  "rounds": 299,
   "firstSeen": "23/12/2026",
   "newLow": false
  },
  "PlayStation|battlefield2042paraps4": {
   "lowest": 29.89,
-  "rounds": 298,
+  "rounds": 299,
   "firstSeen": "23/12/2026",
   "newLow": false
  },
@@ -2575,13 +2575,13 @@
  },
  "PlayStation|legostarwarsasagaskywalkeredicaogalactica": {
   "lowest": 29.99,
-  "rounds": 241,
+  "rounds": 242,
   "firstSeen": "24/12/2026",
   "newLow": false
  },
  "PlayStation|sniperelite3": {
   "lowest": 16.99,
-  "rounds": 270,
+  "rounds": 271,
   "firstSeen": "24/12/2026",
   "newLow": false
  },
@@ -2605,19 +2605,19 @@
  },
  "Xbox|colecaolegomarvel": {
   "lowest": 34.35,
-  "rounds": 254,
+  "rounds": 255,
   "firstSeen": "24/12/2026",
   "newLow": false
  },
  "Xbox|whosyourdaddy": {
   "lowest": 12.52,
-  "rounds": 131,
+  "rounds": 132,
   "firstSeen": "24/12/2026",
   "newLow": false
  },
  "Xbox|reddeadredemption2edicaodefinitiva": {
   "lowest": 99.98,
-  "rounds": 253,
+  "rounds": 254,
   "firstSeen": "24/12/2026",
   "newLow": false
  },
@@ -2695,7 +2695,7 @@
  },
  "PlayStation|thequarryparaps4": {
   "lowest": 34.99,
-  "rounds": 229,
+  "rounds": 230,
   "firstSeen": "25/12/2026",
   "newLow": false
  },
@@ -2713,13 +2713,13 @@
  },
  "Nintendo|shing": {
   "lowest": 11.99,
-  "rounds": 226,
+  "rounds": 227,
   "firstSeen": "25/12/2026",
   "newLow": false
  },
  "Nintendo|crashdrive3": {
   "lowest": 11.99,
-  "rounds": 226,
+  "rounds": 227,
   "firstSeen": "25/12/2026",
   "newLow": false
  },
@@ -2767,19 +2767,19 @@
  },
  "Steam|duneawakening": {
   "lowest": 89.5,
-  "rounds": 42,
+  "rounds": 43,
   "firstSeen": "26/12/2026",
   "newLow": false
  },
  "PlayStation|onepieceburningblood": {
   "lowest": 24.99,
-  "rounds": 179,
+  "rounds": 180,
   "firstSeen": "27/12/2026",
   "newLow": false
  },
  "PlayStation|meltybloodtypelumina": {
   "lowest": 24.95,
-  "rounds": 178,
+  "rounds": 179,
   "firstSeen": "27/12/2026",
   "newLow": false
  },
@@ -2803,7 +2803,7 @@
  },
  "Steam|arcraiders": {
   "lowest": 84.5,
-  "rounds": 30,
+  "rounds": 31,
   "firstSeen": "28/12/2026",
   "newLow": false
  },
@@ -2815,13 +2815,13 @@
  },
  "PlayStation|marvelsmidnightsunsparaps4": {
   "lowest": 29.99,
-  "rounds": 148,
+  "rounds": 149,
   "firstSeen": "28/12/2026",
   "newLow": false
  },
  "PlayStation|mxgp2021theofficialmotocrossvideogame": {
   "lowest": 22.99,
-  "rounds": 142,
+  "rounds": 143,
   "firstSeen": "28/12/2026",
   "newLow": false
  },
@@ -2833,7 +2833,7 @@
  },
  "Xbox|ittakestwoversaodigital": {
   "lowest": 39.8,
-  "rounds": 38,
+  "rounds": 39,
   "firstSeen": "28/12/2026",
   "newLow": false
  },
@@ -2863,67 +2863,67 @@
  },
  "Nuuvem|middleearthshadowofwardefinitiveedition": {
   "lowest": 12.49,
-  "rounds": 62,
+  "rounds": 63,
   "firstSeen": "30/12/2026",
   "newLow": false
  },
  "Nuuvem|middleearthshadowofwar": {
   "lowest": 11.49,
-  "rounds": 62,
+  "rounds": 63,
   "firstSeen": "30/12/2026",
   "newLow": false
  },
  "Nuuvem|homeworldremasteredcollectionanddesertsofkharakbundle": {
   "lowest": 10.84,
-  "rounds": 62,
+  "rounds": 63,
   "firstSeen": "30/12/2026",
   "newLow": false
  },
  "Nuuvem|legomarvelsuperheroes2deluxeedition": {
   "lowest": 11.19,
-  "rounds": 62,
+  "rounds": 63,
   "firstSeen": "30/12/2026",
   "newLow": false
  },
  "Nuuvem|combodastrevas": {
   "lowest": 59.99,
-  "rounds": 62,
+  "rounds": 63,
   "firstSeen": "30/12/2026",
   "newLow": false
  },
  "Nuuvem|robocoproguecity": {
   "lowest": 14.9,
-  "rounds": 62,
+  "rounds": 63,
   "firstSeen": "30/12/2026",
   "newLow": false
  },
  "Nuuvem|marvel39smidnightsuns": {
   "lowest": 24.9,
-  "rounds": 62,
+  "rounds": 63,
   "firstSeen": "30/12/2026",
   "newLow": false
  },
  "Nuuvem|legomarvelvingadoresdeluxeedition": {
   "lowest": 11.69,
-  "rounds": 62,
+  "rounds": 63,
   "firstSeen": "30/12/2026",
   "newLow": false
  },
  "Nuuvem|thelegomovie2videogame": {
   "lowest": 11.69,
-  "rounds": 62,
+  "rounds": 63,
   "firstSeen": "30/12/2026",
   "newLow": false
  },
  "Nuuvem|legostarwarstheforceawakensdeluxeedition": {
   "lowest": 11.69,
-  "rounds": 62,
+  "rounds": 63,
   "firstSeen": "30/12/2026",
   "newLow": false
  },
  "Nuuvem|hogwartslegacy": {
   "lowest": 21.92,
-  "rounds": 62,
+  "rounds": 63,
   "firstSeen": "30/12/2026",
   "newLow": false
  },
@@ -2935,19 +2935,19 @@
  },
  "Nintendo|legodcsupervillains": {
   "lowest": 29.99,
-  "rounds": 50,
+  "rounds": 51,
   "firstSeen": "31/12/2026",
   "newLow": false
  },
  "Nintendo|legoworlds": {
   "lowest": 14.99,
-  "rounds": 50,
+  "rounds": 51,
   "firstSeen": "31/12/2026",
   "newLow": false
  },
  "Nintendo|legomarvelsuperheroes2": {
   "lowest": 22.49,
-  "rounds": 50,
+  "rounds": 51,
   "firstSeen": "31/12/2026",
   "newLow": false
  },
@@ -2965,7 +2965,7 @@
  },
  "Nintendo|hollow": {
   "lowest": 17.62,
-  "rounds": 18,
+  "rounds": 19,
   "firstSeen": "01/01/2027",
   "newLow": false
  }
