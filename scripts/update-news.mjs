@@ -493,7 +493,7 @@ const MANUAL_COVER_OVERRIDES = {
   11864: "https://vexgamenews.com.br/og/11864.jpg", // Vingadores/Wolverine EiNerd: entrou sem foto (capa da marca, og 404); og manual com a arte oficial da fonte inteira sobre fundo desfocado
   11873: "https://vexgamenews.com.br/og/11873.jpg", // Sonic/Cacau Show PSX: fonte retrato cortava cabecas das miniaturas no og gerado; og manual so com a secao Sonic inteira sobre fundo desfocado
   11874: "https://vexgamenews.com.br/og/11874.jpg?v=20270102capa", // Killer Peter Critical Hits: fonte retrato cortava o logo no og gerado; og manual com a arte inteira sobre fundo desfocado
-  11910: "https://vexgamenews.com.br/og/11910.jpg?v=20270102capa", // Caixa LEGO Star Wars: fonte retrato cortava caixa/logo; og manual com caixa/logo inteiros sobre fundo desfocado.
+  11910: "https://vexgamenews.com.br/og/11910.jpg?v=20270102capa", 11925: "https://vexgamenews.com.br/og/11925.jpg?v=20270102capa", // Caixa LEGO Star Wars: fonte retrato cortava caixa/logo; og manual com caixa/logo inteiros sobre fundo desfocado.
 };
 function manualCover(a) {
   const url = a && MANUAL_COVER_OVERRIDES[a.id];
