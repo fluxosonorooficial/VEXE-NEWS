@@ -14,6 +14,20 @@
     "has_gallery": false
   },
   {
+    "id": 11897,
+    "title": "NetEase mostra ANANTA ao vivo em 9 de janeiro",
+    "excerpt": "A NetEase Games fará uma apresentação de ANANTA ao vivo em 9 de janeiro, às 9h, no horário de Brasília.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-02T17:53:02.000Z",
+    "link": "https://criticalhits.com.br/games/netease-mostra-ananta-ao-vivo-em-9-de-janeiro",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/netease-mostra-ananta-ao-vivo-em-9-de-janeiro-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11889,
     "title": "Bandai lança boneco de Zygarde que muda entre duas formas",
     "excerpt": "A Bandai colocou à venda um boneco de Zygarde que alterna entre a Forma 50% e a Forma Completa. Chamada Pokémon Change: Zygarde, a peça pode ser encontrada no site oficial da empresa por ¥3.850, cerca de US$ 23,72.",
@@ -463,21 +477,6 @@
     "link": "https://criticalhits.com.br/anime/5-projetos-do-studio-ghibli-podem-virar-sets-de-lego-em-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/5-projetos-de-studio-ghibli-podem-virar-sets-de-lego-em-2027-6.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 11896,
-    "title": "Tides of Annihilation terá em janeiro um anúncio sobre a data de lançamento",
-    "excerpt": "Quase dois anos após a apresentação, a estreia em 2027 segue sem confirmação do estúdio.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Lançamentos",
-    "published_at": "2027-01-02T11:33:07.000Z",
-    "link": "https://www.gamevicio.com/noticias/2027/01/tides-of-annihilation-anuncio-data-lancamento-janeiro",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/tides-of-annihilation-eclipse-glow-485311.webp",
-    "has_body": true,
-    "video_id": "FEUjBGWiUa4",
     "has_summary": true,
     "has_gallery": false
   },
@@ -1244,6 +1243,20 @@
     "link": "https://br.ign.com/gallery/158842/messages-shared-between-openais-rogue-ai-agents",
     "image": "https://sm.ign.com/ign_br/gallery/m/messages-s/messages-shared-between-openais-rogue-ai-agents_duzp.jpg",
     "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11908,
+    "title": "Jogos da Capcom em oferta na Nuuvem; até 88% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2027-01-01T12:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-ate-88-de-desconto-4",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3284,26 +3297,6 @@
       {
         "source": "Eurogamer PT",
         "url": "https://www.eurogamer.pt/control-resonant-fica-melhor-na-ps5-gracas-a-qssr"
-      }
-    ]
-  },
-  {
-    "id": 10160,
-    "title": "Sonic 4: O Filme terá lindos bonecos feitos pela Jakks Pacific",
-    "excerpt": "Figures são articuladas, com certos modelos podendo ser iluminados ou emitir sons",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-30T12:32:12.000Z",
-    "link": "https://meups.com.br/noticias/sonic-4-o-filme-bonecos-jakks-pacific",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/Sonic-4-2.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "PSX Brasil",
-        "url": "https://psxbrasil.com.br/jakks-pacific-revela-figuras-de-sonic-4-o-filme"
       }
     ]
   },
