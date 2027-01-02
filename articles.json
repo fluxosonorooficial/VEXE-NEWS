@@ -1,5 +1,33 @@
 [
   {
+    "id": 11887,
+    "title": "Hot Toys revela Armored Batman de O Cavaleiro das Trevas",
+    "excerpt": "A armadura que Bruce Wayne usou para enfrentar o Superman ganhou uma versão colecionável em escala...",
+    "source": "EiNerd",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2027-01-02T17:30:00.000Z",
+    "link": "https://www.einerd.com/hot-toys-armored-batman-cavaleiro-das-trevas",
+    "image": "https://www.einerd.com/wp-content/uploads/2027/01/the-dark-knight-returns-hot-toys-kicks-off-2027-with-armored-batman-figure-based-on-frank-millers-artwork-ab231793.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11888,
+    "title": "Desenvolvedor lança Final Fantasy VII Remastered para PC e celulares",
+    "excerpt": "A remasterização amplia o campo de visão nas batalhas e corrige mais de 120 bugs.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-02T17:28:53.000Z",
+    "link": "https://www.gamevicio.com/noticias/2027/01/final-fantasy-vii-remastered-pc-celulares",
+    "image": "https://raw.githubusercontent.com/jeff-strutb/ff7/main/docs/native/shots/cinematic-original.png",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11884,
     "title": "Novo lote do Gigaleak revela suposta lista interna da Nintendo",
     "excerpt": "Um novo lote de dados atribuído ao Gigaleak da Nintendo teria exposto documentos internos produzidos entre 2015 e 2017, incluindo uma lista de hackers e desenvolvedores de homebrew.",
@@ -25,7 +53,13 @@
     "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/meccha-chameleon-lemorion.webp",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/meccha-chameleon-supera-22-milhoes-de-copias-no-ano-fiscal-de-2026"
+      }
+    ]
   },
   {
     "id": 11875,
@@ -94,7 +128,7 @@
     "category": "Séries",
     "published_at": "2027-01-02T16:38:35.000Z",
     "link": "https://criticalhits.com.br/anime/killer-peter-deve-virar-serie-live-action-com-kang-song",
-    "image": "https://vexgamenews.com.br/og/11874.jpg",
+    "image": "https://vexgamenews.com.br/og/11874.jpg?v=20270102capa",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -1489,20 +1523,6 @@
     "published_at": "2026-12-31T20:19:08.000Z",
     "link": "https://criticalhits.com.br/games/the-walking-dead-da-telltale-pode-ganhar-nova-versao-da-colecao",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/colecao-de-the-walking-dead-pode-ganhar-nova-versao-em-2027-featured.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10922,
-    "title": "Meccha Chameleon supera 22 milhões de cópias no ano fiscal de 2026",
-    "excerpt": "A Lemorion informou em seu site oficial, em 30 de dezembro, que Meccha Chameleon ultrapassou 22 milhões de cópias vendidas no ano fiscal de 2026.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-31T20:14:35.000Z",
-    "link": "https://criticalhits.com.br/games/meccha-chameleon-supera-22-milhoes-de-copias-no-ano-fiscal-de-2026",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/meccha-chameleon-supera-22-milhoes-de-copias-no-ano-fiscal-de-2026-featured.webp",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3280,20 +3300,6 @@
         "url": "https://flowgames.gg/final-fantasy-tactics-advance-ganhar-versao-hd-2d-fa"
       }
     ]
-  },
-  {
-    "id": 10166,
-    "title": "Dolphin usa Claude em correção de bug e divide comunidade",
-    "excerpt": "Uma correção simples para estados salvos colocou em debate a política de inteligência artificial do Dolphin.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T12:11:16.000Z",
-    "link": "https://criticalhits.com.br/games/dolphin-usa-claude-em-correcao-de-bug-e-divide-comunidade",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dolphin-usa-claude-em-correcao-de-bug-e-divide-comunidade-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Games",

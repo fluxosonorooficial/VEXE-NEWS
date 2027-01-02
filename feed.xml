@@ -5,14 +5,30 @@
     <link>https://vexgamenews.com.br/</link>
     <description>Notícias de games, atualizadas a cada 5 minutos — lançamentos, trailers, ofertas e reviews.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 02 Jan 2027 17:25:02 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 17:30:00 GMT</lastBuildDate>
+    <item>
+      <title>Hot Toys revela Armored Batman de O Cavaleiro das Trevas</title>
+      <link>https://vexgamenews.com.br/noticia/11887/</link>
+      <description>A armadura que Bruce Wayne usou para enfrentar o Superman ganhou uma versão colecionável em escala...</description>
+      <pubDate>Sat, 02 Jan 2027 17:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://vexgamenews.com.br/noticia/11887/</guid>
+      <media:content url="https://images.weserv.nl/?url=www.einerd.com/wp-content/uploads/2027/01/the-dark-knight-returns-hot-toys-kicks-off-2027-with-armored-batman-figure-based-on-frank-millers-artwork-ab231793.jpg&amp;w=1200&amp;h=630&amp;fit=cover&amp;output=jpg&amp;v=20261231" medium="image" />
+    </item>
+    <item>
+      <title>Desenvolvedor lança Final Fantasy VII Remastered para PC e celulares</title>
+      <link>https://vexgamenews.com.br/noticia/11888/</link>
+      <description>A remasterização amplia o campo de visão nas batalhas e corrige mais de 120 bugs.</description>
+      <pubDate>Sat, 02 Jan 2027 17:28:53 GMT</pubDate>
+      <guid isPermaLink="true">https://vexgamenews.com.br/noticia/11888/</guid>
+      <media:content url="https://images.weserv.nl/?url=raw.githubusercontent.com/jeff-strutb/ff7/main/docs/native/shots/cinematic-original.png&amp;w=1200&amp;h=630&amp;fit=cover&amp;output=jpg&amp;v=20261231" medium="image" />
+    </item>
     <item>
       <title>Novo lote do Gigaleak revela suposta lista interna da Nintendo</title>
       <link>https://vexgamenews.com.br/noticia/11884/</link>
       <description>Um novo lote de dados atribuído ao Gigaleak da Nintendo teria exposto documentos internos produzidos entre 2015 e 2017, incluindo uma lista de hackers e desenvolvedores de homebrew.</description>
       <pubDate>Sat, 02 Jan 2027 17:25:02 GMT</pubDate>
       <guid isPermaLink="true">https://vexgamenews.com.br/noticia/11884/</guid>
-      <media:content url="https://images.weserv.nl/?url=criticalhits.com.br/wp-content/uploads/2027/01/novo-lote-do-gigaleak-revela-suposta-lista-interna-da-nintendo-featured.jpg&amp;w=1200&amp;h=630&amp;fit=cover&amp;output=jpg&amp;v=20261231" medium="image" />
+      <media:content url="https://vexgamenews.com.br/og/11884.jpg?v=20261231" medium="image" />
     </item>
     <item>
       <title>Meccha Chameleon vende mais de 22 milhões de cópias em menos de sete meses</title>
@@ -20,7 +36,7 @@
       <description>A LEMORION quer levar o esconde-esconde a mais plataformas e já desenvolve outro multiplayer competitivo.</description>
       <pubDate>Sat, 02 Jan 2027 17:22:18 GMT</pubDate>
       <guid isPermaLink="true">https://vexgamenews.com.br/noticia/11885/</guid>
-      <media:content url="https://images.weserv.nl/?url=www.gamevicio.com/wp-content/uploads/2027/01/meccha-chameleon-lemorion.webp&amp;w=1200&amp;h=630&amp;fit=cover&amp;output=jpg&amp;v=20261231" medium="image" />
+      <media:content url="https://vexgamenews.com.br/og/11885.jpg?v=20261231" medium="image" />
     </item>
     <item>
       <title>Novo trailer de Second Stone mostra as suas inspirações</title>
@@ -60,7 +76,7 @@
       <description>A adaptação live-action de Killer Peter está em produção, e o ator Kang Song deve interpretar o protagonista.</description>
       <pubDate>Sat, 02 Jan 2027 16:38:35 GMT</pubDate>
       <guid isPermaLink="true">https://vexgamenews.com.br/noticia/11874/</guid>
-      <media:content url="https://vexgamenews.com.br/og/11874.jpg?v=20261231" medium="image" />
+      <media:content url="https://vexgamenews.com.br/og/11874.jpg?v=20270102capa&amp;v=20261231" medium="image" />
     </item>
     <item>
       <title>Vingadores: bastidores revelam novo visual do Wolverine</title>
@@ -821,14 +837,6 @@
       <pubDate>Thu, 31 Dec 2026 20:19:08 GMT</pubDate>
       <guid isPermaLink="true">https://vexgamenews.com.br/noticia/10936/</guid>
       <media:content url="https://vexgamenews.com.br/og/10936.jpg?v=20261231" medium="image" />
-    </item>
-    <item>
-      <title>Meccha Chameleon supera 22 milhões de cópias no ano fiscal de 2026</title>
-      <link>https://vexgamenews.com.br/noticia/10922/</link>
-      <description>A Lemorion informou em seu site oficial, em 30 de dezembro, que Meccha Chameleon ultrapassou 22 milhões de cópias vendidas no ano fiscal de 2026.</description>
-      <pubDate>Thu, 31 Dec 2026 20:14:35 GMT</pubDate>
-      <guid isPermaLink="true">https://vexgamenews.com.br/noticia/10922/</guid>
-      <media:content url="https://vexgamenews.com.br/og/10922.jpg?v=20261231" medium="image" />
     </item>
     <item>
       <title>Sony processa o governo dos Estados Unidos para receber reembolso integral das tarifas</title>
@@ -1789,14 +1797,6 @@
       <pubDate>Wed, 30 Dec 2026 12:11:29 GMT</pubDate>
       <guid isPermaLink="true">https://vexgamenews.com.br/noticia/10165/</guid>
       <media:content url="https://vexgamenews.com.br/og/10165.jpg?v=20261231" medium="image" />
-    </item>
-    <item>
-      <title>Dolphin usa Claude em correção de bug e divide comunidade</title>
-      <link>https://vexgamenews.com.br/noticia/10166/</link>
-      <description>Uma correção simples para estados salvos colocou em debate a política de inteligência artificial do Dolphin.</description>
-      <pubDate>Wed, 30 Dec 2026 12:11:16 GMT</pubDate>
-      <guid isPermaLink="true">https://vexgamenews.com.br/noticia/10166/</guid>
-      <media:content url="https://vexgamenews.com.br/og/10166.jpg?v=20261231" medium="image" />
     </item>
     <item>
       <title>Documentos do processo de GTA 6 mostram e-mails em que a Rockstar negou usar imagem de ator em Boobie Ike</title>
