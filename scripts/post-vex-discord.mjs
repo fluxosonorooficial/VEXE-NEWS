@@ -61,7 +61,7 @@ async function runNews() {
   const res = await fetch(url, {
     method: 'POST', headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
-      username: 'VEXGAME NEWS', avatar_url: 'https://vexgamenews.com.br/vex-avatar.webp',
+      username: 'VEXGAME NEWS', avatar_url: 'https://vexgamenews.com.br/mascote-vex-jornal.png',
       embeds: [{ title: String(article.title).slice(0, 256), description: String(article.excerpt || '').slice(0, 500), url: link, color: 0x8b5cf6, ...(article.image ? { image: { url: article.image } } : {}), footer: { text: 'VEXGAME NEWS - vexgamenews.com.br' } }],
     }),
   });
@@ -97,7 +97,7 @@ if (force && wanted('trailers') && process.env.DISCORD_VEX_TRAILERS_WEBHOOK) {
     const res = await fetch(process.env.DISCORD_VEX_TRAILERS_WEBHOOK, {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        username: 'VEXGAME NEWS', avatar_url: 'https://vexgamenews.com.br/vex-avatar.webp',
+        username: 'VEXGAME NEWS',
         content: `🎬 **${String(video.title).slice(0, 200)}**\n${video.link || `https://www.youtube.com/watch?v=${video.video_id}`}`,
       }),
     });
