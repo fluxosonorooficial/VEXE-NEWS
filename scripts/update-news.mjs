@@ -797,6 +797,7 @@ if (secAnime || animeTitle || /crunchyroll/.test(all)) return "Animes";
       !/netflix|hbo|streaming/.test(all)) serieTitle = false;
   if (filmeTitle && !serieTitle) {
     if (/sequência|novo jogo|gameplay/.test(all) && /não terá ligação com o filme|fala do filme/.test(t)) return "Games";
+    if (/\bpragmata\b/.test(t)) return "Games"; // PRAGMATA é jogo; filmes citados são só inspiração (02/01/2027)
     if (/filme de abertura|opening movie|filme de introdução/.test(all) && /\b(ps5|ps4|xbox|nintendo|switch|steam|pc|jogo|gameplay|demo|demonstração)\b/.test(all)) return "Games";
     return "Filmes";
   }
