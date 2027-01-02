@@ -1423,6 +1423,7 @@ const BLOCKED_AGGREGATED = [{ id: 4979, linkPart: "/diz-o-que-vais-jogar-neste-f
   { id: 11091, linkPart: "/gta-6-ja-tera-passado-os-65-milhoes-de-copias-vendidas", redirectTo: 11042 }, // duplicada agrupada da 11042 (GTA 6, 65 milhoes; Eurogamer PT ja em also_in), remover em 01/01/2027
   { id: 11097, linkPart: "/dead-island-2-avistado-para-a-nintendo-switch-2", redirectTo: 10912 }, // duplicada agrupada da 10912 (Dead Island 2 Switch 2; Eurogamer PT ja em also_in), remover em 01/01/2027
   { id: 11099, linkPart: "/kingdom-come-deliverance-ii/158920/", redirectTo: 9799 }, // duplicada agrupada da 9799 (diretor de Kingdom Come 2, RPG com IA; IGN Brasil ja em also_in), remover em 01/01/2027
+  { id: 11913, linkPart: "/noticias/2027/01/ananta-live-9-janeiro", redirectTo: 11897 }, // duplicada agrupada da 11897 (ANANTA ao vivo 9/jan; GameVicio ja em also_in da 11897 e voltou como 11913), remover em 02/01/2027
 ];
 function isBlockedAggregated(a) {
   const link = String(a?.link || "");
@@ -2598,6 +2599,10 @@ async function main() {
   // vivem no full-articles.js (montado a partir do manualById).
   manualArticles = manualArticles.map(({ body, summary, key_points, vex_opinion, gallery, ...card }) => card);
   const seenLinks = new Set(existing.map((a) => normalizeLink(a.link)));
+  // Link agrupado em also_in tambem ja foi visto: sem isto a fonte agrupada
+  // volta pelo feed com id novo (ANANTA GameVicio: agrupada na 11897 e
+  // reentrou como 11913 em 02/01/2027).
+  for (const a of existing) for (const x of a.also_in || []) if (x?.url) seenLinks.add(normalizeLink(x.url));
   for (const a of manualArticles) seenLinks.add(normalizeLink(a.link));
   let maxId = existing.reduce((m, a) => Math.max(m, a.id || 0), 0);
   maxId = manualArticles.reduce((m, a) => Math.max(m, a.id || 0), maxId);
