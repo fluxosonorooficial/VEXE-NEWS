@@ -492,7 +492,7 @@ const MANUAL_COVER_OVERRIDES = {
   11295: "https://vexgamenews.com.br/og/11295.jpg", // Ofertas Steam: banner largo da fonte cortava o texto no og gerado; og manual com a arte inteira sobre fundo desfocado
   11864: "https://vexgamenews.com.br/og/11864.jpg", // Vingadores/Wolverine EiNerd: entrou sem foto (capa da marca, og 404); og manual com a arte oficial da fonte inteira sobre fundo desfocado
   11873: "https://vexgamenews.com.br/og/11873.jpg", // Sonic/Cacau Show PSX: fonte retrato cortava cabecas das miniaturas no og gerado; og manual so com a secao Sonic inteira sobre fundo desfocado
-  11874: "https://vexgamenews.com.br/og/11874.jpg", // Killer Peter Critical Hits: fonte retrato cortava o logo no og gerado; og manual com a arte inteira sobre fundo desfocado
+  11874: "https://vexgamenews.com.br/og/11874.jpg?v=20270102capa", // Killer Peter Critical Hits: fonte retrato cortava o logo no og gerado; og manual com a arte inteira sobre fundo desfocado
 };
 function manualCover(a) {
   const url = a && MANUAL_COVER_OVERRIDES[a.id];
@@ -1874,7 +1874,7 @@ const SHARE_IMAGE_FIX = {
 function photonImage(u,w){try{const x=new URL(u);if(!/^https?:$/.test(x.protocol)||x.hostname.endsWith('.wp.com'))return '';return 'https://i0.wp.com/'+x.hostname+x.pathname+'?w='+(w||1200)}catch{return ''}} function shareOgImage(a) {
   // Capa hospedada no próprio site (og/<id>.jpg): Threads/Facebook/X
   // buscam direto do vexgamenews.com.br, sem proxy de terceiros.
-  try { if ((existsSync(join(ROOT, "og", `${a.id}.jpg`)) && capaLocalValida(readFileSync(join(ROOT, "og", `${a.id}.jpg`))))) return `${SITE_URL}/og/${a.id}.jpg`; const p2 = join(ROOT, "og", `${a.id}.png`); if (existsSync(p2) && capaLocalValida(readFileSync(p2))) return `${SITE_URL}/og/${a.id}.png`; } catch {}
+  try { if ((existsSync(join(ROOT, "og", `${a.id}.jpg`)) && capaLocalValida(readFileSync(join(ROOT, "og", `${a.id}.jpg`))))) return `${SITE_URL}/og/${a.id}.jpg${a.id==11874?"?v=20270102capa":""}`; const p2 = join(ROOT, "og", `${a.id}.png`); if (existsSync(p2) && capaLocalValida(readFileSync(p2))) return `${SITE_URL}/og/${a.id}.png`; } catch {}
 
   if (SHARE_IMAGE_FIX[a.id]) return SHARE_IMAGE_FIX[a.id];
   const raw = String(a.image || "").trim();
@@ -1899,7 +1899,7 @@ function photonImage(u,w){try{const x=new URL(u);if(!/^https?:$/.test(x.protocol
 // X/Twitter: imagem DIRETA (sem proxy com query, que o card do X
 // rejeita e mostra placeholder quebrado — visto em 13/12/2026).
 function shareTwitterImage(a) {
-  try { if ((existsSync(join(ROOT, "og", `${a.id}.jpg`)) && capaLocalValida(readFileSync(join(ROOT, "og", `${a.id}.jpg`))))) return `${SITE_URL}/og/${a.id}.jpg`; const p2 = join(ROOT, "og", `${a.id}.png`); if (existsSync(p2) && capaLocalValida(readFileSync(p2))) return `${SITE_URL}/og/${a.id}.png`; } catch {}
+  try { if ((existsSync(join(ROOT, "og", `${a.id}.jpg`)) && capaLocalValida(readFileSync(join(ROOT, "og", `${a.id}.jpg`))))) return `${SITE_URL}/og/${a.id}.jpg${a.id==11874?"?v=20270102capa":""}`; const p2 = join(ROOT, "og", `${a.id}.png`); if (existsSync(p2) && capaLocalValida(readFileSync(p2))) return `${SITE_URL}/og/${a.id}.png`; } catch {}
   if (SHARE_IMAGE_FIX[a.id]) return SHARE_IMAGE_FIX[a.id];
   const raw = String(a.image || "").trim();
   if (!raw || isBrandCover(raw) || isGenericPortalCover(raw)) return `${SITE_URL}/vex-og.jpg`;
