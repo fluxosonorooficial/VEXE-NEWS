@@ -491,6 +491,8 @@ const MANUAL_COVER_OVERRIDES = {
   11139: "https://vexgamenews.com.br/og/11139.jpg", // Feliz 2027 PSX: og real da fonte (fogos PlayStation); RSS só trouxe miniatura de vídeo embutido (Order Automatica)
   11295: "https://vexgamenews.com.br/og/11295.jpg", // Ofertas Steam: banner largo da fonte cortava o texto no og gerado; og manual com a arte inteira sobre fundo desfocado
   11864: "https://vexgamenews.com.br/og/11864.jpg", // Vingadores/Wolverine EiNerd: entrou sem foto (capa da marca, og 404); og manual com a arte oficial da fonte inteira sobre fundo desfocado
+  11873: "https://vexgamenews.com.br/og/11873.jpg", // Sonic/Cacau Show PSX: fonte retrato cortava cabecas das miniaturas no og gerado; og manual so com a secao Sonic inteira sobre fundo desfocado
+  11874: "https://vexgamenews.com.br/og/11874.jpg", // Killer Peter Critical Hits: fonte retrato cortava o logo no og gerado; og manual com a arte inteira sobre fundo desfocado
 };
 function manualCover(a) {
   const url = a && MANUAL_COVER_OVERRIDES[a.id];
@@ -776,6 +778,7 @@ function categorize(title, excerpt = "", source = "", link = "") {
   const gameSeason = secGames || /\b(jogo|gameplay|atualização|patch|dlc|passe de batalha|bastidores)\b/.test(t);
 if ((animeTitle || secAnime) && /\b(jogo|jogos|gameplay|dlc|skins?|mod|ps5|ps4|xbox|nintendo|switch|steam|ios|android)\b|\bcódigos\b|personagens jogáveis/.test(t) && !filmeTxt) return "Games";
   if (/\bmodder\b/.test(t)) return "Games";
+  if (/\b\S+ games\b/.test(t) && /desenvolvedora|estúdio|studio|da série/.test(all) && !filmeTxt) return "Games"; // estudio de jogo (ex.: 4A Games, da serie Metro) nao e serie de TV (02/01/2027)
 if (secAnime || animeTitle || /crunchyroll/.test(all)) return "Animes";
   // Livros (31/12/2026, aprovado pelo Wagner): seção /livros/ ou título
   // de livro, com trava de jogo: jogo baseado em livro continua Games e
