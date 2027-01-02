@@ -1,5 +1,90 @@
 [
   {
+    "id": 11802,
+    "title": "Xbox acredita que games impulsionarão “superinteligência” em 2027",
+    "excerpt": "Asha Sharma, CEO da Xbox, acredita que os videogames terão papel fundamental no avanço da inteligência artificial em 2027.",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-02T13:13:22.000Z",
+    "link": "https://meups.com.br/noticias/xbox-acredita-em-games-superinteligencia",
+    "image": "https://meups.com.br/wp-content/uploads/2026/05/Xbox.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11803,
+    "title": "Ananta passa de 34 milhões de pré-registros e mira recompensa final",
+    "excerpt": "A campanha de pré-registro de Ananta ultrapassou 34 milhões de inscrições no mundo todo, cerca de duas semanas antes do lançamento.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-02T13:08:02.000Z",
+    "link": "https://criticalhits.com.br/games/ananta-passa-de-34-milhoes-de-pre-registros-e-mira-recompensa-final",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/ananta-passa-de-34-milhoes-de-pre-registros-e-mira-recompensa-final-featured.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11804,
+    "title": "Meio milhão de avaliações no Steam ajudam a explicar por que usar IA gera tanta reação negativa nos jogos",
+    "excerpt": "Os jogadores nem sempre rejeitam a tecnologia em si, mas sim a forma como ela é utilizada Pesquisadores da Northeastern University desenvolveram um estudo sobre a recepção dos jogadores em relação à inteligência.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-02T13:02:28.000Z",
+    "link": "https://br.ign.com/steam/158883/meio-milhao-de-avaliacoes-no-steam-ajudam-a-explicar-por-que-usar-ia-gera-tanta-reacao-negativa-nos",
+    "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_5s87.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11805,
+    "title": "Os filmes mais aguardados de 2027",
+    "excerpt": "2027 promete um ano de grandes lançamentos para os cinemas; veja 8 dos principais filmes que chegam este ano",
+    "source": "Flow Games",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2027-01-02T13:00:16.000Z",
+    "link": "https://flowgames.gg/os-filmes-mais-aguardados-de-2027",
+    "image": "https://flowgames.gg/wp-content/uploads/2026/12/LOZ_Br_Online_1080x1350_Data-1.jpg",
+    "has_body": true,
+    "video_id": "XxcFJpoO8ao",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11806,
+    "title": "PRAGMATA teve inspiração nos filmes Logan e Green Book",
+    "excerpt": "Diretor de PRAGMATA revela como os filmes Logan e Green Book inspiraram a construção da relação entre Hugh e Diana.",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2027-01-02T12:48:05.000Z",
+    "link": "https://meups.com.br/noticias/pragmata-teve-inspiracao-nos-filmes-logan-e-green-book",
+    "image": "https://meups.com.br/wp-content/uploads/2026/02/pragmata-1.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11807,
+    "title": "Ananta ultrapassa 34 milhões de pré-registros e se aproxima de última recompensa",
+    "excerpt": "RPG gratuito da NetEase está a pouco mais de 514 mil inscrições de desbloquear sua última recompensa",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-02T12:43:20.000Z",
+    "link": "https://meups.com.br/noticias/ananta-ultrapassa-34-milhoes-de-pre-registros",
+    "image": "https://meups.com.br/wp-content/uploads/2027/01/ANANTA.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11790,
     "title": "Geoff Keighley vai mediar painel com o CEO da Take-Two na CES 2027",
     "excerpt": "O apresentador do The Game Awards terá a companhia de Strauss Zelnick.",
@@ -54,7 +139,13 @@
     "image": "https://meups.com.br/wp-content/uploads/2026/08/TidesOfAnnihilation_Entrevista_Destacada.jpg",
     "has_body": true,
     "has_summary": true,
-    "has_gallery": false
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "GameVicio",
+        "url": "https://www.gamevicio.com/noticias/2027/01/tides-of-annihilation-anuncio-data-lancamento-janeiro"
+      }
+    ]
   },
   {
     "id": 11779,
@@ -67,21 +158,6 @@
     "link": "https://criticalhits.com.br/anime/5-projetos-do-studio-ghibli-podem-virar-sets-de-lego-em-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/5-projetos-de-studio-ghibli-podem-virar-sets-de-lego-em-2027-6.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 11780,
-    "title": "Tides of Annihilation terá em janeiro um anúncio sobre a data de lançamento",
-    "excerpt": "Quase dois anos após a apresentação, a estreia em 2027 segue sem confirmação do estúdio.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Lançamentos",
-    "published_at": "2027-01-02T11:33:07.000Z",
-    "link": "https://www.gamevicio.com/noticias/2027/01/tides-of-annihilation-anuncio-data-lancamento-janeiro",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/tides-of-annihilation-eclipse-glow-485311.webp",
-    "has_body": true,
-    "video_id": "FEUjBGWiUa4",
     "has_summary": true,
     "has_gallery": false
   },
@@ -355,21 +431,6 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/virtual-love-ganha-primeiro-trailer-com-lee-min-ho-e-park-gyu-young",
     "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/virtual-love-ganha-primeiro-trailer-com-lee-min-ho-e-park-gyu-young-featured.webp",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 11795,
-    "title": "Zenless Zone Zero 3.5 chega em 13 de janeiro com duas novas agentes de classe S",
-    "excerpt": "A repórter Hugie Hermond só estreia na segunda metade da atualização.",
-    "source": "GameVicio",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2027-01-01T20:45:34.000Z",
-    "link": "https://www.gamevicio.com/noticias/2027/01/zenless-zone-zero-3-5-13-janeiro",
-    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/zenless-35-cecilia.webp",
-    "has_body": true,
-    "video_id": "M2vNqmd_R_Q",
     "has_summary": true,
     "has_gallery": false
   },
@@ -867,20 +928,6 @@
     "has_gallery": false
   },
   {
-    "id": 11801,
-    "title": "Jogos da Capcom em oferta na Nuuvem; até 88% de desconto",
-    "excerpt": "",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2027-01-01T12:00:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-ate-88-de-desconto-4",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 11257,
     "title": "Overclock do Switch 2 roda GTA IV em 1440p e Demon’s Souls a 60 FPS",
     "excerpt": "Uma ferramenta de modificação permite elevar o desempenho do Nintendo Switch 2 e rodar jogos de PC e de PlayStation 3 no console.",
@@ -1125,7 +1172,7 @@
     "published_at": "2026-12-31T22:56:15.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/nova-serie-de-arquivo-x-leva-investigacao-paranormal-a-chicago-em-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/nova-serie-de-arquivo-x-leva-investigacao-paranormal-a-chicago-em-2027-featured.webp",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -2460,7 +2507,7 @@
     "published_at": "2026-12-30T16:55:06.000Z",
     "link": "https://criticalhits.com.br/anime/as-10-idades-de-goku-em-dragon-ball-saga-a-saga",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-10-idades-de-goku-em-dragon-ball-saga-a-saga-7.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3271,20 +3318,6 @@
     "has_gallery": false
   },
   {
-    "id": 9943,
-    "title": "Quais jogos podem vir no PS Plus em 2027?",
-    "excerpt": "O PS Plus Essential ofereceu uma boa quantidade de jogos em 2026. Mas como será 2027? PS Plus Essential em 2027 – Apostas Não somos insiders, portanto é impossível sabermos quais jogos realmente virão no PS Plus.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T02:58:39.000Z",
-    "link": "https://psxbrasil.com.br/quais-jogos-podem-vir-no-ps-plus-em-2027",
-    "image": "https://psxbrasil.com.br/wp-content/uploads/2026/09/witcher3rem.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Séries",
     "excerpt": "O ator elogiou Patrick Gibson, intérprete do Dexter jovem, mas contou que achou estranho ver outra pessoa reproduzindo os trejeitos que ele criou para o personagem.",
     "has_body": true,
@@ -3296,40 +3329,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Michael C. Hall parou de assistir Dexter: Original Sin para não imitar o ator que imitava ele",
-    "has_gallery": false
-  },
-  {
-    "id": 9915,
-    "title": "Exclusivo do PS3, Killzone 3 ganha versão não oficial para PC com suporte a 120 FPS",
-    "excerpt": "Killzone 3 recebe port nativo não oficial para PC com K3XPC, trazendo 4K, 120 FPS, HDR e suporte ultrawide sem uso de emulador!",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T01:53:58.000Z",
-    "link": "https://www.adrenaline.com.br/games/pc-games/exclusivo-do-ps3-killzone-3-ganha-versao-nao-oficial-para-pc-com-suporte-a-120-fps",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/exclusivo-do-ps3-killzone-3-ganha-versao-nao-oficial-para-pc-com-suporte-a-120-fps-cover-640x400.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "MeuPS",
-        "url": "https://meups.com.br/noticias/killzone-3-ganha-port-nao-oficial-para-pc-feito-por-fa"
-      }
-    ]
-  },
-  {
-    "id": 9911,
-    "title": "Dragon Ball resgata arte rara de Goku treinando com Senhor Kaioh",
-    "excerpt": "Uma arte rara de Goku treinando com Senhor Kaioh voltou a ser destaque no arquivo oficial de Dragon Ball, em uma publicação de 26 de dezembro de 2026.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-30T01:37:41.000Z",
-    "link": "https://criticalhits.com.br/anime/dragon-ball-resgata-arte-rara-de-goku-treinando-com-senhor-kaioh",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dragon-ball-resgata-arte-rara-de-goku-treinando-com-senhor-kaioh-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
     "has_gallery": false
   },
   {
