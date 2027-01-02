@@ -1,5 +1,19 @@
 [
   {
+    "id": 11469,
+    "title": "In This Town Everybody Forgets Except Me ganha demo grátis na Steam",
+    "excerpt": "A demo grátis na Steam de In This Town Everybody Forgets Except Me já pode ser baixada para Windows e macOS.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2027-01-02T01:34:00.000Z",
+    "link": "https://criticalhits.com.br/games/in-this-town-everybody-forgets-except-me-ganha-demo-gratis-na-steam",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/in-this-town-everybody-forgets-except-me-ganha-demo-gratis-na-steam-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11413,
     "title": "Pearl Abyss quer transformar BlackSpace em ferramenta para criar jogos",
     "excerpt": "A Pearl Abyss pretende abrir o BlackSpace Engine para que jogadores e criadores possam criar jogos usando a tecnologia do estúdio.",
@@ -100,6 +114,21 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/virtual-love-ganha-primeiro-trailer-com-lee-min-ho-e-park-gyu-young",
     "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/virtual-love-ganha-primeiro-trailer-com-lee-min-ho-e-park-gyu-young-featured.webp",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11471,
+    "title": "Zenless Zone Zero 3.5 chega em 13 de janeiro com duas novas agentes de classe S",
+    "excerpt": "A repórter Hugie Hermond só estreia na segunda metade da atualização.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-01T20:45:34.000Z",
+    "link": "https://www.gamevicio.com/noticias/2027/01/zenless-zone-zero-3-5-13-janeiro",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/zenless-35-cecilia.webp",
+    "has_body": true,
+    "video_id": "M2vNqmd_R_Q",
     "has_summary": true,
     "has_gallery": false
   },
@@ -583,6 +612,20 @@
     "has_gallery": false
   },
   {
+    "id": 11478,
+    "title": "Jogos da Capcom em oferta na Nuuvem; até 88% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2027-01-01T12:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-ate-88-de-desconto-4",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11257,
     "title": "Overclock do Switch 2 roda GTA IV em 1440p e Demon’s Souls a 60 FPS",
     "excerpt": "Uma ferramenta de modificação permite elevar o desempenho do Nintendo Switch 2 e rodar jogos de PC e de PlayStation 3 no console.",
@@ -818,21 +861,6 @@
     ]
   },
   {
-    "id": 11466,
-    "title": "10 melhores jogos lançados em 2026",
-    "excerpt": "10 melhores jogos lançados em 2026 O ano de 2026 foi repleto de bons jogos, que elevaram a barra do mercado e até consolidaram a atual geração, algo que demorou longos anos, mas que finalmente aconteceu.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-31T22:57:00.000Z",
-    "link": "https://canaltech.com.br/games/melhores-jogos-lancados-2026",
-    "image": "https://tl.ctcdn.com.br/zeHz9Ms3MuknA8eIsyyRSpzCREE=/1200x675/smart/filters:format(webp):quality(85)/03db0e18-dfe5-4dc3-b052-d8808c9270a0.jpg",
-    "has_body": true,
-    "video_id": "ZRgOG0Phue8",
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "id": 10988,
     "title": "Nova série de Arquivo X leva investigação paranormal a Chicago em 2027",
     "excerpt": "A nova série de Arquivo X, liderada pelo cineasta Ryan Coogler, deve transferir a investigação de fenômenos inexplicáveis para Chicago.",
@@ -998,20 +1026,6 @@
     "published_at": "2026-12-31T20:10:29.000Z",
     "link": "https://meups.com.br/noticias/the-finals-recebe-atualizacao-fim-ano",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/THE-FINALS-FIM-DE-ANO.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 11468,
-    "title": "Jogos de Corrida para PlayStation em oferta; até 90% de desconto",
-    "excerpt": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
-    "source": "Adrenaline",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-31T20:00:00.000Z",
-    "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-corrida-para-playstation-em-oferta-ate-90-de-desconto-2",
-    "image": "https://www.adrenaline.com.br/wp-content/uploads/2023/05/Forza-Horizon-5-ultrapassa-marca-de-30-milhoes-de-jogadores-640x400.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -3376,20 +3390,6 @@
     "link": "https://criticalhits.com.br/games/grainlock-new-rift-mistura-animal-crossing-e-terror-de-sobrevivencia",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/grainlock-new-rift-mistura-animal-crossing-e-terror-de-sobrevivencia-featured.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9822,
-    "title": "Filmes de My Hero Academia: a ordem e o novo 5º longa",
-    "excerpt": "A franquia de Kohei Horikoshi soma quatro longas lançados e acaba de confirmar o quinto. O...",
-    "source": "EiNerd",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-29T21:00:00.000Z",
-    "link": "https://www.einerd.com/filmes-my-hero-academia-ordem-quinto-filme",
-    "image": "https://www.einerd.com/wp-content/uploads/2024/12/my-hero-academia-deku-bakugo.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
