@@ -1,5 +1,33 @@
 [
   {
+    "id": 11924,
+    "title": "IT: Bem-vindos a Derry deve filmar 2ª temporada em abril, diz site",
+    "excerpt": "As filmagens da segunda temporada de IT: Bem-vindos a Derry devem começar em 19 de abril de 2027. A HBO ainda não confirmou a data, então início da produção permanece uma previsão, não um calendário oficial.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Séries",
+    "published_at": "2027-01-02T19:55:29.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/it-bem-vindos-a-derry-deve-filmar-2a-temporada-em-abril-diz-site",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/it-bem-vindos-a-derry-deve-iniciar-filmagens-da-segunda-temporada-em-abril-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11925,
+    "title": "Com volta de Mads Mikkelsen, Temporada 2 de COD Modern Warfare 4 estreia em janeiro",
+    "excerpt": "O vilão Archer será uma peça importante na season",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-02T19:46:57.000Z",
+    "link": "https://meups.com.br/noticias/temporada-2-cod-modern-warfare-4-em-janeiro",
+    "image": "https://meups.com.br/wp-content/uploads/2027/01/COD-MODERN-WARFARE-4.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11923,
     "title": "A Certain Scientific Railgun confirma 4ª temporada após sete anos",
     "excerpt": "Depois de sete anos sem novos episódios, A Certain Scientific Railgun F está em produção como a quarta temporada do anime.",
@@ -2891,7 +2919,7 @@
     "published_at": "2026-12-30T16:55:06.000Z",
     "link": "https://criticalhits.com.br/anime/as-10-idades-de-goku-em-dragon-ball-saga-a-saga",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-10-idades-de-goku-em-dragon-ball-saga-a-saga-7.jpg",
-    "has_body": true,
+    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3263,42 +3291,6 @@
     "link": "https://meups.com.br/noticias/stranger-than-heaven-wishlists-mais-desejado-historia-rgg-studio",
     "image": "https://meups.com.br/wp-content/uploads/2026/12/Stranger-Than-Heaven-4.jpg",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10200,
-    "title": "Zenless Zone Zero receberá a atualização 3.5 em 13 de janeiro",
-    "excerpt": "Zenless Zone Zero receberá duas personagens de Classe S na atualização \"No Nosso Tempo\"",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T13:51:16.000Z",
-    "link": "https://meups.com.br/noticias/zenless-zone-zero-receber-atualizacao-3-5-13-janeiro",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/Zenless-Zone-Zero-1.jpg",
-    "has_body": true,
-    "video_id": "M2vNqmd_R_Q",
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "GameVicio",
-        "url": "https://www.gamevicio.com/noticias/2027/01/zenless-zone-zero-3-5-13-janeiro"
-      }
-    ]
-  },
-  {
-    "id": 10201,
-    "title": "Veja o clipe musical And the Snow Falls de Genshin Impact",
-    "excerpt": "A HoYoverse divulgou um novo clipe musical de Genshin Impact chamado “And the Snow Falls”. Este EP especial foi produzido pela equipe musical HOYO-MiX, com apresentação da atriz Marina Alexandrova e vocais da cantora.",
-    "source": "PSX Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T13:45:01.000Z",
-    "link": "https://psxbrasil.com.br/veja-o-clipe-musical-and-the-snow-falls-de-genshin-impact",
-    "image": "https://i.ytimg.com/vi/M0zSvKh2HHs/maxresdefault.jpg",
-    "has_body": false,
-    "video_id": "M0zSvKh2HHs",
     "has_summary": true,
     "has_gallery": false
   },
