@@ -1,5 +1,19 @@
 [
   {
+    "id": 11808,
+    "title": "Battlestate adia medidas contra SPT e promete suporte oficial a mods em Tarkov",
+    "excerpt": "A Battlestate Games vai adiar as medidas legais contra o SPT, projeto que permite jogar Escape from Tarkov em uma experiência modificada para um jogador.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-02T13:23:35.000Z",
+    "link": "https://criticalhits.com.br/games/battlestate-adia-medidas-contra-spt-e-promete-suporte-oficial-a-mods-em-tarkov",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/battlestate-adia-medidas-contra-spt-e-promete-suporte-oficial-a-mods-em-tarkov-featured.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11802,
     "title": "Xbox acredita que games impulsionarão “superinteligência” em 2027",
     "excerpt": "Asha Sharma, CEO da Xbox, acredita que os videogames terão papel fundamental no avanço da inteligência artificial em 2027.",
@@ -10,20 +24,6 @@
     "link": "https://meups.com.br/noticias/xbox-acredita-em-games-superinteligencia",
     "image": "https://meups.com.br/wp-content/uploads/2026/05/Xbox.webp",
     "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 11803,
-    "title": "Ananta passa de 34 milhões de pré-registros e mira recompensa final",
-    "excerpt": "A campanha de pré-registro de Ananta ultrapassou 34 milhões de inscrições no mundo todo, cerca de duas semanas antes do lançamento.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2027-01-02T13:08:02.000Z",
-    "link": "https://criticalhits.com.br/games/ananta-passa-de-34-milhoes-de-pre-registros-e-mira-recompensa-final",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/ananta-passa-de-34-milhoes-de-pre-registros-e-mira-recompensa-final-featured.jpg",
-    "has_body": false,
     "has_summary": true,
     "has_gallery": false
   },
@@ -62,7 +62,7 @@
     "excerpt": "Diretor de PRAGMATA revela como os filmes Logan e Green Book inspiraram a construção da relação entre Hugh e Diana.",
     "source": "MeuPS",
     "source_br": true,
-    "category": "Filmes",
+    "category": "Games",
     "published_at": "2027-01-02T12:48:05.000Z",
     "link": "https://meups.com.br/noticias/pragmata-teve-inspiracao-nos-filmes-logan-e-green-book",
     "image": "https://meups.com.br/wp-content/uploads/2026/02/pragmata-1.jpg",
@@ -80,6 +80,26 @@
     "published_at": "2027-01-02T12:43:20.000Z",
     "link": "https://meups.com.br/noticias/ananta-ultrapassa-34-milhoes-de-pre-registros",
     "image": "https://meups.com.br/wp-content/uploads/2027/01/ANANTA.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false,
+    "also_in": [
+      {
+        "source": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/ananta-passa-de-34-milhoes-de-pre-registros-e-mira-recompensa-final"
+      }
+    ]
+  },
+  {
+    "id": 11809,
+    "title": "Kojima adianta: OD entrará em fase crucial neste ano",
+    "excerpt": "Hideo Kojima aproveitou sua tradicional mensagem de ano novo para compartilhar novidades sobre OD.",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-02T12:42:44.000Z",
+    "link": "https://meups.com.br/noticias/kojima-adianta-od-entrara-em-fase-crucial-neste-ano",
+    "image": "https://meups.com.br/wp-content/uploads/2025/07/od_poster_horizontal_JPG-c0cbcdd9b8b3ced37d2a-2048x1152-1-2da2cf10b1185cef40d7.jpg",
     "has_body": true,
     "has_summary": true,
     "has_gallery": false
@@ -158,6 +178,21 @@
     "link": "https://criticalhits.com.br/anime/5-projetos-do-studio-ghibli-podem-virar-sets-de-lego-em-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/5-projetos-de-studio-ghibli-podem-virar-sets-de-lego-em-2027-6.jpg",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11811,
+    "title": "Tides of Annihilation terá em janeiro um anúncio sobre a data de lançamento",
+    "excerpt": "Quase dois anos após a apresentação, a estreia em 2027 segue sem confirmação do estúdio.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Lançamentos",
+    "published_at": "2027-01-02T11:33:07.000Z",
+    "link": "https://www.gamevicio.com/noticias/2027/01/tides-of-annihilation-anuncio-data-lancamento-janeiro",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/tides-of-annihilation-eclipse-glow-485311.webp",
+    "has_body": true,
+    "video_id": "FEUjBGWiUa4",
     "has_summary": true,
     "has_gallery": false
   },
@@ -431,6 +466,21 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/virtual-love-ganha-primeiro-trailer-com-lee-min-ho-e-park-gyu-young",
     "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/virtual-love-ganha-primeiro-trailer-com-lee-min-ho-e-park-gyu-young-featured.webp",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11813,
+    "title": "Zenless Zone Zero 3.5 chega em 13 de janeiro com duas novas agentes de classe S",
+    "excerpt": "A repórter Hugie Hermond só estreia na segunda metade da atualização.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-01T20:45:34.000Z",
+    "link": "https://www.gamevicio.com/noticias/2027/01/zenless-zone-zero-3-5-13-janeiro",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/zenless-35-cecilia.webp",
+    "has_body": true,
+    "video_id": "M2vNqmd_R_Q",
     "has_summary": true,
     "has_gallery": false
   },
@@ -928,6 +978,20 @@
     "has_gallery": false
   },
   {
+    "id": 11819,
+    "title": "Jogos da Capcom em oferta na Nuuvem; até 88% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2027-01-01T12:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-ate-88-de-desconto-4",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11257,
     "title": "Overclock do Switch 2 roda GTA IV em 1440p e Demon’s Souls a 60 FPS",
     "excerpt": "Uma ferramenta de modificação permite elevar o desempenho do Nintendo Switch 2 e rodar jogos de PC e de PlayStation 3 no console.",
@@ -1172,7 +1236,7 @@
     "published_at": "2026-12-31T22:56:15.000Z",
     "link": "https://criticalhits.com.br/cinema-e-tv/nova-serie-de-arquivo-x-leva-investigacao-paranormal-a-chicago-em-2027",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/nova-serie-de-arquivo-x-leva-investigacao-paranormal-a-chicago-em-2027-featured.webp",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -2507,7 +2571,7 @@
     "published_at": "2026-12-30T16:55:06.000Z",
     "link": "https://criticalhits.com.br/anime/as-10-idades-de-goku-em-dragon-ball-saga-a-saga",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-10-idades-de-goku-em-dragon-ball-saga-a-saga-7.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3240,68 +3304,6 @@
         "url": "https://psxbrasil.com.br/ai-limit-recebe-dlc-e-atualizacao-em-2027"
       }
     ]
-  },
-  {
-    "id": 10128,
-    "title": "Os 5 Adversários de Jujutsu Kaisen Que Mais Desafiaram Gojo",
-    "excerpt": "Satoru Gojo é considerado um dos feiticeiros mais fortes de Jujutsu Kaisen, mas alguns adversários conseguiram exigir tudo de suas habilidades.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-30T09:54:55.000Z",
-    "link": "https://criticalhits.com.br/anime/os-5-adversarios-de-jujutsu-kaisen-que-mais-desafiaram-gojo",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-5-adversarios-de-jujutsu-kaisen-que-mais-desafiaram-gojo-5.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10088,
-    "title": "Qual foi o jogo de PS1 visualmente mais impressionante que levou o console ao limite?",
-    "excerpt": "Os truques técnicos de alguns clássicos para tirar o máximo do PlayStation 1 De Vagrant Story a Crash Bandicoot 3, os games que nos fizeram esquecer as limitações de um console que, em teoria, já estava ultrapassado.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T09:00:32.000Z",
-    "link": "https://br.ign.com/playstation-1/158855/qual-foi-o-jogo-de-ps1-visualmente-mais-impressionante-que-levou-o-console-ao-limite",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_ks4c.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false,
-    "also_in": [
-      {
-        "source": "Adrenaline",
-        "url": "https://www.adrenaline.com.br/games/pc-games/crimson-desert-foi-o-jogo-de-2026-com-a-maior-renda-do-ano-na-steam"
-      }
-    ]
-  },
-  {
-    "id": 10089,
-    "title": "Mortal Kombat 3 terá novidades no início de 2027 e “muitos personagens novos”, diz ator",
-    "excerpt": "Ator de Cole Young acredita que mais detalhes serão revelados em breve",
-    "source": "MeuPS",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-30T09:00:12.000Z",
-    "link": "https://meups.com.br/noticias/mortal-kombat-3-tera-novidades-no-inicio-de-2027",
-    "image": "https://meups.com.br/wp-content/uploads/2026/12/MORTAL-KOMBAT-3.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 10046,
-    "title": "Solo Leveling Ragnarok lança capítulo 79 em 30 de dezembro",
-    "excerpt": "O capítulo 79 de Solo Leveling Ragnarok tem lançamento previsto para 30 de dezembro de 2026 na Coreia do Sul.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-30T07:18:06.000Z",
-    "link": "https://criticalhits.com.br/anime/solo-leveling-ragnarok-lanca-capitulo-79-em-30-de-dezembro",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/solo-leveling-ragnarok-lanca-capitulo-79-em-30-de-dezembro-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "category": "Games",
