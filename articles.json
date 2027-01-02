@@ -1,5 +1,62 @@
 [
   {
+    "id": 11790,
+    "title": "Geoff Keighley vai mediar painel com o CEO da Take-Two na CES 2027",
+    "excerpt": "O apresentador do The Game Awards terá a companhia de Strauss Zelnick.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-02T12:35:48.000Z",
+    "link": "https://www.gamevicio.com/noticias/2027/01/ces-2027-geoff-keighley-take-two",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/ces-2027-geoff-keighley-strauss-zelnick.webp",
+    "has_body": true,
+    "video_id": "wBnRPZ6408I",
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11791,
+    "title": "Reed Richards será o braço direito de Destino, indica Joe Russo",
+    "excerpt": "Quem esperava ver Reed Richards batendo de frente com seu maior rival pode se surpreender em Guerras Secretas.",
+    "source": "Critical Hits",
+    "source_br": true,
+    "category": "Filmes",
+    "published_at": "2027-01-02T12:26:25.000Z",
+    "link": "https://criticalhits.com.br/cinema-e-tv/reed-richards-sera-o-braco-direito-de-destino-indica-joe-russo",
+    "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/reed-richards-sera-o-braco-direito-do-doutor-destino-em-vingadores-doutor-featured.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11792,
+    "title": "Esperava há 15 anos que esperava por um jogo assim: veteranos de The Witcher 2 combinam estilo de Arcane com fantasia gótica sombria",
+    "excerpt": "Koshmar: The Last Reverie se inspira na série de American McGee e em Arcane, mas acrescenta opções de escolha, combate do tipo hack and slash e mundos oníricos Há uma decisão da EA que ainda tenho dificuldade em.",
+    "source": "IGN Brasil",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-02T12:02:31.000Z",
+    "link": "https://br.ign.com/koshmar-the-last-reverie/158913/esperava-ha-15-anos-que-esperava-por-um-jogo-assim-veteranos-de-the-witcher-2-combinam-estilo-de-arc",
+    "image": "https://sm.ign.com/ign_br/photo/default/blob_v4y1.jpg",
+    "has_body": false,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11793,
+    "title": "Tides of Annihilation terá data de lançamento revelada ainda em janeiro",
+    "excerpt": "Jogo promete ser um dos grandes de 2027",
+    "source": "MeuPS",
+    "source_br": true,
+    "category": "Lançamentos",
+    "published_at": "2027-01-02T11:54:46.000Z",
+    "link": "https://meups.com.br/noticias/tides-of-annihilation-data-estreia-revelada-janeiro",
+    "image": "https://meups.com.br/wp-content/uploads/2026/08/TidesOfAnnihilation_Entrevista_Destacada.jpg",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11779,
     "title": "5 Projetos do Studio Ghibli Podem Virar Sets de LEGO em 2027",
     "excerpt": "Cinco projetos inspirados em filmes do Studio Ghibli chegaram à etapa de avaliação do LEGO Ideas e podem se tornar sets oficiais.",
@@ -298,6 +355,21 @@
     "link": "https://criticalhits.com.br/cinema-e-tv/virtual-love-ganha-primeiro-trailer-com-lee-min-ho-e-park-gyu-young",
     "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/virtual-love-ganha-primeiro-trailer-com-lee-min-ho-e-park-gyu-young-featured.webp",
     "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
+    "id": 11795,
+    "title": "Zenless Zone Zero 3.5 chega em 13 de janeiro com duas novas agentes de classe S",
+    "excerpt": "A repórter Hugie Hermond só estreia na segunda metade da atualização.",
+    "source": "GameVicio",
+    "source_br": true,
+    "category": "Games",
+    "published_at": "2027-01-01T20:45:34.000Z",
+    "link": "https://www.gamevicio.com/noticias/2027/01/zenless-zone-zero-3-5-13-janeiro",
+    "image": "https://www.gamevicio.com/wp-content/uploads/2027/01/zenless-35-cecilia.webp",
+    "has_body": true,
+    "video_id": "M2vNqmd_R_Q",
     "has_summary": true,
     "has_gallery": false
   },
@@ -795,6 +867,20 @@
     "has_gallery": false
   },
   {
+    "id": 11801,
+    "title": "Jogos da Capcom em oferta na Nuuvem; até 88% de desconto",
+    "excerpt": "",
+    "source": "Adrenaline",
+    "source_br": true,
+    "category": "Ofertas",
+    "published_at": "2027-01-01T12:00:00.000Z",
+    "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-ate-88-de-desconto-4",
+    "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
+    "has_body": true,
+    "has_summary": true,
+    "has_gallery": false
+  },
+  {
     "id": 11257,
     "title": "Overclock do Switch 2 roda GTA IV em 1440p e Demon’s Souls a 60 FPS",
     "excerpt": "Uma ferramenta de modificação permite elevar o desempenho do Nintendo Switch 2 e rodar jogos de PC e de PlayStation 3 no console.",
@@ -1028,21 +1114,6 @@
         "url": "https://criticalhits.com.br/games/diretor-da-remedy-indica-que-sam-lake-trabalha-em-novo-alan-wake"
       }
     ]
-  },
-  {
-    "id": 11789,
-    "title": "10 melhores jogos lançados em 2026",
-    "excerpt": "10 melhores jogos lançados em 2026 O ano de 2026 foi repleto de bons jogos, que elevaram a barra do mercado e até consolidaram a atual geração, algo que demorou longos anos, mas que finalmente aconteceu.",
-    "source": "Canaltech",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-31T22:57:00.000Z",
-    "link": "https://canaltech.com.br/games/melhores-jogos-lancados-2026",
-    "image": "https://tl.ctcdn.com.br/zeHz9Ms3MuknA8eIsyyRSpzCREE=/1200x675/smart/filters:format(webp):quality(85)/03db0e18-dfe5-4dc3-b052-d8808c9270a0.jpg",
-    "has_body": true,
-    "video_id": "ZRgOG0Phue8",
-    "has_summary": true,
-    "has_gallery": false
   },
   {
     "id": 10988,
@@ -2389,7 +2460,7 @@
     "published_at": "2026-12-30T16:55:06.000Z",
     "link": "https://criticalhits.com.br/anime/as-10-idades-de-goku-em-dragon-ball-saga-a-saga",
     "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-10-idades-de-goku-em-dragon-ball-saga-a-saga-7.jpg",
-    "has_body": false,
+    "has_body": true,
     "has_summary": true,
     "has_gallery": false
   },
@@ -3262,34 +3333,6 @@
     "has_gallery": false
   },
   {
-    "id": 9912,
-    "title": "Pokémon TCG até 33% OFF! Nova coleção Reinado Delta aparece com desconto no Mercado Livre",
-    "excerpt": "Mega Rayquaza ex é destaque nos blisters de três e quatro pacotes da loja oficial de Pokémon.",
-    "source": "IGN Brasil",
-    "source_br": true,
-    "category": "Ofertas",
-    "published_at": "2026-12-30T01:02:28.000Z",
-    "link": "https://br.ign.com/descontos/158891/pokemon-tcg-ate-33-off-nova-colecao-reinado-delta-aparece-com-desconto-no-mercado-livre",
-    "image": "https://sm.ign.com/ign_br/screenshot/default/ign-25_253c.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9900,
-    "title": "Funko Pops vazados revelam novo Godzilla em Supernova",
-    "excerpt": "Bonecos colecionáveis teriam escapado antes da hora e entregue um dos maiores segredos do novo filme...",
-    "source": "EiNerd",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-30T01:00:00.000Z",
-    "link": "https://www.einerd.com/funko-pops-vazados-godzilla-supernova",
-    "image": "https://www.einerd.com/wp-content/uploads/2026/01/Godzilla-1-e1783609888934.jpg",
-    "has_body": false,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
     "category": "Séries",
     "excerpt": "Em entrevista à revista SFX, Dave Filoni afirmou que os personagens que ajudou a criar um dia também foram novidade e que as histórias deles sempre serão novas para alguém. A declaração foi feita durante a divulgação da 2ª temporada de Ahsoka.",
     "has_body": true,
@@ -3315,48 +3358,6 @@
     "source": "VEXGAME NEWS",
     "source_br": false,
     "title": "Arknights: Endfield recebe versão 2.0 em 7 de janeiro de 2027 com nova região, Rhodes Island e duas operadoras",
-    "has_gallery": false
-  },
-  {
-    "id": 9888,
-    "title": "Let Me Listen to Your Heartbeat chega ao fim e terá volume final em fevereiro",
-    "excerpt": "O mangá Let Me Listen to Your Heartbeat está chegando ao fim: Kō Toriya publicou a primeira parte do capítulo final na plataforma Gene pixiv.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Animes",
-    "published_at": "2026-12-30T00:09:12.000Z",
-    "link": "https://criticalhits.com.br/anime/let-me-listen-to-your-heartbeat-chega-ao-fim-e-tera-volume-final-em-fevereiro",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/let-me-listen-to-your-heartbeat-chega-ao-fim-e-tera-volume-final-em-fevereiro-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9901,
-    "title": "Produtor compara DLC de Digimon Story Time Stranger à produção de meio jogo",
-    "excerpt": "A próxima DLC de Digimon Story Time Stranger deve ser uma expansão de grande porte, prevista para 2027.",
-    "source": "Critical Hits",
-    "source_br": true,
-    "category": "Games",
-    "published_at": "2026-12-30T00:01:17.000Z",
-    "link": "https://criticalhits.com.br/games/produtor-compara-dlc-de-digimon-story-time-stranger-a-producao-de-meio-jogo",
-    "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/produtor-compara-dlc-de-digimon-story-time-stranger-a-producao-de-meio-jogo-featured.jpg",
-    "has_body": true,
-    "has_summary": true,
-    "has_gallery": false
-  },
-  {
-    "id": 9889,
-    "title": "Fãs elegem os melhores filmes e séries de heróis de 2026",
-    "excerpt": "A enquete reúne os grandes acertos e os tropeços de Marvel e DC. Cabe ao público...",
-    "source": "EiNerd",
-    "source_br": true,
-    "category": "Filmes",
-    "published_at": "2026-12-30T00:00:00.000Z",
-    "link": "https://www.einerd.com/melhores-filmes-series-herois-2026",
-    "image": "https://www.einerd.com/wp-content/uploads/2026/12/poll-what-were-the-best-comic-book-movies-and-tv-shows-in-2026-heres-your-chance-to-decide-ab231731.jpg",
-    "has_body": false,
-    "has_summary": true,
     "has_gallery": false
   },
   {
